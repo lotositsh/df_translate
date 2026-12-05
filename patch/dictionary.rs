@@ -16,14 +16,17 @@ pub static DICTIONARY: Dictionary = Dictionary::new(PATH_DICTIONARY);
 
 #[allow(dead_code)]
 pub struct Dictionary {
+  // dictionary.csv: works in all hooks (as before)
   map: HashMap<Vec<u8>, Vec<u8>>,
+  // dfint-data/extra/*.csv: only for the hooks that draw text on the screen (see `lookup`)
+  extra: HashMap<Vec<u8>, Vec<u8>>,
   templates: Templates,
   path: &'static str,
 }
 
 impl Dictionary {
   pub fn new(path: &'static str) -> Self {
-    let mut map = match Dictionary::load(path) {
+    let map = match Dictionary::load(path) {
       Ok(value) => value,
       Err(_) => {
         log::error!("unable to load dictionary {path}");
@@ -35,28 +38,43 @@ impl Dictionary {
         HashMap::<Vec<u8>, Vec<u8>>::new()
       }
     };
-    Self::load_extra(&mut map);
+    let mut extra = HashMap::<Vec<u8>, Vec<u8>>::new();
+    Self::load_extra(&map, &mut extra);
     let templates = Templates::load();
-    Self { map, templates, path }
+    Self { map, extra, templates, path }
   }
 
   pub fn get(&self, key: &[u8]) -> Option<&Vec<u8>> {
     self.map.get(key)
   }
 
-  /// Same as `get`, but first tries the templates with {1} {2} (see template.rs) and
-  /// writes strings that are not found anywhere to the log (see misslog.rs).
+  /// dictionary.csv works in every hook, like before.
+  /// extra/*.csv and the templates with {1} {2} (template.rs) work ONLY in the hooks that draw text
+  /// on the screen (addst, addst_top, addst_flag). The other hooks (string_copy_n, std_string_ctor...)
+  /// also see internal strings of the game (raws, names of professions and materials, DFHack tokens);
+  /// translating them breaks the game (crashes in the professions menu, the world does not load).
+  /// Strings that are not found anywhere are written to the log (see misslog.rs).
   /// Returns the translation with the trailing 0, like the values of the map.
   pub fn lookup(&self, func: &'static str, key: &[u8]) -> Option<Vec<u8>> {
     if let Some(found) = self.map.get(key) {
       return Some(found.clone());
     }
-    if let Some(mut translated) = self.templates.translate_cached(key, &|slot| self.resolve(slot, 1)) {
-      translated.push(0);
-      return Some(translated);
+    if func.starts_with("addst") {
+      if let Some(found) = self.extra.get(key) {
+        return Some(found.clone());
+      }
+      if let Some(mut translated) = self.templates.translate_cached(key, &|slot| self.resolve(slot, 1)) {
+        translated.push(0);
+        return Some(translated);
+      }
     }
     crate::misslog::miss(func, key);
     None
+  }
+
+  /// dictionary.csv first, then extra/*.csv
+  fn find(&self, key: &[u8]) -> Option<&Vec<u8>> {
+    self.map.get(key).or_else(|| self.extra.get(key))
   }
 
   /// Translation of a piece that the game put into {N}: exact match (also without "the"/"a"/"an"),
@@ -70,12 +88,12 @@ impl Dictionary {
       }
       v
     };
-    if let Some(found) = self.map.get(slot) {
+    if let Some(found) = self.find(slot) {
       return Some(strip_nul(found));
     }
     for article in [&b"the "[..], &b"The "[..], &b"a "[..], &b"A "[..], &b"an "[..], &b"An "[..]] {
       if let Some(rest) = slot.strip_prefix(article) {
-        if let Some(found) = self.map.get(rest) {
+        if let Some(found) = self.find(rest) {
           return Some(strip_nul(found));
         }
       }
@@ -87,7 +105,7 @@ impl Dictionary {
   }
 
   pub fn size(&self) -> usize {
-    self.map.len()
+    self.map.len() + self.extra.len()
   }
 
   pub fn templates_size(&self) -> usize {
@@ -99,9 +117,11 @@ impl Dictionary {
   }
 
   pub fn _reload(&mut self) -> Result<()> {
-    let mut map = Self::load(self.path)?;
-    Self::load_extra(&mut map);
+    let map = Self::load(self.path)?;
+    let mut extra = HashMap::<Vec<u8>, Vec<u8>>::new();
+    Self::load_extra(&map, &mut extra);
     self.map = map;
+    self.extra = extra;
     self.templates = Templates::load();
     Ok(())
   }
@@ -189,9 +209,9 @@ impl Dictionary {
     Ok(map)
   }
 
-  /// Adds entries from dfint-data/extra/*.csv. Existing entries are never replaced,
-  /// so dictionary.csv (and the files with a smaller number in the name) always win.
-  fn load_extra(map: &mut HashMap<Vec<u8>, Vec<u8>>) {
+  /// Reads dfint-data/extra/*.csv into `extra`. Entries that are already in dictionary.csv (`main`)
+  /// or in a file with a smaller number in the name are never replaced.
+  fn load_extra(main: &HashMap<Vec<u8>, Vec<u8>>, extra: &mut HashMap<Vec<u8>, Vec<u8>>) {
     let dir = match std::fs::read_dir(PATH_EXTRA_DIR) {
       Ok(dir) => dir,
       Err(_) => return, // no extra folder - nothing to do
@@ -255,10 +275,10 @@ impl Dictionary {
         v.push(0);
         k.dedup_by(|a, b| a == QUOTE && b == QUOTE);
         v.dedup_by(|a, b| a == QUOTE && b == QUOTE);
-        if map.contains_key(&k) {
+        if main.contains_key(&k) || extra.contains_key(&k) {
           existed += 1;
         } else {
-          map.insert(k, v);
+          extra.insert(k, v);
           added += 1;
         }
       }
