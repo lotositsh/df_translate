@@ -1,0 +1,64 @@
+name: Release
+
+on:
+  workflow_dispatch:
+
+env:
+  CARGO_TERM_COLOR: always
+  VERSION: 0.0.1
+
+permissions:
+  id-token: write
+  contents: read
+  attestations: write
+
+jobs:
+  build:
+    uses: ./.github/workflows/build.yml
+
+  release:
+    needs: build
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Restore files
+        uses: actions/download-artifact@v8
+        id: download
+        with:
+          pattern: artifact-*
+          merge-multiple: true
+          path: release
+
+      - name: Fetch version from Cargo.toml
+        run: |
+          pipx install toml-cli
+          echo VERSION=$(toml get --toml-path Cargo.toml package.version) >> $GITHUB_ENV
+
+      - name: Rename files
+        run: |
+          mv release/dfint_hook.dll release/hook_${{ env.VERSION }}.dll
+          mv release/libdfint_hook.so release/hook_${{ env.VERSION }}.so
+
+      - name: Attestation
+        uses: actions/attest-build-provenance@v4
+        with:
+          subject-path: 'release/*'
+
+      - name: Release
+        uses: softprops/action-gh-release@v3
+        with:
+          tag_name: ${{ env.VERSION }}
+          draft: true
+          generate_release_notes: true
+          files: |
+            release/hook_${{ env.VERSION }}.dll
+            release/hook_${{ env.VERSION }}.so
+
+      - name: VirusTotal Scan
+        uses: crazy-max/ghaction-virustotal@v5
+        with:
+          vt_api_key: ${{ secrets.VIRUSTOTAL_API_KEY }}
+          files: |
+            ./release/*
