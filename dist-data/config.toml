@@ -5,8 +5,8 @@ name = "dfint localization hook"
 # trace - 0, debug - 1, info - 2, error - 4
 log_level = 0
 log_file = "./dfint-data/dfint-log.log"
-enable_search = false
+enable_search = true
 enable_translation = true
 watchdog = true
 # true - словарь работает везде (как раньше); false - только при выводе текста на экран, сейвы остаются английскими
-translate_internal = false
+translate_internal = true
