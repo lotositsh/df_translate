@@ -40,6 +40,14 @@ pub struct Settings {
   pub enable_search: bool,
   pub enable_translation: bool,
   pub watchdog: bool,
+  // true - dictionary.csv works in all hooks (also when the game builds its strings: this can put Russian text into saves);
+  // false - translation only when text is drawn on the screen (addst*), saves stay English
+  #[serde(default = "default_true")]
+  pub translate_internal: bool,
+}
+
+fn default_true() -> bool {
+  true
 }
 
 #[derive(Deserialize)]

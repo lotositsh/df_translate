@@ -2,6 +2,7 @@ use anyhow::Result;
 use std::collections::{BTreeSet, HashMap};
 use std::io::prelude::*;
 
+use crate::config::CONFIG;
 use crate::constants::PATH_DICTIONARY;
 use crate::encoding::Encoding;
 use crate::template::Templates;
@@ -56,6 +57,10 @@ impl Dictionary {
   /// Strings that are not found anywhere are written to the log (see misslog.rs).
   /// Returns the translation with the trailing 0, like the values of the map.
   pub fn lookup(&self, func: &'static str, key: &[u8]) -> Option<Vec<u8>> {
+    // translate_internal = false: strings that the game builds inside (they can end up in the save) stay English
+    if !CONFIG.settings.translate_internal && !func.starts_with("addst") {
+      return None;
+    }
     if let Some(found) = self.map.get(key) {
       return Some(found.clone());
     }
