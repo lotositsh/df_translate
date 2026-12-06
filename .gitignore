@@ -12,7 +12,6 @@ packages/
 *.pyo
 *.pyd
 *.so
-*.dll
 *.dylib
 *.exe
 *.bat

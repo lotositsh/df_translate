@@ -33,7 +33,11 @@ jobs:
           cp ./target/release/dfint_hook.dll ./dist/dfhooks_dfint.dll
           # готовые словари и настройки: dictionary.csv, templates.csv, extra/, config.toml, encoding.toml, offsets.toml ...
           cp -r dist-data/. dist/dfint-data/
-          # файлы, которые должны лежать рядом с Dwarf Fortress.exe (например, dfhooks.dll), берём из dist-root/
+          # dfhooks.dll лежит в dist-data/ (эта папка уже пушится), а в игре он нужен рядом с Dwarf Fortress.exe
+          if [ -f dist-data/dfhooks.dll ]; then
+            mv dist/dfint-data/dfhooks.dll dist/dfhooks.dll
+          fi
+          # другие файлы для корня игры можно класть в dist-root/ (если папка есть в репозитории)
           if [ -d dist-root ]; then
             cp -r dist-root/. dist/
           fi
