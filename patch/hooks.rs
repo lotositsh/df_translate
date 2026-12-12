@@ -30,6 +30,10 @@ pub unsafe fn attach_all() -> Result<()> {
     attach_addst()?;
     attach_addst_top()?;
     attach_addst_flag()?;
+    if box_hooks() {
+      attach_text_box_set()?;
+      attach_markup_box_set()?;
+    }
   }
   if CONFIG.settings.enable_search && CONFIG.encoding.parsed {
     attach_standardstringentry()?;
@@ -51,6 +55,10 @@ pub unsafe fn enable_translation() -> Result<()> {
   enable_addst()?;
   enable_addst_top()?;
   enable_addst_flag()?;
+  if box_hooks() {
+    enable_text_box_set()?;
+    enable_markup_box_set()?;
+  }
   Ok(())
 }
 
@@ -79,6 +87,10 @@ pub unsafe fn disable_translation() -> Result<()> {
   disable_addst()?;
   disable_addst_top()?;
   disable_addst_flag()?;
+  if box_hooks() {
+    disable_text_box_set()?;
+    disable_markup_box_set()?;
+  }
   Ok(())
 }
 
@@ -254,6 +266,65 @@ fn addst_flag(gps: usize, src: *const u8, a3: usize, a4: usize, flag: u32) {
         _ => original!(gps, src, a3, a4, flag),
       },
       _ => original!(gps, src, a3, a4, flag),
+    }
+  }
+}
+
+/// Хуки текстовых блоков включаются только если в offsets.toml есть оба смещения.
+fn box_hooks() -> bool {
+  CONFIG
+    .offset
+    .as_ref()
+    .map_or(false, |o| o.text_box_set.is_some() && o.markup_box_set.is_some())
+}
+
+/// Перевод целого текста блока до того, как игра разобьёт его по строкам.
+unsafe fn box_lookup(func: &'static str, src: *const u8) -> Option<Vec<u8>> {
+  let s = CxxString::from_ptr(src);
+  if s.size() == 0 || s.size() > 0x3fff {
+    return None;
+  }
+  DICTIONARY.lookup(func, s.to_bytes_without_nul())
+}
+
+#[cfg_attr(target_os = "windows", hook(by_offset))]
+#[cfg_attr(target_os = "linux", hook(bypass))]
+fn text_box_set(this: usize, src: *const u8, a3: usize, a4: usize) {
+  unsafe {
+    match box_lookup("text_box_set", src) {
+      Some(translate) => {
+        let (ptr, len, _) = translate.into_raw_parts();
+        let mut cxxstr = CxxString::new(ptr, len - 1);
+        #[cfg(target_os = "linux")]
+        {
+          if cxxstr.len < 16 {
+            cxxstr.ptr = cxxstr.sso.buf.as_mut_ptr();
+          }
+        }
+        original!(this, cxxstr.as_ptr(), a3, a4)
+      }
+      None => original!(this, src, a3, a4),
+    }
+  }
+}
+
+#[cfg_attr(target_os = "windows", hook(by_offset))]
+#[cfg_attr(target_os = "linux", hook(bypass))]
+fn markup_box_set(this: usize, src: *const u8, a3: usize, a4: usize) {
+  unsafe {
+    match box_lookup("markup_box_set", src) {
+      Some(translate) => {
+        let (ptr, len, _) = translate.into_raw_parts();
+        let mut cxxstr = CxxString::new(ptr, len - 1);
+        #[cfg(target_os = "linux")]
+        {
+          if cxxstr.len < 16 {
+            cxxstr.ptr = cxxstr.sso.buf.as_mut_ptr();
+          }
+        }
+        original!(this, cxxstr.as_ptr(), a3, a4)
+      }
+      None => original!(this, src, a3, a4),
     }
   }
 }

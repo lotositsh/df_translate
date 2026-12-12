@@ -18,7 +18,7 @@ const MAX_SHOWN: usize = 300;
 const WITH_CALLERS: bool = false;
 // log misses only from these hooks (they draw text on the screen);
 // add "std_string_ctor", "string_copy_n", etc. here if some interface strings are missing
-const ONLY_HOOKS: &[&str] = &["addst", "addst_top", "addst_flag"];
+const ONLY_HOOKS: &[&str] = &["addst", "addst_top", "addst_flag", "text_box_set", "markup_box_set"];
 
 static SEEN: Mutex<Option<HashSet<u64>>> = Mutex::new(None);
 

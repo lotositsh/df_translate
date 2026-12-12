@@ -73,6 +73,8 @@ pub struct OffsetsValues {
   pub addst: Option<usize>,
   pub addst_top: Option<usize>,
   pub addst_flag: Option<usize>,
+  pub text_box_set: Option<usize>,
+  pub markup_box_set: Option<usize>,
   pub standardstringentry: Option<usize>,
   pub simplify_string: Option<usize>,
   pub upper_case_string: Option<usize>,

@@ -25,6 +25,11 @@ pub struct Dictionary {
   path: &'static str,
 }
 
+/// Хуки, которые выводят текст на экран: addst*, а также текстовые блоки (text_box_set, markup_box_set).
+fn is_screen(func: &str) -> bool {
+  func.starts_with("addst") || func.ends_with("_box_set")
+}
+
 impl Dictionary {
   pub fn new(path: &'static str) -> Self {
     let map = match Dictionary::load(path) {
@@ -58,13 +63,13 @@ impl Dictionary {
   /// Returns the translation with the trailing 0, like the values of the map.
   pub fn lookup(&self, func: &'static str, key: &[u8]) -> Option<Vec<u8>> {
     // translate_internal = false: strings that the game builds inside (they can end up in the save) stay English
-    if !CONFIG.settings.translate_internal && !func.starts_with("addst") {
+    if !CONFIG.settings.translate_internal && !is_screen(func) {
       return None;
     }
     if let Some(found) = self.map.get(key) {
       return Some(found.clone());
     }
-    if func.starts_with("addst") {
+    if is_screen(func) {
       if let Some(found) = self.extra.get(key) {
         return Some(found.clone());
       }
