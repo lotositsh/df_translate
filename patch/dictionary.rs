@@ -1,6 +1,7 @@
 use anyhow::Result;
 use std::collections::{BTreeSet, HashMap};
 use std::io::prelude::*;
+use std::sync::Mutex;
 
 use crate::config::CONFIG;
 use crate::constants::PATH_DICTIONARY;
@@ -24,6 +25,15 @@ pub struct Dictionary {
   templates: Templates,
   path: &'static str,
 }
+
+// cache of the fragment translation (key -> translation without the trailing 0, or None)
+static FRAGMENT_CACHE: Mutex<Option<HashMap<Vec<u8>, Option<Vec<u8>>>>> = Mutex::new(None);
+const FRAGMENT_CACHE_MAX: usize = 30_000;
+// the longest piece of the text that is looked up in the dictionary (bytes)
+const FRAGMENT_MAX_LEN: usize = 400;
+// true: pieces are also looked up in the text boxes (long texts). Gives a mix of Russian and English,
+// so it is off: the whole text is looked up there (see the MISS text_box_set lines in the log)
+const FRAGMENTS_IN_BOXES: bool = false;
 
 /// Хуки, которые выводят текст на экран: addst*, а также текстовые блоки (text_box_set, markup_box_set).
 fn is_screen(func: &str) -> bool {
@@ -77,9 +87,99 @@ impl Dictionary {
         translated.push(0);
         return Some(translated);
       }
+      // translate_internal = false: the game builds many texts from pieces ("Proficient" + " " + "Carpenter"),
+      // the dictionary has the pieces, but the screen hooks only see the final text
+      if !CONFIG.settings.translate_internal && (FRAGMENTS_IN_BOXES || func.starts_with("addst")) {
+        if let Some(mut translated) = self.translate_fragments_cached(key) {
+          translated.push(0);
+          return Some(translated);
+        }
+      }
     }
     crate::misslog::miss(func, key);
     None
+  }
+
+  fn translate_fragments_cached(&self, key: &[u8]) -> Option<Vec<u8>> {
+    if let Ok(mut guard) = FRAGMENT_CACHE.lock() {
+      let cache = guard.get_or_insert_with(HashMap::new);
+      if let Some(found) = cache.get(key) {
+        return found.clone();
+      }
+      let result = self.translate_fragments(key);
+      if cache.len() >= FRAGMENT_CACHE_MAX {
+        cache.clear();
+      }
+      cache.insert(key.to_vec(), result.clone());
+      return result;
+    }
+    self.translate_fragments(key)
+  }
+
+  /// Greedy translation by pieces: at every word boundary takes the longest piece found in the dictionary,
+  /// everything else (names, numbers, markup like [C:7:0:1], [P]) stays as is.
+  /// Returns None if no piece was found. The result has no trailing 0.
+  fn translate_fragments(&self, key: &[u8]) -> Option<Vec<u8>> {
+    fn is_word(b: u8) -> bool {
+      b.is_ascii_alphanumeric() || b >= 0x80
+    }
+    let len = key.len();
+    let is_boundary = |p: usize| p == 0 || p == len || is_word(key[p - 1]) != is_word(key[p]);
+    let mut out: Vec<u8> = Vec::with_capacity(len + 16);
+    let mut found_any = false;
+    let mut i = 0;
+    while i < len {
+      // markup tag: copy as is
+      if key[i] == b'[' {
+        if let Some(end) = key[i..].iter().take(24).position(|&b| b == b']') {
+          out.extend_from_slice(&key[i..=i + end]);
+          i += end + 1;
+          continue;
+        }
+      }
+      // the piece must not cross a markup tag
+      let seg_end = key[i..].iter().position(|&b| b == b'[').map_or(len, |p| i + p).max(i + 1);
+      let mut matched = false;
+      if is_boundary(i) {
+        let mut e = seg_end.min(i + FRAGMENT_MAX_LEN);
+        while e > i {
+          if is_boundary(e) {
+            let piece = &key[i..e];
+            let trimmed = piece.iter().filter(|b| !b.is_ascii_whitespace()).count();
+            // a short piece (in, on, he...) is taken only if the dictionary key has a space around it
+            let allowed = piece.iter().any(|b| b.is_ascii_alphabetic()) && (trimmed >= 3 || trimmed < piece.len());
+            if allowed {
+              if let Some(found) = self.find(piece) {
+                let mut value: &[u8] = found;
+                if value.last() == Some(&0) {
+                  value = &value[..value.len() - 1];
+                }
+                out.extend_from_slice(value);
+                i = e;
+                found_any = true;
+                matched = true;
+                break;
+              }
+            }
+          }
+          e -= 1;
+        }
+      }
+      if !matched {
+        // copy up to the next boundary
+        let mut j = i + 1;
+        while j < seg_end && !is_boundary(j) {
+          j += 1;
+        }
+        out.extend_from_slice(&key[i..j]);
+        i = j;
+      }
+    }
+    if found_any {
+      Some(out)
+    } else {
+      None
+    }
   }
 
   /// dictionary.csv first, then extra/*.csv
