@@ -76,10 +76,6 @@ fn strip_nul(mut value: Vec<u8>) -> Vec<u8> {
   value
 }
 
-// cache of the fragment translation (key -> translation without the trailing 0, or None)
-static FRAGMENT_CACHE: Mutex<Option<HashMap<Vec<u8>, Option<Vec<u8>>>>> = Mutex::new(None);
-const FRAGMENT_CACHE_MAX: usize = 30_000;
-
 /// Хуки, которые выводят текст на экран: addst*, а также текстовые блоки (text_box_set, markup_box_set).
 fn is_screen(func: &str) -> bool {
   func.starts_with("addst") || func.ends_with("_box_set")
@@ -132,7 +128,7 @@ impl Dictionary {
         translated.push(0);
         return Some(translated);
       }
-      if let Some(mut translated) = self.translate_screen(func, key) {
+      if let Some(mut translated) = self.translate_screen(key) {
         translated.push(0);
         return Some(translated);
       }
@@ -142,26 +138,19 @@ impl Dictionary {
   }
 
   /// A text on the screen that has no exact translation: the name of an item in marks (-iron helm-, xiron helmx,
-  /// (pig tail sock)), a text that is split by the dictionary, a translation from the internet.
+  /// (pig tail sock)) is translated without the marks; everything else goes to the translator.
   /// Returns the text without the trailing 0.
-  fn translate_screen(&self, func: &str, key: &[u8]) -> Option<Vec<u8>> {
-    let auto = CONFIG.settings.auto_translate;
-    // translate_internal = false: the game builds many texts from pieces ("Proficient" + " " + "Carpenter"),
-    // the dictionary has the pieces, but the screen hooks only see the final text
-    let split = !CONFIG.settings.translate_internal && (CONFIG.settings.fragments_in_boxes || func.starts_with("addst"));
-    if !auto && !split {
-      return None;
-    }
+  fn translate_screen(&self, key: &[u8]) -> Option<Vec<u8>> {
     if let Some((before, name, after)) = crate::autotr::peel(key, |name| self.find(name).is_some()) {
       let mut out = before.to_vec();
-      out.extend_from_slice(&self.translate_text(name, true, auto, split)?);
+      out.extend_from_slice(&self.translate_text(name, true)?);
       out.extend_from_slice(after);
       return Some(out);
     }
-    self.translate_text(key, false, auto, split)
+    self.translate_text(key, false)
   }
 
-  fn translate_text(&self, text: &[u8], item: bool, auto: bool, split: bool) -> Option<Vec<u8>> {
+  fn translate_text(&self, text: &[u8], item: bool) -> Option<Vec<u8>> {
     if item {
       // the name without the marks: it was not looked up yet
       if let Some(found) = self.find(text) {
@@ -171,77 +160,36 @@ impl Dictionary {
         return Some(translated);
       }
     }
-    if auto {
-      if let Some(found) = auto_get(text) {
-        return Some(strip_nul(found));
-      }
+    if !CONFIG.settings.auto_translate {
+      return None;
     }
-    if split {
-      if let Some(found) = self.translate_fragments_cached(text, auto) {
-        return Some(found);
-      }
+    if let Some(found) = auto_get(text) {
+      return Some(strip_nul(found));
     }
-    // nothing was found: the text goes to the queue of the internet translator (it never waits)
+    // nothing was found: the whole text goes to the queue of the translator (it never waits),
     // and is translated when it is drawn the next time
-    if auto {
-      if item {
-        crate::autotr::request_item(text);
-      } else {
-        crate::autotr::request(text);
-      }
+    if item {
+      crate::autotr::request_item(text);
+    } else if self.looks_like_label(text) {
+      crate::autotr::request_label(text);
+    } else {
+      crate::autotr::request(text);
     }
     None
   }
 
-  fn translate_fragments_cached(&self, key: &[u8], auto: bool) -> Option<Vec<u8>> {
-    if let Ok(mut guard) = FRAGMENT_CACHE.lock() {
-      let cache = guard.get_or_insert_with(HashMap::new);
-      if let Some(found) = cache.get(key) {
-        return found.clone();
-      }
-      let (result, pending) = self.translate_fragments(key, auto);
-      // a result with words that wait for the internet translator is not remembered: it will be built again
-      if !pending {
-        if cache.len() >= FRAGMENT_CACHE_MAX {
-          cache.clear();
-        }
-        cache.insert(key.to_vec(), result.clone());
-      }
-      return result;
+  /// "Perspective Walls", "Spider Brute": two or more English words, one of them is in the dictionary
+  /// (so it is not a name of a dwarf).
+  fn looks_like_label(&self, text: &[u8]) -> bool {
+    if !text.is_ascii() || text.len() > 200 || text.iter().any(|b| matches!(b, b'"' | b'\n' | b'\r' | b'{' | b'}')) {
+      return false;
     }
-    self.translate_fragments(key, auto).0
-  }
-
-  /// Translation by the pieces of the dictionary (dictionary.csv, then extra/*.csv). The markup tags stay as is.
-  /// Returns None if no piece was found. While some real word is not in the dictionary and auto_translate is on,
-  /// the whole text goes to the internet translator (the pieces of the dictionary are protected there, so the terms
-  /// are kept), and the second value is true: the English word stays until the answer comes.
-  fn translate_fragments(&self, key: &[u8], auto: bool) -> (Option<Vec<u8>>, bool) {
-    use crate::autotr::{Part, Piece};
-    let pieces = crate::autotr::split_pieces(key, |piece| self.find(piece).cloned());
-    if !pieces.iter().any(|p| matches!(p, Piece::Known(..))) {
-      return (None, false);
-    }
-    let needs_net = auto && pieces.iter().any(|p| matches!(p, Piece::Gap(gap) if crate::autotr::gap_needs_translation(gap)));
-    let mut out: Vec<u8> = Vec::with_capacity(key.len() + 16);
-    for piece in &pieces {
-      match piece {
-        Piece::Known(value) => out.extend_from_slice(value),
-        Piece::Raw(bytes) | Piece::Gap(bytes) => out.extend_from_slice(bytes),
-      }
-    }
-    if needs_net && !crate::autotr::seen(key) {
-      let parts: Vec<Part> = pieces
-        .into_iter()
-        .map(|piece| match piece {
-          Piece::Known(value) => Part::Fixed(value),
-          Piece::Raw(bytes) => Part::Fixed(bytes),
-          Piece::Gap(bytes) => Part::Lit(bytes),
-        })
-        .collect();
-      crate::autotr::request_parts(key, parts);
-    }
-    (Some(out), needs_net)
+    let text = match std::str::from_utf8(text) {
+      Ok(text) => text,
+      Err(_) => return false,
+    };
+    let words: Vec<&str> = text.split(|c: char| !c.is_ascii_alphabetic()).filter(|w| w.len() >= 3).collect();
+    words.len() >= 2 && words.iter().any(|w| self.map.contains_key(w.to_ascii_lowercase().as_bytes()))
   }
 
   /// dictionary.csv first, then extra/*.csv
