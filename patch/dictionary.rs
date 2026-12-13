@@ -57,7 +57,26 @@ const FRAGMENT_CACHE_MAX: usize = 30_000;
 const FRAGMENT_MAX_LEN: usize = 400;
 // true: pieces are also looked up in the text boxes (long texts). Gives a mix of Russian and English,
 // so it is off: the whole text is looked up there (see the MISS text_box_set lines in the log)
-const FRAGMENTS_IN_BOXES: bool = true;
+const FRAGMENTS_IN_BOXES: bool = false;
+
+// true: a text box is cut into sentences and every sentence is translated on its own (see translate_sentences).
+// Sentences that the dictionary knows are translated at once, the rest go to the internet translator one by one,
+// so a sentence is either fully Russian or fully English (no "Она is не теряется after...")
+const SENTENCES_IN_BOXES: bool = true;
+// a sentence may be put together from dictionary pieces only if at least this share (percent) of its letters
+// was found AND no lowercase English word is left (names start with a capital letter, they may stay)
+const SENTENCE_MIN_COVERAGE: usize = 70;
+const SENTENCE_CACHE_MAX: usize = 30_000;
+// cache of the sentence translation (without the trailing 0); only dictionary results, never the internet ones
+static SENTENCE_CACHE: Mutex<Option<HashMap<Vec<u8>, Option<Vec<u8>>>>> = Mutex::new(None);
+
+struct FragmentResult {
+  out: Vec<u8>,
+  matched: usize,    // letters that were found in the dictionary
+  unmatched: usize,  // letters that stayed as they were
+  lower_left: usize, // lowercase English words that stayed (a name starts with a capital letter, a leftover word does not)
+  left_words: Vec<String>, // the same words (at most 8), for the PART lines of the log
+}
 
 /// Хуки, которые выводят текст на экран: addst*, а также текстовые блоки (text_box_set, markup_box_set).
 fn is_screen(func: &str) -> bool {
@@ -111,6 +130,16 @@ impl Dictionary {
         translated.push(0);
         return Some(translated);
       }
+      // text boxes: cut into sentences, every sentence is looked up on its own
+      if SENTENCES_IN_BOXES && func.ends_with("_box_set") {
+        if let Some(mut translated) = self.translate_sentences(key) {
+          translated.push(0);
+          return Some(translated);
+        }
+        // the sentences were already sent to the internet translator one by one, the whole box is not
+        crate::misslog::miss(func, key);
+        return None;
+      }
       // translate_internal = false: the game builds many texts from pieces ("Proficient" + " " + "Carpenter"),
       // the dictionary has the pieces, but the screen hooks only see the final text
       if !CONFIG.settings.translate_internal && (FRAGMENTS_IN_BOXES || func.starts_with("addst")) {
@@ -152,6 +181,16 @@ impl Dictionary {
   /// everything else (names, numbers, markup like [C:7:0:1], [P]) stays as is.
   /// Returns None if no piece was found. The result has no trailing 0.
   fn translate_fragments(&self, key: &[u8]) -> Option<Vec<u8>> {
+    let r = self.fragments_scored(key)?;
+    // a text that was translated only partly is not a MISS, so it would never reach the log: write it as PART
+    if !r.left_words.is_empty() {
+      crate::misslog::partial(key, &r.left_words);
+    }
+    Some(r.out)
+  }
+
+  /// The same greedy cut, but also counts what was found and what was left (used to accept or reject a sentence).
+  fn fragments_scored(&self, key: &[u8]) -> Option<FragmentResult> {
     fn is_word(b: u8) -> bool {
       b.is_ascii_alphanumeric() || b >= 0x80
     }
@@ -159,6 +198,8 @@ impl Dictionary {
     let is_boundary = |p: usize| p == 0 || p == len || is_word(key[p - 1]) != is_word(key[p]);
     let mut out: Vec<u8> = Vec::with_capacity(len + 16);
     let mut found_any = false;
+    let (mut matched_letters, mut unmatched_letters, mut lower_left) = (0usize, 0usize, 0usize);
+    let mut left_words: Vec<String> = Vec::new();
     let mut i = 0;
     while i < len {
       // markup tag: copy as is
@@ -189,6 +230,7 @@ impl Dictionary {
                 out.extend_from_slice(value);
                 i = e;
                 found_any = true;
+                matched_letters += piece.iter().filter(|b| b.is_ascii_alphabetic()).count();
                 matched = true;
                 break;
               }
@@ -204,14 +246,164 @@ impl Dictionary {
           j += 1;
         }
         out.extend_from_slice(&key[i..j]);
+        unmatched_letters += key[i..j].iter().filter(|b| b.is_ascii_alphabetic()).count();
+        if key[i].is_ascii_lowercase() {
+          lower_left += 1;
+          if left_words.len() < 8 {
+            left_words.push(String::from_utf8_lossy(&key[i..j]).into_owned());
+          }
+        }
         i = j;
       }
     }
     if found_any {
+      Some(FragmentResult { out, matched: matched_letters, unmatched: unmatched_letters, lower_left, left_words })
+    } else {
+      None
+    }
+  }
+
+  /// Cuts a text box into sentences and translates every sentence on its own.
+  /// A sentence ends after . ! ? (and the spaces behind it) or at a tag that is not a color ([P], [B]...);
+  /// color tags [C:..] stay inside the sentence. Tags and spaces are copied as they are.
+  /// A sentence that nobody could translate stays English here and is queued for the internet translator.
+  /// Returns None if not a single sentence was translated. The result has no trailing 0.
+  fn translate_sentences(&self, key: &[u8]) -> Option<Vec<u8>> {
+    let len = key.len();
+    let tag_end = |p: usize| -> Option<usize> {
+      if key[p] != b'[' {
+        return None;
+      }
+      key[p..].iter().take(24).position(|&b| b == b']').map(|e| p + e)
+    };
+    let mut out: Vec<u8> = Vec::with_capacity(len + 32);
+    let mut changed = false;
+    let mut i = 0;
+    while i < len {
+      // a tag between sentences: copy as is
+      if let Some(e) = tag_end(i) {
+        out.extend_from_slice(&key[i..=e]);
+        i = e + 1;
+        continue;
+      }
+      let mut j = i;
+      while j < len {
+        if let Some(e) = tag_end(j) {
+          if !key[j..].starts_with(b"[C:") {
+            break; // [P], [B], [R]...: the sentence ends here
+          }
+          j = e + 1; // a color tag inside the sentence
+          continue;
+        }
+        let b = key[j];
+        j += 1;
+        if matches!(b, b'.' | b'!' | b'?') && (j == len || key[j] == b' ' || key[j] == b'[') {
+          while j < len && key[j] == b' ' {
+            j += 1;
+          }
+          break;
+        }
+      }
+      let unit = &key[i..j];
+      let start = unit.iter().position(|b| *b != b' ').unwrap_or(unit.len());
+      let end = unit.iter().rposition(|b| *b != b' ').map_or(start, |p| p + 1);
+      out.extend_from_slice(&unit[..start]);
+      match self.translate_sentence(&unit[start..end]) {
+        Some(translated) => {
+          out.extend_from_slice(&translated);
+          changed = true;
+        }
+        None => out.extend_from_slice(&unit[start..end]),
+      }
+      out.extend_from_slice(&unit[end..]);
+      i = j;
+    }
+    if changed {
       Some(out)
     } else {
       None
     }
+  }
+
+  /// One sentence: dictionary / templates / dictionary pieces, then the translations from the internet.
+  /// Nothing found: the sentence is queued for the internet translator and None is returned.
+  fn translate_sentence(&self, core: &[u8]) -> Option<Vec<u8>> {
+    if core.len() < 3 || !core.iter().any(|b| b.is_ascii_alphabetic()) {
+      return None;
+    }
+    if let Some(found) = self.translate_sentence_cached(core) {
+      return Some(found);
+    }
+    if CONFIG.settings.auto_translate {
+      if let Some(mut found) = auto_get(core) {
+        if found.last() == Some(&0) {
+          found.pop();
+        }
+        return Some(found);
+      }
+      crate::autotr::request(core);
+    }
+    None
+  }
+
+  fn translate_sentence_cached(&self, core: &[u8]) -> Option<Vec<u8>> {
+    if let Ok(mut guard) = SENTENCE_CACHE.lock() {
+      let cache = guard.get_or_insert_with(HashMap::new);
+      if let Some(found) = cache.get(core) {
+        return found.clone();
+      }
+      let result = self.translate_sentence_dict(core);
+      if cache.len() >= SENTENCE_CACHE_MAX {
+        cache.clear();
+      }
+      cache.insert(core.to_vec(), result.clone());
+      return result;
+    }
+    self.translate_sentence_dict(core)
+  }
+
+  /// Only what the dictionaries can do (no internet). The result has no trailing 0.
+  fn translate_sentence_dict(&self, core: &[u8]) -> Option<Vec<u8>> {
+    let strip_nul = |v: &Vec<u8>| -> Vec<u8> {
+      let mut v = v.clone();
+      if v.last() == Some(&0) {
+        v.pop();
+      }
+      v
+    };
+    // 1) the whole sentence; the dictionary may have it with or without the final dot
+    if let Some(found) = self.find(core) {
+      return Some(strip_nul(found));
+    }
+    if let Some(stem) = core.strip_suffix(b".") {
+      if let Some(found) = self.find(stem) {
+        let mut value = strip_nul(found);
+        if value.last() != Some(&b'.') {
+          value.push(b'.');
+        }
+        return Some(value);
+      }
+    } else {
+      let mut dotted = core.to_vec();
+      dotted.push(b'.');
+      if let Some(found) = self.find(&dotted) {
+        let mut value = strip_nul(found);
+        if value.last() == Some(&b'.') {
+          value.pop();
+        }
+        return Some(value);
+      }
+    }
+    // 2) a template with {1} {2} (templates.csv)
+    if let Some(translated) = self.templates.translate_cached(core, &|slot| self.resolve(slot, 1)) {
+      return Some(translated);
+    }
+    // 3) dictionary pieces, but only if the result is not a mix of Russian and English
+    let r = self.fragments_scored(core)?;
+    if r.matched > 0 && r.lower_left == 0 && r.matched * 100 >= (r.matched + r.unmatched) * SENTENCE_MIN_COVERAGE {
+      return Some(r.out);
+    }
+    None
   }
 
   /// dictionary.csv first, then extra/*.csv

@@ -108,3 +108,16 @@ pub fn miss(func: &'static str, value: &[u8]) {
     text
   );
 }
+
+/// A text that was translated only partly (pieces from the dictionary + English words that were left).
+/// `PART left=[his is he] "His very long beard is braided."` - add these words/phrases to the dictionary.
+pub fn partial(value: &[u8], words: &[String]) {
+  if !log::log_enabled!(log::Level::Debug) {
+    return;
+  }
+  if !first_time("partial", value) {
+    return;
+  }
+  let shown = &value[..value.len().min(MAX_SHOWN)];
+  log::debug!("PART left=[{}] {:?}", words.join(" "), String::from_utf8_lossy(shown));
+}
