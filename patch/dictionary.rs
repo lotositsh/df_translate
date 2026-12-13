@@ -57,7 +57,7 @@ const FRAGMENT_CACHE_MAX: usize = 30_000;
 const FRAGMENT_MAX_LEN: usize = 400;
 // true: pieces are also looked up in the text boxes (long texts). Gives a mix of Russian and English,
 // so it is off: the whole text is looked up there (see the MISS text_box_set lines in the log)
-const FRAGMENTS_IN_BOXES: bool = false;
+const FRAGMENTS_IN_BOXES: bool = true;
 
 /// Хуки, которые выводят текст на экран: addst*, а также текстовые блоки (text_box_set, markup_box_set).
 fn is_screen(func: &str) -> bool {
