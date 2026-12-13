@@ -24,8 +24,9 @@ const OUT_FILE: &str = "./dfint-data/extra/99-auto.csv";
 const MAX_TEXT: usize = 1500;
 const MAX_QUEUE: usize = 300;
 const MAX_SEEN: usize = 50_000;
-// pause between two requests, so that Google does not block us
+// pause between two requests, so that Google does not block us (a LibreTranslate server of your own needs less)
 const PAUSE: Duration = Duration::from_millis(500);
+const PAUSE_LOCAL: Duration = Duration::from_millis(100);
 
 /// A part of a text for the translator.
 pub enum Part {
@@ -215,7 +216,7 @@ fn worker() {
         forget(&job.key);
       }
     }
-    let pause = if fails == 0 { PAUSE } else { Duration::from_secs((5u64 << fails.min(6)).min(300)) };
+    let pause = if fails == 0 { if libre_url().is_some() { PAUSE_LOCAL } else { PAUSE } } else { Duration::from_secs((5u64 << fails.min(6)).min(300)) };
     std::thread::sleep(pause);
   }
 }
@@ -318,14 +319,14 @@ fn translate(job: &Job) -> Result<(Vec<u8>, String), Failure> {
 
   // 1) the pieces of the dictionary and the tags are protected as {N}, Google translates the rest
   let (english, fixed) = build(&job.parts);
-  if let Some(segs) = split_tokens(&google(english.trim())?, fixed.len()) {
+  if let Some(segs) = split_tokens(&remote(english.trim())?, fixed.len()) {
     return compose(segs, &fixed, lead, trail);
   }
   // 2) Google lost a placeholder: translate the whole text, only the tags are protected
   let has_glossary = job.parts.iter().any(|p| matches!(p, Part::Fixed(_)));
   if has_glossary {
     let (english, fixed) = build(&[Part::Lit(job.key.clone())]);
-    if let Some(segs) = split_tokens(&google(english.trim())?, fixed.len()) {
+    if let Some(segs) = split_tokens(&remote(english.trim())?, fixed.len()) {
       return compose(segs, &fixed, lead, trail);
     }
   }
@@ -342,7 +343,7 @@ fn translate(job: &Job) -> Result<(Vec<u8>, String), Failure> {
     }
     let lead = &part[..part.len() - part.trim_start().len()];
     let trail = &part[part.trim_end().len()..];
-    segs.push(Seg::Text(format!("{lead}{}{trail}", google(inner)?)));
+    segs.push(Seg::Text(format!("{lead}{}{trail}", remote(inner)?)));
     Ok(())
   };
   for m in tags().find_iter(core) {
@@ -521,6 +522,79 @@ fn url_encode(text: &str) -> String {
   out
 }
 
+/// The address of the LibreTranslate server from config.toml (translate_url), if it is set.
+fn libre_url() -> Option<&'static str> {
+  let url = CONFIG.settings.translate_url.trim();
+  if url.is_empty() {
+    None
+  } else {
+    Some(url)
+  }
+}
+
+/// Translates one text: through the LibreTranslate server if translate_url is set, otherwise through Google.
+fn remote(text: &str) -> Result<String, Failure> {
+  let url = match libre_url() {
+    Some(url) => url,
+    None => return google(text),
+  };
+  let endpoint = format!("{}/translate", url.trim_end_matches('/'));
+  let mut body = format!("{{\"q\":{},\"source\":\"en\",\"target\":\"ru\",\"format\":\"text\"", json_string(text));
+  let key = CONFIG.settings.translate_key.trim();
+  if !key.is_empty() {
+    body.push_str(&format!(",\"api_key\":{}", json_string(key)));
+  }
+  body.push('}');
+  let answer = http::post_json(&endpoint, &body).map_err(Failure::Network)?;
+  let answer = String::from_utf8(answer).map_err(|e| Failure::Network(e.to_string()))?;
+  parse_libre(&answer).ok_or_else(|| {
+    let head: String = answer.chars().take(120).collect();
+    Failure::Network(format!("unexpected answer of the server: {head}"))
+  })
+}
+
+/// A JSON string literal (with the quotes).
+fn json_string(text: &str) -> String {
+  let mut out = String::with_capacity(text.len() + 2);
+  out.push('"');
+  for c in text.chars() {
+    match c {
+      '"' => out.push_str("\\\""),
+      '\\' => out.push_str("\\\\"),
+      '\n' => out.push_str("\\n"),
+      '\r' => out.push_str("\\r"),
+      '\t' => out.push_str("\\t"),
+      c if (c as u32) < 0x20 => out.push_str(&format!("\\u{:04x}", c as u32)),
+      c => out.push(c),
+    }
+  }
+  out.push('"');
+  out
+}
+
+/// Splits "http://host:port/path" into (https, host, port, path).
+fn split_url(url: &str) -> Option<(bool, String, u16, String)> {
+  let (https, rest) = if let Some(rest) = url.strip_prefix("https://") {
+    (true, rest)
+  } else if let Some(rest) = url.strip_prefix("http://") {
+    (false, rest)
+  } else {
+    return None;
+  };
+  let (authority, path) = match rest.find('/') {
+    Some(pos) => (&rest[..pos], &rest[pos..]),
+    None => (rest, "/"),
+  };
+  let (host, port) = match authority.rsplit_once(':') {
+    Some((host, port)) => (host, port.parse::<u16>().ok()?),
+    None => (authority, if https { 443 } else { 80 }),
+  };
+  if host.is_empty() {
+    return None;
+  }
+  Some((https, host.to_string(), port, path.to_string()))
+}
+
 fn google(text: &str) -> Result<String, Failure> {
   let url = format!(
     "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=ru&dt=t&q={}",
@@ -539,6 +613,7 @@ fn google(text: &str) -> Result<String, Failure> {
 enum Json {
   Str(String),
   Arr(Vec<Json>),
+  Obj(Vec<(String, Json)>),
   Other,
 }
 
@@ -619,6 +694,32 @@ impl<'a> Reader<'a> {
         }
         Some(Json::Arr(items))
       }
+      b'{' => {
+        self.i += 1;
+        let mut fields = Vec::new();
+        loop {
+          self.skip_ws();
+          match *self.s.get(self.i)? {
+            b'}' => {
+              self.i += 1;
+              break;
+            }
+            b',' => self.i += 1,
+            b'"' => {
+              self.i += 1;
+              let name = self.string()?;
+              self.skip_ws();
+              if *self.s.get(self.i)? != b':' {
+                return None;
+              }
+              self.i += 1;
+              fields.push((name, self.value(depth + 1)?));
+            }
+            _ => return None,
+          }
+        }
+        Some(Json::Obj(fields))
+      }
       b'"' => {
         self.i += 1;
         Some(Json::Str(self.string()?))
@@ -663,6 +764,18 @@ fn parse_response(body: &str) -> Option<String> {
   }
 }
 
+/// LibreTranslate answers {"translatedText": "..."} (or {"error": "..."}).
+fn parse_libre(body: &str) -> Option<String> {
+  let mut reader = Reader { s: body.as_bytes(), i: 0 };
+  match reader.value(0)? {
+    Json::Obj(fields) => fields.into_iter().find_map(|(name, value)| match value {
+      Json::Str(text) if name == "translatedText" && !text.is_empty() => Some(text),
+      _ => None,
+    }),
+    _ => None,
+  }
+}
+
 // ---- HTTP: WinINet is a part of Windows (system proxy and certificates are used, no extra crates) ----
 
 #[cfg(target_os = "windows")]
@@ -683,6 +796,32 @@ mod http {
     ) -> *mut c_void;
     fn InternetReadFile(handle: *mut c_void, buffer: *mut c_void, to_read: u32, read: *mut u32) -> i32;
     fn InternetCloseHandle(handle: *mut c_void) -> i32;
+    fn InternetConnectA(
+      session: *mut c_void,
+      server: *const u8,
+      port: u16,
+      user: *const u8,
+      password: *const u8,
+      service: u32,
+      flags: u32,
+      context: usize,
+    ) -> *mut c_void;
+    fn HttpOpenRequestA(
+      connection: *mut c_void,
+      verb: *const u8,
+      object: *const u8,
+      version: *const u8,
+      referrer: *const u8,
+      accept: *const *const u8,
+      flags: u32,
+      context: usize,
+    ) -> *mut c_void;
+    fn HttpSendRequestA(request: *mut c_void, headers: *const u8, headers_len: u32, body: *mut c_void, body_len: u32) -> i32;
+    fn HttpQueryInfoA(request: *mut c_void, level: u32, buffer: *mut c_void, length: *mut u32, index: *mut u32) -> i32;
+  }
+
+  extern "system" {
+    fn GetLastError() -> u32;
   }
 
   const OPEN_TYPE_PRECONFIG: u32 = 0;
@@ -692,6 +831,101 @@ mod http {
   // RELOAD | NO_CACHE_WRITE | SECURE | NO_UI
   const URL_FLAGS: u32 = 0x8000_0000 | 0x0400_0000 | 0x0080_0000 | 0x0000_0200;
   const MAX_ANSWER: usize = 256 * 1024;
+
+  const SERVICE_HTTP: u32 = 3;
+  const FLAG_SECURE: u32 = 0x0080_0000;
+  // HTTP_QUERY_STATUS_CODE | HTTP_QUERY_FLAG_NUMBER
+  const QUERY_STATUS: u32 = 19 | 0x2000_0000;
+
+  fn c_string(text: &str) -> Vec<u8> {
+    let mut bytes = text.as_bytes().to_vec();
+    bytes.push(0);
+    bytes
+  }
+
+  fn read_all(handle: *mut c_void) -> Vec<u8> {
+    let mut data: Vec<u8> = Vec::new();
+    let mut buffer = [0u8; 8192];
+    loop {
+      let mut read: u32 = 0;
+      let ok = unsafe { InternetReadFile(handle, buffer.as_mut_ptr() as *mut c_void, buffer.len() as u32, &mut read) };
+      if ok == 0 || read == 0 || data.len() > MAX_ANSWER {
+        break;
+      }
+      data.extend_from_slice(&buffer[..read as usize]);
+    }
+    data
+  }
+
+  /// POST with a JSON body (LibreTranslate). An answer other than 200 is an error.
+  pub fn post_json(url: &str, body: &str) -> Result<Vec<u8>, String> {
+    let (https, host, port, path) = super::split_url(url).ok_or_else(|| format!("bad address: {url}"))?;
+    unsafe {
+      let session = InternetOpenA(b"Mozilla/5.0\0".as_ptr(), OPEN_TYPE_PRECONFIG, std::ptr::null(), std::ptr::null(), 0);
+      if session.is_null() {
+        return Err("InternetOpen failed".into());
+      }
+      let mut timeout: u32 = 15_000;
+      for option in [OPTION_CONNECT_TIMEOUT, OPTION_RECEIVE_TIMEOUT, OPTION_SEND_TIMEOUT] {
+        InternetSetOptionA(session, option, &mut timeout as *mut u32 as *mut c_void, 4);
+      }
+      let c_host = c_string(&host);
+      let connection = InternetConnectA(session, c_host.as_ptr(), port, std::ptr::null(), std::ptr::null(), SERVICE_HTTP, 0, 0);
+      if connection.is_null() {
+        let error = GetLastError();
+        InternetCloseHandle(session);
+        return Err(format!("unable to connect to {host}:{port} (error {error}); is the server and the VPN on?"));
+      }
+      let c_path = c_string(&path);
+      let flags = 0x8000_0000u32 | 0x0400_0000 | 0x0000_0200 | if https { FLAG_SECURE } else { 0 };
+      let request = HttpOpenRequestA(
+        connection,
+        b"POST\0".as_ptr(),
+        c_path.as_ptr(),
+        std::ptr::null(),
+        std::ptr::null(),
+        std::ptr::null(),
+        flags,
+        0,
+      );
+      if request.is_null() {
+        InternetCloseHandle(connection);
+        InternetCloseHandle(session);
+        return Err("HttpOpenRequest failed".into());
+      }
+      let headers = b"Content-Type: application/json\r\n";
+      let mut payload: Vec<u8> = body.as_bytes().to_vec();
+      let sent = HttpSendRequestA(
+        request,
+        headers.as_ptr(),
+        headers.len() as u32,
+        payload.as_mut_ptr() as *mut c_void,
+        payload.len() as u32,
+      );
+      let result = if sent == 0 {
+        Err(format!("request to {host}:{port} failed (error {}); is the server and the VPN on?", GetLastError()))
+      } else {
+        let mut status: u32 = 0;
+        let mut length: u32 = 4;
+        HttpQueryInfoA(request, QUERY_STATUS, &mut status as *mut u32 as *mut c_void, &mut length, std::ptr::null_mut());
+        let data = read_all(request);
+        if status == 200 {
+          if data.is_empty() {
+            Err("empty answer".into())
+          } else {
+            Ok(data)
+          }
+        } else {
+          let head: String = String::from_utf8_lossy(&data).chars().take(120).collect();
+          Err(format!("HTTP {status}: {head}"))
+        }
+      };
+      InternetCloseHandle(request);
+      InternetCloseHandle(connection);
+      InternetCloseHandle(session);
+      result
+    }
+  }
 
   pub fn get(url: &str) -> Result<Vec<u8>, String> {
     unsafe {
@@ -733,6 +967,10 @@ mod http {
 #[cfg(not(target_os = "windows"))]
 mod http {
   pub fn get(_url: &str) -> Result<Vec<u8>, String> {
+    Err("automatic translation works only on Windows".into())
+  }
+
+  pub fn post_json(_url: &str, _body: &str) -> Result<Vec<u8>, String> {
     Err("automatic translation works only on Windows".into())
   }
 }

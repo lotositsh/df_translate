@@ -50,6 +50,12 @@ pub struct Settings {
   // true - in long texts (text boxes) the text is also split into pieces of dictionary.csv when the whole text is not found
   #[serde(default = "default_true")]
   pub fragments_in_boxes: bool,
+  // address of a LibreTranslate server, for example "http://10.8.0.1:5000"; empty - the free Google address is used
+  #[serde(default)]
+  pub translate_url: String,
+  // api key of the LibreTranslate server (leave empty if the server does not need it)
+  #[serde(default)]
+  pub translate_key: String,
 }
 
 fn default_true() -> bool {

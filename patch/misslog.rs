@@ -83,39 +83,6 @@ fn callers() -> String {
   String::new()
 }
 
-/// The English part of a text: the markup tags ([B], [C:7:0:1]) are kept, the pieces between them that have
-/// bytes above 127 (Russian text, names with accents) are dropped. None if no English text is left.
-fn english_only(value: &[u8]) -> Option<Vec<u8>> {
-  let mut out: Vec<u8> = Vec::with_capacity(value.len());
-  let mut letters = 0usize;
-  let mut flush = |piece: &[u8], out: &mut Vec<u8>| {
-    if piece.is_ascii() {
-      letters += piece.iter().filter(|b| b.is_ascii_alphabetic()).count();
-      out.extend_from_slice(piece);
-    }
-  };
-  let mut start = 0;
-  let mut i = 0;
-  while i < value.len() {
-    if value[i] == b'[' {
-      if let Some(end) = value[i..].iter().take(24).position(|&b| b == b']') {
-        flush(&value[start..i], &mut out);
-        out.extend_from_slice(&value[i..=i + end]);
-        i += end + 1;
-        start = i;
-        continue;
-      }
-    }
-    i += 1;
-  }
-  flush(&value[start..], &mut out);
-  if letters >= 2 {
-    Some(out)
-  } else {
-    None
-  }
-}
-
 /// Cuts the string by the markup tags ([B], [P], [C:7:0:1]...) and keeps only the pieces that are pure English text:
 /// a piece with a byte above 0x7F (Russian text, letters with accents in names) is dropped.
 fn english_parts(value: &[u8]) -> Vec<&[u8]> {
