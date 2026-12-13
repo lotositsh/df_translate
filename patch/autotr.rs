@@ -84,8 +84,46 @@ fn worth(key: &[u8]) -> bool {
   words.len() >= 2 && words.iter().any(|w| w.len() >= 3 && w.chars().next().map_or(false, |c| c.is_ascii_lowercase()))
 }
 
-/// Puts the text into the queue. Never blocks, can be called every frame.
+/// Words that may start with a capital letter inside a piece of a sentence (everything else with a capital is a name).
+const COMMON: &[&str] = &[
+  "he", "she", "it", "they", "the", "a", "an", "there", "this", "that", "his", "her", "its", "their", "i", "you", "we", "who",
+  "what", "when", "if", "and", "but", "as", "after", "before", "with", "without", "for", "from", "of", "to", "in", "on", "at",
+  "is", "are", "was", "has", "have", "not",
+];
+
+/// Is the unknown piece between the dictionary pieces worth sending? Names (Capitalized words) are skipped.
+pub fn gap_ok(core: &[u8]) -> bool {
+  if core.len() < 2 || core.len() > 160 || !core.is_ascii() {
+    return false;
+  }
+  if core.iter().any(|b| matches!(b, b'\n' | b'\r' | b'{' | b'}' | b'"' | b'[' | b']')) {
+    return false;
+  }
+  let text = match std::str::from_utf8(core) {
+    Ok(text) => text,
+    Err(_) => return false,
+  };
+  let words: Vec<&str> = text.split(|c: char| !c.is_ascii_alphabetic() && c != '\'').filter(|w| w.len() >= 2).collect();
+  if words.is_empty() {
+    return false;
+  }
+  words.iter().all(|w| {
+    let first_upper = w.chars().next().map_or(false, |c| c.is_ascii_uppercase());
+    !first_upper || COMMON.contains(&w.to_ascii_lowercase().as_str())
+  })
+}
+
+/// Puts a whole text into the queue. Never blocks, can be called every frame.
 pub fn request(key: &[u8]) {
+  enqueue(key, worth);
+}
+
+/// Puts a piece of a text (a gap between the pieces found in the dictionary) into the queue.
+pub fn request_piece(key: &[u8]) {
+  enqueue(key, gap_ok);
+}
+
+fn enqueue(key: &[u8], accept: fn(&[u8]) -> bool) {
   if !CONFIG.settings.auto_translate {
     return;
   }
@@ -101,7 +139,7 @@ pub fn request(key: &[u8]) {
     state.seen.clear();
   }
   state.seen.insert(key.to_vec());
-  if state.queue.len() >= MAX_QUEUE || !worth(key) {
+  if state.queue.len() >= MAX_QUEUE || !accept(key) {
     return;
   }
   state.queue.push_back(key.to_vec());

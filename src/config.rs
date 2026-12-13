@@ -47,6 +47,9 @@ pub struct Settings {
   // true - texts without a translation are translated through the internet in the background (see autotr.rs)
   #[serde(default)]
   pub auto_translate: bool,
+  // true - in long texts (text boxes) the text is also split into pieces of dictionary.csv when the whole text is not found
+  #[serde(default = "default_true")]
+  pub fragments_in_boxes: bool,
 }
 
 fn default_true() -> bool {
