@@ -1,7 +1,7 @@
 use anyhow::Result;
 use std::collections::{BTreeSet, HashMap};
 use std::io::prelude::*;
-use std::sync::Mutex;
+use std::sync::{Mutex, OnceLock};
 
 use crate::config::CONFIG;
 use crate::constants::PATH_DICTIONARY;
@@ -34,27 +34,51 @@ fn auto_get(key: &[u8]) -> Option<Vec<u8>> {
   (*guard).as_ref()?.get(key).cloned()
 }
 
-/// Called by the worker thread of autotr.rs: remembers the translation and saves it to extra/99-auto.csv
-pub fn auto_put(key: &[u8], translation: &str) {
-  let mut value = match Dictionary::line_to_game(translation, &CONFIG.encoding) {
-    Ok(bytes) => bytes,
-    Err(ch) => {
-      log::warn!("autotr: character {:?} is not in [maps.utf] of encoding.toml, the translation is dropped", ch);
-      return;
-    }
-  };
+/// Called by the worker thread of autotr.rs: remembers the translation (`value` is in the game encoding,
+/// `csv` is the same text in UTF-8) and saves it to extra/99-auto.csv
+pub fn auto_put(key: &[u8], mut value: Vec<u8>, csv: &str) {
   value.push(0);
-  crate::autotr::save_line(&String::from_utf8_lossy(key), translation);
+  crate::autotr::save_line(&String::from_utf8_lossy(key), csv);
   if let Ok(mut guard) = AUTO.lock() {
     guard.get_or_insert_with(HashMap::new).insert(key.to_vec(), value);
   }
 }
 
+/// UTF-8 text -> game encoding (Err with the first character that the encoding does not have)
+pub(crate) fn to_game(text: &str) -> std::result::Result<Vec<u8>, char> {
+  Dictionary::line_to_game(text, &CONFIG.encoding)
+}
+
+/// Game encoding -> UTF-8 (the opposite of `to_game`; an unknown byte becomes '?')
+pub(crate) fn game_to_utf8(bytes: &[u8]) -> String {
+  static REVERSE: OnceLock<HashMap<u8, char>> = OnceLock::new();
+  let reverse = REVERSE.get_or_init(|| {
+    let mut map = HashMap::new();
+    for (key, byte) in CONFIG.encoding.utf.iter() {
+      let raw = key.to_le_bytes();
+      let len = raw.iter().rposition(|b| *b != 0).map_or(0, |p| p + 1);
+      if let Some(ch) = std::str::from_utf8(&raw[..len]).ok().and_then(|s| s.chars().next()) {
+        map.insert(*byte, ch);
+      }
+    }
+    map
+  });
+  bytes
+    .iter()
+    .map(|b| if *b < 0x80 { *b as char } else { reverse.get(b).copied().unwrap_or('?') })
+    .collect()
+}
+
+fn strip_nul(mut value: Vec<u8>) -> Vec<u8> {
+  if value.last() == Some(&0) {
+    value.pop();
+  }
+  value
+}
+
 // cache of the fragment translation (key -> translation without the trailing 0, or None)
 static FRAGMENT_CACHE: Mutex<Option<HashMap<Vec<u8>, Option<Vec<u8>>>>> = Mutex::new(None);
 const FRAGMENT_CACHE_MAX: usize = 30_000;
-// the longest piece of the text that is looked up in the dictionary (bytes)
-const FRAGMENT_MAX_LEN: usize = 400;
 
 /// Хуки, которые выводят текст на экран: addst*, а также текстовые блоки (text_box_set, markup_box_set).
 fn is_screen(func: &str) -> bool {
@@ -108,35 +132,75 @@ impl Dictionary {
         translated.push(0);
         return Some(translated);
       }
-      // translate_internal = false: the game builds many texts from pieces ("Proficient" + " " + "Carpenter"),
-      // the dictionary has the pieces, but the screen hooks only see the final text
-      if !CONFIG.settings.translate_internal && (CONFIG.settings.fragments_in_boxes || func.starts_with("addst")) {
-        if let Some(mut translated) = self.translate_fragments_cached(key) {
-          translated.push(0);
-          return Some(translated);
-        }
-      }
-      // nothing was found: the text goes to the queue of the internet translator (it never waits),
-      // and is translated when it is drawn the next time
-      if CONFIG.settings.auto_translate {
-        if let Some(found) = auto_get(key) {
-          return Some(found);
-        }
-        crate::autotr::request(key);
+      if let Some(mut translated) = self.translate_screen(func, key) {
+        translated.push(0);
+        return Some(translated);
       }
     }
     crate::misslog::miss(func, key);
     None
   }
 
-  fn translate_fragments_cached(&self, key: &[u8]) -> Option<Vec<u8>> {
+  /// A text on the screen that has no exact translation: the name of an item in marks (-iron helm-, xiron helmx,
+  /// (pig tail sock)), a text that is split by the dictionary, a translation from the internet.
+  /// Returns the text without the trailing 0.
+  fn translate_screen(&self, func: &str, key: &[u8]) -> Option<Vec<u8>> {
+    let auto = CONFIG.settings.auto_translate;
+    // translate_internal = false: the game builds many texts from pieces ("Proficient" + " " + "Carpenter"),
+    // the dictionary has the pieces, but the screen hooks only see the final text
+    let split = !CONFIG.settings.translate_internal && (CONFIG.settings.fragments_in_boxes || func.starts_with("addst"));
+    if !auto && !split {
+      return None;
+    }
+    if let Some((before, name, after)) = crate::autotr::peel(key, |name| self.find(name).is_some()) {
+      let mut out = before.to_vec();
+      out.extend_from_slice(&self.translate_text(name, true, auto, split)?);
+      out.extend_from_slice(after);
+      return Some(out);
+    }
+    self.translate_text(key, false, auto, split)
+  }
+
+  fn translate_text(&self, text: &[u8], item: bool, auto: bool, split: bool) -> Option<Vec<u8>> {
+    if item {
+      // the name without the marks: it was not looked up yet
+      if let Some(found) = self.find(text) {
+        return Some(strip_nul(found.clone()));
+      }
+      if let Some(translated) = self.templates.translate_cached(text, &|slot| self.resolve(slot, 1)) {
+        return Some(translated);
+      }
+    }
+    if auto {
+      if let Some(found) = auto_get(text) {
+        return Some(strip_nul(found));
+      }
+    }
+    if split {
+      if let Some(found) = self.translate_fragments_cached(text, auto) {
+        return Some(found);
+      }
+    }
+    // nothing was found: the text goes to the queue of the internet translator (it never waits)
+    // and is translated when it is drawn the next time
+    if auto {
+      if item {
+        crate::autotr::request_item(text);
+      } else {
+        crate::autotr::request(text);
+      }
+    }
+    None
+  }
+
+  fn translate_fragments_cached(&self, key: &[u8], auto: bool) -> Option<Vec<u8>> {
     if let Ok(mut guard) = FRAGMENT_CACHE.lock() {
       let cache = guard.get_or_insert_with(HashMap::new);
       if let Some(found) = cache.get(key) {
         return found.clone();
       }
-      let (result, pending) = self.translate_fragments(key);
-      // a result with gaps that wait for the internet translator is not remembered: it will be built again
+      let (result, pending) = self.translate_fragments(key, auto);
+      // a result with words that wait for the internet translator is not remembered: it will be built again
       if !pending {
         if cache.len() >= FRAGMENT_CACHE_MAX {
           cache.clear();
@@ -145,126 +209,39 @@ impl Dictionary {
       }
       return result;
     }
-    self.translate_fragments(key).0
+    self.translate_fragments(key, auto).0
   }
 
-  /// Greedy translation by pieces: at every word boundary takes the longest piece found in the dictionary.
-  /// Numbers and markup like [C:7:0:1], [P] stay as is. The gaps between the pieces are filled by the internet
-  /// translator when auto_translate is on (see `fill_gap`), otherwise they stay English.
-  /// Returns None if no piece was found; `pending` is true while some gaps wait for the internet translator.
-  /// The result has no trailing 0.
-  fn translate_fragments(&self, key: &[u8]) -> (Option<Vec<u8>>, bool) {
-    fn is_word(b: u8) -> bool {
-      b.is_ascii_alphanumeric() || b >= 0x80
-    }
-    enum Part {
-      Done(Vec<u8>),
-      Gap(Vec<u8>),
-    }
-    let len = key.len();
-    let is_boundary = |p: usize| p == 0 || p == len || is_word(key[p - 1]) != is_word(key[p]);
-    let mut parts: Vec<Part> = Vec::new();
-    let mut gap: Vec<u8> = Vec::new();
-    let mut found_any = false;
-    let mut i = 0;
-    while i < len {
-      // markup tag: copy as is
-      if key[i] == b'[' {
-        if let Some(end) = key[i..].iter().take(24).position(|&b| b == b']') {
-          if !gap.is_empty() {
-            parts.push(Part::Gap(std::mem::take(&mut gap)));
-          }
-          parts.push(Part::Done(key[i..=i + end].to_vec()));
-          i += end + 1;
-          continue;
-        }
-      }
-      // the piece must not cross a markup tag
-      let seg_end = key[i..].iter().position(|&b| b == b'[').map_or(len, |p| i + p).max(i + 1);
-      let mut matched = false;
-      if is_boundary(i) {
-        let mut e = seg_end.min(i + FRAGMENT_MAX_LEN);
-        while e > i {
-          if is_boundary(e) {
-            let piece = &key[i..e];
-            let trimmed = piece.iter().filter(|b| !b.is_ascii_whitespace()).count();
-            // a short piece (in, on, he...) is taken only if the dictionary key has a space around it
-            let allowed = piece.iter().any(|b| b.is_ascii_alphabetic()) && (trimmed >= 3 || trimmed < piece.len());
-            if allowed {
-              if let Some(found) = self.find(piece) {
-                let mut value: &[u8] = found;
-                if value.last() == Some(&0) {
-                  value = &value[..value.len() - 1];
-                }
-                if !gap.is_empty() {
-                  parts.push(Part::Gap(std::mem::take(&mut gap)));
-                }
-                parts.push(Part::Done(value.to_vec()));
-                i = e;
-                found_any = true;
-                matched = true;
-                break;
-              }
-            }
-          }
-          e -= 1;
-        }
-      }
-      if !matched {
-        // not in the dictionary: goes to the gap, up to the next boundary
-        let mut j = i + 1;
-        while j < seg_end && !is_boundary(j) {
-          j += 1;
-        }
-        gap.extend_from_slice(&key[i..j]);
-        i = j;
-      }
-    }
-    if !gap.is_empty() {
-      parts.push(Part::Gap(gap));
-    }
-    if !found_any {
+  /// Translation by the pieces of the dictionary (dictionary.csv, then extra/*.csv). The markup tags stay as is.
+  /// Returns None if no piece was found. While some real word is not in the dictionary and auto_translate is on,
+  /// the whole text goes to the internet translator (the pieces of the dictionary are protected there, so the terms
+  /// are kept), and the second value is true: the English word stays until the answer comes.
+  fn translate_fragments(&self, key: &[u8], auto: bool) -> (Option<Vec<u8>>, bool) {
+    use crate::autotr::{Part, Piece};
+    let pieces = crate::autotr::split_pieces(key, |piece| self.find(piece).cloned());
+    if !pieces.iter().any(|p| matches!(p, Piece::Known(..))) {
       return (None, false);
     }
-    let mut out: Vec<u8> = Vec::with_capacity(len + 16);
-    let mut pending = false;
-    for part in parts {
-      match part {
-        Part::Done(bytes) => out.extend_from_slice(&bytes),
-        Part::Gap(bytes) => out.extend_from_slice(&self.fill_gap(&bytes, &mut pending)),
+    let needs_net = auto && pieces.iter().any(|p| matches!(p, Piece::Gap(gap) if crate::autotr::gap_needs_translation(gap)));
+    let mut out: Vec<u8> = Vec::with_capacity(key.len() + 16);
+    for piece in &pieces {
+      match piece {
+        Piece::Known(value) => out.extend_from_slice(value),
+        Piece::Raw(bytes) | Piece::Gap(bytes) => out.extend_from_slice(bytes),
       }
     }
-    (Some(out), pending)
-  }
-
-  /// A gap between the dictionary pieces: translation from the dictionaries / from the internet translator.
-  /// If there is none yet, the English text stays, the piece goes to the queue and `pending` is set.
-  fn fill_gap(&self, gap: &[u8], pending: &mut bool) -> Vec<u8> {
-    let start = match gap.iter().position(|b| !b.is_ascii_whitespace()) {
-      Some(start) => start,
-      None => return gap.to_vec(),
-    };
-    let end = gap.iter().rposition(|b| !b.is_ascii_whitespace()).map_or(gap.len(), |p| p + 1);
-    let core = &gap[start..end];
-    if !CONFIG.settings.auto_translate || !crate::autotr::gap_ok(core) {
-      return gap.to_vec();
+    if needs_net && !crate::autotr::seen(key) {
+      let parts: Vec<Part> = pieces
+        .into_iter()
+        .map(|piece| match piece {
+          Piece::Known(value) => Part::Fixed(value),
+          Piece::Raw(bytes) => Part::Fixed(bytes),
+          Piece::Gap(bytes) => Part::Lit(bytes),
+        })
+        .collect();
+      crate::autotr::request_parts(key, parts);
     }
-    match self.find(core).cloned().or_else(|| auto_get(core)) {
-      Some(mut value) => {
-        if value.last() == Some(&0) {
-          value.pop();
-        }
-        let mut out = gap[..start].to_vec();
-        out.extend_from_slice(&value);
-        out.extend_from_slice(&gap[end..]);
-        out
-      }
-      None => {
-        crate::autotr::request_piece(core);
-        *pending = true;
-        gap.to_vec()
-      }
-    }
+    (Some(out), needs_net)
   }
 
   /// dictionary.csv first, then extra/*.csv

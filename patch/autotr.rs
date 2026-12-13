@@ -27,8 +27,21 @@ const MAX_SEEN: usize = 50_000;
 // pause between two requests, so that Google does not block us
 const PAUSE: Duration = Duration::from_millis(500);
 
+/// A part of a text for the translator.
+pub enum Part {
+  /// English text, goes to Google
+  Lit(Vec<u8>),
+  /// already translated (a piece from the dictionary) or markup: goes as {N}, comes back unchanged
+  Fixed(Vec<u8>),
+}
+
+struct Job {
+  key: Vec<u8>,
+  parts: Vec<Part>,
+}
+
 struct State {
-  queue: VecDeque<Vec<u8>>,
+  queue: VecDeque<Job>,
   seen: HashSet<Vec<u8>>,
 }
 
@@ -115,15 +128,29 @@ pub fn gap_ok(core: &[u8]) -> bool {
 
 /// Puts a whole text into the queue. Never blocks, can be called every frame.
 pub fn request(key: &[u8]) {
-  enqueue(key, worth);
+  enqueue(Job { key: key.to_vec(), parts: vec![Part::Lit(key.to_vec())] }, Some(worth));
 }
 
-/// Puts a piece of a text (a gap between the pieces found in the dictionary) into the queue.
-pub fn request_piece(key: &[u8]) {
-  enqueue(key, gap_ok);
+/// The same for the name of an item ("iron helm", "pig tail hood").
+pub fn request_item(key: &[u8]) {
+  enqueue(Job { key: key.to_vec(), parts: vec![Part::Lit(key.to_vec())] }, Some(gap_ok));
 }
 
-fn enqueue(key: &[u8], accept: fn(&[u8]) -> bool) {
+/// A text that is split by the dictionary: the pieces from the dictionary (Part::Fixed) are protected,
+/// so the terms of the dictionary ("pig tail" = "свинохвост") are kept; Google translates the rest.
+pub fn request_parts(key: &[u8], parts: Vec<Part>) {
+  enqueue(Job { key: key.to_vec(), parts }, None);
+}
+
+/// Was the text already sent (or rejected)? Cheap check before building the parts.
+pub fn seen(key: &[u8]) -> bool {
+  if !CONFIG.settings.auto_translate {
+    return true;
+  }
+  shared().state.lock().map_or(true, |state| state.seen.contains(key))
+}
+
+fn enqueue(job: Job, accept: Option<fn(&[u8]) -> bool>) {
   if !CONFIG.settings.auto_translate {
     return;
   }
@@ -132,17 +159,17 @@ fn enqueue(key: &[u8], accept: fn(&[u8]) -> bool) {
     Ok(state) => state,
     Err(_) => return,
   };
-  if state.seen.contains(key) {
+  if state.seen.contains(&job.key) {
     return;
   }
   if state.seen.len() >= MAX_SEEN {
     state.seen.clear();
   }
-  state.seen.insert(key.to_vec());
-  if state.queue.len() >= MAX_QUEUE || !accept(key) {
+  state.seen.insert(job.key.clone());
+  if state.queue.len() >= MAX_QUEUE || job.key.len() > MAX_TEXT || accept.map_or(false, |ok| !ok(&job.key)) {
     return;
   }
-  state.queue.push_back(key.to_vec());
+  state.queue.push_back(job);
   drop(state);
   shared.wake.notify_one();
 }
@@ -157,14 +184,14 @@ fn worker() {
   let shared = shared();
   let mut fails: u32 = 0;
   loop {
-    let key = {
+    let job = {
       let mut state = match shared.state.lock() {
         Ok(state) => state,
         Err(_) => return,
       };
       loop {
-        if let Some(key) = state.queue.pop_front() {
-          break key;
+        if let Some(job) = state.queue.pop_front() {
+          break job;
         }
         state = match shared.wake.wait(state) {
           Ok(state) => state,
@@ -172,20 +199,20 @@ fn worker() {
         };
       }
     };
-    match translate(&key) {
-      Ok(text) => {
+    match translate(&job) {
+      Ok((value, csv)) => {
         fails = 0;
-        log::debug!("autotr: {:?} -> {:?}", String::from_utf8_lossy(&key), text);
-        crate::dictionary::auto_put(&key, &text);
+        log::debug!("autotr: {:?} -> {:?}", String::from_utf8_lossy(&job.key), csv);
+        crate::dictionary::auto_put(&job.key, value, &csv);
       }
       Err(Failure::Bad(err)) => {
-        log::debug!("autotr: skipped {:?}: {}", String::from_utf8_lossy(&key), err);
+        log::debug!("autotr: skipped {:?}: {}", String::from_utf8_lossy(&job.key), err);
       }
       Err(Failure::Network(err)) => {
         fails += 1;
         log::warn!("autotr: request failed ({fails} in a row): {err}");
         // let the text be requested again later
-        forget(&key);
+        forget(&job.key);
       }
     }
     let pause = if fails == 0 { PAUSE } else { Duration::from_secs((5u64 << fails.min(6)).min(300)) };
@@ -193,93 +220,278 @@ fn worker() {
   }
 }
 
-fn translate(key: &[u8]) -> Result<String, Failure> {
-  let text = std::str::from_utf8(key).map_err(|e| Failure::Bad(e.to_string()))?;
-  let core = text.trim();
-  if core.is_empty() {
-    return Err(Failure::Bad("empty".into()));
-  }
-  let lead = &text[..text.len() - text.trim_start().len()];
-  let trail = &text[text.trim_end().len()..];
-
-  // 1) the whole text at once, tags are replaced with {0}, {1}...
-  let (protected, found_tags) = protect(core);
-  let translated = google(&protected)?;
-  let result = match restore(&translated, &found_tags) {
-    Some(done) => done,
-    // 2) Google lost or changed a placeholder: translate the pieces between the tags separately
-    None => translate_pieces(core)?,
-  };
-  let result = normalize(&result);
-  if result.trim().is_empty() {
-    return Err(Failure::Bad("empty translation".into()));
-  }
-  Ok(format!("{lead}{result}{trail}"))
+/// A part of the answer: translated text or a protected piece (index in the list of protected pieces).
+enum Seg {
+  Text(String),
+  Fixed(usize),
 }
 
-/// Replaces every tag with {N}. Returns the new text and the list of tags.
-fn protect(text: &str) -> (String, Vec<String>) {
-  let mut out = String::with_capacity(text.len());
-  let mut found: Vec<String> = Vec::new();
-  let mut last = 0;
-  for m in tags().find_iter(text) {
-    out.push_str(&text[last..m.start()]);
-    out.push_str(&format!("{{{}}}", found.len()));
-    found.push(m.as_str().to_string());
-    last = m.end();
+/// The text for Google: protected pieces and markup tags are replaced with {0}, {1}...
+fn build(parts: &[Part]) -> (String, Vec<Vec<u8>>) {
+  let mut text = String::new();
+  let mut fixed: Vec<Vec<u8>> = Vec::new();
+  for part in parts {
+    match part {
+      Part::Fixed(bytes) => {
+        text.push_str(&format!("{{{}}}", fixed.len()));
+        fixed.push(bytes.clone());
+      }
+      Part::Lit(bytes) => {
+        let lit = String::from_utf8_lossy(bytes);
+        let mut last = 0;
+        for m in tags().find_iter(&lit) {
+          text.push_str(&lit[last..m.start()]);
+          text.push_str(&format!("{{{}}}", fixed.len()));
+          fixed.push(m.as_str().as_bytes().to_vec());
+          last = m.end();
+        }
+        text.push_str(&lit[last..]);
+      }
+    }
   }
-  out.push_str(&text[last..]);
-  (out, found)
+  (text, fixed)
 }
 
-/// Puts the tags back. None if some {N} is missing, doubled or unknown.
-fn restore(text: &str, found: &[String]) -> Option<String> {
-  let mut used = vec![false; found.len()];
-  let mut out = String::with_capacity(text.len() + found.len() * 8);
+/// Finds {N} in the answer. None if some {N} is missing, doubled or unknown.
+fn split_tokens(text: &str, count: usize) -> Option<Vec<Seg>> {
+  let mut used = vec![false; count];
+  let mut segs: Vec<Seg> = Vec::new();
   let mut last = 0;
   for caps in slots().captures_iter(text) {
     let whole = caps.get(0)?;
     let index: usize = caps[1].parse().ok()?;
-    if index >= found.len() || used[index] {
+    if index >= count || used[index] {
       return None;
     }
     used[index] = true;
-    out.push_str(&text[last..whole.start()]);
-    out.push_str(&found[index]);
+    if whole.start() > last {
+      segs.push(Seg::Text(text[last..whole.start()].to_string()));
+    }
+    segs.push(Seg::Fixed(index));
     last = whole.end();
   }
-  out.push_str(&text[last..]);
+  if last < text.len() {
+    segs.push(Seg::Text(text[last..].to_string()));
+  }
   if used.iter().all(|u| *u) {
-    Some(out)
+    Some(segs)
   } else {
     None
   }
 }
 
-/// Fallback: every piece of text between the tags is translated on its own, the tags stay in place.
-fn translate_pieces(text: &str) -> Result<String, Failure> {
-  let mut out = String::new();
+/// The result in the game encoding and the same text in UTF-8 (for 99-auto.csv).
+fn compose(segs: Vec<Seg>, fixed: &[Vec<u8>], lead: &str, trail: &str) -> Result<(Vec<u8>, String), Failure> {
+  let mut value: Vec<u8> = lead.as_bytes().to_vec();
+  let mut csv = String::from(lead);
+  for seg in segs {
+    match seg {
+      Seg::Text(text) => {
+        let text = normalize(&text);
+        match crate::dictionary::to_game(&text) {
+          Ok(bytes) => value.extend_from_slice(&bytes),
+          Err(ch) => return Err(Failure::Bad(format!("character {ch:?} is not in [maps.utf] of encoding.toml"))),
+        }
+        csv.push_str(&text);
+      }
+      Seg::Fixed(index) => {
+        value.extend_from_slice(&fixed[index]);
+        csv.push_str(&crate::dictionary::game_to_utf8(&fixed[index]));
+      }
+    }
+  }
+  value.extend_from_slice(trail.as_bytes());
+  csv.push_str(trail);
+  if csv.trim().is_empty() {
+    return Err(Failure::Bad("empty translation".into()));
+  }
+  Ok((value, csv))
+}
+
+fn translate(job: &Job) -> Result<(Vec<u8>, String), Failure> {
+  let text = std::str::from_utf8(&job.key).map_err(|e| Failure::Bad(e.to_string()))?;
+  if text.trim().is_empty() {
+    return Err(Failure::Bad("empty".into()));
+  }
+  let lead = &text[..text.len() - text.trim_start().len()];
+  let trail = &text[text.trim_end().len()..];
+
+  // 1) the pieces of the dictionary and the tags are protected as {N}, Google translates the rest
+  let (english, fixed) = build(&job.parts);
+  if let Some(segs) = split_tokens(&google(english.trim())?, fixed.len()) {
+    return compose(segs, &fixed, lead, trail);
+  }
+  // 2) Google lost a placeholder: translate the whole text, only the tags are protected
+  let has_glossary = job.parts.iter().any(|p| matches!(p, Part::Fixed(_)));
+  if has_glossary {
+    let (english, fixed) = build(&[Part::Lit(job.key.clone())]);
+    if let Some(segs) = split_tokens(&google(english.trim())?, fixed.len()) {
+      return compose(segs, &fixed, lead, trail);
+    }
+  }
+  // 3) the pieces of text between the tags are translated one by one
+  let mut segs: Vec<Seg> = Vec::new();
+  let mut fixed: Vec<Vec<u8>> = Vec::new();
+  let core = text.trim();
   let mut last = 0;
-  let piece = |part: &str, out: &mut String| -> Result<(), Failure> {
-    let core = part.trim();
-    if core.is_empty() || !core.chars().any(|c| c.is_alphabetic()) {
-      out.push_str(part);
+  let piece = |part: &str, segs: &mut Vec<Seg>| -> Result<(), Failure> {
+    let inner = part.trim();
+    if inner.is_empty() || !inner.chars().any(|c| c.is_alphabetic()) {
+      segs.push(Seg::Text(part.to_string()));
       return Ok(());
     }
     let lead = &part[..part.len() - part.trim_start().len()];
     let trail = &part[part.trim_end().len()..];
-    out.push_str(lead);
-    out.push_str(&google(core)?);
-    out.push_str(trail);
+    segs.push(Seg::Text(format!("{lead}{}{trail}", google(inner)?)));
     Ok(())
   };
-  for m in tags().find_iter(text) {
-    piece(&text[last..m.start()], &mut out)?;
-    out.push_str(m.as_str());
+  for m in tags().find_iter(core) {
+    piece(&core[last..m.start()], &mut segs)?;
+    segs.push(Seg::Fixed(fixed.len()));
+    fixed.push(m.as_str().as_bytes().to_vec());
     last = m.end();
   }
-  piece(&text[last..], &mut out)?;
-  Ok(out)
+  piece(&core[last..], &mut segs)?;
+  compose(segs, &fixed, lead, trail)
+}
+
+/// Marks around the name of an item: quality (-name-, +name+, *name*, \u{2261}name\u{2261}, \u{263c}name\u{263c}),
+/// wear (xnamex, XnameX, XXnameXX) and brackets (name).
+/// Returns (marks before, name, marks after), or None if there are no marks.
+pub fn peel<F: Fn(&[u8]) -> bool>(key: &[u8], known: F) -> Option<(&[u8], &[u8], &[u8])> {
+  const QUALITY: [u8; 5] = [b'-', b'+', b'*', 0xF0, 0x0F];
+  let (mut lo, mut hi) = (0usize, key.len());
+  loop {
+    let inner = &key[lo..hi];
+    if inner.len() < 4 {
+      break;
+    }
+    let mut step = 0;
+    // wear marks are outside: XX, X, x
+    for (wear, run) in [(b'X', 2usize), (b'X', 1), (b'x', 1)] {
+      let n = inner.len();
+      if n > 2 * run + 1
+        && inner[..run].iter().all(|b| *b == wear)
+        && inner[n - run..].iter().all(|b| *b == wear)
+        && inner[run] != wear
+        && inner[n - run - 1] != wear
+      {
+        let core = &inner[run..n - run];
+        if QUALITY.contains(&core[0]) || core[0] == b'(' || core.contains(&b' ') || known(core) {
+          step = run;
+          break;
+        }
+      }
+    }
+    if step == 0 {
+      let (first, last) = (inner[0], inner[inner.len() - 1]);
+      if (QUALITY.contains(&first) && first == last) || (first == b'(' && last == b')') {
+        step = 1;
+      }
+    }
+    if step == 0 {
+      break;
+    }
+    lo += step;
+    hi -= step;
+  }
+  if lo == 0 && hi == key.len() {
+    None
+  } else {
+    Some((&key[..lo], &key[lo..hi], &key[hi..]))
+  }
+}
+
+/// A part of a text after the split by the dictionary.
+pub enum Piece {
+  /// found in the dictionary: the translation without the trailing 0
+  Known(Vec<u8>),
+  /// a markup tag like [C:7:0:0], copied as is
+  Raw(Vec<u8>),
+  /// not found: names, numbers, words that are not in the dictionary
+  Gap(Vec<u8>),
+}
+
+// the longest piece of the text that is looked up in the dictionary (bytes)
+const PIECE_MAX_LEN: usize = 400;
+
+/// Splits the text by the dictionary: at every word boundary takes the longest piece that `find` knows.
+/// `find` returns the translation (the trailing 0, if any, is cut here).
+pub fn split_pieces<F: Fn(&[u8]) -> Option<Vec<u8>>>(key: &[u8], find: F) -> Vec<Piece> {
+  fn is_word(b: u8) -> bool {
+    // 0xF0 is the quality mark (\u{2261}), not a letter
+    b.is_ascii_alphanumeric() || (b >= 0x80 && b != 0xF0)
+  }
+  let len = key.len();
+  let is_boundary = |p: usize| p == 0 || p == len || is_word(key[p - 1]) != is_word(key[p]);
+  let mut pieces: Vec<Piece> = Vec::new();
+  let mut gap: Vec<u8> = Vec::new();
+  let mut i = 0;
+  while i < len {
+    // markup tag: copy as is
+    if key[i] == b'[' {
+      if let Some(end) = key[i..].iter().take(24).position(|&b| b == b']') {
+        if !gap.is_empty() {
+          pieces.push(Piece::Gap(std::mem::take(&mut gap)));
+        }
+        pieces.push(Piece::Raw(key[i..=i + end].to_vec()));
+        i += end + 1;
+        continue;
+      }
+    }
+    // the piece must not cross a markup tag
+    let seg_end = key[i..].iter().position(|&b| b == b'[').map_or(len, |p| i + p).max(i + 1);
+    let mut matched = false;
+    if is_boundary(i) {
+      let mut e = seg_end.min(i + PIECE_MAX_LEN);
+      while e > i {
+        if is_boundary(e) {
+          let piece = &key[i..e];
+          let trimmed = piece.iter().filter(|b| !b.is_ascii_whitespace()).count();
+          // a short piece (in, on, he...) is taken only if the dictionary key has a space around it
+          let allowed = piece.iter().any(|b| b.is_ascii_alphabetic()) && (trimmed >= 3 || trimmed < piece.len());
+          if allowed {
+            if let Some(mut value) = find(piece) {
+              if value.last() == Some(&0) {
+                value.pop();
+              }
+              if !gap.is_empty() {
+                pieces.push(Piece::Gap(std::mem::take(&mut gap)));
+              }
+              pieces.push(Piece::Known(value));
+              i = e;
+              matched = true;
+              break;
+            }
+          }
+        }
+        e -= 1;
+      }
+    }
+    if !matched {
+      // not in the dictionary: copy up to the next boundary
+      let mut j = i + 1;
+      while j < seg_end && !is_boundary(j) {
+        j += 1;
+      }
+      gap.extend_from_slice(&key[i..j]);
+      i = j;
+    }
+  }
+  if !gap.is_empty() {
+    pieces.push(Piece::Gap(gap));
+  }
+  pieces
+}
+
+/// Is a gap between the dictionary pieces a real word (not a name, not a number) that needs a translation?
+pub fn gap_needs_translation(gap: &[u8]) -> bool {
+  let start = match gap.iter().position(|b| b.is_ascii_alphanumeric()) {
+    Some(start) => start,
+    None => return false,
+  };
+  let end = gap.iter().rposition(|b| b.is_ascii_alphanumeric()).map_or(gap.len(), |p| p + 1);
+  gap_ok(&gap[start..end])
 }
 
 /// Typographic characters that the game font may not have.
