@@ -83,6 +83,77 @@ fn callers() -> String {
   String::new()
 }
 
+/// The English part of a text: the markup tags ([B], [C:7:0:1]) are kept, the pieces between them that have
+/// bytes above 127 (Russian text, names with accents) are dropped. None if no English text is left.
+fn english_only(value: &[u8]) -> Option<Vec<u8>> {
+  let mut out: Vec<u8> = Vec::with_capacity(value.len());
+  let mut letters = 0usize;
+  let mut flush = |piece: &[u8], out: &mut Vec<u8>| {
+    if piece.is_ascii() {
+      letters += piece.iter().filter(|b| b.is_ascii_alphabetic()).count();
+      out.extend_from_slice(piece);
+    }
+  };
+  let mut start = 0;
+  let mut i = 0;
+  while i < value.len() {
+    if value[i] == b'[' {
+      if let Some(end) = value[i..].iter().take(24).position(|&b| b == b']') {
+        flush(&value[start..i], &mut out);
+        out.extend_from_slice(&value[i..=i + end]);
+        i += end + 1;
+        start = i;
+        continue;
+      }
+    }
+    i += 1;
+  }
+  flush(&value[start..], &mut out);
+  if letters >= 2 {
+    Some(out)
+  } else {
+    None
+  }
+}
+
+/// Cuts the string by the markup tags ([B], [P], [C:7:0:1]...) and keeps only the pieces that are pure English text:
+/// a piece with a byte above 0x7F (Russian text, letters with accents in names) is dropped.
+fn english_parts(value: &[u8]) -> Vec<&[u8]> {
+  fn tag_len(rest: &[u8]) -> Option<usize> {
+    // [B], [P], [C:7:0:1]: a letter, then letters, digits and colons
+    if rest.first() != Some(&b'[') {
+      return None;
+    }
+    let end = rest.iter().take(24).position(|&b| b == b']')?;
+    let inner = &rest[1..end];
+    let ok = !inner.is_empty()
+      && inner[0].is_ascii_alphabetic()
+      && inner.iter().all(|b| b.is_ascii_alphanumeric() || *b == b':');
+    if ok {
+      Some(end + 1)
+    } else {
+      None
+    }
+  }
+  let mut parts: Vec<&[u8]> = Vec::new();
+  let mut start = 0;
+  let mut i = 0;
+  while i < value.len() {
+    if let Some(len) = tag_len(&value[i..]) {
+      parts.push(&value[start..i]);
+      i += len;
+      start = i;
+    } else {
+      i += 1;
+    }
+  }
+  parts.push(&value[start..]);
+  parts
+    .into_iter()
+    .filter(|part| part.is_ascii() && part.iter().any(|b| b.is_ascii_alphabetic()))
+    .collect()
+}
+
 pub fn miss(func: &'static str, value: &[u8]) {
   if !log::log_enabled!(log::Level::Debug) {
     return;
@@ -90,34 +161,20 @@ pub fn miss(func: &'static str, value: &[u8]) {
   if !ONLY_HOOKS.contains(&func) {
     return;
   }
-  // skip empty strings and strings without a single latin letter (numbers, symbols)
-  if value.is_empty() || !value.iter().any(|b| b.is_ascii_alphabetic()) {
-    return;
+  // only the English pieces are written (no Russian, no strings without a latin letter)
+  for part in english_parts(value) {
+    if !first_time(func, part) {
+      continue;
+    }
+    let shown = &part[..part.len().min(MAX_SHOWN)];
+    let text = String::from_utf8_lossy(shown);
+    log::debug!(
+      "MISS {} len={} sp=[{}] from=[{}] {:?}",
+      func,
+      part.len(),
+      spaces(part),
+      if WITH_CALLERS { callers() } else { String::new() },
+      text
+    );
   }
-  if !first_time(func, value) {
-    return;
-  }
-  let shown = &value[..value.len().min(MAX_SHOWN)];
-  let text = String::from_utf8_lossy(shown);
-  log::debug!(
-    "MISS {} len={} sp=[{}] from=[{}] {:?}",
-    func,
-    value.len(),
-    spaces(value),
-    if WITH_CALLERS { callers() } else { String::new() },
-    text
-  );
-}
-
-/// A text that was translated only partly (pieces from the dictionary + English words that were left).
-/// `PART left=[his is he] "His very long beard is braided."` - add these words/phrases to the dictionary.
-pub fn partial(value: &[u8], words: &[String]) {
-  if !log::log_enabled!(log::Level::Debug) {
-    return;
-  }
-  if !first_time("partial", value) {
-    return;
-  }
-  let shown = &value[..value.len().min(MAX_SHOWN)];
-  log::debug!("PART left=[{}] {:?}", words.join(" "), String::from_utf8_lossy(shown));
 }
