@@ -44,6 +44,9 @@ pub struct Settings {
   // false - translation only when text is drawn on the screen (addst*), saves stay English
   #[serde(default = "default_true")]
   pub translate_internal: bool,
+  // true - texts without a translation are translated through the internet in the background (see autotr.rs)
+  #[serde(default)]
+  pub auto_translate: bool,
 }
 
 fn default_true() -> bool {

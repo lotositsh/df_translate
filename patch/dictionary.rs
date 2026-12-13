@@ -26,6 +26,30 @@ pub struct Dictionary {
   path: &'static str,
 }
 
+// translations received from the internet (see autotr.rs): text -> translation with the trailing 0
+static AUTO: Mutex<Option<HashMap<Vec<u8>, Vec<u8>>>> = Mutex::new(None);
+
+fn auto_get(key: &[u8]) -> Option<Vec<u8>> {
+  let guard = AUTO.lock().ok()?;
+  (*guard).as_ref()?.get(key).cloned()
+}
+
+/// Called by the worker thread of autotr.rs: remembers the translation and saves it to extra/99-auto.csv
+pub fn auto_put(key: &[u8], translation: &str) {
+  let mut value = match Dictionary::line_to_game(translation, &CONFIG.encoding) {
+    Ok(bytes) => bytes,
+    Err(ch) => {
+      log::warn!("autotr: character {:?} is not in [maps.utf] of encoding.toml, the translation is dropped", ch);
+      return;
+    }
+  };
+  value.push(0);
+  crate::autotr::save_line(&String::from_utf8_lossy(key), translation);
+  if let Ok(mut guard) = AUTO.lock() {
+    guard.get_or_insert_with(HashMap::new).insert(key.to_vec(), value);
+  }
+}
+
 // cache of the fragment translation (key -> translation without the trailing 0, or None)
 static FRAGMENT_CACHE: Mutex<Option<HashMap<Vec<u8>, Option<Vec<u8>>>>> = Mutex::new(None);
 const FRAGMENT_CACHE_MAX: usize = 30_000;
@@ -33,7 +57,7 @@ const FRAGMENT_CACHE_MAX: usize = 30_000;
 const FRAGMENT_MAX_LEN: usize = 400;
 // true: pieces are also looked up in the text boxes (long texts). Gives a mix of Russian and English,
 // so it is off: the whole text is looked up there (see the MISS text_box_set lines in the log)
-const FRAGMENTS_IN_BOXES: bool = true;
+const FRAGMENTS_IN_BOXES: bool = false;
 
 /// Хуки, которые выводят текст на экран: addst*, а также текстовые блоки (text_box_set, markup_box_set).
 fn is_screen(func: &str) -> bool {
@@ -94,6 +118,14 @@ impl Dictionary {
           translated.push(0);
           return Some(translated);
         }
+      }
+      // nothing was found: the text goes to the queue of the internet translator (it never waits),
+      // and is translated when it is drawn the next time
+      if CONFIG.settings.auto_translate {
+        if let Some(found) = auto_get(key) {
+          return Some(found);
+        }
+        crate::autotr::request(key);
       }
     }
     crate::misslog::miss(func, key);

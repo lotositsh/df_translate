@@ -4,6 +4,9 @@
 extern crate serde_derive;
 extern crate toml;
 
+// the file lives in patch/ (build.yml copies only some files to src/), so the path points there
+#[path = "../patch/autotr.rs"]
+mod autotr;
 mod config;
 mod constants;
 mod cxxstring;
