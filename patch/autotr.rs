@@ -71,22 +71,34 @@ fn slots() -> &'static Regex {
   SLOTS.get_or_init(|| Regex::new(r"\{\s*(\d+)\s*\}").unwrap())
 }
 
-/// Is the text worth sending? Skips names, numbers, short words: only sentence-like English text.
-fn worth(key: &[u8]) -> bool {
-  if key.len() < 8 || key.len() > MAX_TEXT || !key.is_ascii() {
-    return false;
+/// Why the text is NOT worth sending (None - it is worth sending). Skips names, numbers, short words: only sentence-like English text.
+fn worth_reason(key: &[u8]) -> Option<&'static str> {
+  if key.len() < 8 {
+    return Some("too short (<8)");
+  }
+  if key.len() > MAX_TEXT {
+    return Some("too long");
+  }
+  if !key.is_ascii() {
+    return Some("not ascii (has a non-ASCII byte, e.g. a name or Russian text)");
   }
   if key.iter().any(|b| matches!(b, b'\n' | b'\r' | b'{' | b'}' | b'"')) {
-    return false;
+    return Some("has newline, brace or quote");
   }
   let text = match std::str::from_utf8(key) {
     Ok(text) => text,
-    Err(_) => return false,
+    Err(_) => return Some("not utf8"),
   };
   let plain = tags().replace_all(text, " ");
   let words: Vec<&str> = plain.split(|c: char| !c.is_ascii_alphabetic() && c != '\'').filter(|w| w.len() >= 2).collect();
   // at least two words and one ordinary lowercase word (so "Urist McBeard" and "Proficient Carpenter" are skipped)
-  words.len() >= 2 && words.iter().any(|w| w.len() >= 3 && w.chars().next().map_or(false, |c| c.is_ascii_lowercase()))
+  if words.len() < 2 {
+    return Some("less than 2 words");
+  }
+  if !words.iter().any(|w| w.len() >= 3 && w.chars().next().map_or(false, |c| c.is_ascii_lowercase())) {
+    return Some("no ordinary lowercase word (looks like a name)");
+  }
+  None
 }
 
 /// Words that may start with a capital letter inside a piece of a sentence (everything else with a capital is a name).
@@ -96,36 +108,46 @@ const COMMON: &[&str] = &[
   "is", "are", "was", "has", "have", "not",
 ];
 
-/// Is the unknown piece between the dictionary pieces worth sending? Names (Capitalized words) are skipped.
-pub fn gap_ok(core: &[u8]) -> bool {
-  if core.len() < 2 || core.len() > 160 || !core.is_ascii() {
-    return false;
+/// Why the unknown piece between the dictionary pieces is NOT worth sending (None - it is). Names (Capitalized words) are skipped.
+fn gap_reason(core: &[u8]) -> Option<&'static str> {
+  if core.len() < 2 {
+    return Some("too short (<2)");
+  }
+  if core.len() > 160 {
+    return Some("too long (>160)");
+  }
+  if !core.is_ascii() {
+    return Some("not ascii");
   }
   if core.iter().any(|b| matches!(b, b'\n' | b'\r' | b'{' | b'}' | b'"' | b'[' | b']')) {
-    return false;
+    return Some("has newline, brace, bracket or quote");
   }
   let text = match std::str::from_utf8(core) {
     Ok(text) => text,
-    Err(_) => return false,
+    Err(_) => return Some("not utf8"),
   };
   let words: Vec<&str> = text.split(|c: char| !c.is_ascii_alphabetic() && c != '\'').filter(|w| w.len() >= 2).collect();
   if words.is_empty() {
-    return false;
+    return Some("no words");
   }
-  words.iter().all(|w| {
+  let all_ok = words.iter().all(|w| {
     let first_upper = w.chars().next().map_or(false, |c| c.is_ascii_uppercase());
     !first_upper || COMMON.contains(&w.to_ascii_lowercase().as_str())
-  })
+  });
+  if !all_ok {
+    return Some("has a Capitalized word (looks like a name)");
+  }
+  None
 }
 
 /// Puts a whole text (a sentence, a paragraph) into the queue. Never blocks, can be called every frame.
 pub fn request(key: &[u8]) {
-  enqueue(key, Some(worth));
+  enqueue(key, Some(worth_reason));
 }
 
 /// The same for the name of an item ("iron helm", "pig tail hood").
 pub fn request_item(key: &[u8]) {
-  enqueue(key, Some(gap_ok));
+  enqueue(key, Some(gap_reason));
 }
 
 /// The same for a short label (a window title, a button): the caller has already decided that it is worth sending.
@@ -133,7 +155,7 @@ pub fn request_label(key: &[u8]) {
   enqueue(key, None);
 }
 
-fn enqueue(key: &[u8], accept: Option<fn(&[u8]) -> bool>) {
+fn enqueue(key: &[u8], accept: Option<fn(&[u8]) -> Option<&'static str>>) {
   if !CONFIG.settings.auto_translate {
     return;
   }
@@ -149,7 +171,16 @@ fn enqueue(key: &[u8], accept: Option<fn(&[u8]) -> bool>) {
     state.seen.clear();
   }
   state.seen.insert(key.to_vec());
-  if state.queue.len() >= MAX_QUEUE || key.len() > MAX_TEXT || accept.map_or(false, |ok| !ok(key)) {
+  if state.queue.len() >= MAX_QUEUE {
+    log::debug!("autotr: rejected {:?}: queue is full", crate::dictionary::game_to_utf8(key));
+    return;
+  }
+  if key.len() > MAX_TEXT {
+    log::debug!("autotr: rejected {:?}: too long", crate::dictionary::game_to_utf8(key));
+    return;
+  }
+  if let Some(reason) = accept.and_then(|check| check(key)) {
+    log::debug!("autotr: rejected {:?}: {}", crate::dictionary::game_to_utf8(key), reason);
     return;
   }
   state.queue.push_back(Job { key: key.to_vec() });
