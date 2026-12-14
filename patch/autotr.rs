@@ -52,6 +52,7 @@ enum Failure {
 static SHARED: OnceLock<Shared> = OnceLock::new();
 static TAGS: OnceLock<Regex> = OnceLock::new();
 static SLOTS: OnceLock<Regex> = OnceLock::new();
+static PROTECTED: OnceLock<Regex> = OnceLock::new();
 
 fn shared() -> &'static Shared {
   SHARED.get_or_init(|| {
@@ -65,6 +66,19 @@ fn shared() -> &'static Shared {
 
 fn tags() -> &'static Regex {
   TAGS.get_or_init(|| Regex::new(r"\[[A-Za-z]+(?::\d+)*\]").unwrap())
+}
+
+/// Pieces that are NOT sent to the translator (it destroys them: "сделан из кожа. The sewat" -> ", , , . Севат"):
+/// markup tags [C:7:0:0] and Russian text (it is already translated). They are replaced with {0}, {1}... and put back afterwards.
+fn protected() -> &'static Regex {
+  PROTECTED.get_or_init(|| {
+    Regex::new(r"\[[A-Za-z]+(?::\d+)*\]|[\x{0400}-\x{04FF}](?:[\x{0400}-\x{04FF} .,;:!?\-]*[\x{0400}-\x{04FF}])?").unwrap()
+  })
+}
+
+/// The bytes of a protected piece in the game encoding (a tag is ASCII, Russian text comes from encoding.toml).
+fn protected_bytes(piece: &str) -> Vec<u8> {
+  crate::dictionary::to_game(piece).unwrap_or_else(|_| piece.as_bytes().to_vec())
 }
 
 fn slots() -> &'static Regex {
@@ -224,15 +238,15 @@ enum Seg {
   Fixed(usize),
 }
 
-/// The text for the translator: markup tags are replaced with {0}, {1}...
+/// The text for the translator: markup tags and Russian pieces are replaced with {0}, {1}...
 fn build(text: &str) -> (String, Vec<Vec<u8>>) {
   let mut out = String::with_capacity(text.len());
   let mut fixed: Vec<Vec<u8>> = Vec::new();
   let mut last = 0;
-  for m in tags().find_iter(text) {
+  for m in protected().find_iter(text) {
     out.push_str(&text[last..m.start()]);
     out.push_str(&format!("{{{}}}", fixed.len()));
-    fixed.push(m.as_str().as_bytes().to_vec());
+    fixed.push(protected_bytes(m.as_str()));
     last = m.end();
   }
   out.push_str(&text[last..]);
@@ -325,10 +339,10 @@ fn translate(job: &Job) -> Result<(Vec<u8>, String), Failure> {
     segs.push(Seg::Text(format!("{lead}{}{trail}", remote(inner)?)));
     Ok(())
   };
-  for m in tags().find_iter(core) {
+  for m in protected().find_iter(core) {
     piece(&core[last..m.start()], &mut segs)?;
     segs.push(Seg::Fixed(fixed.len()));
-    fixed.push(m.as_str().as_bytes().to_vec());
+    fixed.push(protected_bytes(m.as_str()));
     last = m.end();
   }
   piece(&core[last..], &mut segs)?;
