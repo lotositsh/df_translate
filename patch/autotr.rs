@@ -71,88 +71,72 @@ fn slots() -> &'static Regex {
   SLOTS.get_or_init(|| Regex::new(r"\{\s*(\d+)\s*\}").unwrap())
 }
 
-/// Why the text is NOT worth sending (None - it is worth sending). Skips names, numbers, short words: only sentence-like English text.
-fn worth_reason(key: &[u8]) -> Option<&'static str> {
-  if key.len() < 8 {
-    return Some("too short (<8)");
+/// Latin letters with marks in the game font (CP437, bytes 128..=175) -> plain ASCII, for the translator.
+/// (The game font has them, but the encoding map of encoding.toml knows only Cyrillic.)
+const CP437_HIGH: [&str; 48] = [
+  "C", "u", "e", "a", "a", "a", "a", "c", "e", "e", "e", "i", "i", "i", "A", "A", // 128-143
+  "E", "ae", "AE", "o", "o", "o", "u", "u", "y", "O", "U", " ", " ", " ", " ", " ", // 144-159
+  "a", "i", "o", "u", "n", "N", "a", "o", "?", " ", " ", " ", " ", "!", " ", " ", // 160-175
+];
+
+/// The text of the game (game encoding) -> UTF-8 for the translator.
+/// ASCII stays, Cyrillic comes from encoding.toml, Latin letters with marks (Bax from "B\x83x") lose the marks.
+pub fn key_to_utf8(key: &[u8]) -> String {
+  let mut out = String::with_capacity(key.len());
+  for &b in key {
+    if b < 0x80 {
+      out.push(b as char);
+      continue;
+    }
+    let known = crate::dictionary::game_to_utf8(&[b]);
+    if known != "?" {
+      out.push_str(&known);
+    } else if (128..=175).contains(&b) {
+      out.push_str(CP437_HIGH[(b - 128) as usize]);
+    } else {
+      out.push(' ');
+    }
   }
+  out
+}
+
+/// Can the key be written to 99-auto.csv and read back (no bytes that have no UTF-8 letter in encoding.toml)?
+pub fn key_roundtrips(key: &[u8]) -> bool {
+  key.iter().all(|&b| b < 0x80 || crate::dictionary::game_to_utf8(&[b]) != "?")
+}
+
+/// Why the text is NOT sent to the translator (None - it is sent).
+/// Everything is sent except: very long texts, texts with braces (they clash with the {0} {1} placeholders)
+/// and texts without an English word (2+ Latin letters in a row): numbers, one letters, Russian-only texts.
+fn accept_reason(key: &[u8]) -> Option<&'static str> {
   if key.len() > MAX_TEXT {
     return Some("too long");
   }
-  if !key.is_ascii() {
-    return Some("not ascii (has a non-ASCII byte, e.g. a name or Russian text)");
+  let text = key_to_utf8(key);
+  if text.contains('{') || text.contains('}') {
+    return Some("has a brace { } (clashes with the placeholders)");
   }
-  if key.iter().any(|b| matches!(b, b'\n' | b'\r' | b'{' | b'}' | b'"')) {
-    return Some("has newline, brace or quote");
-  }
-  let text = match std::str::from_utf8(key) {
-    Ok(text) => text,
-    Err(_) => return Some("not utf8"),
-  };
-  let plain = tags().replace_all(text, " ");
-  let words: Vec<&str> = plain.split(|c: char| !c.is_ascii_alphabetic() && c != '\'').filter(|w| w.len() >= 2).collect();
-  // at least two words and one ordinary lowercase word (so "Urist McBeard" and "Proficient Carpenter" are skipped)
-  if words.len() < 2 {
-    return Some("less than 2 words");
-  }
-  if !words.iter().any(|w| w.len() >= 3 && w.chars().next().map_or(false, |c| c.is_ascii_lowercase())) {
-    return Some("no ordinary lowercase word (looks like a name)");
-  }
-  None
-}
-
-/// Words that may start with a capital letter inside a piece of a sentence (everything else with a capital is a name).
-const COMMON: &[&str] = &[
-  "he", "she", "it", "they", "the", "a", "an", "there", "this", "that", "his", "her", "its", "their", "i", "you", "we", "who",
-  "what", "when", "if", "and", "but", "as", "after", "before", "with", "without", "for", "from", "of", "to", "in", "on", "at",
-  "is", "are", "was", "has", "have", "not",
-];
-
-/// Why the unknown piece between the dictionary pieces is NOT worth sending (None - it is). Names (Capitalized words) are skipped.
-fn gap_reason(core: &[u8]) -> Option<&'static str> {
-  if core.len() < 2 {
-    return Some("too short (<2)");
-  }
-  if core.len() > 160 {
-    return Some("too long (>160)");
-  }
-  if !core.is_ascii() {
-    return Some("not ascii");
-  }
-  if core.iter().any(|b| matches!(b, b'\n' | b'\r' | b'{' | b'}' | b'"' | b'[' | b']')) {
-    return Some("has newline, brace, bracket or quote");
-  }
-  let text = match std::str::from_utf8(core) {
-    Ok(text) => text,
-    Err(_) => return Some("not utf8"),
-  };
-  let words: Vec<&str> = text.split(|c: char| !c.is_ascii_alphabetic() && c != '\'').filter(|w| w.len() >= 2).collect();
-  if words.is_empty() {
-    return Some("no words");
-  }
-  let all_ok = words.iter().all(|w| {
-    let first_upper = w.chars().next().map_or(false, |c| c.is_ascii_uppercase());
-    !first_upper || COMMON.contains(&w.to_ascii_lowercase().as_str())
-  });
-  if !all_ok {
-    return Some("has a Capitalized word (looks like a name)");
+  let plain = tags().replace_all(&text, " ");
+  let has_word = plain.as_bytes().windows(2).any(|w| w[0].is_ascii_alphabetic() && w[1].is_ascii_alphabetic());
+  if !has_word {
+    return Some("no English word (2+ Latin letters in a row)");
   }
   None
 }
 
 /// Puts a whole text (a sentence, a paragraph) into the queue. Never blocks, can be called every frame.
 pub fn request(key: &[u8]) {
-  enqueue(key, Some(worth_reason));
+  enqueue(key, Some(accept_reason));
 }
 
 /// The same for the name of an item ("iron helm", "pig tail hood").
 pub fn request_item(key: &[u8]) {
-  enqueue(key, Some(gap_reason));
+  enqueue(key, Some(accept_reason));
 }
 
 /// The same for a short label (a window title, a button): the caller has already decided that it is worth sending.
 pub fn request_label(key: &[u8]) {
-  enqueue(key, None);
+  enqueue(key, Some(accept_reason));
 }
 
 fn enqueue(key: &[u8], accept: Option<fn(&[u8]) -> Option<&'static str>>) {
@@ -172,15 +156,15 @@ fn enqueue(key: &[u8], accept: Option<fn(&[u8]) -> Option<&'static str>>) {
   }
   state.seen.insert(key.to_vec());
   if state.queue.len() >= MAX_QUEUE {
-    log::debug!("autotr: rejected {:?}: queue is full", crate::dictionary::game_to_utf8(key));
+    log::debug!("autotr: rejected {:?}: queue is full", key_to_utf8(key));
     return;
   }
   if key.len() > MAX_TEXT {
-    log::debug!("autotr: rejected {:?}: too long", crate::dictionary::game_to_utf8(key));
+    log::debug!("autotr: rejected {:?}: too long", key_to_utf8(key));
     return;
   }
   if let Some(reason) = accept.and_then(|check| check(key)) {
-    log::debug!("autotr: rejected {:?}: {}", crate::dictionary::game_to_utf8(key), reason);
+    log::debug!("autotr: rejected {:?}: {}", key_to_utf8(key), reason);
     return;
   }
   state.queue.push_back(Job { key: key.to_vec() });
@@ -216,11 +200,11 @@ fn worker() {
     match translate(&job) {
       Ok((value, csv)) => {
         fails = 0;
-        log::debug!("autotr: {:?} -> {:?}", String::from_utf8_lossy(&job.key), csv);
+        log::debug!("autotr: {:?} -> {:?}", key_to_utf8(&job.key), csv);
         crate::dictionary::auto_put(&job.key, value, &csv);
       }
       Err(Failure::Bad(err)) => {
-        log::debug!("autotr: skipped {:?}: {}", String::from_utf8_lossy(&job.key), err);
+        log::debug!("autotr: skipped {:?}: {}", key_to_utf8(&job.key), err);
       }
       Err(Failure::Network(err)) => {
         fails += 1;
@@ -290,7 +274,7 @@ fn compose(segs: Vec<Seg>, fixed: &[Vec<u8>], lead: &str, trail: &str) -> Result
   for seg in segs {
     match seg {
       Seg::Text(text) => {
-        let text = normalize(&text);
+        let text = sanitize(&normalize(&text));
         match crate::dictionary::to_game(&text) {
           Ok(bytes) => value.extend_from_slice(&bytes),
           Err(ch) => return Err(Failure::Bad(format!("character {ch:?} is not in [maps.utf] of encoding.toml"))),
@@ -312,7 +296,8 @@ fn compose(segs: Vec<Seg>, fixed: &[Vec<u8>], lead: &str, trail: &str) -> Result
 }
 
 fn translate(job: &Job) -> Result<(Vec<u8>, String), Failure> {
-  let text = std::str::from_utf8(&job.key).map_err(|e| Failure::Bad(e.to_string()))?;
+  let text_owned = key_to_utf8(&job.key);
+  let text = text_owned.as_str();
   if text.trim().is_empty() {
     return Err(Failure::Bad("empty".into()));
   }
@@ -410,6 +395,56 @@ fn normalize(text: &str) -> String {
     })
     .collect::<String>()
     .replace('\u{2026}', "...")
+}
+
+/// A character that the game encoding does not have is replaced with a similar one (or '?'),
+/// so that a translation is not thrown away because of one letter.
+fn sanitize(text: &str) -> String {
+  let mut out = String::with_capacity(text.len());
+  for c in text.chars() {
+    if c.is_ascii() || crate::dictionary::to_game(c.encode_utf8(&mut [0u8; 4])).is_ok() {
+      out.push(c);
+    } else {
+      out.push_str(substitute(c));
+    }
+  }
+  out
+}
+
+fn substitute(c: char) -> &'static str {
+  match c {
+    '\u{2116}' => "N",
+    '\u{456}' => "\u{438}",
+    '\u{457}' => "\u{439}\u{438}",
+    '\u{454}' => "\u{435}",
+    '\u{491}' => "\u{433}",
+    '\u{45e}' => "\u{443}",
+    '\u{406}' => "\u{418}",
+    '\u{407}' => "\u{419}\u{438}",
+    '\u{404}' => "\u{415}",
+    '\u{490}' => "\u{413}",
+    '\u{40e}' => "\u{423}",
+    'à' | 'á' | 'â' | 'ã' | 'ä' | 'å' => "a",
+    'À' | 'Á' | 'Â' | 'Ã' | 'Ä' | 'Å' => "A",
+    'ç' => "c",
+    'Ç' => "C",
+    'è' | 'é' | 'ê' | 'ë' => "e",
+    'È' | 'É' | 'Ê' | 'Ë' => "E",
+    'ì' | 'í' | 'î' | 'ï' => "i",
+    'Ì' | 'Í' | 'Î' | 'Ï' => "I",
+    'ñ' => "n",
+    'Ñ' => "N",
+    'ò' | 'ó' | 'ô' | 'õ' | 'ö' => "o",
+    'Ò' | 'Ó' | 'Ô' | 'Õ' | 'Ö' => "O",
+    'ù' | 'ú' | 'û' | 'ü' => "u",
+    'Ù' | 'Ú' | 'Û' | 'Ü' => "U",
+    'ý' | 'ÿ' => "y",
+    'Ý' => "Y",
+    'ß' => "ss",
+    'æ' => "ae",
+    'Æ' => "AE",
+    _ => "?",
+  }
 }
 
 fn url_encode(text: &str) -> String {

@@ -38,7 +38,10 @@ fn auto_get(key: &[u8]) -> Option<Vec<u8>> {
 /// `csv` is the same text in UTF-8) and saves it to extra/99-auto.csv
 pub fn auto_put(key: &[u8], mut value: Vec<u8>, csv: &str) {
   value.push(0);
-  crate::autotr::save_line(&String::from_utf8_lossy(key), csv);
+  // a key with a letter that has no UTF-8 form in encoding.toml cannot be read back from the csv: it stays in memory only
+  if crate::autotr::key_roundtrips(key) {
+    crate::autotr::save_line(&game_to_utf8(key), csv);
+  }
   if let Ok(mut guard) = AUTO.lock() {
     guard.get_or_insert_with(HashMap::new).insert(key.to_vec(), value);
   }
