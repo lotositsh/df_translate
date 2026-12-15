@@ -66,16 +66,71 @@ fn shared() -> &'static Shared {
 }
 
 /// Pieces that are NOT sent to the translator (it destroys them: "сделан из кожа. The sewat" -> ", , , . Севат"):
-/// markup tags [C:7:0:0] and Russian text (it is already translated). They are replaced with {0}, {1}... and put back afterwards.
+/// markup tags [C:7:0:0], Russian text (it is already translated), quality marks and other symbols of the game font,
+/// and numbers (9, 3.5; but not 21st, the translator inflects those itself).
+/// They are replaced with {0}, {1}... and put back afterwards.
 fn protected() -> &'static Regex {
   PROTECTED.get_or_init(|| {
-    Regex::new(r"\[[A-Za-z]+(?::\d+)*\]|[\x{0400}-\x{04FF}](?:[\x{0400}-\x{04FF} .,;:!?\-]*[\x{0400}-\x{04FF}])?").unwrap()
+    Regex::new(r"\[[A-Za-z]+(?::\d+)*\]|[\x{0400}-\x{04FF}](?:[\x{0400}-\x{04FF} .,;:!?\-]*[\x{0400}-\x{04FF}])?|[\x{E000}-\x{E0FF}]|[0-9]+(?:[.,][0-9]+)*[A-Za-z]*").unwrap()
   })
 }
 
-/// The bytes of a protected piece in the game encoding (a tag is ASCII, Russian text comes from encoding.toml).
+/// The bytes of a protected piece in the game encoding (a tag and a number are ASCII, Russian text comes from
+/// encoding.toml, a symbol is its own byte).
 fn protected_bytes(piece: &str) -> Vec<u8> {
-  crate::dictionary::to_game(piece).unwrap_or_else(|_| piece.as_bytes().to_vec())
+  let mut out = Vec::with_capacity(piece.len());
+  for c in piece.chars() {
+    let code = c as u32;
+    if (0xE000..=0xE0FF).contains(&code) {
+      out.push((code - 0xE000) as u8);
+    } else {
+      match crate::dictionary::to_game(c.encode_utf8(&mut [0u8; 4])) {
+        Ok(bytes) => out.extend_from_slice(&bytes),
+        Err(_) => out.extend_from_slice(c.to_string().as_bytes()),
+      }
+    }
+  }
+  out
+}
+
+/// A number with letters after it (21st, 3D) is a word for the translator, not a number to protect.
+fn is_protected(piece: &str) -> bool {
+  !(piece.starts_with(|c: char| c.is_ascii_digit()) && piece.ends_with(|c: char| c.is_ascii_alphabetic()))
+}
+
+/// The text without the protected pieces: what really goes to the translator.
+fn strip_protected(text: &str) -> String {
+  let mut out = String::with_capacity(text.len());
+  let mut last = 0;
+  for m in protected().find_iter(text) {
+    if !is_protected(m.as_str()) {
+      continue;
+    }
+    out.push_str(&text[last..m.start()]);
+    out.push(' ');
+    last = m.end();
+  }
+  out.push_str(&text[last..]);
+  out
+}
+
+/// Marks -name-, +name+, *name* around the whole text (quality of an item). Returns (marks before, name, marks after).
+fn split_marks(core: &str) -> (&str, &str, &str) {
+  let (mut lo, mut hi) = (0usize, core.len());
+  loop {
+    let b = core[lo..hi].as_bytes();
+    let is_mark = |c: u8| matches!(c, b'-' | b'+' | b'*');
+    if b.len() < 4 || !is_mark(b[0]) || b[0] != b[b.len() - 1] {
+      break;
+    }
+    let inner_ok = |c: u8| c.is_ascii_alphanumeric() || is_mark(c);
+    if !inner_ok(b[1]) || !inner_ok(b[b.len() - 2]) {
+      break;
+    }
+    lo += 1;
+    hi -= 1;
+  }
+  (&core[..lo], &core[lo..hi], &core[hi..])
 }
 
 fn slots() -> &'static Regex {
@@ -90,13 +145,23 @@ const CP437_HIGH: [&str; 48] = [
   "a", "i", "o", "u", "n", "N", "a", "o", "?", " ", " ", " ", " ", "!", " ", " ", // 160-175
 ];
 
+/// A byte of the game that is not a letter (a quality mark, a control byte) is carried to the translator and back
+/// as a private-use character U+E000 + byte. It is protected like a tag, so the translator never sees it.
+fn symbol_char(b: u8) -> char {
+  char::from_u32(0xE000 + b as u32).unwrap_or(' ')
+}
+
 /// The text of the game (game encoding) -> UTF-8 for the translator.
 /// ASCII stays, Cyrillic comes from encoding.toml, Latin letters with marks (Bax from "B\x83x") lose the marks.
 pub fn key_to_utf8(key: &[u8]) -> String {
   let mut out = String::with_capacity(key.len());
   for &b in key {
     if b < 0x80 {
-      out.push(b as char);
+      if b < 0x20 && !matches!(b, b'\t' | b'\n' | b'\r') {
+        out.push(symbol_char(b)); // control byte: for example 0x0F, the masterwork mark
+      } else {
+        out.push(b as char);
+      }
       continue;
     }
     let known = crate::dictionary::game_to_utf8(&[b]);
@@ -105,7 +170,7 @@ pub fn key_to_utf8(key: &[u8]) -> String {
     } else if (128..=175).contains(&b) {
       out.push_str(CP437_HIGH[(b - 128) as usize]);
     } else {
-      out.push(' ');
+      out.push(symbol_char(b)); // for example 240, the mark of an exceptional item
     }
   }
   out
@@ -129,7 +194,7 @@ fn accept_reason(key: &[u8]) -> Option<&'static str> {
     return Some("has a brace { } (clashes with the placeholders)");
   }
   // only what really goes to the translator: without the tags and the Russian pieces
-  let english = protected().replace_all(&text, " ");
+  let english = strip_protected(&text);
   if english.len() > MAX_TEXT {
     return Some("too long (English part)");
   }
@@ -246,6 +311,9 @@ fn build(text: &str) -> (String, Vec<Vec<u8>>) {
   let mut fixed: Vec<Vec<u8>> = Vec::new();
   let mut last = 0;
   for m in protected().find_iter(text) {
+    if !is_protected(m.as_str()) {
+      continue;
+    }
     out.push_str(&text[last..m.start()]);
     out.push_str(&format!("{{{}}}", fixed.len()));
     fixed.push(protected_bytes(m.as_str()));
@@ -317,9 +385,11 @@ fn translate(job: &Job) -> Result<(Vec<u8>, String), Failure> {
   if text.trim().is_empty() {
     return Err(Failure::Bad("empty".into()));
   }
-  let lead = &text[..text.len() - text.trim_start().len()];
-  let trail = &text[text.trim_end().len()..];
-  let core = text.trim();
+  let (space_l, space_r) = (&text[..text.len() - text.trim_start().len()], &text[text.trim_end().len()..]);
+  let (mark_l, core, mark_r) = split_marks(text.trim());
+  let lead = format!("{space_l}{mark_l}");
+  let trail = format!("{mark_r}{space_r}");
+  let (lead, trail) = (lead.as_str(), trail.as_str());
 
   // 1) the whole text at once, the markup tags are replaced with {0}, {1}...
   let (english, fixed) = build(core);
@@ -342,6 +412,9 @@ fn translate(job: &Job) -> Result<(Vec<u8>, String), Failure> {
     Ok(())
   };
   for m in protected().find_iter(core) {
+    if !is_protected(m.as_str()) {
+      continue;
+    }
     piece(&core[last..m.start()], &mut segs)?;
     segs.push(Seg::Fixed(fixed.len()));
     fixed.push(protected_bytes(m.as_str()));
