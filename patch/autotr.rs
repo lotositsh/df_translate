@@ -20,8 +20,10 @@ use regex::Regex;
 use crate::config::CONFIG;
 
 const OUT_FILE: &str = "./dfint-data/extra/99-auto.csv";
-// texts longer than this are not sent (bytes)
+// the English part of a text (without tags and Russian pieces) longer than this is not sent (bytes)
 const MAX_TEXT: usize = 1500;
+// a whole key (English + Russian + tags) longer than this is not even looked at (bytes)
+const MAX_RAW: usize = 20_000;
 const MAX_QUEUE: usize = 300;
 const MAX_SEEN: usize = 50_000;
 // pause between two requests, so that Google does not block us (a LibreTranslate server of your own needs less)
@@ -50,7 +52,6 @@ enum Failure {
 }
 
 static SHARED: OnceLock<Shared> = OnceLock::new();
-static TAGS: OnceLock<Regex> = OnceLock::new();
 static SLOTS: OnceLock<Regex> = OnceLock::new();
 static PROTECTED: OnceLock<Regex> = OnceLock::new();
 
@@ -62,10 +63,6 @@ fn shared() -> &'static Shared {
       wake: Condvar::new(),
     }
   })
-}
-
-fn tags() -> &'static Regex {
-  TAGS.get_or_init(|| Regex::new(r"\[[A-Za-z]+(?::\d+)*\]").unwrap())
 }
 
 /// Pieces that are NOT sent to the translator (it destroys them: "сделан из кожа. The sewat" -> ", , , . Севат"):
@@ -120,18 +117,23 @@ pub fn key_roundtrips(key: &[u8]) -> bool {
 }
 
 /// Why the text is NOT sent to the translator (None - it is sent).
-/// Everything is sent except: very long texts, texts with braces (they clash with the {0} {1} placeholders)
+/// Everything is sent except: texts whose ENGLISH part is too long (the Russian pieces and the tags are not sent
+/// to the translator, so they do not count), texts with braces (they clash with the {0} {1} placeholders)
 /// and texts without an English word (2+ Latin letters in a row): numbers, one letters, Russian-only texts.
 fn accept_reason(key: &[u8]) -> Option<&'static str> {
-  if key.len() > MAX_TEXT {
-    return Some("too long");
+  if key.len() > MAX_RAW {
+    return Some("too long (whole text)");
   }
   let text = key_to_utf8(key);
   if text.contains('{') || text.contains('}') {
     return Some("has a brace { } (clashes with the placeholders)");
   }
-  let plain = tags().replace_all(&text, " ");
-  let has_word = plain.as_bytes().windows(2).any(|w| w[0].is_ascii_alphabetic() && w[1].is_ascii_alphabetic());
+  // only what really goes to the translator: without the tags and the Russian pieces
+  let english = protected().replace_all(&text, " ");
+  if english.len() > MAX_TEXT {
+    return Some("too long (English part)");
+  }
+  let has_word = english.as_bytes().windows(2).any(|w| w[0].is_ascii_alphabetic() && w[1].is_ascii_alphabetic());
   if !has_word {
     return Some("no English word (2+ Latin letters in a row)");
   }
@@ -173,8 +175,8 @@ fn enqueue(key: &[u8], accept: Option<fn(&[u8]) -> Option<&'static str>>) {
     log::debug!("autotr: rejected {:?}: queue is full", key_to_utf8(key));
     return;
   }
-  if key.len() > MAX_TEXT {
-    log::debug!("autotr: rejected {:?}: too long", key_to_utf8(key));
+  if key.len() > MAX_RAW {
+    log::debug!("autotr: rejected {:?}: too long (whole text)", key_to_utf8(key));
     return;
   }
   if let Some(reason) = accept.and_then(|check| check(key)) {
