@@ -67,11 +67,11 @@ fn shared() -> &'static Shared {
 
 /// Pieces that are NOT sent to the translator (it destroys them: "сделан из кожа. The sewat" -> ", , , . Севат"):
 /// markup tags [C:7:0:0], Russian text (it is already translated), quality marks and other symbols of the game font,
-/// and numbers (9, 3.5; but not 21st, the translator inflects those itself).
+/// (numbers are NOT protected: the translator inflects the words after them, "9 лет", "1 год").
 /// They are replaced with {0}, {1}... and put back afterwards.
 fn protected() -> &'static Regex {
   PROTECTED.get_or_init(|| {
-    Regex::new(r"\[[A-Za-z]+(?::\d+)*\]|[\x{0400}-\x{04FF}](?:[\x{0400}-\x{04FF} .,;:!?\-]*[\x{0400}-\x{04FF}])?|[\x{E000}-\x{E0FF}]|[0-9]+(?:[.,][0-9]+)*[A-Za-z]*").unwrap()
+    Regex::new(r"\[[A-Za-z]+(?::\d+)*\]|[\x{0400}-\x{04FF}](?:[\x{0400}-\x{04FF} .,;:!?\-]*[\x{0400}-\x{04FF}])?|[\x{E000}-\x{E0FF}]").unwrap()
   })
 }
 
@@ -93,9 +93,149 @@ fn protected_bytes(piece: &str) -> Vec<u8> {
   out
 }
 
-/// A number with letters after it (21st, 3D) is a word for the translator, not a number to protect.
-fn is_protected(piece: &str) -> bool {
-  !(piece.starts_with(|c: char| c.is_ascii_digit()) && piece.ends_with(|c: char| c.is_ascii_alphabetic()))
+/// End of a markup tag [C:7:0:0] that starts at `i` (None - there is no tag there).
+fn tag_end(key: &[u8], i: usize) -> Option<usize> {
+  if key.get(i) != Some(&b'[') {
+    return None;
+  }
+  let mut j = i + 1;
+  let start = j;
+  while j < key.len() && key[j].is_ascii_alphabetic() {
+    j += 1;
+  }
+  if j == start {
+    return None;
+  }
+  loop {
+    if j < key.len() && key[j] == b':' {
+      let mut m = j + 1;
+      while m < key.len() && key[m].is_ascii_digit() {
+        m += 1;
+      }
+      if m > j + 1 {
+        j = m;
+        continue;
+      }
+    }
+    break;
+  }
+  if j < key.len() && key[j] == b']' {
+    Some(j + 1)
+  } else {
+    None
+  }
+}
+
+/// Where the numbers are in the text (9, 3.5, 1,000). These are not numbers: digits inside a tag [C:7:0:0]
+/// and numbers with letters after them (21st, 3D).
+fn number_ranges(key: &[u8]) -> Vec<(usize, usize)> {
+  let mut out = Vec::new();
+  let mut i = 0;
+  while i < key.len() {
+    if let Some(end) = tag_end(key, i) {
+      i = end;
+      continue;
+    }
+    if key[i].is_ascii_digit() {
+      let mut j = i;
+      while j < key.len() && key[j].is_ascii_digit() {
+        j += 1;
+      }
+      while j + 1 < key.len() && matches!(key[j], b'.' | b',') && key[j + 1].is_ascii_digit() {
+        j += 1;
+        while j < key.len() && key[j].is_ascii_digit() {
+          j += 1;
+        }
+      }
+      if j < key.len() && key[j].is_ascii_alphabetic() {
+        while j < key.len() && key[j].is_ascii_alphanumeric() {
+          j += 1;
+        }
+      } else {
+        out.push((i, j));
+      }
+      i = j;
+      continue;
+    }
+    i += 1;
+  }
+  out
+}
+
+/// The Russian form of the word after a number: b'1' (1 год, 21 год), b'2' (2 года, 34 года), b'5' (5 лет, 11 лет, 3.5).
+fn number_class(num: &[u8]) -> u8 {
+  if num.iter().any(|b| !b.is_ascii_digit()) {
+    return b'5';
+  }
+  let tail = if num.len() > 2 { &num[num.len() - 2..] } else { num };
+  let n: u32 = std::str::from_utf8(tail).ok().and_then(|t| t.parse().ok()).unwrap_or(5);
+  match (n % 100, n % 10) {
+    (11..=14, _) => b'5',
+    (_, 1) => b'1',
+    (_, 2..=4) => b'2',
+    _ => b'5',
+  }
+}
+
+/// "9 Years Old, " -> ("{#5} Years Old, ", ["9"]). The numbers are replaced with {#class}, so one translation serves
+/// every number of the same class ({#1}: 1, 21, 101; {#2}: 2-4, 22-24; {#5}: all the others). None - there are no numbers.
+pub fn split_numbers(key: &[u8]) -> Option<(Vec<u8>, Vec<Vec<u8>>)> {
+  let ranges = number_ranges(key);
+  if ranges.is_empty() || ranges.len() > 9 {
+    return None;
+  }
+  let mut template = Vec::with_capacity(key.len() + 8);
+  let mut numbers = Vec::new();
+  let mut last = 0;
+  for (a, b) in ranges {
+    template.extend_from_slice(&key[last..a]);
+    template.extend_from_slice(b"{#");
+    template.push(number_class(&key[a..b]));
+    template.push(b'}');
+    numbers.push(key[a..b].to_vec());
+    last = b;
+  }
+  template.extend_from_slice(&key[last..]);
+  Some((template, numbers))
+}
+
+/// The translation of "9 Years Old, " ("9 лет, ") -> the translation of the template ("{#0} лет, ").
+/// None if some number cannot be found in the translation (the translator wrote it in words, changed 3.5 to 3,5).
+pub fn template_value(value: &[u8], numbers: &[Vec<u8>]) -> Option<Vec<u8>> {
+  let found = number_ranges(value);
+  if found.len() != numbers.len() {
+    return None;
+  }
+  let mut slot: Vec<Option<usize>> = vec![None; found.len()];
+  for (index, number) in numbers.iter().enumerate() {
+    let at = (0..found.len()).find(|&c| slot[c].is_none() && &value[found[c].0..found[c].1] == number.as_slice())?;
+    slot[at] = Some(index);
+  }
+  let mut out = Vec::with_capacity(value.len() + 8);
+  let mut last = 0;
+  for (c, &(a, b)) in found.iter().enumerate() {
+    out.extend_from_slice(&value[last..a]);
+    out.extend_from_slice(format!("{{#{}}}", slot[c]?).as_bytes());
+    last = b;
+  }
+  out.extend_from_slice(&value[last..]);
+  Some(out)
+}
+
+/// The template of the translation ("{#0} лет, ") + the numbers of the text -> the translation ("4 лет, ").
+pub fn fill_template(value: &[u8], numbers: &[Vec<u8>]) -> Option<Vec<u8>> {
+  let mut out = Vec::with_capacity(value.len() + 8);
+  let mut i = 0;
+  while i < value.len() {
+    if value[i..].starts_with(b"{#") && i + 3 < value.len() && value[i + 2].is_ascii_digit() && value[i + 3] == b'}' {
+      out.extend_from_slice(numbers.get((value[i + 2] - b'0') as usize)?);
+      i += 4;
+    } else {
+      out.push(value[i]);
+      i += 1;
+    }
+  }
+  Some(out)
 }
 
 /// The text without the protected pieces: what really goes to the translator.
@@ -103,9 +243,6 @@ fn strip_protected(text: &str) -> String {
   let mut out = String::with_capacity(text.len());
   let mut last = 0;
   for m in protected().find_iter(text) {
-    if !is_protected(m.as_str()) {
-      continue;
-    }
     out.push_str(&text[last..m.start()]);
     out.push(' ');
     last = m.end();
@@ -297,6 +434,14 @@ fn worker() {
       Ok((value, csv)) => {
         fails = 0;
         log::debug!("autotr: {:?} -> {:?}", show(&job.key), show(&value));
+        // the same translation for the other numbers of the same class: "{#5} Years Old, " -> "{#0} лет, "
+        if let Some((template, numbers)) = split_numbers(&job.key) {
+          if let Some(template_bytes) = template_value(&value, &numbers) {
+            log::debug!("autotr: template {:?} -> {:?}", show(&template), show(&template_bytes));
+            let template_csv = crate::dictionary::game_to_utf8(&template_bytes);
+            crate::dictionary::auto_put(&template, template_bytes, &template_csv);
+          }
+        }
         crate::dictionary::auto_put(&job.key, value, &csv);
       }
       Err(Failure::Bad(err)) => {
@@ -326,9 +471,6 @@ fn build(text: &str) -> (String, Vec<Vec<u8>>) {
   let mut fixed: Vec<Vec<u8>> = Vec::new();
   let mut last = 0;
   for m in protected().find_iter(text) {
-    if !is_protected(m.as_str()) {
-      continue;
-    }
     out.push_str(&text[last..m.start()]);
     out.push_str(&format!("{{{}}}", fixed.len()));
     fixed.push(protected_bytes(m.as_str()));
@@ -429,9 +571,6 @@ fn translate(job: &Job) -> Result<(Vec<u8>, String), Failure> {
     Ok(())
   };
   for m in protected().find_iter(core) {
-    if !is_protected(m.as_str()) {
-      continue;
-    }
     piece(&core[last..m.start()], &mut segs)?;
     segs.push(Seg::Fixed(fixed.len()));
     fixed.push(protected_bytes(m.as_str()));

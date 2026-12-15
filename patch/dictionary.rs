@@ -169,6 +169,13 @@ impl Dictionary {
     if let Some(found) = auto_get(text) {
       return Some(strip_nul(found));
     }
+    // the same text with other numbers: "9 Years Old, " is found as "{#5} Years Old, " (see autotr.rs)
+    if let Some((template, numbers)) = crate::autotr::split_numbers(text) {
+      let found = self.find(&template).cloned().or_else(|| auto_get(&template));
+      if let Some(filled) = found.and_then(|value| crate::autotr::fill_template(&strip_nul(value), &numbers)) {
+        return Some(filled);
+      }
+    }
     // nothing was found: the whole text goes to the queue of the translator (it never waits),
     // and is translated when it is drawn the next time
     if item {
