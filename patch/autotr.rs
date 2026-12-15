@@ -114,23 +114,23 @@ fn strip_protected(text: &str) -> String {
   out
 }
 
-/// Marks -name-, +name+, *name* around the whole text (quality of an item). Returns (marks before, name, marks after).
-fn split_marks(core: &str) -> (&str, &str, &str) {
-  let (mut lo, mut hi) = (0usize, core.len());
-  loop {
-    let b = core[lo..hi].as_bytes();
-    let is_mark = |c: u8| matches!(c, b'-' | b'+' | b'*');
-    if b.len() < 4 || !is_mark(b[0]) || b[0] != b[b.len() - 1] {
-      break;
-    }
-    let inner_ok = |c: u8| c.is_ascii_alphanumeric() || is_mark(c);
-    if !inner_ok(b[1]) || !inner_ok(b[b.len() - 2]) {
-      break;
-    }
-    lo += 1;
-    hi -= 1;
+/// Marks and brackets around the name at the beginning and at the end of the text: "( -", "(+ +", "-name-", "*name*",
+/// "(name)", the quality marks of the game font. They are not sent to the translator (it turns "( -The Hidden..."
+/// into "Redirected from...") and are put back afterwards. Returns (before, the text itself, after).
+fn split_affixes(core: &str) -> (&str, &str, &str) {
+  let is_symbol = |c: char| (0xE000..=0xE0FF).contains(&(c as u32));
+  let left = |c: char| c == ' ' || is_symbol(c) || "(<>-+*=/\\|~_#@^&".contains(c);
+  let start = core.char_indices().find(|&(_, c)| !left(c)).map_or(core.len(), |(i, _)| i);
+  let prefix = &core[..start];
+  let rest = &core[start..];
+  // a bracket at the end only together with its bracket at the beginning
+  let right = |c: char| c == ' ' || is_symbol(c) || ">-+*=/\\|~_#@^&".contains(c) || (c == ')' && prefix.contains('('));
+  let end = rest.char_indices().rev().find(|&(_, c)| !right(c)).map_or(0, |(i, c)| i + c.len_utf8());
+  let inner = &rest[..end];
+  if inner.is_empty() || !inner.chars().any(|c| c.is_ascii_alphanumeric()) {
+    return ("", core, "");
   }
-  (&core[..lo], &core[lo..hi], &core[hi..])
+  (prefix, inner, &rest[end..])
 }
 
 fn slots() -> &'static Regex {
@@ -149,6 +149,21 @@ const CP437_HIGH: [&str; 48] = [
 /// as a private-use character U+E000 + byte. It is protected like a tag, so the translator never sees it.
 fn symbol_char(b: u8) -> char {
   char::from_u32(0xE000 + b as u32).unwrap_or(' ')
+}
+
+/// For the log: the text of the game with the symbols that the font draws but the log cannot show as <F0>, <0F>.
+fn show(bytes: &[u8]) -> String {
+  key_to_utf8(bytes)
+    .chars()
+    .map(|c| {
+      let code = c as u32;
+      if (0xE000..=0xE0FF).contains(&code) {
+        format!("<{:02X}>", code - 0xE000)
+      } else {
+        c.to_string()
+      }
+    })
+    .collect()
 }
 
 /// The text of the game (game encoding) -> UTF-8 for the translator.
@@ -237,15 +252,15 @@ fn enqueue(key: &[u8], accept: Option<fn(&[u8]) -> Option<&'static str>>) {
   }
   state.seen.insert(key.to_vec());
   if state.queue.len() >= MAX_QUEUE {
-    log::debug!("autotr: rejected {:?}: queue is full", key_to_utf8(key));
+    log::debug!("autotr: rejected {:?}: queue is full", show(key));
     return;
   }
   if key.len() > MAX_RAW {
-    log::debug!("autotr: rejected {:?}: too long (whole text)", key_to_utf8(key));
+    log::debug!("autotr: rejected {:?}: too long (whole text)", show(key));
     return;
   }
   if let Some(reason) = accept.and_then(|check| check(key)) {
-    log::debug!("autotr: rejected {:?}: {}", key_to_utf8(key), reason);
+    log::debug!("autotr: rejected {:?}: {}", show(key), reason);
     return;
   }
   state.queue.push_back(Job { key: key.to_vec() });
@@ -281,11 +296,11 @@ fn worker() {
     match translate(&job) {
       Ok((value, csv)) => {
         fails = 0;
-        log::debug!("autotr: {:?} -> {:?}", key_to_utf8(&job.key), csv);
+        log::debug!("autotr: {:?} -> {:?}", show(&job.key), show(&value));
         crate::dictionary::auto_put(&job.key, value, &csv);
       }
       Err(Failure::Bad(err)) => {
-        log::debug!("autotr: skipped {:?}: {}", key_to_utf8(&job.key), err);
+        log::debug!("autotr: skipped {:?}: {}", show(&job.key), err);
       }
       Err(Failure::Network(err)) => {
         fails += 1;
@@ -352,9 +367,9 @@ fn split_tokens(text: &str, count: usize) -> Option<Vec<Seg>> {
 }
 
 /// The result in the game encoding and the same text in UTF-8 (for 99-auto.csv).
-fn compose(segs: Vec<Seg>, fixed: &[Vec<u8>], lead: &str, trail: &str) -> Result<(Vec<u8>, String), Failure> {
-  let mut value: Vec<u8> = lead.as_bytes().to_vec();
-  let mut csv = String::from(lead);
+fn compose(segs: Vec<Seg>, fixed: &[Vec<u8>], lead: &[u8], trail: &[u8]) -> Result<(Vec<u8>, String), Failure> {
+  let mut value: Vec<u8> = lead.to_vec();
+  let mut csv = crate::dictionary::game_to_utf8(lead);
   for seg in segs {
     match seg {
       Seg::Text(text) => {
@@ -371,8 +386,8 @@ fn compose(segs: Vec<Seg>, fixed: &[Vec<u8>], lead: &str, trail: &str) -> Result
       }
     }
   }
-  value.extend_from_slice(trail.as_bytes());
-  csv.push_str(trail);
+  value.extend_from_slice(trail);
+  csv.push_str(&crate::dictionary::game_to_utf8(trail));
   if csv.trim().is_empty() {
     return Err(Failure::Bad("empty translation".into()));
   }
@@ -386,10 +401,12 @@ fn translate(job: &Job) -> Result<(Vec<u8>, String), Failure> {
     return Err(Failure::Bad("empty".into()));
   }
   let (space_l, space_r) = (&text[..text.len() - text.trim_start().len()], &text[text.trim_end().len()..]);
-  let (mark_l, core, mark_r) = split_marks(text.trim());
-  let lead = format!("{space_l}{mark_l}");
-  let trail = format!("{mark_r}{space_r}");
-  let (lead, trail) = (lead.as_str(), trail.as_str());
+  let (before, core, after) = split_affixes(text.trim());
+  let mut lead: Vec<u8> = space_l.as_bytes().to_vec();
+  lead.extend_from_slice(&protected_bytes(before));
+  let mut trail: Vec<u8> = protected_bytes(after);
+  trail.extend_from_slice(space_r.as_bytes());
+  let (lead, trail) = (lead.as_slice(), trail.as_slice());
 
   // 1) the whole text at once, the markup tags are replaced with {0}, {1}...
   let (english, fixed) = build(core);
