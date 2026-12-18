@@ -11,9 +11,10 @@
 //! Enable it with `auto_translate = true` in dfint-data/config.toml.
 //! Check the translations in 99-auto.csv from time to time: machine translation can be wrong.
 
-use std::collections::{HashSet, VecDeque};
+use std::collections::{HashMap, HashSet};
+use std::sync::atomic::{AtomicU32, AtomicU64, Ordering};
 use std::sync::{Condvar, Mutex, OnceLock};
-use std::time::Duration;
+use std::time::{Duration, Instant};
 
 use regex::Regex;
 
@@ -24,24 +25,50 @@ const OUT_FILE: &str = "./dfint-data/extra/99-auto.csv";
 const MAX_TEXT: usize = 1500;
 // a whole key (English + Russian + tags) longer than this is not even looked at (bytes)
 const MAX_RAW: usize = 20_000;
+// texts waiting for a worker; when it is full the text that was asked for the longest time ago is dropped
 const MAX_QUEUE: usize = 300;
 const MAX_SEEN: usize = 50_000;
 // pause between two requests, so that Google does not block us (a LibreTranslate server of your own needs less)
 const PAUSE: Duration = Duration::from_millis(500);
-const PAUSE_LOCAL: Duration = Duration::from_millis(100);
+// a server of your own does not need a pause between requests
+const PAUSE_LOCAL: Duration = Duration::from_millis(0);
+// no more than this many texts in one request / this many workers, whatever config.toml says
+const MAX_BATCH: usize = 16;
+const MAX_THREADS: usize = 8;
+// after a network failure the text boxes do not wait for a translation for this long
+const BOX_QUIET: Duration = Duration::from_secs(20);
 
 struct Job {
+  // the text to translate (with normalize_text: without spaces and punctuation at the ends)
   key: Vec<u8>,
 }
 
 struct State {
-  queue: VecDeque<Job>,
+  // id -> (when the text was asked for the last time, the text). A text that is drawn every frame keeps a fresh
+  // number, so the workers always take what is on the screen now and not what was there a minute ago.
+  pending: HashMap<Vec<u8>, (u64, Vec<u8>)>,
+  // texts that a worker is translating right now
+  inflight: HashSet<Vec<u8>>,
   seen: HashSet<Vec<u8>>,
+  tick: u64,
 }
 
 struct Shared {
   state: Mutex<State>,
+  // new work for the workers
   wake: Condvar,
+  // a worker has finished a batch (text boxes wait for it, see `wait_for`)
+  done: Condvar,
+}
+
+// network failures in a row (all workers together); 0 - everything works
+static FAILS: AtomicU32 = AtomicU32::new(0);
+// when the last network failure was (milliseconds since the first call), 0 - never
+static LAST_FAIL_MS: AtomicU64 = AtomicU64::new(0);
+static START: OnceLock<Instant> = OnceLock::new();
+
+fn now_ms() -> u64 {
+  START.get_or_init(Instant::now).elapsed().as_millis() as u64 + 1
 }
 
 enum Failure {
@@ -57,12 +84,33 @@ static PROTECTED: OnceLock<Regex> = OnceLock::new();
 
 fn shared() -> &'static Shared {
   SHARED.get_or_init(|| {
-    let _ = std::thread::Builder::new().name("dfint-autotr".into()).spawn(worker);
+    for n in 0..worker_count() {
+      let _ = std::thread::Builder::new().name(format!("dfint-autotr-{n}")).spawn(worker);
+    }
     Shared {
-      state: Mutex::new(State { queue: VecDeque::new(), seen: HashSet::new() }),
+      state: Mutex::new(State { pending: HashMap::new(), inflight: HashSet::new(), seen: HashSet::new(), tick: 0 }),
       wake: Condvar::new(),
+      done: Condvar::new(),
     }
   })
+}
+
+/// Google is asked by one worker only (it blocks fast requests); a server of your own - translate_threads workers.
+fn worker_count() -> usize {
+  if libre_url().is_none() {
+    1
+  } else {
+    CONFIG.settings.translate_threads.clamp(1, MAX_THREADS)
+  }
+}
+
+/// How many texts go to the server in one request.
+fn batch_size() -> usize {
+  if libre_url().is_none() {
+    1
+  } else {
+    CONFIG.settings.translate_batch.clamp(1, MAX_BATCH)
+  }
 }
 
 /// Pieces that are NOT sent to the translator (it destroys them: "сделан из кожа. The sewat" -> ", , , . Севат"):
@@ -242,12 +290,71 @@ pub fn fill_template(value: &[u8], numbers: &[Vec<u8>]) -> Option<Vec<u8>> {
 fn strip_protected(text: &str) -> String {
   let mut out = String::with_capacity(text.len());
   let mut last = 0;
-  for m in protected().find_iter(text) {
-    out.push_str(&text[last..m.start()]);
+  for (a, b) in protected_ranges(text) {
+    out.push_str(&text[last..a]);
     out.push(' ');
-    last = m.end();
+    last = b;
   }
   out.push_str(&text[last..]);
+  out
+}
+
+/// A letter of the game font with a mark (CP437, bytes 128..=175) that came to the text as U+E080 + byte
+/// (only with skip_special_names, see `key_to_utf8`).
+fn is_special_letter(c: char) -> bool {
+  let code = c as u32;
+  (0xE080..=0xE0AF).contains(&code) && CP437_HIGH[(code - 0xE080) as usize].chars().all(|l| l.is_ascii_alphabetic())
+}
+
+/// Words with special characters (names like "Bâx", "Ûrist", or words with characters from special_chars of config.toml):
+/// the translator only spoils them, so they are protected like the tags. Returns the byte ranges of such words.
+fn special_words(text: &str) -> Vec<(usize, usize)> {
+  let mut out = Vec::new();
+  if !CONFIG.settings.skip_special_names {
+    return out;
+  }
+  let extra = CONFIG.settings.special_chars.as_str();
+  let is_break = |c: char| c.is_whitespace() || ".,;:!?()[]{}\"".contains(c);
+  let mut start: Option<usize> = None;
+  let mut special = false;
+  for (i, c) in text.char_indices() {
+    if is_break(c) {
+      if let Some(a) = start.take() {
+        if special {
+          out.push((a, i));
+        }
+      }
+      special = false;
+    } else {
+      if start.is_none() {
+        start = Some(i);
+      }
+      if is_special_letter(c) || (!extra.is_empty() && extra.contains(c)) {
+        special = true;
+      }
+    }
+  }
+  if let Some(a) = start {
+    if special {
+      out.push((a, text.len()));
+    }
+  }
+  out
+}
+
+/// Everything that must not go to the translator: tags, Russian pieces, symbols of the font and the special words.
+/// Sorted, the ranges do not overlap.
+fn protected_ranges(text: &str) -> Vec<(usize, usize)> {
+  let mut all: Vec<(usize, usize)> = protected().find_iter(text).map(|m| (m.start(), m.end())).collect();
+  all.extend(special_words(text));
+  all.sort_unstable();
+  let mut out: Vec<(usize, usize)> = Vec::with_capacity(all.len());
+  for (a, b) in all {
+    match out.last_mut() {
+      Some(last) if a < last.1 => last.1 = last.1.max(b),
+      _ => out.push((a, b)),
+    }
+  }
   out
 }
 
@@ -255,7 +362,7 @@ fn strip_protected(text: &str) -> String {
 /// "(name)", the quality marks of the game font. They are not sent to the translator (it turns "( -The Hidden..."
 /// into "Redirected from...") and are put back afterwards. Returns (before, the text itself, after).
 fn split_affixes(core: &str) -> (&str, &str, &str) {
-  let is_symbol = |c: char| (0xE000..=0xE0FF).contains(&(c as u32));
+  let is_symbol = |c: char| (0xE000..=0xE0FF).contains(&(c as u32)) && !is_special_letter(c);
   let left = |c: char| c == ' ' || is_symbol(c) || "(<>-+*=/\\|~_#@^&".contains(c);
   let start = core.char_indices().find(|&(_, c)| !left(c)).map_or(core.len(), |(i, _)| i);
   let prefix = &core[..start];
@@ -320,7 +427,13 @@ pub fn key_to_utf8(key: &[u8]) -> String {
     if known != "?" {
       out.push_str(&known);
     } else if (128..=175).contains(&b) {
-      out.push_str(CP437_HIGH[(b - 128) as usize]);
+      // with skip_special_names the letter is kept as it is (U+E080 + byte), the word is protected, see `special_words`
+      let letter = CP437_HIGH[(b - 128) as usize].chars().all(|l| l.is_ascii_alphabetic());
+      if CONFIG.settings.skip_special_names && letter {
+        out.push(symbol_char(b));
+      } else {
+        out.push_str(CP437_HIGH[(b - 128) as usize]);
+      }
     } else {
       out.push(symbol_char(b)); // for example 240, the mark of an exceptional item
     }
@@ -372,26 +485,44 @@ pub fn request_label(key: &[u8]) {
   enqueue(key, Some(accept_reason));
 }
 
+/// What the text is called in the queue and in the list of translations: with normalize_text the case and the
+/// spaces and punctuation at the ends do not matter, so "Iron helm", "iron helm." and " IRON HELM" are one text.
+fn text_id(key: &[u8]) -> Vec<u8> {
+  if CONFIG.settings.normalize_text {
+    crate::dictionary::fold_key(key)
+  } else {
+    key.to_vec()
+  }
+}
+
 fn enqueue(key: &[u8], accept: Option<fn(&[u8]) -> Option<&'static str>>) {
   if !CONFIG.settings.auto_translate {
     return;
   }
+  // with normalize_text only the clean text goes to the translator (the ends are put back by the dictionary)
+  let key: &[u8] = if CONFIG.settings.normalize_text { crate::dictionary::edges(key).1 } else { key };
+  if key.is_empty() {
+    return;
+  }
+  let id = text_id(key);
   let shared = shared();
   let mut state = match shared.state.lock() {
     Ok(state) => state,
     Err(_) => return,
   };
-  if state.seen.contains(key) {
+  state.tick += 1;
+  let tick = state.tick;
+  if state.seen.contains(&id) {
+    // asked for again: it is still on the screen, so it goes before the texts that nobody asks for any more
+    if let Some(entry) = state.pending.get_mut(&id) {
+      entry.0 = tick;
+    }
     return;
   }
   if state.seen.len() >= MAX_SEEN {
     state.seen.clear();
   }
-  state.seen.insert(key.to_vec());
-  if state.queue.len() >= MAX_QUEUE {
-    log::debug!("autotr: rejected {:?}: queue is full", show(key));
-    return;
-  }
+  state.seen.insert(id.clone());
   if key.len() > MAX_RAW {
     log::debug!("autotr: rejected {:?}: too long (whole text)", show(key));
     return;
@@ -400,29 +531,94 @@ fn enqueue(key: &[u8], accept: Option<fn(&[u8]) -> Option<&'static str>>) {
     log::debug!("autotr: rejected {:?}: {}", show(key), reason);
     return;
   }
-  state.queue.push_back(Job { key: key.to_vec() });
+  if state.pending.len() >= MAX_QUEUE {
+    // the text that was asked for the longest time ago is not on the screen any more: it may ask again later
+    let oldest = state.pending.iter().min_by_key(|(_, (t, _))| *t).map(|(id, _)| id.clone());
+    if let Some(oldest) = oldest {
+      state.pending.remove(&oldest);
+      state.seen.remove(&oldest);
+    }
+  }
+  state.pending.insert(id, (tick, key.to_vec()));
   drop(state);
   shared.wake.notify_one();
 }
 
-fn forget(key: &[u8]) {
+fn forget(id: &[u8]) {
   if let Ok(mut state) = shared().state.lock() {
-    state.seen.remove(key);
+    state.seen.remove(id);
   }
+}
+
+/// For the text boxes: the game fills a box once, when it is opened, and does not ask for the text again, so a
+/// translation that comes later would be seen only after the box is rebuilt (for example by switching a tab).
+/// Therefore a box waits for the translation here - at most `max_ms` milliseconds, and not at all while the
+/// server does not answer. Returns at once if the text is not in the queue (it is translated, rejected or unknown).
+pub fn wait_for(key: &[u8], max_ms: u64) {
+  if max_ms == 0 || !CONFIG.settings.auto_translate {
+    return;
+  }
+  let last_fail = LAST_FAIL_MS.load(Ordering::Relaxed);
+  if last_fail != 0 && now_ms().saturating_sub(last_fail) < BOX_QUIET.as_millis() as u64 {
+    return;
+  }
+  let key: &[u8] = if CONFIG.settings.normalize_text { crate::dictionary::edges(key).1 } else { key };
+  let id = text_id(key);
+  let shared = shared();
+  let deadline = Instant::now() + Duration::from_millis(max_ms);
+  let mut state = match shared.state.lock() {
+    Ok(state) => state,
+    Err(_) => return,
+  };
+  // the text that somebody waits for goes first
+  state.tick += 1;
+  let tick = state.tick;
+  if let Some(entry) = state.pending.get_mut(&id) {
+    entry.0 = tick;
+  }
+  loop {
+    if !state.pending.contains_key(&id) && !state.inflight.contains(&id) {
+      return;
+    }
+    let now = Instant::now();
+    if now >= deadline {
+      log::debug!("autotr: the box did not wait for {:?} any longer", show(key));
+      return;
+    }
+    state = match shared.done.wait_timeout(state, deadline - now) {
+      Ok((state, _)) => state,
+      Err(_) => return,
+    };
+  }
+}
+
+/// Takes the texts that were asked for most recently (not more than `max`) from the queue.
+fn take_batch(state: &mut State, max: usize) -> Vec<Job> {
+  let mut order: Vec<(u64, Vec<u8>)> = state.pending.iter().map(|(id, (tick, _))| (*tick, id.clone())).collect();
+  order.sort_unstable_by(|a, b| b.0.cmp(&a.0));
+  order.truncate(max);
+  let mut jobs = Vec::with_capacity(order.len());
+  for (_, id) in order {
+    if let Some((_, key)) = state.pending.remove(&id) {
+      state.inflight.insert(id);
+      jobs.push(Job { key });
+    }
+  }
+  jobs
 }
 
 fn worker() {
   let shared = shared();
-  let mut fails: u32 = 0;
   loop {
-    let job = {
+    let jobs = {
       let mut state = match shared.state.lock() {
         Ok(state) => state,
         Err(_) => return,
       };
       loop {
-        if let Some(job) = state.queue.pop_front() {
-          break job;
+        let batch = take_batch(&mut state, batch_size());
+        if !batch.is_empty() {
+          break batch;
         }
         state = match shared.wake.wait(state) {
           Ok(state) => state,
@@ -430,32 +626,66 @@ fn worker() {
         };
       }
     };
-    match translate(&job) {
-      Ok((value, csv)) => {
-        fails = 0;
-        log::debug!("autotr: {:?} -> {:?}", show(&job.key), show(&value));
-        // the same translation for the other numbers of the same class: "{#5} Years Old, " -> "{#0} лет, "
-        if let Some((template, numbers)) = split_numbers(&job.key) {
-          if let Some(template_bytes) = template_value(&value, &numbers) {
-            log::debug!("autotr: template {:?} -> {:?}", show(&template), show(&template_bytes));
-            let template_csv = crate::dictionary::game_to_utf8(&template_bytes);
-            crate::dictionary::auto_put(&template, template_bytes, &template_csv);
+    let started = Instant::now();
+    let mut network_failure = false;
+    let mut success = false;
+    let results = translate_many(&jobs);
+    for (job, result) in jobs.iter().zip(results) {
+      match result {
+        Ok((value, csv)) => {
+          success = true;
+          log::debug!("autotr: {:?} -> {:?}", show(&job.key), show(&value));
+          // the same translation for the other numbers of the same class: "{#5} Years Old, " -> "{#0} лет, "
+          if let Some((template, numbers)) = split_numbers(&job.key) {
+            if let Some(template_bytes) = template_value(&value, &numbers) {
+              log::debug!("autotr: template {:?} -> {:?}", show(&template), show(&template_bytes));
+              let template_csv = crate::dictionary::game_to_utf8(&template_bytes);
+              crate::dictionary::auto_put(&template, template_bytes, &template_csv);
+            }
           }
+          crate::dictionary::auto_put(&job.key, value, &csv);
         }
-        crate::dictionary::auto_put(&job.key, value, &csv);
-      }
-      Err(Failure::Bad(err)) => {
-        log::debug!("autotr: skipped {:?}: {}", show(&job.key), err);
-      }
-      Err(Failure::Network(err)) => {
-        fails += 1;
-        log::warn!("autotr: request failed ({fails} in a row): {err}");
-        // let the text be requested again later
-        forget(&job.key);
+        Err(Failure::Bad(err)) => {
+          log::debug!("autotr: skipped {:?}: {}", show(&job.key), err);
+        }
+        Err(Failure::Network(err)) => {
+          network_failure = true;
+          log::warn!("autotr: request failed: {err}");
+          // let the text be requested again later
+          forget(&text_id(&job.key));
+        }
       }
     }
-    let pause = if fails == 0 { if libre_url().is_some() { PAUSE_LOCAL } else { PAUSE } } else { Duration::from_secs((5u64 << fails.min(6)).min(300)) };
-    std::thread::sleep(pause);
+    let fails = if network_failure && !success {
+      LAST_FAIL_MS.store(now_ms(), Ordering::Relaxed);
+      FAILS.fetch_add(1, Ordering::Relaxed) + 1
+    } else {
+      if success {
+        FAILS.store(0, Ordering::Relaxed);
+      }
+      FAILS.load(Ordering::Relaxed)
+    };
+    // the translations are in the list: now the text boxes that wait for them can go on
+    let left = {
+      let mut state = match shared.state.lock() {
+        Ok(state) => state,
+        Err(_) => return,
+      };
+      for job in &jobs {
+        state.inflight.remove(&text_id(&job.key));
+      }
+      state.pending.len()
+    };
+    shared.done.notify_all();
+    log::debug!("autotr: {} text(s) in {} ms, {} waiting", jobs.len(), started.elapsed().as_millis(), left);
+    let pause = if fails == 0 {
+      if libre_url().is_some() { PAUSE_LOCAL } else { PAUSE }
+    } else {
+      Duration::from_secs((5u64 << fails.min(6)).min(300))
+    };
+    if !pause.is_zero() {
+      std::thread::sleep(pause);
+    }
   }
 }
 
@@ -465,16 +695,16 @@ enum Seg {
   Fixed(usize),
 }
 
-/// The text for the translator: markup tags and Russian pieces are replaced with {0}, {1}...
+/// The text for the translator: markup tags, Russian pieces and special words are replaced with {0}, {1}...
 fn build(text: &str) -> (String, Vec<Vec<u8>>) {
   let mut out = String::with_capacity(text.len());
   let mut fixed: Vec<Vec<u8>> = Vec::new();
   let mut last = 0;
-  for m in protected().find_iter(text) {
-    out.push_str(&text[last..m.start()]);
+  for (a, b) in protected_ranges(text) {
+    out.push_str(&text[last..a]);
     out.push_str(&format!("{{{}}}", fixed.len()));
-    fixed.push(protected_bytes(m.as_str()));
-    last = m.end();
+    fixed.push(protected_bytes(&text[a..b]));
+    last = b;
   }
   out.push_str(&text[last..]);
   (out, fixed)
@@ -536,26 +766,59 @@ fn compose(segs: Vec<Seg>, fixed: &[Vec<u8>], lead: &[u8], trail: &[u8]) -> Resu
   Ok((value, csv))
 }
 
-fn translate(job: &Job) -> Result<(Vec<u8>, String), Failure> {
+/// A text that is ready to be sent: what goes to the translator (`english`, with {0}, {1}... in place of the protected
+/// pieces) and what is put back around the translation.
+struct Prepared {
+  core: String,
+  english: String,
+  fixed: Vec<Vec<u8>>,
+  lead: Vec<u8>,
+  trail: Vec<u8>,
+}
+
+/// Spaces, commas, periods and other punctuation at the ends of a text (UTF-8): (before, text itself, after).
+fn clean_edges(text: &str) -> (&str, &str, &str) {
+  let is_edge = |c: char| c.is_whitespace() || ".,;:!?".contains(c);
+  let start = text.find(|c: char| !is_edge(c)).unwrap_or(text.len());
+  if start == text.len() {
+    return (text, "", "");
+  }
+  let end = text.rfind(|c: char| !is_edge(c)).map_or(start, |i| i + text[i..].chars().next().map_or(1, |c| c.len_utf8()));
+  (&text[..start], &text[start..end], &text[end..])
+}
+
+fn prepare(job: &Job) -> Result<Prepared, Failure> {
   let text_owned = key_to_utf8(&job.key);
   let text = text_owned.as_str();
   if text.trim().is_empty() {
     return Err(Failure::Bad("empty".into()));
   }
-  let (space_l, space_r) = (&text[..text.len() - text.trim_start().len()], &text[text.trim_end().len()..]);
-  let (before, core, after) = split_affixes(text.trim());
-  let mut lead: Vec<u8> = space_l.as_bytes().to_vec();
+  // normalize_text: the clean text is translated, the spaces and the punctuation at the ends are put back as they were
+  let (edge_l, inner, edge_r) = if CONFIG.settings.normalize_text {
+    clean_edges(text)
+  } else {
+    let (space_l, space_r) = (&text[..text.len() - text.trim_start().len()], &text[text.trim_end().len()..]);
+    (space_l, text.trim(), space_r)
+  };
+  if inner.is_empty() {
+    return Err(Failure::Bad("only punctuation".into()));
+  }
+  let (before, core, after) = split_affixes(inner);
+  let mut lead: Vec<u8> = edge_l.as_bytes().to_vec();
   lead.extend_from_slice(&protected_bytes(before));
   let mut trail: Vec<u8> = protected_bytes(after);
-  trail.extend_from_slice(space_r.as_bytes());
-  let (lead, trail) = (lead.as_slice(), trail.as_slice());
-
-  // 1) the whole text at once, the markup tags are replaced with {0}, {1}...
+  trail.extend_from_slice(edge_r.as_bytes());
   let (english, fixed) = build(core);
-  if let Some(segs) = split_tokens(&remote(&english)?, fixed.len()) {
-    return compose(segs, &fixed, lead, trail);
+  Ok(Prepared { core: core.to_string(), english, fixed, lead, trail })
+}
+
+/// The answer of the translator for the whole text -> the result. If a placeholder was lost, the pieces of text
+/// between the protected pieces are translated one by one.
+fn finish(prep: &Prepared, answer: &str) -> Result<(Vec<u8>, String), Failure> {
+  if let Some(segs) = split_tokens(answer, prep.fixed.len()) {
+    return compose(segs, &prep.fixed, &prep.lead, &prep.trail);
   }
-  // 2) the translator lost a placeholder: the pieces of text between the tags are translated one by one
+  let core = prep.core.as_str();
   let mut segs: Vec<Seg> = Vec::new();
   let mut fixed: Vec<Vec<u8>> = Vec::new();
   let mut last = 0;
@@ -570,14 +833,50 @@ fn translate(job: &Job) -> Result<(Vec<u8>, String), Failure> {
     segs.push(Seg::Text(format!("{lead}{}{trail}", remote(inner)?)));
     Ok(())
   };
-  for m in protected().find_iter(core) {
-    piece(&core[last..m.start()], &mut segs)?;
+  for (a, b) in protected_ranges(core) {
+    piece(&core[last..a], &mut segs)?;
     segs.push(Seg::Fixed(fixed.len()));
-    fixed.push(protected_bytes(m.as_str()));
-    last = m.end();
+    fixed.push(protected_bytes(&core[a..b]));
+    last = b;
   }
   piece(&core[last..], &mut segs)?;
-  compose(segs, &fixed, lead, trail)
+  compose(segs, &fixed, &prep.lead, &prep.trail)
+}
+
+fn translate(job: &Job) -> Result<(Vec<u8>, String), Failure> {
+  let prep = prepare(job)?;
+  let answer = remote(&prep.english)?;
+  finish(&prep, &answer)
+}
+
+/// Translates a batch. A server of your own gets all the texts in one request; if that fails in any way,
+/// the texts are translated one by one (so one bad text does not spoil the others).
+fn translate_many(jobs: &[Job]) -> Vec<Result<(Vec<u8>, String), Failure>> {
+  if jobs.len() < 2 || libre_url().is_none() {
+    return jobs.iter().map(translate).collect();
+  }
+  let preps: Vec<Result<Prepared, Failure>> = jobs.iter().map(prepare).collect();
+  let texts: Vec<&str> = preps.iter().filter_map(|p| p.as_ref().ok()).map(|p| p.english.as_str()).collect();
+  if texts.len() >= 2 {
+    match remote_many(&texts) {
+      Ok(answers) => {
+        let mut answers = answers.into_iter();
+        return preps
+          .into_iter()
+          .map(|prep| match prep {
+            Ok(prep) => finish(&prep, &answers.next().unwrap_or_default()),
+            Err(err) => Err(err),
+          })
+          .collect();
+      }
+      // the server is not reachable: trying every text again would only wait for the timeout many times
+      Err(Failure::Network(err)) => {
+        return jobs.iter().map(|_| Err(Failure::Network(err.clone()))).collect();
+      }
+      Err(Failure::Bad(err)) => log::debug!("autotr: the batch of {} texts was refused ({err}), one by one", texts.len()),
+    }
+  }
+  jobs.iter().map(translate).collect()
 }
 
 /// Marks around the name of an item: quality (-name-, +name+, *name*, \u{2261}name\u{2261}, \u{263c}name\u{263c}),
@@ -733,6 +1032,26 @@ fn remote(text: &str) -> Result<String, Failure> {
     let head: String = answer.chars().take(120).collect();
     Failure::Network(format!("unexpected answer of the server: {head}"))
   })
+}
+
+/// Several texts in one request to the LibreTranslate server: {"q": ["a", "b"], ...} -> {"translatedText": ["a", "b"]}.
+/// Err(Network) - the server cannot be reached; Err(Bad) - it answered, but not with what we need.
+fn remote_many(texts: &[&str]) -> Result<Vec<String>, Failure> {
+  let url = libre_url().ok_or_else(|| Failure::Bad("no server address".into()))?;
+  let endpoint = format!("{}/translate", url.trim_end_matches('/'));
+  let list: Vec<String> = texts.iter().map(|t| json_string(t)).collect();
+  let mut body = format!("{{\"q\":[{}],\"source\":\"en\",\"target\":\"ru\",\"format\":\"text\"", list.join(","));
+  let key = CONFIG.settings.translate_key.trim();
+  if !key.is_empty() {
+    body.push_str(&format!(",\"api_key\":{}", json_string(key)));
+  }
+  body.push('}');
+  let answer = http::post_json(&endpoint, &body).map_err(|e| if e.starts_with("HTTP ") { Failure::Bad(e) } else { Failure::Network(e) })?;
+  let answer = String::from_utf8(answer).map_err(|e| Failure::Network(e.to_string()))?;
+  match parse_libre_many(&answer) {
+    Some(list) if list.len() == texts.len() && list.iter().all(|t| !t.is_empty()) => Ok(list),
+    _ => Err(Failure::Bad("unexpected answer of the server".into())),
+  }
 }
 
 /// A JSON string literal (with the quotes).
@@ -946,6 +1265,21 @@ fn parse_response(body: &str) -> Option<String> {
   }
 }
 
+/// The answer to several texts: {"translatedText": ["...", "..."]}.
+fn parse_libre_many(body: &str) -> Option<Vec<String>> {
+  let mut reader = Reader { s: body.as_bytes(), i: 0 };
+  match reader.value(0)? {
+    Json::Obj(fields) => fields.into_iter().find_map(|(name, value)| match value {
+      Json::Arr(items) if name == "translatedText" => {
+        items.into_iter().map(|item| if let Json::Str(text) = item { Some(text) } else { None }).collect()
+      }
+      Json::Str(text) if name == "translatedText" => Some(vec![text]),
+      _ => None,
+    }),
+    _ => None,
+  }
+}
+
 /// LibreTranslate answers {"translatedText": "..."} (or {"error": "..."}).
 fn parse_libre(body: &str) -> Option<String> {
   let mut reader = Reader { s: body.as_bytes(), i: 0 };
@@ -1016,6 +1350,7 @@ mod http {
 
   const SERVICE_HTTP: u32 = 3;
   const FLAG_SECURE: u32 = 0x0080_0000;
+  const FLAG_KEEP_CONNECTION: u32 = 0x0040_0000;
   // HTTP_QUERY_STATUS_CODE | HTTP_QUERY_FLAG_NUMBER
   const QUERY_STATUS: u32 = 19 | 0x2000_0000;
 
@@ -1039,9 +1374,37 @@ mod http {
     data
   }
 
-  /// POST with a JSON body (LibreTranslate). An answer other than 200 is an error.
-  pub fn post_json(url: &str, body: &str) -> Result<Vec<u8>, String> {
-    let (https, host, port, path) = super::split_url(url).ok_or_else(|| format!("bad address: {url}"))?;
+  /// An open connection to the server. It is kept between the requests of one thread (keep-alive): a new
+  /// session and a new connection for every text cost a lot of time, especially through a VPN.
+  struct Client {
+    session: *mut c_void,
+    connection: *mut c_void,
+    host: String,
+    port: u16,
+    https: bool,
+  }
+
+  impl Drop for Client {
+    fn drop(&mut self) {
+      unsafe {
+        InternetCloseHandle(self.connection);
+        InternetCloseHandle(self.session);
+      }
+    }
+  }
+
+  enum SendError {
+    // the connection is broken (it can be an old connection that the server has closed)
+    Transport(String),
+    // the server answered, but not with 200: the connection is fine
+    Http(String),
+  }
+
+  thread_local! {
+    static CLIENT: std::cell::RefCell<Option<Client>> = std::cell::RefCell::new(None);
+  }
+
+  fn open(host: &str, port: u16, https: bool) -> Result<Client, String> {
     unsafe {
       let session = InternetOpenA(b"Mozilla/5.0\0".as_ptr(), OPEN_TYPE_PRECONFIG, std::ptr::null(), std::ptr::null(), 0);
       if session.is_null() {
@@ -1051,17 +1414,23 @@ mod http {
       for option in [OPTION_CONNECT_TIMEOUT, OPTION_RECEIVE_TIMEOUT, OPTION_SEND_TIMEOUT] {
         InternetSetOptionA(session, option, &mut timeout as *mut u32 as *mut c_void, 4);
       }
-      let c_host = c_string(&host);
+      let c_host = c_string(host);
       let connection = InternetConnectA(session, c_host.as_ptr(), port, std::ptr::null(), std::ptr::null(), SERVICE_HTTP, 0, 0);
       if connection.is_null() {
         let error = GetLastError();
         InternetCloseHandle(session);
         return Err(format!("unable to connect to {host}:{port} (error {error}); is the server and the VPN on?"));
       }
-      let c_path = c_string(&path);
-      let flags = 0x8000_0000u32 | 0x0400_0000 | 0x0000_0200 | if https { FLAG_SECURE } else { 0 };
+      Ok(Client { session, connection, host: host.to_string(), port, https })
+    }
+  }
+
+  fn send(client: &Client, path: &str, body: &str) -> Result<Vec<u8>, SendError> {
+    unsafe {
+      let c_path = c_string(path);
+      let flags = 0x8000_0000u32 | 0x0400_0000 | 0x0000_0200 | FLAG_KEEP_CONNECTION | if client.https { FLAG_SECURE } else { 0 };
       let request = HttpOpenRequestA(
-        connection,
+        client.connection,
         b"POST\0".as_ptr(),
         c_path.as_ptr(),
         std::ptr::null(),
@@ -1071,9 +1440,7 @@ mod http {
         0,
       );
       if request.is_null() {
-        InternetCloseHandle(connection);
-        InternetCloseHandle(session);
-        return Err("HttpOpenRequest failed".into());
+        return Err(SendError::Transport("HttpOpenRequest failed".into()));
       }
       let headers = b"Content-Type: application/json\r\n";
       let mut payload: Vec<u8> = body.as_bytes().to_vec();
@@ -1085,28 +1452,61 @@ mod http {
         payload.len() as u32,
       );
       let result = if sent == 0 {
-        Err(format!("request to {host}:{port} failed (error {}); is the server and the VPN on?", GetLastError()))
+        Err(SendError::Transport(format!(
+          "request to {}:{} failed (error {}); is the server and the VPN on?",
+          client.host,
+          client.port,
+          GetLastError()
+        )))
       } else {
         let mut status: u32 = 0;
         let mut length: u32 = 4;
         HttpQueryInfoA(request, QUERY_STATUS, &mut status as *mut u32 as *mut c_void, &mut length, std::ptr::null_mut());
+        // the answer is always read to the end, otherwise the connection cannot be used again
         let data = read_all(request);
         if status == 200 {
           if data.is_empty() {
-            Err("empty answer".into())
+            Err(SendError::Http("empty answer".into()))
           } else {
             Ok(data)
           }
         } else {
           let head: String = String::from_utf8_lossy(&data).chars().take(120).collect();
-          Err(format!("HTTP {status}: {head}"))
+          Err(SendError::Http(format!("HTTP {status}: {head}")))
         }
       };
       InternetCloseHandle(request);
-      InternetCloseHandle(connection);
-      InternetCloseHandle(session);
       result
     }
+  }
+
+  /// POST with a JSON body (LibreTranslate). An answer other than 200 is an error.
+  /// The connection of this thread is used again; if it has gone bad, one more try is made on a new connection.
+  pub fn post_json(url: &str, body: &str) -> Result<Vec<u8>, String> {
+    let (https, host, port, path) = super::split_url(url).ok_or_else(|| format!("bad address: {url}"))?;
+    CLIENT.with(|cell| {
+      let mut slot = cell.borrow_mut();
+      for attempt in 0..2 {
+        let reusable = matches!(&*slot, Some(c) if c.host == host && c.port == port && c.https == https);
+        if !reusable {
+          *slot = None;
+          *slot = Some(open(&host, port, https)?);
+        }
+        let client = slot.as_ref().ok_or_else(|| "no connection".to_string())?;
+        match send(client, &path, body) {
+          Ok(data) => return Ok(data),
+          Err(SendError::Http(err)) => return Err(err),
+          Err(SendError::Transport(err)) => {
+            *slot = None;
+            // a connection that was just opened is not to blame: report. An old one: try again on a new one
+            if !reusable || attempt == 1 {
+              return Err(err);
+            }
+          }
+        }
+      }
+      Err("request failed".to_string())
+    })
   }
 
   pub fn get(url: &str) -> Result<Vec<u8>, String> {
@@ -1169,5 +1569,72 @@ pub fn save_line(key: &str, translation: &str) {
       }
     }
     Err(err) => log::warn!("autotr: unable to open {OUT_FILE}: {err}"),
+  }
+}
+
+#[cfg(test)]
+mod tests {
+  use super::*;
+
+  #[test]
+  fn edges_of_text() {
+    assert_eq!(clean_edges("  Iron helm. "), ("  ", "Iron helm", ". "));
+    assert_eq!(clean_edges("Hello!"), ("", "Hello", "!"));
+    assert_eq!(clean_edges(" ,. "), (" ,. ", "", ""));
+    assert_eq!(clean_edges("a"), ("", "a", ""));
+    assert_eq!(clean_edges("Привет, "), ("", "Привет", ", "));
+  }
+
+  #[test]
+  fn libre_many() {
+    assert_eq!(parse_libre_many(r#"{"translatedText":["a","b"]}"#), Some(vec!["a".to_string(), "b".to_string()]));
+    assert_eq!(parse_libre_many(r#"{"translatedText":"a"}"#), Some(vec!["a".to_string()]));
+    assert_eq!(parse_libre_many(r#"{"error":"x"}"#), None);
+  }
+
+  #[test]
+  fn batch_takes_fresh_texts_first() {
+    let mut state = State { pending: HashMap::new(), inflight: HashSet::new(), seen: HashSet::new(), tick: 0 };
+    for (i, name) in ["a", "b", "c", "d"].iter().enumerate() {
+      state.pending.insert(name.as_bytes().to_vec(), (i as u64, name.as_bytes().to_vec()));
+    }
+    // "a" is asked for again: it is the freshest now
+    state.pending.get_mut(&b"a".to_vec()).unwrap().0 = 10;
+    let jobs = take_batch(&mut state, 2);
+    let keys: Vec<&[u8]> = jobs.iter().map(|j| j.key.as_slice()).collect();
+    assert_eq!(keys, vec![&b"a"[..], &b"d"[..]]);
+    assert_eq!(state.pending.len(), 2);
+    assert_eq!(state.inflight.len(), 2);
+  }
+
+  #[test]
+  fn special_word_is_protected() {
+    // "B\x96x": a letter of the game font with a mark (byte 150) inside a word
+    let text = key_to_utf8(b"The dwarf B\x96x is here");
+    let ranges = protected_ranges(&text);
+    assert_eq!(ranges.len(), 1, "{text:?}");
+    assert_eq!(&text[ranges[0].0..ranges[0].1], "B\u{E096}x");
+    let job = Job { key: b"The dwarf B\x96x is here." .to_vec() };
+    let prep = prepare(&job).ok().unwrap();
+    assert_eq!(prep.english, "The dwarf {0} is here");
+    assert_eq!(prep.fixed, vec![b"B\x96x".to_vec()]);
+    assert_eq!(prep.trail, b".".to_vec());
+    let (value, _) = finish(&prep, "Дварф {0} здесь").ok().unwrap();
+    assert!(value.windows(3).any(|w| w == b"B\x96x"));
+    assert!(value.ends_with(b"."));
+  }
+
+  #[test]
+  fn text_with_only_a_special_word_is_not_sent() {
+    assert!(accept_reason(b"B\x96x").is_some());
+    assert!(accept_reason(b"The dwarf is here").is_none());
+  }
+
+  #[test]
+  fn marks_of_items_are_still_marks() {
+    // the quality mark (byte 240) is not a letter: it stays a mark and does not turn the word into a special one
+    let text = key_to_utf8(b"\xf0iron helm\xf0");
+    assert!(protected_ranges(&text).len() <= 2);
+    assert!(special_words(&text).is_empty());
   }
 }

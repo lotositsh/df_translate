@@ -56,10 +56,42 @@ pub struct Settings {
   // api key of the LibreTranslate server (leave empty if the server does not need it)
   #[serde(default)]
   pub translate_key: String,
+  // true - the text is cleaned before the search and before the translation: spaces, commas, periods, ! ? : ; at the beginning
+  // and at the end are cut off (and put back afterwards), the case of letters does not matter. false - the whole text as it is
+  #[serde(default = "default_true")]
+  pub normalize_text: bool,
+  // true - words with special characters (names with accented letters of the game font, characters of special_chars)
+  // are not sent to the translator and stay as they are
+  #[serde(default = "default_true")]
+  pub skip_special_names: bool,
+  // extra characters that make a word "special" (see skip_special_names), for example "_#@"
+  #[serde(default)]
+  pub special_chars: String,
+  // how many texts are translated at the same time (a server of your own; for Google always 1)
+  #[serde(default = "default_threads")]
+  pub translate_threads: usize,
+  // how many texts go to a LibreTranslate server in one request (1 - one by one)
+  #[serde(default = "default_batch")]
+  pub translate_batch: usize,
+  // a text box that has no translation yet waits for it up to this many milliseconds (0 - do not wait)
+  #[serde(default = "default_box_wait")]
+  pub box_wait_ms: u64,
 }
 
 fn default_true() -> bool {
   true
+}
+
+fn default_threads() -> usize {
+  3
+}
+
+fn default_batch() -> usize {
+  4
+}
+
+fn default_box_wait() -> u64 {
+  400
 }
 
 #[derive(Deserialize)]
