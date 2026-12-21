@@ -7,6 +7,7 @@ pub fn encode_char(c: char) -> Option<u8> {
     Some(match c {
         '\0'..='\x7f' => c as u8,
         'А'..='я' => (c as u32 - 0x410 + 176) as u8,
+        '\u{E080}'..='\u{E0FF}' => (c as u32 - 0xE000) as u8,
         'Ё' => 244,
         'ё' => 245,
         '«' => 174,

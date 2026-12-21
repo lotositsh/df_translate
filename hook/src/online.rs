@@ -25,20 +25,33 @@ fn done() -> &'static Mutex<HashMap<String, String>> {
 
 /// Digit runs and [tags] become {0}, {1}...: one request serves every number, tags come back untouched.
 fn mask(text: &[u8]) -> Option<(String, Vec<String>)> {
-    if text.len() > 1500 || !text.is_ascii() || !text.iter().any(u8::is_ascii_alphabetic) {
+    if text.len() > 1500 || !text.iter().any(u8::is_ascii_alphabetic) {
         return None;
     }
+    // a word with a byte outside ASCII (diacritics, already Russian) goes to the translator as a mark;
+    // its bytes are kept as U+E000+byte, which text::encode_char turns back into the same byte
+    let word = |c: u8| c.is_ascii_alphanumeric() || c >= 0x80;
+    let keep = |b: &[u8]| -> String { b.iter().map(|&c| if c < 0x80 { c as char } else { char::from_u32(0xE000 + c as u32).unwrap() }).collect() };
     let (mut out, mut parts, mut i) = (String::new(), Vec::new(), 0);
     while i < text.len() {
         let end = match text[i] {
             b'[' => text[i..].iter().position(|&c| c == b']').map(|p| i + p + 1),
-            c if c.is_ascii_digit() => Some(i + text[i..].iter().take_while(|c| c.is_ascii_digit()).count()),
+            c if word(c) => {
+                let e = i + text[i..].iter().take_while(|&&c| word(c)).count();
+                if text[i..e].iter().any(|&c| c >= 0x80) {
+                    Some(e)
+                } else if c.is_ascii_digit() {
+                    Some(i + text[i..].iter().take_while(|c| c.is_ascii_digit()).count())
+                } else {
+                    None
+                }
+            }
             _ => None,
         };
         match end {
             Some(e) => {
                 out += &format!("{{{}}}", parts.len());
-                parts.push(String::from_utf8_lossy(&text[i..e]).into_owned());
+                parts.push(keep(&text[i..e]));
                 i = e;
             }
             None => {
