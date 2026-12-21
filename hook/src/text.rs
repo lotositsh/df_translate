@@ -891,9 +891,9 @@ fn page_subject(s: &[u8]) -> Option<Option<(Vec<u8>, bool)>> {
 }
 
 /// Search time for one displayed string. The result is cached, so the worst case is one short stall.
-const SEARCH_LIMIT: std::time::Duration = std::time::Duration::from_millis(30);
+const SEARCH_LIMIT: std::time::Duration = std::time::Duration::from_millis(250);
 /// Search time for one whole text of several sentences (a unit sheet paragraph, an item description).
-const TEXT_LIMIT: std::time::Duration = std::time::Duration::from_millis(150);
+const TEXT_LIMIT: std::time::Duration = std::time::Duration::from_millis(1000);
 
 fn data_lines(text: &str) -> impl Iterator<Item = (usize, Vec<&str>)> {
     text.lines()
