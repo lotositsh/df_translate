@@ -1479,10 +1479,6 @@ mod hook {
         let mut translated = None;
         let (x0, y0) = (*(gps.add(GPS_SCREENX) as *const i32), *(gps.add(GPS_SCREENY) as *const i32));
         let head: &[u8] = if (*s).len > 0 && (*s).len < 4096 { (*s).bytes() } else { &[] };
-        if ROWS.lock().map_or(false, |r| r.contains(head)) {
-            orig(gps, s, just, space, flag);
-            return;
-        }
         if head.iter().any(|c| *c != b' ') {
             if let Ok(mut st) = STARTS.lock() {
                 if st[0].len() < 20_000 {
@@ -1946,136 +1942,6 @@ mod hook {
             log("internal error while translating a text box");
             None
         })
-    }
-
-    const SHEET_TEXT: usize = 0x18c2160; // item sheet description (std::string), RVA, 53.17 only
-
-    /// A std::string the game owns and frees: header and data come from the process heap.
-    unsafe fn new_string(b: &[u8]) -> *mut MsvcString {
-        let s = win::game_alloc(32) as *mut MsvcString;
-        assert!(!s.is_null());
-        (*s).len = b.len();
-        (*s).cap = 15;
-        let mut dst = (*s).buf.as_mut_ptr();
-        if b.len() > 15 {
-            dst = win::game_alloc(b.len() + 1);
-            assert!(!dst.is_null());
-            *((*s).buf.as_mut_ptr() as *mut *mut u8) = dst;
-            (*s).cap = b.len();
-        }
-        core::ptr::copy_nonoverlapping(b.as_ptr(), dst, b.len());
-        s
-    }
-
-    unsafe fn free_string(s: *mut MsvcString) {
-        if (*s).cap > 15 {
-            win::game_free(*((*s).buf.as_ptr() as *const *mut u8));
-        }
-        win::game_free(s.cast());
-    }
-
-    /// Item description rows already in their final form: the row translator draws them as they are.
-    static ROWS: std::sync::LazyLock<Mutex<std::collections::HashSet<Vec<u8>>>> = std::sync::LazyLock::new(Default::default);
-
-    fn english_left(t: &[u8]) -> bool {
-        t.windows(2).any(|w| w[0].is_ascii_alphabetic() && w[1].is_ascii_alphabetic())
-    }
-
-    fn text_of(t: &Translation) -> &[u8] {
-        let z = t.full.as_ref().unwrap_or(&t.bytes);
-        &z[..z.len() - 1]
-    }
-
-    /// The whole translation when nothing English is left in it, otherwise sentence by sentence: a sentence
-    /// the dictionaries do not finish goes to the online translator in its original English.
-    fn item_russian(en: &[u8]) -> Vec<u8> {
-        if !RUSSIAN.load(Relaxed) {
-            return en.to_vec();
-        }
-        if let Some(t) = box_russian(&[en, &[0]].concat()) {
-            if !english_left(text_of(&t)) {
-                return text_of(&t).to_vec();
-            }
-        }
-        let (mut out, mut start) = (Vec::new(), 0);
-        for i in 0..en.len() {
-            if i + 1 < en.len() && !(b".!?".contains(&en[i]) && en[i + 1] == b' ') {
-                continue;
-            }
-            let s = en[start..=i].trim_ascii();
-            start = i + 1;
-            if s.is_empty() {
-                continue;
-            }
-            let t = box_russian(&[s, &[0]].concat());
-            let ru = match &t {
-                Some(t) if !english_left(text_of(t)) => text_of(t).to_vec(),
-                _ => match crate::online::get(s) {
-                    Some(r) => encode(&r),
-                    None => {
-                        crate::online::ask(s);
-                        t.as_ref().map_or(s, |t| text_of(t)).to_vec()
-                    }
-                },
-            };
-            out.extend(ru);
-            out.push(b' ');
-        }
-        out
-    }
-
-    /// The last description: English text, language, width and the finished rows.
-    static SAVED: Mutex<(Vec<u8>, bool, i32, Vec<Vec<u8>>)> = Mutex::new((Vec::new(), false, 0, Vec::new()));
-
-    /// Translates the whole item description and replaces the game's wrapped rows with the result.
-    unsafe fn item_sheet() {
-        let p = win::exe_base().add(SHEET_TEXT);
-        let text = &*(p as *const MsvcString);
-        let rows = p.add(0x20) as *mut [usize; 3]; // begin, end, capacity
-        let width = *(p.add(0x38) as *const i32);
-        let [begin, end, _] = *rows;
-        if text.len == 0 || text.len >= 16384 || !(10..=500).contains(&width) {
-            return;
-        }
-        if end < begin || (end - begin) % 8 != 0 || end - begin > 500 * 8 || !win::heap_block(begin) {
-            return;
-        }
-        let en = text.bytes();
-        if en.contains(&b'[') {
-            return; // markup: plain wrap() would break it
-        }
-        let old: Vec<*mut MsvcString> = (begin..end).step_by(8).map(|a| *(a as *const *mut MsvcString)).collect();
-        if !old.iter().all(|&s| win::heap_block(s as usize)) {
-            return; // not a vector of std::string pointers
-        }
-        let ru = RUSSIAN.load(Relaxed);
-        let Ok(mut saved) = SAVED.lock() else { return };
-        if saved.0 != en || saved.1 != ru || saved.2 != width {
-            let new = crate::wrap(&item_russian(en), width as usize);
-            *saved = (en.to_vec(), ru, width, new);
-        }
-        let lines = saved.3.clone();
-        drop(saved);
-        if let Ok(mut r) = ROWS.lock() {
-            r.extend(lines.iter().cloned());
-        }
-        if lines.is_empty() || lines.len() > 500 {
-            return;
-        }
-        if old.len() == lines.len() && old.iter().zip(&lines).all(|(&s, l)| (*s).bytes() == &l[..]) {
-            return; // already in place
-        }
-        let buf = win::game_alloc(lines.len() * 8) as *mut *mut MsvcString;
-        assert!(!buf.is_null());
-        for (i, l) in lines.iter().enumerate() {
-            *buf.add(i) = new_string(l);
-        }
-        old.into_iter().for_each(|s| free_string(s));
-        win::game_free(begin as *mut u8);
-        let new_end = buf.add(lines.len()) as usize;
-        *rows = [buf as usize, new_end, new_end];
-        let scroll = p.add(0x3c) as *mut i32;
-        *scroll = (*scroll).clamp(0, lines.len() as i32 - 1);
     }
 
     /// A tutorial text with hotkeys in it ("To move the camera around, press [KEY:12] or hold the middle mouse
@@ -2674,11 +2540,7 @@ mod hook {
         if !installed() {
             return;
         }
-        item_sheet();
         if crate::online::DIRTY.swap(false, Relaxed) {
-            if let Ok(mut s) = SAVED.lock() {
-                s.0.clear();
-            }
             if let Ok(mut g) = STATE.lock() {
                 if let Some(st) = g.as_mut() {
                     st.cache.clear();
