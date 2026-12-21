@@ -1479,6 +1479,10 @@ mod hook {
         let mut translated = None;
         let (x0, y0) = (*(gps.add(GPS_SCREENX) as *const i32), *(gps.add(GPS_SCREENY) as *const i32));
         let head: &[u8] = if (*s).len > 0 && (*s).len < 4096 { (*s).bytes() } else { &[] };
+        if ROWS.lock().map_or(false, |r| r.contains(head)) {
+            orig(gps, s, just, space, flag);
+            return;
+        }
         if head.iter().any(|c| *c != b' ') {
             if let Ok(mut st) = STARTS.lock() {
                 if st[0].len() < 20_000 {
@@ -1970,6 +1974,56 @@ mod hook {
         win::game_free(s.cast());
     }
 
+    /// Item description rows already in their final form: the row translator draws them as they are.
+    static ROWS: std::sync::LazyLock<Mutex<std::collections::HashSet<Vec<u8>>>> = std::sync::LazyLock::new(Default::default);
+
+    fn english_left(t: &[u8]) -> bool {
+        t.windows(2).any(|w| w[0].is_ascii_alphabetic() && w[1].is_ascii_alphabetic())
+    }
+
+    fn text_of(t: &Translation) -> &[u8] {
+        let z = t.full.as_ref().unwrap_or(&t.bytes);
+        &z[..z.len() - 1]
+    }
+
+    /// The whole translation when nothing English is left in it, otherwise sentence by sentence: a sentence
+    /// the dictionaries do not finish goes to the online translator in its original English.
+    fn item_russian(en: &[u8]) -> Vec<u8> {
+        if !RUSSIAN.load(Relaxed) {
+            return en.to_vec();
+        }
+        if let Some(t) = box_russian(&[en, &[0]].concat()) {
+            if !english_left(text_of(&t)) {
+                return text_of(&t).to_vec();
+            }
+        }
+        let (mut out, mut start) = (Vec::new(), 0);
+        for i in 0..en.len() {
+            if i + 1 < en.len() && !(b".!?".contains(&en[i]) && en[i + 1] == b' ') {
+                continue;
+            }
+            let s = en[start..=i].trim_ascii();
+            start = i + 1;
+            if s.is_empty() {
+                continue;
+            }
+            let t = box_russian(&[s, &[0]].concat());
+            let ru = match &t {
+                Some(t) if !english_left(text_of(t)) => text_of(t).to_vec(),
+                _ => match crate::online::get(s) {
+                    Some(r) => encode(&r),
+                    None => {
+                        crate::online::ask(s);
+                        t.as_ref().map_or(s, |t| text_of(t)).to_vec()
+                    }
+                },
+            };
+            out.extend(ru);
+            out.push(b' ');
+        }
+        out
+    }
+
     /// Translates the whole item description and replaces the game's wrapped rows with the result.
     unsafe fn item_sheet() {
         let p = win::exe_base().add(SHEET_TEXT);
@@ -1991,13 +2045,11 @@ mod hook {
         if !old.iter().all(|&s| win::heap_block(s as usize)) {
             return; // not a vector of std::string pointers
         }
-        let src = [en, &[0]].concat();
-        let ru = box_russian(&src);
-        if ru.is_none() && RUSSIAN.load(Relaxed) {
-            crate::online::ask(en);
+        let out = item_russian(en);
+        let lines = crate::wrap(&out, width as usize);
+        if let Ok(mut r) = ROWS.lock() {
+            r.extend(lines.iter().cloned());
         }
-        let out = ru.as_ref().map_or(&src, |t| t.full.as_ref().unwrap_or(&t.bytes));
-        let lines = crate::wrap(&out[..out.len() - 1], width as usize);
         if lines.is_empty() || lines.len() > 500 {
             return;
         }
