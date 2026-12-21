@@ -2024,6 +2024,9 @@ mod hook {
         out
     }
 
+    /// The last description: English text, language, width and the finished rows.
+    static SAVED: Mutex<(Vec<u8>, bool, i32, Vec<Vec<u8>>)> = Mutex::new((Vec::new(), false, 0, Vec::new()));
+
     /// Translates the whole item description and replaces the game's wrapped rows with the result.
     unsafe fn item_sheet() {
         let p = win::exe_base().add(SHEET_TEXT);
@@ -2045,8 +2048,14 @@ mod hook {
         if !old.iter().all(|&s| win::heap_block(s as usize)) {
             return; // not a vector of std::string pointers
         }
-        let out = item_russian(en);
-        let lines = crate::wrap(&out, width as usize);
+        let ru = RUSSIAN.load(Relaxed);
+        let Ok(mut saved) = SAVED.lock() else { return };
+        if saved.0 != en || saved.1 != ru || saved.2 != width {
+            let new = crate::wrap(&item_russian(en), width as usize);
+            *saved = (en.to_vec(), ru, width, new);
+        }
+        let lines = saved.3.clone();
+        drop(saved);
         if let Ok(mut r) = ROWS.lock() {
             r.extend(lines.iter().cloned());
         }
@@ -2667,6 +2676,9 @@ mod hook {
         }
         item_sheet();
         if crate::online::DIRTY.swap(false, Relaxed) {
+            if let Ok(mut s) = SAVED.lock() {
+                s.0.clear();
+            }
             if let Ok(mut g) = STATE.lock() {
                 if let Some(st) = g.as_mut() {
                     st.cache.clear();
