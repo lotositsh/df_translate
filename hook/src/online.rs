@@ -86,11 +86,16 @@ pub fn init(file: PathBuf, url: String, log: fn(&str)) {
     std::thread::spawn(move || {
         let mut fails = 0u32;
         for key in rx {
-            let answer = remote(&key).and_then(|ru| {
+            let whole = remote(&key).and_then(|ru| {
                 let ru = ru.replace(['\t', '\r', '\n'], " ").replace(['\u{2014}', '\u{2013}'], "-").replace('\u{2019}', "'");
                 let kept = (0..).map(|i| format!("{{{i}}}")).take_while(|t| key.contains(t.as_str())).all(|t| ru.contains(&t));
                 if kept { Ok(ru) } else { Err(Failure::Bad("placeholder lost".into())) }
             });
+            // the translator spoiled a {n} mark: translate the text between the marks and put the marks back
+            let answer = match whole {
+                Err(Failure::Bad(_)) => by_pieces(&key),
+                other => other,
+            };
             match answer {
                 Ok(ru) => {
                     fails = 0;
@@ -115,6 +120,28 @@ pub fn init(file: PathBuf, url: String, log: fn(&str)) {
             std::thread::sleep(Duration::from_millis(pause));
         }
     });
+}
+
+fn by_pieces(key: &str) -> Result<String, Failure> {
+    let one = |part: &str| -> Result<String, Failure> {
+        if !part.bytes().any(|b| b.is_ascii_alphabetic()) {
+            return Ok(part.to_string());
+        }
+        let ru = remote(part.trim())?.replace(['\t', '\r', '\n'], " ").replace(['\u{2014}', '\u{2013}'], "-").replace('\u{2019}', "'");
+        let lead = if part.starts_with(' ') { " " } else { "" };
+        let trail = if part.ends_with(' ') { " " } else { "" };
+        Ok(format!("{lead}{ru}{trail}"))
+    };
+    let (mut out, mut rest) = (String::new(), key);
+    for i in 0.. {
+        let mark = format!("{{{i}}}");
+        let Some(at) = rest.find(&mark) else { break };
+        out += &one(&rest[..at])?;
+        out += &mark;
+        rest = &rest[at + mark.len()..];
+    }
+    out += &one(rest)?;
+    Ok(out)
 }
 
 fn url_encode(text: &str) -> String {
