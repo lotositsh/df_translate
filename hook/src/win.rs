@@ -17,6 +17,8 @@ extern "system" {
     fn RtlCaptureStackBackTrace(skip: u32, n: u32, frames: *mut *mut c_void, hash: *mut u32) -> u16;
     fn GetProcessHeap() -> *mut c_void;
     fn HeapValidate(heap: *mut c_void, flags: u32, mem: *const c_void) -> i32;
+    fn HeapAlloc(heap: *mut c_void, flags: u32, size: usize) -> *mut u8;
+    fn HeapFree(heap: *mut c_void, flags: u32, mem: *mut c_void) -> i32;
 }
 
 /// Return addresses on the current stack that lie in the exe, as RVAs (dev trace: which game code drew a text).
@@ -41,6 +43,18 @@ pub fn exe_caller() -> usize {
 /// block or an address inside a block is not one.
 pub fn heap_block(p: usize) -> bool {
     p != 0 && unsafe { HeapValidate(GetProcessHeap(), 0, p as *const c_void) != 0 }
+}
+
+/// Zeroed block from the process heap, which the game's `operator delete` can free. Null when out of memory.
+pub fn game_alloc(n: usize) -> *mut u8 {
+    unsafe { HeapAlloc(GetProcessHeap(), 8, n) } // 8 = HEAP_ZERO_MEMORY
+}
+
+/// Frees a process heap block (one the game or `game_alloc` allocated).
+pub fn game_free(p: *mut u8) {
+    unsafe {
+        HeapFree(GetProcessHeap(), 0, p.cast());
+    }
 }
 
 /// MEMORY_BASIC_INFORMATION (x64).

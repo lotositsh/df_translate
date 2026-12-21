@@ -1944,6 +1944,79 @@ mod hook {
         })
     }
 
+    const SHEET_TEXT: usize = 0x18c2160; // item sheet description (std::string), RVA, 53.17 only
+
+    /// A std::string the game owns and frees: header and data come from the process heap.
+    unsafe fn new_string(b: &[u8]) -> *mut MsvcString {
+        let s = win::game_alloc(32) as *mut MsvcString;
+        assert!(!s.is_null());
+        (*s).len = b.len();
+        (*s).cap = 15;
+        let mut dst = (*s).buf.as_mut_ptr();
+        if b.len() > 15 {
+            dst = win::game_alloc(b.len() + 1);
+            assert!(!dst.is_null());
+            *((*s).buf.as_mut_ptr() as *mut *mut u8) = dst;
+            (*s).cap = b.len();
+        }
+        core::ptr::copy_nonoverlapping(b.as_ptr(), dst, b.len());
+        s
+    }
+
+    unsafe fn free_string(s: *mut MsvcString) {
+        if (*s).cap > 15 {
+            win::game_free(*((*s).buf.as_ptr() as *const *mut u8));
+        }
+        win::game_free(s.cast());
+    }
+
+    /// Translates the whole item description and replaces the game's wrapped rows with the result.
+    unsafe fn item_sheet() {
+        let p = win::exe_base().add(SHEET_TEXT);
+        let text = &*(p as *const MsvcString);
+        let rows = p.add(0x20) as *mut [usize; 3]; // begin, end, capacity
+        let width = *(p.add(0x38) as *const i32);
+        let [begin, end, _] = *rows;
+        if text.len == 0 || text.len >= 16384 || !(10..=500).contains(&width) {
+            return;
+        }
+        if end < begin || (end - begin) % 8 != 0 || end - begin > 500 * 8 || !win::heap_block(begin) {
+            return;
+        }
+        let en = text.bytes();
+        if en.contains(&b'[') {
+            return; // markup: plain wrap() would break it
+        }
+        let old: Vec<*mut MsvcString> = (begin..end).step_by(8).map(|a| *(a as *const *mut MsvcString)).collect();
+        if !old.iter().all(|&s| win::heap_block(s as usize)) {
+            return; // not a vector of std::string pointers
+        }
+        let src = [en, &[0]].concat();
+        let ru = box_russian(&src);
+        if ru.is_none() && RUSSIAN.load(Relaxed) {
+            crate::online::ask(en);
+        }
+        let out = ru.as_ref().map_or(&src, |t| t.full.as_ref().unwrap_or(&t.bytes));
+        let lines = crate::wrap(&out[..out.len() - 1], width as usize);
+        if lines.is_empty() || lines.len() > 500 {
+            return;
+        }
+        if old.len() == lines.len() && old.iter().zip(&lines).all(|(&s, l)| (*s).bytes() == &l[..]) {
+            return; // already in place
+        }
+        let buf = win::game_alloc(lines.len() * 8) as *mut *mut MsvcString;
+        assert!(!buf.is_null());
+        for (i, l) in lines.iter().enumerate() {
+            *buf.add(i) = new_string(l);
+        }
+        old.into_iter().for_each(|s| free_string(s));
+        win::game_free(begin as *mut u8);
+        let new_end = buf.add(lines.len()) as usize;
+        *rows = [buf as usize, new_end, new_end];
+        let scroll = p.add(0x3c) as *mut i32;
+        *scroll = (*scroll).clamp(0, lines.len() as i32 - 1);
+    }
+
     /// A tutorial text with hotkeys in it ("To move the camera around, press [KEY:12] or hold the middle mouse
     /// button..."): the keys stay where they are and the text between them translates piece by piece. None when
     /// there is no key or no piece translates.
@@ -2540,6 +2613,7 @@ mod hook {
         if !installed() {
             return;
         }
+        item_sheet();
         if crate::online::DIRTY.swap(false, Relaxed) {
             if let Ok(mut g) = STATE.lock() {
                 if let Some(st) = g.as_mut() {
