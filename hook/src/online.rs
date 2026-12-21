@@ -2,10 +2,10 @@
 use std::collections::{HashMap, HashSet};
 use std::io::Write;
 use std::path::PathBuf;
-use std::sync::atomic::{AtomicBool, Ordering::Relaxed};
+use std::sync::atomic::{AtomicUsize, Ordering::Relaxed};
 use std::sync::mpsc::{sync_channel, SyncSender};
-use std::sync::{Mutex, OnceLock};
-use std::time::Duration;
+use std::sync::{Arc, Mutex, OnceLock};
+use std::time::{Duration, Instant};
 
 enum Failure {
     Network(String),
@@ -16,8 +16,24 @@ static URL: OnceLock<String> = OnceLock::new();
 static TX: OnceLock<SyncSender<String>> = OnceLock::new();
 static DONE: OnceLock<Mutex<HashMap<String, String>>> = OnceLock::new();
 static SEEN: OnceLock<Mutex<HashSet<String>>> = OnceLock::new();
-/// set when a new translation arrives: the hook drops its cache and refills the boxes
-pub static DIRTY: AtomicBool = AtomicBool::new(false);
+/// time of the first translation not yet shown on screen
+static DIRTY_SINCE: Mutex<Option<Instant>> = Mutex::new(None);
+/// texts queued or being translated
+static PENDING: AtomicUsize = AtomicUsize::new(0);
+/// (batch update, max wait)
+static BATCH: OnceLock<(bool, Duration)> = OnceLock::new();
+
+/// true when the hook has to drop its cache and refill the boxes
+pub fn take_refresh() -> bool {
+    let Ok(mut since) = DIRTY_SINCE.lock() else { return false };
+    let Some(t) = *since else { return false };
+    let (batch, wait) = BATCH.get().copied().unwrap_or((false, Duration::ZERO));
+    if batch && PENDING.load(Relaxed) > 0 && t.elapsed() < wait {
+        return false;
+    }
+    *since = None;
+    true
+}
 
 fn done() -> &'static Mutex<HashMap<String, String>> {
     DONE.get_or_init(Default::default)
@@ -82,13 +98,21 @@ pub fn ask(text: &[u8]) {
         return;
     }
     let Ok(mut seen) = SEEN.get_or_init(Default::default).lock() else { return };
-    if !seen.contains(&key) && tx.try_send(key.clone()).is_ok() {
-        seen.insert(key);
+    if !seen.contains(&key) {
+        PENDING.fetch_add(1, Relaxed);
+        if tx.try_send(key.clone()).is_ok() {
+            seen.insert(key);
+        } else {
+            PENDING.fetch_sub(1, Relaxed);
+        }
     }
 }
 
-pub fn init(file: PathBuf, url: String, log: fn(&str)) {
+pub fn init(file: PathBuf, url: String, batch: bool, wait_sec: u64, threads: usize, log: fn(&str)) {
+    // Google may block parallel requests: one thread only
+    let threads = if url.is_empty() { 1 } else { threads.clamp(1, 8) };
     let _ = URL.set(url);
+    let _ = BATCH.set((batch, Duration::from_secs(wait_sec)));
     if let (Ok(s), Ok(mut d)) = (std::fs::read_to_string(&file), done().lock()) {
         d.extend(s.lines().filter_map(|l| l.split_once('\t')).map(|(a, b)| (a.to_string(), b.to_string())));
     }
@@ -96,43 +120,56 @@ pub fn init(file: PathBuf, url: String, log: fn(&str)) {
     if TX.set(tx).is_err() {
         return;
     }
-    std::thread::spawn(move || {
-        let mut fails = 0u32;
-        for key in rx {
-            let whole = remote(&key).and_then(|ru| {
-                let ru = ru.replace(['\t', '\r', '\n'], " ").replace(['\u{2014}', '\u{2013}'], "-").replace('\u{2019}', "'");
-                let kept = (0..).map(|i| format!("{{{i}}}")).take_while(|t| key.contains(t.as_str())).all(|t| ru.contains(&t));
-                if kept { Ok(ru) } else { Err(Failure::Bad("placeholder lost".into())) }
-            });
-            // the translator spoiled a {n} mark: translate the text between the marks and put the marks back
-            let answer = match whole {
-                Err(Failure::Bad(_)) => by_pieces(&key),
-                other => other,
-            };
-            match answer {
-                Ok(ru) => {
-                    fails = 0;
-                    if let Ok(mut f) = std::fs::OpenOptions::new().create(true).append(true).open(&file) {
-                        let _ = writeln!(f, "{key}\t{ru}");
+    let rx = Arc::new(Mutex::new(rx));
+    for _ in 0..threads {
+        let (rx, file) = (rx.clone(), file.clone());
+        std::thread::spawn(move || {
+            let mut fails = 0u32;
+            loop {
+                let next = {
+                    let Ok(queue) = rx.lock() else { break };
+                    queue.recv()
+                };
+                let Ok(key) = next else { break };
+                let whole = remote(&key).and_then(|ru| {
+                    let ru = ru.replace(['\t', '\r', '\n'], " ").replace(['\u{2014}', '\u{2013}'], "-").replace('\u{2019}', "'");
+                    let kept = (0..).map(|i| format!("{{{i}}}")).take_while(|t| key.contains(t.as_str())).all(|t| ru.contains(&t));
+                    if kept { Ok(ru) } else { Err(Failure::Bad("placeholder lost".into())) }
+                });
+                // the translator spoiled a {n} mark: translate the text between the marks and put the marks back
+                let answer = match whole {
+                    Err(Failure::Bad(_)) => by_pieces(&key),
+                    other => other,
+                };
+                match answer {
+                    Ok(ru) => {
+                        fails = 0;
+                        if let Ok(mut d) = done().lock() {
+                            // written under the lock so that lines of different threads do not mix
+                            if let Ok(mut f) = std::fs::OpenOptions::new().create(true).append(true).open(&file) {
+                                let _ = f.write_all(format!("{key}\t{ru}\n").as_bytes());
+                            }
+                            d.insert(key, ru);
+                        }
+                        if let Ok(mut since) = DIRTY_SINCE.lock() {
+                            since.get_or_insert_with(Instant::now);
+                        }
                     }
-                    if let Ok(mut d) = done().lock() {
-                        d.insert(key, ru);
+                    Err(Failure::Bad(e)) => log(&format!("online: skipped [{key}]: {e}")),
+                    Err(Failure::Network(e)) => {
+                        fails += 1;
+                        log(&format!("online: request failed: {e}"));
+                        if let Ok(mut s) = SEEN.get_or_init(Default::default).lock() {
+                            s.remove(&key);
+                        }
                     }
-                    DIRTY.store(true, Relaxed);
                 }
-                Err(Failure::Bad(e)) => log(&format!("online: skipped [{key}]: {e}")),
-                Err(Failure::Network(e)) => {
-                    fails += 1;
-                    log(&format!("online: request failed: {e}"));
-                    if let Ok(mut s) = SEEN.get_or_init(Default::default).lock() {
-                        s.remove(&key);
-                    }
-                }
+                PENDING.fetch_sub(1, Relaxed);
+                let pause = if fails > 0 { 5000u64 << fails.min(6) } else if libre_url().is_some() { 100 } else { 500 };
+                std::thread::sleep(Duration::from_millis(pause));
             }
-            let pause = if fails > 0 { 5000u64 << fails.min(6) } else if libre_url().is_some() { 100 } else { 500 };
-            std::thread::sleep(Duration::from_millis(pause));
-        }
-    });
+        });
+    }
 }
 
 fn by_pieces(key: &str) -> Result<String, Failure> {

@@ -2320,7 +2320,10 @@ mod hook {
         errs.extend(tr.names.load(&read("names.tsv")));
         errs.iter().for_each(|e| log(e));
         if config_get(&config, "auto_translate").as_deref() == Some("1") {
-            crate::online::init(d.join("99-auto.csv"), config_get(&config, "translate_url").unwrap_or_default(), |m| log(m));
+            let batch = config_get(&config, "batch_update").as_deref() != Some("0");
+            let wait = config_get(&config, "batch_max_wait_sec").and_then(|v| v.trim().parse().ok()).unwrap_or(3);
+            let threads = config_get(&config, "translate_threads").and_then(|v| v.trim().parse().ok()).unwrap_or(1);
+            crate::online::init(d.join("99-auto.csv"), config_get(&config, "translate_url").unwrap_or_default(), batch, wait, threads, |m| log(m));
         }
         COLORS.store(config_get(&config, "color_words").as_deref() != Some("0"), Relaxed);
         let capture = (config_get(&config, "capture").as_deref() == Some("1"))
@@ -2540,7 +2543,7 @@ mod hook {
         if !installed() {
             return;
         }
-        if crate::online::DIRTY.swap(false, Relaxed) {
+        if crate::online::take_refresh() {
             if let Ok(mut g) = STATE.lock() {
                 if let Some(st) = g.as_mut() {
                     st.cache.clear();
