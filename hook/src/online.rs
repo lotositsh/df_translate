@@ -41,7 +41,8 @@ fn done() -> &'static Mutex<HashMap<String, String>> {
 
 /// Digit runs and [tags] become {0}, {1}...: one request serves every number, tags come back untouched.
 fn mask(text: &[u8]) -> Option<(String, Vec<String>)> {
-    if text.len() > 1500 || !text.iter().any(u8::is_ascii_alphabetic) {
+    let limit = if libre_url().is_some() { 10_000 } else { 1500 };
+    if text.len() > limit || !text.iter().any(u8::is_ascii_alphabetic) {
         return None;
     }
     // a word with a byte outside ASCII (diacritics, already Russian) goes to the translator as a mark;
