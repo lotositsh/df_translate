@@ -15,7 +15,7 @@ jobs:
           cp data/names.tsv out/dfrus/
           cat data/lexicon.tsv data/lex/*.tsv > out/dfrus/lexicon.tsv
           cat data/m1/*.tsv data/dict.tsv > out/dfrus/dict.tsv
-          printf 'lang=ru\r\nauto_translate=1\r\ntranslate_url=\r\ncolor_words=1\r\nbatch_update=1\r\nbatch_max_wait_sec=3\r\ntranslate_threads=1\r\n' > out/dfrus/config.txt
+          printf 'lang=ru\r\nauto_translate=1\r\ntranslate_url=\r\ncolor_words=1\r\n' > out/dfrus/config.txt
       - uses: actions/upload-artifact@v4
         with:
           name: dfrus

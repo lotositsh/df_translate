@@ -568,6 +568,7 @@ mod hook {
 
     struct State {
         tr: Translator,
+        cache: HashMap<Box<[u8]>, Option<Arc<Translation>>>,
         capture: Option<File>,
         /// capture mode: field widths already written to budget.txt
         seen_budget: std::collections::HashSet<(usize, u16)>,
@@ -833,7 +834,7 @@ mod hook {
         // only a ready label of the dictionary reads across two rows ("Finished" + "Goods"); a phrase the parser
         // builds from any two words is two separate rows (a tile list: "Dense grama" over "Almonds" is not
         // "Миндали из густой пастбищной травы")
-        if !STATE.try_lock().ok().is_some_and(|g| g.as_ref().is_some_and(|st| st.tr.is_dict_row(&joined))) {
+        if !STATE.lock().ok().is_some_and(|g| g.as_ref().is_some_and(|st| st.tr.is_dict_row(&joined))) {
             return false;
         }
         let Some(t) = lookup(&joined) else { return false };
@@ -890,7 +891,7 @@ mod hook {
     /// Asked only for a capital from other game code (else the answer does not matter), so the lock is rare.
     fn list_goes_on(p: &Para, src: &[u8]) -> bool {
         src.first().is_some_and(u8::is_ascii_uppercase)
-            && STATE.try_lock().ok().and_then(|g| g.as_ref().map(|st| st.tr.material_list(&p.text) && st.tr.material_list(src.trim_ascii()))).unwrap_or(false)
+            && STATE.lock().ok().and_then(|g| g.as_ref().map(|st| st.tr.material_list(&p.text) && st.tr.material_list(src.trim_ascii()))).unwrap_or(false)
     }
 
     /// True when a piece at (x, y) continues collected running text: then it must not be translated alone.
@@ -958,7 +959,7 @@ mod hook {
         if guard.is_none() && (!ends_open || !src.iter().any(u8::is_ascii_alphanumeric)) {
             // a closed lone text (label, menu item): translated on its own
             if !ends_open && lookup(src.trim_ascii()).is_none() {
-                ask_ready(src);
+                crate::online::ask(src);
             }
             return;
         }
@@ -1002,7 +1003,7 @@ mod hook {
         }
         if p.pieces < 2 {
             if lookup(p.text.trim_ascii_end()).is_none() {
-                ask_ready(&p.text);
+                crate::online::ask(&p.text);
             }
             return;
         }
@@ -1101,7 +1102,7 @@ mod hook {
             return by_rows();
         }
         let Some(t) = lookup(p.text.trim_ascii_end()) else {
-            ask_ready(&p.text);
+            crate::online::ask(&p.text);
             return by_rows();
         };
         let cells = p.cells;
@@ -1238,7 +1239,7 @@ mod hook {
                 continue;
             }
             let Some(t) = lookup(&w) else {
-                ask_ready(&w);
+                crate::online::ask(&w);
                 continue;
             };
             for ru in t.bytes[..t.bytes.len() - 1].split(|&b| b == b' ').filter(|r| r.len() >= 3) {
@@ -1321,53 +1322,19 @@ mod hook {
 
     // ---- text hooks ----
 
-    /// Finished lines: (generation, translation). Kept apart from STATE so drawing never waits for the search.
-    static CACHE: std::sync::LazyLock<Mutex<HashMap<Box<[u8]>, (u32, Option<Arc<Translation>>)>>> = std::sync::LazyLock::new(Default::default);
-    /// lines queued or being translated
-    static PENDING: std::sync::LazyLock<Mutex<std::collections::HashSet<Vec<u8>>>> = std::sync::LazyLock::new(Default::default);
-    static JOBS: OnceLock<std::sync::mpsc::Sender<Vec<u8>>> = OnceLock::new();
-    /// raised when server answers arrive: older cache entries are shown once more and recomputed
-    static GENERATION: AtomicUsize = AtomicUsize::new(0);
-
-    fn forget_subject(tr: &Translator, bytes: &[u8]) {
-        for name in tr.note_subject(bytes) {
-            // lines that name the page figure alone took her gender from the page they were first drawn on
-            let word = |k: &[u8], i: usize| k.get(i).is_none_or(|c| !c.is_ascii_alphabetic());
-            if let Ok(mut c) = CACHE.lock() {
-                c.retain(|k, _| !k.windows(name.len()).enumerate()
-                    .any(|(i, w)| w == &name[..] && (i == 0 || word(k, i - 1)) && word(k, i + name.len())));
-            }
-        }
-    }
-
-    /// Never searches: returns what is ready, otherwise queues the line for the worker thread.
     fn lookup(bytes: &[u8]) -> Option<Arc<Translation>> {
-        if let Ok(guard) = STATE.try_lock() {
-            if let Some(st) = guard.as_ref() {
-                forget_subject(&st.tr, bytes);
-            }
-        }
-        let gen = GENERATION.load(Relaxed) as u32;
-        let hit = CACHE.lock().ok().and_then(|c| c.get(bytes).cloned());
-        if let Some((g, r)) = &hit {
-            if *g == gen {
-                return r.clone();
-            }
-        }
-        if let (Some(tx), Ok(mut pending)) = (JOBS.get(), PENDING.lock()) {
-            if pending.insert(bytes.to_vec()) {
-                let _ = tx.send(bytes.to_vec());
-            }
-        }
-        hit.and_then(|(_, r)| r)
-    }
-
-    fn translate_now(bytes: &[u8]) -> Option<Arc<Translation>> {
         let mut guard = STATE.lock().ok()?;
         let st = guard.as_mut()?;
-        forget_subject(&st.tr, bytes);
-        let found = std::panic::catch_unwind(std::panic::AssertUnwindSafe(|| st.tr.translate_with(bytes, COMBAT.load(Relaxed)))).ok()?;
-        let r = found.or_else(|| {
+        for name in st.tr.note_subject(bytes) {
+            // lines that name the page figure alone took her gender from the page they were first drawn on
+            let word = |k: &[u8], i: usize| k.get(i).is_none_or(|c| !c.is_ascii_alphabetic());
+            st.cache.retain(|k, _| !k.windows(name.len()).enumerate()
+                .any(|(i, w)| w == &name[..] && (i == 0 || word(k, i - 1)) && word(k, i + name.len())));
+        }
+        if let Some(hit) = st.cache.get(bytes) {
+            return hit.clone();
+        }
+        let r = st.tr.translate_with(bytes, COMBAT.load(Relaxed)).or_else(|| {
             let ru = crate::online::get(bytes)?;
             Some(Translation { bytes: [crate::text::encode(&ru), vec![0]].concat(), center: false, full: None, right: false, budget: Default::default() })
         }).map(Arc::new);
@@ -1382,47 +1349,11 @@ mod hook {
                 let _ = writeln!(f, "{}", decode(bytes));
             }
         }
+        if st.cache.len() > 50_000 {
+            st.cache.clear();
+        }
+        st.cache.insert(bytes.into(), r.clone());
         r
-    }
-
-    fn start_worker() {
-        let (tx, rx) = std::sync::mpsc::channel::<Vec<u8>>();
-        if JOBS.set(tx).is_err() {
-            return;
-        }
-        std::thread::spawn(move || {
-            let mut shown = Instant::now();
-            let mut fresh = false;
-            loop {
-                let Ok(bytes) = rx.recv() else { break };
-                let gen = GENERATION.load(Relaxed) as u32;
-                let r = translate_now(&bytes);
-                if let Ok(mut c) = CACHE.lock() {
-                    if c.len() > 50_000 {
-                        c.clear();
-                    }
-                    fresh |= r.is_some();
-                    c.insert(bytes.as_slice().into(), (gen, r));
-                }
-                let idle = PENDING.lock().map_or(true, |mut p| {
-                    p.remove(&bytes);
-                    p.is_empty()
-                });
-                // text boxes are filled once: refill them when the queue is done, or twice a second
-                if fresh && (idle || shown.elapsed() > Duration::from_millis(500)) {
-                    REFILL.store(true, Relaxed);
-                    (shown, fresh) = (Instant::now(), false);
-                }
-            }
-        });
-    }
-
-    /// Ask the server only about a line the dictionaries have finished with.
-    fn ask_ready(text: &[u8]) {
-        let waiting = PENDING.lock().is_ok_and(|p| [text, text.trim_ascii(), text.trim_ascii_end()].iter().any(|t| p.contains(*t)));
-        if !waiting {
-            crate::online::ask(text);
-        }
     }
 
     /// The translation of `num` + `piece` without the number's own bytes: the part the piece draws.
@@ -1437,7 +1368,7 @@ mod hook {
     /// field that needs a shorter full wording.
     fn p11_miss(en: &[u8], ru: &[u8], room: usize) {
         use std::hash::{Hash, Hasher};
-        let Ok(mut guard) = STATE.try_lock() else { return };
+        let Ok(mut guard) = STATE.lock() else { return };
         let Some(st) = guard.as_mut().filter(|st| st.capture.is_some()) else { return };
         let mut h = std::collections::hash_map::DefaultHasher::new();
         en.hash(&mut h);
@@ -1931,7 +1862,7 @@ mod hook {
                 (e.1, e.2) = (total, stop);
             }
         }
-        let mut guard = STATE.try_lock().ok();
+        let mut guard = STATE.lock().ok();
         let mut st = guard.as_mut().and_then(|g| g.as_mut());
         for (key, (t, total, stop)) in frame {
             // the budget includes the one-cell gap the longer variant keeps before text; a field that ends at a
@@ -1979,7 +1910,7 @@ mod hook {
         let before = pieces(tb as usize);
         let found = box_russian(&src);
         if found.is_none() && RUSSIAN.load(Relaxed) {
-            ask_ready(&src[..src.len() - 1]);
+            crate::online::ask(&src[..src.len() - 1]);
         }
         let r = match found {
             Some(t) => orig(tb, &MsvcString::borrowed(t.full.as_ref().unwrap_or(&t.bytes)), a, b),
@@ -2389,17 +2320,13 @@ mod hook {
         errs.extend(tr.names.load(&read("names.tsv")));
         errs.iter().for_each(|e| log(e));
         if config_get(&config, "auto_translate").as_deref() == Some("1") {
-            let batch = config_get(&config, "batch_update").as_deref() != Some("0");
-            let wait = config_get(&config, "batch_max_wait_sec").and_then(|v| v.trim().parse().ok()).unwrap_or(3);
-            let threads = config_get(&config, "translate_threads").and_then(|v| v.trim().parse().ok()).unwrap_or(1);
-            crate::online::init(d.join("99-auto.csv"), config_get(&config, "translate_url").unwrap_or_default(), batch, wait, threads, |m| log(m));
+            crate::online::init(d.join("99-auto.csv"), config_get(&config, "translate_url").unwrap_or_default(), |m| log(m));
         }
         COLORS.store(config_get(&config, "color_words").as_deref() != Some("0"), Relaxed);
         let capture = (config_get(&config, "capture").as_deref() == Some("1"))
             .then(|| File::create(d.join("capture.txt")).ok())
             .flatten();
-        *STATE.lock().unwrap() = Some(State { tr, capture, seen_budget: Default::default() });
-        start_worker();
+        *STATE.lock().unwrap() = Some(State { tr, cache: HashMap::new(), capture, seen_budget: Default::default() });
 
         // Function starts found by signature; the prologue check stays as a second guard.
         let specs = [
@@ -2563,8 +2490,10 @@ mod hook {
                 let on = !COMBAT.load(Relaxed);
                 COMBAT.store(on, Relaxed);
                 // translations are cached per line: combat rows must be looked up again
-                if let Ok(mut c) = CACHE.lock() {
-                    c.clear();
+                if let Ok(mut g) = STATE.lock() {
+                    if let Some(st) = g.as_mut() {
+                        st.cache.clear();
+                    }
                 }
                 save_config("combat", if on { "ru" } else { "en" });
                 log(&format!("combat text: {}", if on { "ru" } else { "en" }));
@@ -2611,8 +2540,12 @@ mod hook {
         if !installed() {
             return;
         }
-        if crate::online::take_refresh() {
-            GENERATION.fetch_add(1, Relaxed);
+        if crate::online::DIRTY.swap(false, Relaxed) {
+            if let Ok(mut g) = STATE.lock() {
+                if let Some(st) = g.as_mut() {
+                    st.cache.clear();
+                }
+            }
             REFILL.store(true, Relaxed);
         }
         if REFILL.swap(false, Relaxed) && std::panic::catch_unwind(|| refill_boxes()).is_err() {
