@@ -142,10 +142,6 @@ fn remote(text: &str) -> Result<String, Failure> {
   };
   let endpoint = format!("{}/translate", url.trim_end_matches('/'));
   let mut body = format!("{{\"q\":{},\"source\":\"en\",\"target\":\"ru\",\"format\":\"text\"", json_string(text));
-  let key = CONFIG.settings.translate_key.trim();
-  if !key.is_empty() {
-    body.push_str(&format!(",\"api_key\":{}", json_string(key)));
-  }
   body.push('}');
   let answer = http::post_json(&endpoint, &body).map_err(Failure::Network)?;
   let answer = String::from_utf8(answer).map_err(|e| Failure::Network(e.to_string()))?;
@@ -574,20 +570,5 @@ mod http {
 
   pub fn post_json(_url: &str, _body: &str) -> Result<Vec<u8>, String> {
     Err("automatic translation works only on Windows".into())
-  }
-}
-
-/// Appends one line to dfint-data/extra/99-auto.csv (the game reads it at the next start).
-pub fn save_line(key: &str, translation: &str) {
-  use std::io::Write;
-  let _ = std::fs::create_dir_all("./dfint-data/extra");
-  let line = format!("\"{}\",\"{}\"\n", key.replace('"', "\"\""), translation.replace('"', "\"\""));
-  match std::fs::OpenOptions::new().create(true).append(true).open(OUT_FILE) {
-    Ok(mut file) => {
-      if let Err(err) = file.write_all(line.as_bytes()) {
-        log::warn!("autotr: unable to write {OUT_FILE}: {err}");
-      }
-    }
-    Err(err) => log::warn!("autotr: unable to open {OUT_FILE}: {err}"),
   }
 }
