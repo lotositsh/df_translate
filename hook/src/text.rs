@@ -2541,10 +2541,20 @@ impl Translator {
                         let b = t.full.unwrap_or(t.bytes);
                         b[..b.len() - 1].to_vec()
                     }
-                    None => {
-                        self.misses.borrow_mut().push(p.to_vec());
-                        p.to_vec()
-                    }
+                    None => match crate::online::get(p) {
+                        // a finished sentence the dictionaries lack: the outer translator's answer, once it is here
+                        Some(ru) => {
+                            any = true;
+                            encode(&ru)
+                        }
+                        None => {
+                            if matches!(p.last(), Some(b'.' | b'!' | b'?')) {
+                                crate::online::ask(p);
+                            }
+                            self.misses.borrow_mut().push(p.to_vec());
+                            p.to_vec()
+                        }
+                    },
                 })
                 .collect();
             // a sentence left English on the exact pass of a line of its own: the any-case pass reads the whole line
