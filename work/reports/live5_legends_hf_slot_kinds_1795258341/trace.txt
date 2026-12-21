@@ -1,0 +1,2866 @@
+trace: <hook> x,y j<just> sp<space> f<flag> L<layer> [source] <callers>; -> what was drawn and why
+trace 2 6,4 j0 sp0 f8 L93350 [Fanem?ar?le,...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 6 en15 ru29 next-startNone rule 
+trace 2 6,5 j0 sp0 f10 L93350 [Fanem?ar?le,...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 6 en15 ru29 next-startNone rule 
+trace 2 29,4 j112 sp0 f8 L93350 [Structures] <d5797a af4f47 8ff535 9009e9>
+  -> short at 29 [Сооружения] en10 ru10 full0 budget0 next-startNone rule d1 dict [Structures]
+trace 2 29,5 j10 sp0 f10 L93350 [Structures] <d5797a af4f47 8ff535 9009e9>
+  -> short at 29 [Сооружения] en10 ru10 full0 budget0 next-startNone rule d1 dict [Structures]
+trace 2 46,4 j0 sp0 f8 L93350 [Kunur Xukong...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 46 en15 ru16 next-startNone rule d2 pattern #51024 [{1}.], d3 pattern #51024 [{1}.], d2 pattern #51024 [{1}.], d1 pattern #51024 [{1}.]
+trace 2 46,5 j0 sp0 f10 L93350 [Kunur Xukong...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 46 en15 ru16 next-startNone rule d2 pattern #51024 [{1}.], d3 pattern #51024 [{1}.], d2 pattern #51024 [{1}.], d1 pattern #51024 [{1}.]
+trace 2 66,4 j0 sp0 f8 L93350 [Quemera Ome,...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 66 en15 ru30 next-startNone rule 
+trace 2 66,5 j0 sp0 f10 L93350 [Quemera Ome,...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 66 en15 ru30 next-startNone rule 
+trace 2 86,4 j0 sp0 f8 L93350 [Atheli Ileth...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 86 [Атели Илет...] en15 ru13 full0 budget0 next-startNone rule d2 pattern #51024 [{1}.], d3 pattern #51024 [{1}.], d2 pattern #51024 [{1}.], d1 pattern #51024 [{1}.]
+trace 2 86,5 j0 sp0 f10 L93350 [Atheli Ileth...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 86 [Атели Илет...] en15 ru13 full0 budget0 next-startNone rule d2 pattern #51024 [{1}.], d3 pattern #51024 [{1}.], d2 pattern #51024 [{1}.], d1 pattern #51024 [{1}.]
+trace 2 106,4 j0 sp0 f8 L93350 [Chronicles b...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 106 en15 ru17 next-startNone rule 
+trace 2 106,5 j0 sp0 f10 L93350 [Chronicles b...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 106 en15 ru17 next-startNone rule 
+trace 2 126,4 j112 sp0 f8 L93350 [The Age of Myth] <d5797a af4f47 8ff535 9009e9>
+  -> short at 126 [Эпоха мифов] en15 ru11 full0 budget0 next-startNone rule d1 pattern #20662 [The Age of Myth]
+trace 2 126,5 j15 sp0 f10 L93350 [The Age of Myth] <d5797a af4f47 8ff535 9009e9>
+  -> short at 126 [Эпоха мифов] en15 ru11 full0 budget0 next-startNone rule d1 pattern #20662 [The Age of Myth]
+trace 0 59,2 j1 sp0 f10 L93350 [Explore the history of The Cyclopean Universes.] <d57c18 af4f47 8ff535 9009e9>
+  -> short at 59 [История мира «Циклопические вселенные».] en47 ru39 full0 budget0 next-startNone rule d1 pattern #16435 [Explore the history of {1}.]
+trace 0 157,2 j112 sp0 f10 L93350 [Done] <d57cfb af4f47 8ff535 9009e9>
+  -> short at 157 [ОК] en4 ru2 full6 budget6 next-startNone rule d1 dict [Done]
+trace 0 4,2 j112 sp0 f10 L93350 [Export XML] <d57e9c af4f47 8ff535 9009e9>
+  -> full at 4 [Экспорт XML] en10 ru9 full11 budget12 next-startNone rule d1 dict [Export XML]
+trace 0 68,7 j4 sp0 f10 L93350 [Fanem?ar?le, "The Maroon Bird"] <d58524 af4f47 8ff535 9009e9>
+  -> short at 68 [Фанемиариле, «Бордовая птица»] en30 ru29 full0 budget0 next-startNone rule d1 pattern #16394 [{1}, "{2}"]
+trace 0 2,9 j176 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 6,9 j176 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,9 j48 sp0 f10 L93350 [Bird] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 18,9 j240 sp0 f10 L93350 [was] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,9 j48 sp0 f10 L93350 [a] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 24,9 j176 sp0 f10 L93350 [elven] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 30,9 j48 sp0 f10 L93350 [civilization] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 43,9 j176 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 46,9 j48 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 50,9 j112 sp0 f10 L93350 [Cyclopean] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 60,9 j240 sp0 f10 L93350 [Universes.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,11 j176 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,9 [The Maroon Bird was a elven civilization of the Cyclopean Universes.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,11 j48 sp0 f10 L93350 [1,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 8,11 j112 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 12,11 j48 sp0 f10 L93350 [elf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 16,11 j112 sp0 f10 L93350 [Mina] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 21,11 j112 sp0 f10 L93350 [Dreamwaves] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 32,11 j112 sp0 f10 L93350 [became] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 39,11 j240 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 43,11 j240 sp0 f10 L93350 [diplomat] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 52,11 j176 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 55,11 j176 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 59,11 j176 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 66,11 j240 sp0 f10 L93350 [Bird.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,13 j48 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 13 pieces at 2,11 [In 1, the elf Mina Dreamwaves became the diplomat of The Maroon Bird.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,13 j176 sp0 f10 L93350 [1,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 8,13 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 12,13 j240 sp0 f10 L93350 [elf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 16,13 j48 sp0 f10 L93350 [Inale] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,13 j112 sp0 f10 L93350 [Musicwheeled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 35,13 j240 sp0 f10 L93350 [became] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 42,13 j48 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 46,13 j112 sp0 f10 L93350 [acolyte] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 54,13 j112 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 57,13 j48 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 61,13 j48 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 68,13 j48 sp0 f10 L93350 [Bird.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,15 j48 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 13 pieces at 2,13 [In 1, the elf Inale Musicwheeled became the acolyte of The Maroon Bird.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,15 j112 sp0 f10 L93350 [1,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 8,15 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 12,15 j176 sp0 f10 L93350 [elf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 16,15 j48 sp0 f10 L93350 [Eletha] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 23,15 j112 sp0 f10 L93350 [Glimmerdrill] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 36,15 j240 sp0 f10 L93350 [became] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 43,15 j240 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 47,15 j112 sp0 f10 L93350 [queen] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 53,15 j176 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 56,15 j112 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 60,15 j240 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 67,15 j48 sp0 f10 L93350 [Bird.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,17 j112 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 13 pieces at 2,15 [In 1, the elf Eletha Glimmerdrill became the queen of The Maroon Bird.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,17 j176 sp0 f10 L93350 [1,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 8,17 j240 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 12,17 j112 sp0 f10 L93350 [elf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 16,17 j48 sp0 f10 L93350 [Ula] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 20,17 j48 sp0 f10 L93350 [Oracleembraced] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 35,17 j240 sp0 f10 L93350 [became] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 42,17 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 46,17 j176 sp0 f10 L93350 [princess] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 55,17 j48 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 58,17 j240 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 62,17 j112 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 69,17 j48 sp0 f10 L93350 [Bird.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,19 j176 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 13 pieces at 2,17 [In 1, the elf Ula Oracleembraced became the princess of The Maroon Bird.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,19 j176 sp0 f10 L93350 [1,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 8,19 j240 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 12,19 j240 sp0 f10 L93350 [elf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 16,19 j240 sp0 f10 L93350 [Thithu] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 23,19 j176 sp0 f10 L93350 [Lilacsilks] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 34,19 j48 sp0 f10 L93350 [became] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 41,19 j240 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 45,19 j240 sp0 f10 L93350 [druid] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 51,19 j48 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 54,19 j176 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 58,19 j240 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 65,19 j48 sp0 f10 L93350 [Bird.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,21 j112 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 13 pieces at 2,19 [In 1, the elf Thithu Lilacsilks became the druid of The Maroon Bird.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,21 j176 sp0 f10 L93350 [1,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 8,21 j112 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 12,21 j112 sp0 f10 L93350 [Birth] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 18,21 j240 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 21,21 j112 sp0 f10 L93350 [Morning] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 29,21 j240 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 32,21 j112 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 36,21 j176 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 43,21 j48 sp0 f10 L93350 [Bird] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 48,21 j176 sp0 f10 L93350 [founded] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 56,21 j176 sp0 f10 L93350 [Honormountain.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,23 j48 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 12 pieces at 2,21 [In 1, The Birth of Morning of The Maroon Bird founded Honormountain.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,23 j240 sp0 f10 L93350 [1,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 8,23 j48 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 12,23 j48 sp0 f10 L93350 [Birth] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 18,23 j112 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 21,23 j112 sp0 f10 L93350 [Morning] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 29,23 j112 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 32,23 j48 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 36,23 j48 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 43,23 j112 sp0 f10 L93350 [Bird] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 48,23 j112 sp0 f10 L93350 [constructed] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 60,23 j48 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 64,23 j48 sp0 f10 L93350 [Glacial] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 72,23 j176 sp0 f10 L93350 [Dates] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 78,23 j240 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 81,23 j112 sp0 f10 L93350 [Honormountain.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,25 j176 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 16 pieces at 2,23 [In 1, The Birth of Morning of The Maroon Bird constructed The Glacial Dates in Honormountain.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,25 j176 sp0 f10 L93350 [1,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 8,25 j176 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 12,25 j112 sp0 f10 L93350 [Rhyming] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 20,25 j112 sp0 f10 L93350 [Spring] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 27,25 j240 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 30,25 j176 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 34,25 j48 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 41,25 j176 sp0 f10 L93350 [Bird] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 46,25 j240 sp0 f10 L93350 [founded] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 54,25 j112 sp0 f10 L93350 [Mirthfullimbs.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,27 j176 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,25 [In 1, The Rhyming Spring of The Maroon Bird founded Mirthfullimbs.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,27 j112 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,27 j48 sp0 f10 L93350 [early] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 15,27 j48 sp0 f10 L93350 [summer] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,27 j176 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 25,27 j240 sp0 f10 L93350 [1,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 28,27 j240 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 32,27 j240 sp0 f10 L93350 [hydra] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 38,27 j48 sp0 f10 L93350 [Raunchgolds] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 50,27 j48 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 54,27 j240 sp0 f10 L93350 [Rag] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 58,27 j48 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 61,27 j112 sp0 f10 L93350 [Births] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 68,27 j176 sp0 f10 L93350 [routed] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 75,27 j240 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 79,27 j112 sp0 f10 L93350 [Birth] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 85,27 j48 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 88,27 j112 sp0 f10 L93350 [Morning] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 96,27 j112 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 99,27 j240 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 103,27 j176 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 110,27 j240 sp0 f10 L93350 [Bird] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 115,27 j176 sp0 f10 L93350 [and] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 119,27 j240 sp0 f10 L93350 [destroyed] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 129,27 j112 sp0 f10 L93350 [Honormountain.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,29 j48 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 25 pieces at 2,27 [In the early summer of 1, the hydra Raunchgolds the Rag of Births routed The Birth of Morning of The Maroon Bird and destroyed Honormountain.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,29 j176 sp0 f10 L93350 [2,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 8,29 j48 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 12,29 j176 sp0 f10 L93350 [elf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 16,29 j176 sp0 f10 L93350 [Themiyi] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 24,29 j240 sp0 f10 L93350 [Senseheather] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 37,29 j48 sp0 f10 L93350 [became] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 44,29 j48 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 48,29 j176 sp0 f10 L93350 [diplomat] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 57,29 j48 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 60,29 j112 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 64,29 j240 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 71,29 j240 sp0 f10 L93350 [Bird.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,31 j112 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 13 pieces at 2,29 [In 2, the elf Themiyi Senseheather became the diplomat of The Maroon Bird.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,31 j176 sp0 f10 L93350 [2,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 8,31 j112 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 12,31 j240 sp0 f10 L93350 [elf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 16,31 j112 sp0 f10 L93350 [Nemo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 21,31 j176 sp0 f10 L93350 [Roofglacier] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 33,31 j48 sp0 f10 L93350 [became] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 40,31 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 44,31 j240 sp0 f10 L93350 [acolyte] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 52,31 j48 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 55,31 j176 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 59,31 j48 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 66,31 j240 sp0 f10 L93350 [Bird.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,33 j240 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 13 pieces at 2,31 [In 2, the elf Nemo Roofglacier became the acolyte of The Maroon Bird.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,33 j112 sp0 f10 L93350 [2,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 8,33 j48 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 12,33 j240 sp0 f10 L93350 [elf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 16,33 j112 sp0 f10 L93350 [Calovi] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 23,33 j176 sp0 f10 L93350 [Dencharmed] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 34,33 j240 sp0 f10 L93350 [became] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 41,33 j112 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 45,33 j48 sp0 f10 L93350 [queen] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 51,33 j176 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 54,33 j112 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 58,33 j176 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 65,33 j240 sp0 f10 L93350 [Bird.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,35 j176 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 13 pieces at 2,33 [In 2, the elf Calovi Dencharmed became the queen of The Maroon Bird.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,35 j48 sp0 f10 L93350 [2,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 8,35 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 12,35 j112 sp0 f10 L93350 [elf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 16,35 j240 sp0 f10 L93350 [Zepave] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 23,35 j48 sp0 f10 L93350 [Colortails] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 34,35 j240 sp0 f10 L93350 [became] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 41,35 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 45,35 j48 sp0 f10 L93350 [princess] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 54,35 j112 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 57,35 j112 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 61,35 j176 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 68,35 j240 sp0 f10 L93350 [Bird.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,37 j48 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 13 pieces at 2,35 [In 2, the elf Zepave Colortails became the princess of The Maroon Bird.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,37 j240 sp0 f10 L93350 [2,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 8,37 j112 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 12,37 j112 sp0 f10 L93350 [elf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 16,37 j176 sp0 f10 L93350 [Vadane] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 23,37 j112 sp0 f10 L93350 [Strikevipers] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 36,37 j112 sp0 f10 L93350 [became] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 43,37 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 47,37 j96 sp0 f10 L93350 [druid] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 53,37 j32 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 56,37 j32 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 60,37 j160 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 67,37 j224 sp0 f10 L93350 [Bird.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,39 j160 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 13 pieces at 2,37 [In 2, the elf Vadane Strikevipers became the druid of The Maroon Bird.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,39 j160 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,39 j32 sp0 f10 L93350 [early] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 15,39 j224 sp0 f10 L93350 [winter] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,39 j96 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 25,39 j160 sp0 f10 L93350 [4,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 28,39 j224 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 32,39 j224 sp0 f10 L93350 [ettin] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 38,39 j32 sp0 f10 L93350 [Tec?k] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 44,39 j32 sp0 f10 L93350 [Gleamplays] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 55,39 j96 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 59,39 j160 sp0 f10 L93350 [Reason] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 66,39 j96 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 69,39 j32 sp0 f10 L93350 [Scribing] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 78,39 j224 sp0 f10 L93350 [became] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 85,39 j96 sp0 f10 L93350 [an] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 88,39 j96 sp0 f10 L93350 [enemy] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,39 j224 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 97,39 j224 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 101,39 j32 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 108,39 j160 sp0 f10 L93350 [Bird.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,41 j160 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 21 pieces at 2,39 [In the early winter of 4, the ettin Tec?k Gleamplays the Reason of Scribing became an enemy of The Maroon Bird.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,41 j160 sp0 f10 L93350 [7,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 8,41 j160 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 12,41 j96 sp0 f10 L93350 [Snake] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 18,41 j160 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 21,41 j160 sp0 f10 L93350 [Portents] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 30,41 j96 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 33,41 j224 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 37,41 j32 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 44,41 j224 sp0 f10 L93350 [Bird] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 49,41 j32 sp0 f10 L93350 [launched] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 58,41 j32 sp0 f10 L93350 [an] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 61,41 j32 sp0 f10 L93350 [expedition] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 72,41 j224 sp0 f10 L93350 [to] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 75,41 j32 sp0 f10 L93350 [reclaim] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 83,41 j32 sp0 f10 L93350 [Honormountain.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,43 j96 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 16 pieces at 2,41 [In 7, The Snake of Portents of The Maroon Bird launched an expedition to reclaim Honormountain.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,43 j160 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,43 j160 sp0 f10 L93350 [late] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 14,43 j160 sp0 f10 L93350 [summer] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 21,43 j96 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 24,43 j96 sp0 f10 L93350 [13,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 28,43 j224 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 32,43 j32 sp0 f10 L93350 [lumbering] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 42,43 j224 sp0 f10 L93350 [horror] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 49,43 j96 sp0 f10 L93350 [One] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 53,43 j96 sp0 f10 L93350 [Deathdusts] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 64,43 j160 sp0 f10 L93350 [became] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 71,43 j160 sp0 f10 L93350 [an] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 74,43 j224 sp0 f10 L93350 [enemy] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 80,43 j160 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 83,43 j224 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 87,43 j32 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,43 j160 sp0 f10 L93350 [Bird.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,45 j96 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 18 pieces at 2,43 [In the late summer of 13, the lumbering horror One Deathdusts became an enemy of The Maroon Bird.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,45 j224 sp0 f10 L93350 [15,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,45 j160 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,45 j160 sp0 f10 L93350 [Snake] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,45 j160 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,45 j224 sp0 f10 L93350 [Portents] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 31,45 j160 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 34,45 j96 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 38,45 j160 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 45,45 j224 sp0 f10 L93350 [Bird] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 50,45 j32 sp0 f10 L93350 [constructed] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 62,45 j160 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 66,45 j32 sp0 f10 L93350 [Snack] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 72,45 j224 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 75,45 j32 sp0 f10 L93350 [Glimmering] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 86,45 j224 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 89,45 j96 sp0 f10 L93350 [Honormountain.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,47 j160 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 17 pieces at 2,45 [In 15, The Snake of Portents of The Maroon Bird constructed The Snack of Glimmering in Honormountain.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,47 j160 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,47 j160 sp0 f10 L93350 [midspring] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,47 j160 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,47 j224 sp0 f10 L93350 [17,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 26,47 j160 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 30,47 j224 sp0 f10 L93350 [hydra] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 36,47 j224 sp0 f10 L93350 [Raunchgolds] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 48,47 j32 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 52,47 j160 sp0 f10 L93350 [Rag] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 56,47 j96 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 59,47 j32 sp0 f10 L93350 [Births] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 66,47 j160 sp0 f10 L93350 [became] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 73,47 j224 sp0 f10 L93350 [an] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 76,47 j32 sp0 f10 L93350 [enemy] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 82,47 j160 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 85,47 j224 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 89,47 j160 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 96,47 j96 sp0 f10 L93350 [Bird.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,49 j32 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 19 pieces at 2,47 [In the midspring of 17, the hydra Raunchgolds the Rag of Births became an enemy of The Maroon Bird.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,49 j96 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,49 j96 sp0 f10 L93350 [early] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 15,49 j224 sp0 f10 L93350 [spring] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,49 j224 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 25,49 j32 sp0 f10 L93350 [20,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 29,49 j32 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 33,49 j96 sp0 f10 L93350 [mate] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 38,49 j96 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 41,49 j96 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 45,49 j160 sp0 f10 L93350 [lumbering] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 55,49 j96 sp0 f10 L93350 [horror] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 62,49 j96 sp0 f10 L93350 [Efami] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 68,49 j224 sp0 f10 L93350 [Romanceleap] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 80,49 j96 sp0 f10 L93350 [became] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 87,49 j224 sp0 f10 L93350 [an] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,49 j224 sp0 f10 L93350 [enemy] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 96,49 j96 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 99,49 j96 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 103,49 j224 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 110,49 j224 sp0 f10 L93350 [Bird.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,51 j160 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 21 pieces at 2,49 [In the early spring of 20, the mate of the lumbering horror Efami Romanceleap became an enemy of The Maroon Bird.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,51 j224 sp0 f10 L93350 [24,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,51 j224 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,51 j32 sp0 f10 L93350 [Sly] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 17,51 j96 sp0 f10 L93350 [Heathers] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 26,51 j224 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 29,51 j32 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 33,51 j32 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 40,51 j96 sp0 f10 L93350 [Bird] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 45,51 j48 sp0 f10 L93350 [founded] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 53,51 j240 sp0 f10 L93350 [Floweraces.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,53 j176 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,51 [In 24, The Sly Heathers of The Maroon Bird founded Floweraces.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,53 j48 sp0 f10 L93350 [25,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,53 j176 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,53 j48 sp0 f10 L93350 [Connected] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 23,53 j48 sp0 f10 L93350 [Cloud] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 29,53 j112 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 32,53 j240 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 36,53 j112 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 43,53 j48 sp0 f10 L93350 [Bird] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 48,53 j240 sp0 f10 L93350 [founded] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 56,53 j112 sp0 f10 L93350 [Fernmother.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,55 j176 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,53 [In 25, The Connected Cloud of The Maroon Bird founded Fernmother.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,55 j112 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,55 j240 sp0 f10 L93350 [early] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 15,55 j48 sp0 f10 L93350 [summer] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,55 j240 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 25,55 j112 sp0 f10 L93350 [26,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 29,55 j240 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 33,55 j48 sp0 f10 L93350 [hydra] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 39,55 j48 sp0 f10 L93350 [Efili] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 45,55 j112 sp0 f10 L93350 [Sterntop] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 54,55 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 58,55 j112 sp0 f10 L93350 [Pride] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 64,55 j176 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 67,55 j48 sp0 f10 L93350 [Matching] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 76,55 j48 sp0 f10 L93350 [became] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 83,55 j176 sp0 f10 L93350 [an] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 86,55 j240 sp0 f10 L93350 [enemy] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 92,55 j240 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 95,55 j240 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 99,55 j176 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 106,55 j48 sp0 f10 L93350 [Bird.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,57 j48 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 21 pieces at 2,55 [In the early summer of 26, the hydra Efili Sterntop the Pride of Matching became an enemy of The Maroon Bird.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,57 j48 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,57 j240 sp0 f10 L93350 [midautumn] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,57 j48 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,57 j240 sp0 f10 L93350 [29,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 26,57 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 30,57 j176 sp0 f10 L93350 [elf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 34,57 j240 sp0 f10 L93350 [Pili] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 39,57 j112 sp0 f10 L93350 [Thundereddweller] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 56,57 j176 sp0 f10 L93350 [fooled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 63,57 j176 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 67,57 j240 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 74,57 j240 sp0 f10 L93350 [Bird] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 79,57 j48 sp0 f10 L93350 [into] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 84,57 j48 sp0 f10 L93350 [believing] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,57 j48 sp0 f10 L93350 [she] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 98,57 j176 sp0 f10 L93350 [was] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 102,57 j112 sp0 f10 L93350 ["the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 107,57 j112 sp0 f10 L93350 [elf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 111,57 j240 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 115,57 j240 sp0 f10 L93350 [monster] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 123,57 j176 sp0 f10 L93350 [slayer] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 130,57 j48 sp0 f10 L93350 [Mafi] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 135,57 j240 sp0 f10 L93350 [Rockgood] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 144,57 j112 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 147,57 j240 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 151,57 j240 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,58 j48 sp0 f10 L93350 [Bird".] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,60 j48 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 28 pieces at 2,57 [In the midautumn of 29, the elf Pili Thundereddweller fooled The Maroon Bird into believing she was "the elf the monster slayer Mafi Rockgood of The Maroon Bird".]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,60 j240 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,60 j240 sp0 f10 L93350 [early] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 15,60 j112 sp0 f10 L93350 [autumn] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,60 j240 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 25,60 j48 sp0 f10 L93350 [33,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 29,60 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 33,60 j48 sp0 f10 L93350 [elf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 37,60 j48 sp0 f10 L93350 [Fale] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 42,60 j112 sp0 f10 L93350 [Tressedgills] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 55,60 j240 sp0 f10 L93350 [fooled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 62,60 j240 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 66,60 j160 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 73,60 j224 sp0 f10 L93350 [Bird] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 78,60 j96 sp0 f10 L93350 [into] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 83,60 j224 sp0 f10 L93350 [believing] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 93,60 j224 sp0 f10 L93350 [she] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 97,60 j96 sp0 f10 L93350 [was] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 101,60 j160 sp0 f10 L93350 ["the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 106,60 j160 sp0 f10 L93350 [elf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 110,60 j224 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 114,60 j160 sp0 f10 L93350 [scholar] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 122,60 j160 sp0 f10 L93350 [Niri] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 127,60 j32 sp0 f10 L93350 [Liferoots] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 137,60 j32 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 140,60 j224 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 144,60 j160 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 151,60 j96 sp0 f10 L93350 [Bird".] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,62 j96 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 28 pieces at 2,60 [In the early autumn of 33, the elf Fale Tressedgills fooled The Maroon Bird into believing she was "the elf the scholar Niri Liferoots of The Maroon Bird".]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,62 j32 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,62 j160 sp0 f10 L93350 [midautumn] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,62 j96 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,62 j160 sp0 f10 L93350 [34,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 26,62 j160 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 30,62 j96 sp0 f10 L93350 [lumbering] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 40,62 j224 sp0 f10 L93350 [horror] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 47,62 j176 sp0 f10 L93350 [Ebr?] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 52,62 j240 sp0 f10 L93350 [Nightumbras] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 64,62 j176 sp0 f10 L93350 [became] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 71,62 j48 sp0 f10 L93350 [an] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 74,62 j112 sp0 f10 L93350 [enemy] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 80,62 j176 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 83,62 j112 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 87,62 j176 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,62 j48 sp0 f10 L93350 [Bird.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,64 j48 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 17 pieces at 2,62 [In the midautumn of 34, the lumbering horror Ebr? Nightumbras became an enemy of The Maroon Bird.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,64 j176 sp0 f10 L93350 [39,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,64 j240 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,64 j176 sp0 f10 L93350 [Roses] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,64 j240 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,64 j176 sp0 f10 L93350 [Splashing] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 32,64 j112 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 35,64 j48 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 39,64 j176 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 46,64 j176 sp0 f10 L93350 [Bird] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 51,64 j224 sp0 f10 L93350 [founded] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 59,64 j160 sp0 f10 L93350 [Jumpedsling.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+flush 12 pieces at 2,64 [In 39, The Roses of Splashing of The Maroon Bird founded Jumpedsling.]
+==== end of frame 1
+trace 2 6,4 j0 sp0 f8 Lea9b0 [Fanem?ar?le,...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 6 en15 ru29 next-startNone rule 
+trace 2 6,5 j0 sp0 f10 Lea9b0 [Fanem?ar?le,...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 6 en15 ru29 next-startNone rule 
+trace 2 29,4 j112 sp0 f8 Lea9b0 [Structures] <d5797a af4f47 8ff535 9009e9>
+  -> short at 29 [Сооружения] en10 ru10 full0 budget0 next-startNone rule d1 dict [Structures]
+trace 2 29,5 j10 sp0 f10 Lea9b0 [Structures] <d5797a af4f47 8ff535 9009e9>
+  -> short at 29 [Сооружения] en10 ru10 full0 budget0 next-startNone rule d1 dict [Structures]
+trace 2 46,4 j0 sp0 f8 Lea9b0 [Kunur Xukong...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 46 en15 ru16 next-startNone rule d2 pattern #51024 [{1}.], d3 pattern #51024 [{1}.], d2 pattern #51024 [{1}.], d1 pattern #51024 [{1}.]
+trace 2 46,5 j0 sp0 f10 Lea9b0 [Kunur Xukong...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 46 en15 ru16 next-startNone rule d2 pattern #51024 [{1}.], d3 pattern #51024 [{1}.], d2 pattern #51024 [{1}.], d1 pattern #51024 [{1}.]
+trace 2 66,4 j0 sp0 f8 Lea9b0 [Quemera Ome,...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 66 en15 ru30 next-startNone rule 
+trace 2 66,5 j0 sp0 f10 Lea9b0 [Quemera Ome,...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 66 en15 ru30 next-startNone rule 
+trace 2 86,4 j0 sp0 f8 Lea9b0 [Atheli Ileth...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 86 [Атели Илет...] en15 ru13 full0 budget0 next-startNone rule d2 pattern #51024 [{1}.], d3 pattern #51024 [{1}.], d2 pattern #51024 [{1}.], d1 pattern #51024 [{1}.]
+trace 2 86,5 j0 sp0 f10 Lea9b0 [Atheli Ileth...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 86 [Атели Илет...] en15 ru13 full0 budget0 next-startNone rule d2 pattern #51024 [{1}.], d3 pattern #51024 [{1}.], d2 pattern #51024 [{1}.], d1 pattern #51024 [{1}.]
+trace 2 106,4 j0 sp0 f8 Lea9b0 [Chronicles b...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 106 en15 ru17 next-startNone rule 
+trace 2 106,5 j0 sp0 f10 Lea9b0 [Chronicles b...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 106 en15 ru17 next-startNone rule 
+trace 2 126,4 j112 sp0 f8 Lea9b0 [The Age of Myth] <d5797a af4f47 8ff535 9009e9>
+  -> short at 126 [Эпоха мифов] en15 ru11 full0 budget0 next-startNone rule d1 pattern #20662 [The Age of Myth]
+trace 2 126,5 j15 sp0 f10 Lea9b0 [The Age of Myth] <d5797a af4f47 8ff535 9009e9>
+  -> short at 126 [Эпоха мифов] en15 ru11 full0 budget0 next-startNone rule d1 pattern #20662 [The Age of Myth]
+trace 0 59,2 j1 sp0 f10 Lea9b0 [Explore the history of The Cyclopean Universes.] <d57c18 af4f47 8ff535 9009e9>
+  -> short at 59 [История мира «Циклопические вселенные».] en47 ru39 full0 budget0 next-startNone rule d1 pattern #16435 [Explore the history of {1}.]
+trace 0 157,2 j112 sp0 f10 Lea9b0 [Done] <d57cfb af4f47 8ff535 9009e9>
+  -> short at 157 [ОК] en4 ru2 full6 budget6 next-startNone rule d1 dict [Done]
+trace 0 4,2 j112 sp0 f10 Lea9b0 [Export XML] <d57e9c af4f47 8ff535 9009e9>
+  -> full at 4 [Экспорт XML] en10 ru9 full11 budget12 next-startNone rule d1 dict [Export XML]
+trace 0 68,7 j4 sp0 f10 Lea9b0 [Fanem?ar?le, "The Maroon Bird"] <d58524 af4f47 8ff535 9009e9>
+  -> short at 68 [Фанемиариле, «Бордовая птица»] en30 ru29 full0 budget0 next-startNone rule d1 pattern #16394 [{1}, "{2}"]
+trace 0 2,9 j176 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 6,9 j176 sp0 f10 Lea9b0 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,9 j48 sp0 f10 Lea9b0 [Bird] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 18,9 j240 sp0 f10 Lea9b0 [was] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,9 j48 sp0 f10 Lea9b0 [a] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 24,9 j176 sp0 f10 Lea9b0 [elven] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 30,9 j48 sp0 f10 Lea9b0 [civilization] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 43,9 j176 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 46,9 j48 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 50,9 j112 sp0 f10 Lea9b0 [Cyclopean] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 60,9 j240 sp0 f10 Lea9b0 [Universes.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,11 j176 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,9 [The Maroon Bird was a elven civilization of the Cyclopean Universes.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,11 j48 sp0 f10 Lea9b0 [1,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 8,11 j112 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 12,11 j48 sp0 f10 Lea9b0 [elf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 16,11 j112 sp0 f10 Lea9b0 [Mina] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 21,11 j112 sp0 f10 Lea9b0 [Dreamwaves] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 32,11 j112 sp0 f10 Lea9b0 [became] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 39,11 j240 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 43,11 j240 sp0 f10 Lea9b0 [diplomat] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 52,11 j176 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 55,11 j176 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 59,11 j176 sp0 f10 Lea9b0 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 66,11 j240 sp0 f10 Lea9b0 [Bird.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,13 j48 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 13 pieces at 2,11 [In 1, the elf Mina Dreamwaves became the diplomat of The Maroon Bird.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,13 j176 sp0 f10 Lea9b0 [1,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 8,13 j176 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 12,13 j240 sp0 f10 Lea9b0 [elf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 16,13 j48 sp0 f10 Lea9b0 [Inale] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,13 j112 sp0 f10 Lea9b0 [Musicwheeled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 35,13 j240 sp0 f10 Lea9b0 [became] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 42,13 j48 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 46,13 j112 sp0 f10 Lea9b0 [acolyte] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 54,13 j112 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 57,13 j48 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 61,13 j48 sp0 f10 Lea9b0 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 68,13 j48 sp0 f10 Lea9b0 [Bird.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,15 j48 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 13 pieces at 2,13 [In 1, the elf Inale Musicwheeled became the acolyte of The Maroon Bird.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,15 j112 sp0 f10 Lea9b0 [1,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 8,15 j176 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 12,15 j176 sp0 f10 Lea9b0 [elf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 16,15 j48 sp0 f10 Lea9b0 [Eletha] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 23,15 j112 sp0 f10 Lea9b0 [Glimmerdrill] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 36,15 j240 sp0 f10 Lea9b0 [became] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 43,15 j240 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 47,15 j112 sp0 f10 Lea9b0 [queen] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 53,15 j176 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 56,15 j112 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 60,15 j240 sp0 f10 Lea9b0 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 67,15 j48 sp0 f10 Lea9b0 [Bird.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,17 j112 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 13 pieces at 2,15 [In 1, the elf Eletha Glimmerdrill became the queen of The Maroon Bird.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,17 j176 sp0 f10 Lea9b0 [1,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 8,17 j240 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 12,17 j112 sp0 f10 Lea9b0 [elf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 16,17 j48 sp0 f10 Lea9b0 [Ula] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 20,17 j48 sp0 f10 Lea9b0 [Oracleembraced] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 35,17 j240 sp0 f10 Lea9b0 [became] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 42,17 j176 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 46,17 j176 sp0 f10 Lea9b0 [princess] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 55,17 j48 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 58,17 j240 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 62,17 j112 sp0 f10 Lea9b0 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 69,17 j48 sp0 f10 Lea9b0 [Bird.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,19 j176 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 13 pieces at 2,17 [In 1, the elf Ula Oracleembraced became the princess of The Maroon Bird.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,19 j176 sp0 f10 Lea9b0 [1,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 8,19 j240 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 12,19 j240 sp0 f10 Lea9b0 [elf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 16,19 j240 sp0 f10 Lea9b0 [Thithu] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 23,19 j176 sp0 f10 Lea9b0 [Lilacsilks] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 34,19 j48 sp0 f10 Lea9b0 [became] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 41,19 j240 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 45,19 j240 sp0 f10 Lea9b0 [druid] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 51,19 j48 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 54,19 j176 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 58,19 j240 sp0 f10 Lea9b0 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 65,19 j48 sp0 f10 Lea9b0 [Bird.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,21 j112 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 13 pieces at 2,19 [In 1, the elf Thithu Lilacsilks became the druid of The Maroon Bird.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,21 j176 sp0 f10 Lea9b0 [1,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 8,21 j112 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 12,21 j112 sp0 f10 Lea9b0 [Birth] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 18,21 j240 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 21,21 j112 sp0 f10 Lea9b0 [Morning] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 29,21 j240 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 32,21 j112 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 36,21 j176 sp0 f10 Lea9b0 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 43,21 j48 sp0 f10 Lea9b0 [Bird] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 48,21 j176 sp0 f10 Lea9b0 [founded] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 56,21 j176 sp0 f10 Lea9b0 [Honormountain.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,23 j48 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 12 pieces at 2,21 [In 1, The Birth of Morning of The Maroon Bird founded Honormountain.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,23 j240 sp0 f10 Lea9b0 [1,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 8,23 j48 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 12,23 j48 sp0 f10 Lea9b0 [Birth] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 18,23 j112 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 21,23 j112 sp0 f10 Lea9b0 [Morning] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 29,23 j112 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 32,23 j48 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 36,23 j48 sp0 f10 Lea9b0 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 43,23 j112 sp0 f10 Lea9b0 [Bird] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 48,23 j112 sp0 f10 Lea9b0 [constructed] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 60,23 j48 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 64,23 j48 sp0 f10 Lea9b0 [Glacial] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 72,23 j176 sp0 f10 Lea9b0 [Dates] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 78,23 j240 sp0 f10 Lea9b0 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 81,23 j112 sp0 f10 Lea9b0 [Honormountain.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,25 j176 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 16 pieces at 2,23 [In 1, The Birth of Morning of The Maroon Bird constructed The Glacial Dates in Honormountain.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,25 j176 sp0 f10 Lea9b0 [1,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 8,25 j176 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 12,25 j112 sp0 f10 Lea9b0 [Rhyming] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 20,25 j112 sp0 f10 Lea9b0 [Spring] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 27,25 j240 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 30,25 j176 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 34,25 j48 sp0 f10 Lea9b0 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 41,25 j176 sp0 f10 Lea9b0 [Bird] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 46,25 j240 sp0 f10 Lea9b0 [founded] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 54,25 j112 sp0 f10 Lea9b0 [Mirthfullimbs.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,27 j176 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,25 [In 1, The Rhyming Spring of The Maroon Bird founded Mirthfullimbs.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,27 j112 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,27 j48 sp0 f10 Lea9b0 [early] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 15,27 j48 sp0 f10 Lea9b0 [summer] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,27 j176 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 25,27 j240 sp0 f10 Lea9b0 [1,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 28,27 j240 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 32,27 j240 sp0 f10 Lea9b0 [hydra] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 38,27 j48 sp0 f10 Lea9b0 [Raunchgolds] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 50,27 j48 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 54,27 j240 sp0 f10 Lea9b0 [Rag] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 58,27 j48 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 61,27 j112 sp0 f10 Lea9b0 [Births] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 68,27 j176 sp0 f10 Lea9b0 [routed] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 75,27 j240 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 79,27 j112 sp0 f10 Lea9b0 [Birth] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 85,27 j48 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 88,27 j112 sp0 f10 Lea9b0 [Morning] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 96,27 j112 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 99,27 j240 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 103,27 j176 sp0 f10 Lea9b0 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 110,27 j240 sp0 f10 Lea9b0 [Bird] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 115,27 j176 sp0 f10 Lea9b0 [and] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 119,27 j240 sp0 f10 Lea9b0 [destroyed] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 129,27 j112 sp0 f10 Lea9b0 [Honormountain.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,29 j48 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 25 pieces at 2,27 [In the early summer of 1, the hydra Raunchgolds the Rag of Births routed The Birth of Morning of The Maroon Bird and destroyed Honormountain.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,29 j176 sp0 f10 Lea9b0 [2,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 8,29 j48 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 12,29 j176 sp0 f10 Lea9b0 [elf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 16,29 j176 sp0 f10 Lea9b0 [Themiyi] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 24,29 j240 sp0 f10 Lea9b0 [Senseheather] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 37,29 j48 sp0 f10 Lea9b0 [became] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 44,29 j48 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 48,29 j176 sp0 f10 Lea9b0 [diplomat] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 57,29 j48 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 60,29 j112 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 64,29 j240 sp0 f10 Lea9b0 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 71,29 j240 sp0 f10 Lea9b0 [Bird.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,31 j112 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 13 pieces at 2,29 [In 2, the elf Themiyi Senseheather became the diplomat of The Maroon Bird.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,31 j176 sp0 f10 Lea9b0 [2,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 8,31 j112 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 12,31 j240 sp0 f10 Lea9b0 [elf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 16,31 j112 sp0 f10 Lea9b0 [Nemo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 21,31 j176 sp0 f10 Lea9b0 [Roofglacier] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 33,31 j48 sp0 f10 Lea9b0 [became] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 40,31 j176 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 44,31 j240 sp0 f10 Lea9b0 [acolyte] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 52,31 j48 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 55,31 j176 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 59,31 j48 sp0 f10 Lea9b0 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 66,31 j240 sp0 f10 Lea9b0 [Bird.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,33 j240 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 13 pieces at 2,31 [In 2, the elf Nemo Roofglacier became the acolyte of The Maroon Bird.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,33 j112 sp0 f10 Lea9b0 [2,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 8,33 j48 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 12,33 j240 sp0 f10 Lea9b0 [elf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 16,33 j112 sp0 f10 Lea9b0 [Calovi] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 23,33 j176 sp0 f10 Lea9b0 [Dencharmed] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 34,33 j240 sp0 f10 Lea9b0 [became] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 41,33 j112 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 45,33 j48 sp0 f10 Lea9b0 [queen] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 51,33 j176 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 54,33 j112 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 58,33 j176 sp0 f10 Lea9b0 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 65,33 j240 sp0 f10 Lea9b0 [Bird.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,35 j176 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 13 pieces at 2,33 [In 2, the elf Calovi Dencharmed became the queen of The Maroon Bird.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,35 j48 sp0 f10 Lea9b0 [2,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 8,35 j176 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 12,35 j112 sp0 f10 Lea9b0 [elf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 16,35 j240 sp0 f10 Lea9b0 [Zepave] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 23,35 j48 sp0 f10 Lea9b0 [Colortails] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 34,35 j240 sp0 f10 Lea9b0 [became] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 41,35 j176 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 45,35 j48 sp0 f10 Lea9b0 [princess] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 54,35 j112 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 57,35 j112 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 61,35 j176 sp0 f10 Lea9b0 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 68,35 j240 sp0 f10 Lea9b0 [Bird.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,37 j48 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 13 pieces at 2,35 [In 2, the elf Zepave Colortails became the princess of The Maroon Bird.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,37 j240 sp0 f10 Lea9b0 [2,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 8,37 j112 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 12,37 j112 sp0 f10 Lea9b0 [elf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 16,37 j176 sp0 f10 Lea9b0 [Vadane] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 23,37 j112 sp0 f10 Lea9b0 [Strikevipers] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 36,37 j112 sp0 f10 Lea9b0 [became] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 43,37 j176 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 47,37 j96 sp0 f10 Lea9b0 [druid] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 53,37 j32 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 56,37 j32 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 60,37 j160 sp0 f10 Lea9b0 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 67,37 j224 sp0 f10 Lea9b0 [Bird.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,39 j160 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 13 pieces at 2,37 [In 2, the elf Vadane Strikevipers became the druid of The Maroon Bird.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,39 j160 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,39 j32 sp0 f10 Lea9b0 [early] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 15,39 j224 sp0 f10 Lea9b0 [winter] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,39 j96 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 25,39 j160 sp0 f10 Lea9b0 [4,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 28,39 j224 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 32,39 j224 sp0 f10 Lea9b0 [ettin] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 38,39 j32 sp0 f10 Lea9b0 [Tec?k] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 44,39 j32 sp0 f10 Lea9b0 [Gleamplays] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 55,39 j96 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 59,39 j160 sp0 f10 Lea9b0 [Reason] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 66,39 j96 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 69,39 j32 sp0 f10 Lea9b0 [Scribing] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 78,39 j224 sp0 f10 Lea9b0 [became] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 85,39 j96 sp0 f10 Lea9b0 [an] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 88,39 j96 sp0 f10 Lea9b0 [enemy] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,39 j224 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 97,39 j224 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 101,39 j32 sp0 f10 Lea9b0 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 108,39 j160 sp0 f10 Lea9b0 [Bird.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,41 j160 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 21 pieces at 2,39 [In the early winter of 4, the ettin Tec?k Gleamplays the Reason of Scribing became an enemy of The Maroon Bird.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,41 j160 sp0 f10 Lea9b0 [7,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 8,41 j160 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 12,41 j96 sp0 f10 Lea9b0 [Snake] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 18,41 j160 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 21,41 j160 sp0 f10 Lea9b0 [Portents] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 30,41 j96 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 33,41 j224 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 37,41 j32 sp0 f10 Lea9b0 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 44,41 j224 sp0 f10 Lea9b0 [Bird] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 49,41 j32 sp0 f10 Lea9b0 [launched] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 58,41 j32 sp0 f10 Lea9b0 [an] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 61,41 j32 sp0 f10 Lea9b0 [expedition] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 72,41 j224 sp0 f10 Lea9b0 [to] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 75,41 j32 sp0 f10 Lea9b0 [reclaim] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 83,41 j32 sp0 f10 Lea9b0 [Honormountain.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,43 j96 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 16 pieces at 2,41 [In 7, The Snake of Portents of The Maroon Bird launched an expedition to reclaim Honormountain.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,43 j160 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,43 j160 sp0 f10 Lea9b0 [late] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 14,43 j160 sp0 f10 Lea9b0 [summer] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 21,43 j96 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 24,43 j96 sp0 f10 Lea9b0 [13,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 28,43 j224 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 32,43 j32 sp0 f10 Lea9b0 [lumbering] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 42,43 j224 sp0 f10 Lea9b0 [horror] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 49,43 j96 sp0 f10 Lea9b0 [One] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 53,43 j96 sp0 f10 Lea9b0 [Deathdusts] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 64,43 j160 sp0 f10 Lea9b0 [became] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 71,43 j160 sp0 f10 Lea9b0 [an] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 74,43 j224 sp0 f10 Lea9b0 [enemy] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 80,43 j160 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 83,43 j224 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 87,43 j32 sp0 f10 Lea9b0 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,43 j160 sp0 f10 Lea9b0 [Bird.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,45 j96 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 18 pieces at 2,43 [In the late summer of 13, the lumbering horror One Deathdusts became an enemy of The Maroon Bird.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,45 j224 sp0 f10 Lea9b0 [15,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,45 j160 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,45 j160 sp0 f10 Lea9b0 [Snake] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,45 j160 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,45 j224 sp0 f10 Lea9b0 [Portents] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 31,45 j160 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 34,45 j96 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 38,45 j160 sp0 f10 Lea9b0 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 45,45 j224 sp0 f10 Lea9b0 [Bird] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 50,45 j32 sp0 f10 Lea9b0 [constructed] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 62,45 j160 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 66,45 j32 sp0 f10 Lea9b0 [Snack] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 72,45 j224 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 75,45 j32 sp0 f10 Lea9b0 [Glimmering] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 86,45 j224 sp0 f10 Lea9b0 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 89,45 j96 sp0 f10 Lea9b0 [Honormountain.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,47 j160 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 17 pieces at 2,45 [In 15, The Snake of Portents of The Maroon Bird constructed The Snack of Glimmering in Honormountain.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,47 j160 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,47 j160 sp0 f10 Lea9b0 [midspring] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,47 j160 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,47 j224 sp0 f10 Lea9b0 [17,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 26,47 j160 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 30,47 j224 sp0 f10 Lea9b0 [hydra] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 36,47 j224 sp0 f10 Lea9b0 [Raunchgolds] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 48,47 j32 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 52,47 j160 sp0 f10 Lea9b0 [Rag] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 56,47 j96 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 59,47 j32 sp0 f10 Lea9b0 [Births] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 66,47 j160 sp0 f10 Lea9b0 [became] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 73,47 j224 sp0 f10 Lea9b0 [an] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 76,47 j32 sp0 f10 Lea9b0 [enemy] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 82,47 j160 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 85,47 j224 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 89,47 j160 sp0 f10 Lea9b0 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 96,47 j96 sp0 f10 Lea9b0 [Bird.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,49 j32 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 19 pieces at 2,47 [In the midspring of 17, the hydra Raunchgolds the Rag of Births became an enemy of The Maroon Bird.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,49 j96 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,49 j96 sp0 f10 Lea9b0 [early] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 15,49 j224 sp0 f10 Lea9b0 [spring] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,49 j224 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 25,49 j32 sp0 f10 Lea9b0 [20,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 29,49 j32 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 33,49 j96 sp0 f10 Lea9b0 [mate] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 38,49 j96 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 41,49 j96 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 45,49 j160 sp0 f10 Lea9b0 [lumbering] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 55,49 j96 sp0 f10 Lea9b0 [horror] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 62,49 j96 sp0 f10 Lea9b0 [Efami] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 68,49 j224 sp0 f10 Lea9b0 [Romanceleap] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 80,49 j96 sp0 f10 Lea9b0 [became] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 87,49 j224 sp0 f10 Lea9b0 [an] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,49 j224 sp0 f10 Lea9b0 [enemy] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 96,49 j96 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 99,49 j96 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 103,49 j224 sp0 f10 Lea9b0 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 110,49 j224 sp0 f10 Lea9b0 [Bird.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,51 j160 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 21 pieces at 2,49 [In the early spring of 20, the mate of the lumbering horror Efami Romanceleap became an enemy of The Maroon Bird.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,51 j224 sp0 f10 Lea9b0 [24,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,51 j224 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,51 j32 sp0 f10 Lea9b0 [Sly] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 17,51 j96 sp0 f10 Lea9b0 [Heathers] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 26,51 j224 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 29,51 j32 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 33,51 j32 sp0 f10 Lea9b0 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 40,51 j96 sp0 f10 Lea9b0 [Bird] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 45,51 j48 sp0 f10 Lea9b0 [founded] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 53,51 j240 sp0 f10 Lea9b0 [Floweraces.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,53 j176 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,51 [In 24, The Sly Heathers of The Maroon Bird founded Floweraces.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,53 j48 sp0 f10 Lea9b0 [25,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,53 j176 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,53 j48 sp0 f10 Lea9b0 [Connected] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 23,53 j48 sp0 f10 Lea9b0 [Cloud] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 29,53 j112 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 32,53 j240 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 36,53 j112 sp0 f10 Lea9b0 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 43,53 j48 sp0 f10 Lea9b0 [Bird] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 48,53 j240 sp0 f10 Lea9b0 [founded] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 56,53 j112 sp0 f10 Lea9b0 [Fernmother.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,55 j176 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,53 [In 25, The Connected Cloud of The Maroon Bird founded Fernmother.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,55 j112 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,55 j240 sp0 f10 Lea9b0 [early] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 15,55 j48 sp0 f10 Lea9b0 [summer] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,55 j240 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 25,55 j112 sp0 f10 Lea9b0 [26,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 29,55 j240 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 33,55 j48 sp0 f10 Lea9b0 [hydra] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 39,55 j48 sp0 f10 Lea9b0 [Efili] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 45,55 j112 sp0 f10 Lea9b0 [Sterntop] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 54,55 j176 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 58,55 j112 sp0 f10 Lea9b0 [Pride] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 64,55 j176 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 67,55 j48 sp0 f10 Lea9b0 [Matching] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 76,55 j48 sp0 f10 Lea9b0 [became] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 83,55 j176 sp0 f10 Lea9b0 [an] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 86,55 j240 sp0 f10 Lea9b0 [enemy] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 92,55 j240 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 95,55 j240 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 99,55 j176 sp0 f10 Lea9b0 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 106,55 j48 sp0 f10 Lea9b0 [Bird.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,57 j48 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 21 pieces at 2,55 [In the early summer of 26, the hydra Efili Sterntop the Pride of Matching became an enemy of The Maroon Bird.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,57 j48 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,57 j240 sp0 f10 Lea9b0 [midautumn] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,57 j48 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,57 j240 sp0 f10 Lea9b0 [29,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 26,57 j176 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 30,57 j176 sp0 f10 Lea9b0 [elf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 34,57 j240 sp0 f10 Lea9b0 [Pili] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 39,57 j112 sp0 f10 Lea9b0 [Thundereddweller] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 56,57 j176 sp0 f10 Lea9b0 [fooled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 63,57 j176 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 67,57 j240 sp0 f10 Lea9b0 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 74,57 j240 sp0 f10 Lea9b0 [Bird] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 79,57 j48 sp0 f10 Lea9b0 [into] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 84,57 j48 sp0 f10 Lea9b0 [believing] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,57 j48 sp0 f10 Lea9b0 [she] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 98,57 j176 sp0 f10 Lea9b0 [was] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 102,57 j112 sp0 f10 Lea9b0 ["the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 107,57 j112 sp0 f10 Lea9b0 [elf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 111,57 j240 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 115,57 j240 sp0 f10 Lea9b0 [monster] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 123,57 j176 sp0 f10 Lea9b0 [slayer] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 130,57 j48 sp0 f10 Lea9b0 [Mafi] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 135,57 j240 sp0 f10 Lea9b0 [Rockgood] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 144,57 j112 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 147,57 j240 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 151,57 j240 sp0 f10 Lea9b0 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,58 j48 sp0 f10 Lea9b0 [Bird".] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,60 j48 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 28 pieces at 2,57 [In the midautumn of 29, the elf Pili Thundereddweller fooled The Maroon Bird into believing she was "the elf the monster slayer Mafi Rockgood of The Maroon Bird".]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,60 j240 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,60 j240 sp0 f10 Lea9b0 [early] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 15,60 j112 sp0 f10 Lea9b0 [autumn] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,60 j240 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 25,60 j48 sp0 f10 Lea9b0 [33,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 29,60 j176 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 33,60 j48 sp0 f10 Lea9b0 [elf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 37,60 j48 sp0 f10 Lea9b0 [Fale] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 42,60 j112 sp0 f10 Lea9b0 [Tressedgills] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 55,60 j240 sp0 f10 Lea9b0 [fooled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 62,60 j240 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 66,60 j160 sp0 f10 Lea9b0 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 73,60 j224 sp0 f10 Lea9b0 [Bird] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 78,60 j96 sp0 f10 Lea9b0 [into] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 83,60 j224 sp0 f10 Lea9b0 [believing] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 93,60 j224 sp0 f10 Lea9b0 [she] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 97,60 j96 sp0 f10 Lea9b0 [was] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 101,60 j160 sp0 f10 Lea9b0 ["the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 106,60 j160 sp0 f10 Lea9b0 [elf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 110,60 j224 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 114,60 j160 sp0 f10 Lea9b0 [scholar] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 122,60 j160 sp0 f10 Lea9b0 [Niri] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 127,60 j32 sp0 f10 Lea9b0 [Liferoots] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 137,60 j32 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 140,60 j224 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 144,60 j160 sp0 f10 Lea9b0 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 151,60 j96 sp0 f10 Lea9b0 [Bird".] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,62 j96 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 28 pieces at 2,60 [In the early autumn of 33, the elf Fale Tressedgills fooled The Maroon Bird into believing she was "the elf the scholar Niri Liferoots of The Maroon Bird".]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,62 j32 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,62 j160 sp0 f10 Lea9b0 [midautumn] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,62 j96 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,62 j160 sp0 f10 Lea9b0 [34,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 26,62 j160 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 30,62 j96 sp0 f10 Lea9b0 [lumbering] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 40,62 j224 sp0 f10 Lea9b0 [horror] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 47,62 j176 sp0 f10 Lea9b0 [Ebr?] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 52,62 j240 sp0 f10 Lea9b0 [Nightumbras] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 64,62 j176 sp0 f10 Lea9b0 [became] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 71,62 j48 sp0 f10 Lea9b0 [an] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 74,62 j112 sp0 f10 Lea9b0 [enemy] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 80,62 j176 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 83,62 j112 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 87,62 j176 sp0 f10 Lea9b0 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,62 j48 sp0 f10 Lea9b0 [Bird.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,64 j48 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 17 pieces at 2,62 [In the midautumn of 34, the lumbering horror Ebr? Nightumbras became an enemy of The Maroon Bird.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,64 j176 sp0 f10 Lea9b0 [39,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,64 j240 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,64 j176 sp0 f10 Lea9b0 [Roses] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,64 j240 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,64 j176 sp0 f10 Lea9b0 [Splashing] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 32,64 j112 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 35,64 j48 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 39,64 j176 sp0 f10 Lea9b0 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 46,64 j176 sp0 f10 Lea9b0 [Bird] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 51,64 j224 sp0 f10 Lea9b0 [founded] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 59,64 j160 sp0 f10 Lea9b0 [Jumpedsling.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+flush 12 pieces at 2,64 [In 39, The Roses of Splashing of The Maroon Bird founded Jumpedsling.]
+==== end of frame 2
+trace 2 6,4 j0 sp0 f8 L93350 [Fanem?ar?le,...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 6 en15 ru29 next-startNone rule 
+trace 2 6,5 j0 sp0 f10 L93350 [Fanem?ar?le,...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 6 en15 ru29 next-startNone rule 
+trace 2 29,4 j112 sp0 f8 L93350 [Structures] <d5797a af4f47 8ff535 9009e9>
+  -> short at 29 [Сооружения] en10 ru10 full0 budget0 next-startNone rule d1 dict [Structures]
+trace 2 29,5 j10 sp0 f10 L93350 [Structures] <d5797a af4f47 8ff535 9009e9>
+  -> short at 29 [Сооружения] en10 ru10 full0 budget0 next-startNone rule d1 dict [Structures]
+trace 2 46,4 j0 sp0 f8 L93350 [Kunur Xukong...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 46 en15 ru16 next-startNone rule d2 pattern #51024 [{1}.], d3 pattern #51024 [{1}.], d2 pattern #51024 [{1}.], d1 pattern #51024 [{1}.]
+trace 2 46,5 j0 sp0 f10 L93350 [Kunur Xukong...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 46 en15 ru16 next-startNone rule d2 pattern #51024 [{1}.], d3 pattern #51024 [{1}.], d2 pattern #51024 [{1}.], d1 pattern #51024 [{1}.]
+trace 2 66,4 j0 sp0 f8 L93350 [Quemera Ome,...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 66 en15 ru30 next-startNone rule 
+trace 2 66,5 j0 sp0 f10 L93350 [Quemera Ome,...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 66 en15 ru30 next-startNone rule 
+trace 2 86,4 j0 sp0 f8 L93350 [Atheli Ileth...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 86 [Атели Илет...] en15 ru13 full0 budget0 next-startNone rule d2 pattern #51024 [{1}.], d3 pattern #51024 [{1}.], d2 pattern #51024 [{1}.], d1 pattern #51024 [{1}.]
+trace 2 86,5 j0 sp0 f10 L93350 [Atheli Ileth...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 86 [Атели Илет...] en15 ru13 full0 budget0 next-startNone rule d2 pattern #51024 [{1}.], d3 pattern #51024 [{1}.], d2 pattern #51024 [{1}.], d1 pattern #51024 [{1}.]
+trace 2 106,4 j0 sp0 f8 L93350 [Chronicles b...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 106 en15 ru17 next-startNone rule 
+trace 2 106,5 j0 sp0 f10 L93350 [Chronicles b...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 106 en15 ru17 next-startNone rule 
+trace 2 126,4 j112 sp0 f8 L93350 [The Age of Myth] <d5797a af4f47 8ff535 9009e9>
+  -> short at 126 [Эпоха мифов] en15 ru11 full0 budget0 next-startNone rule d1 pattern #20662 [The Age of Myth]
+trace 2 126,5 j15 sp0 f10 L93350 [The Age of Myth] <d5797a af4f47 8ff535 9009e9>
+  -> short at 126 [Эпоха мифов] en15 ru11 full0 budget0 next-startNone rule d1 pattern #20662 [The Age of Myth]
+trace 0 59,2 j1 sp0 f10 L93350 [Explore the history of The Cyclopean Universes.] <d57c18 af4f47 8ff535 9009e9>
+  -> short at 59 [История мира «Циклопические вселенные».] en47 ru39 full0 budget0 next-startNone rule d1 pattern #16435 [Explore the history of {1}.]
+trace 0 157,2 j112 sp0 f10 L93350 [Done] <d57cfb af4f47 8ff535 9009e9>
+  -> short at 157 [ОК] en4 ru2 full6 budget6 next-startNone rule d1 dict [Done]
+trace 0 4,2 j112 sp0 f10 L93350 [Export XML] <d57e9c af4f47 8ff535 9009e9>
+  -> full at 4 [Экспорт XML] en10 ru9 full11 budget12 next-startNone rule d1 dict [Export XML]
+trace 0 68,7 j4 sp0 f10 L93350 [Fanem?ar?le, "The Maroon Bird"] <d58524 af4f47 8ff535 9009e9>
+  -> short at 68 [Фанемиариле, «Бордовая птица»] en30 ru29 full0 budget0 next-startNone rule d1 pattern #16394 [{1}, "{2}"]
+trace 0 2,9 j176 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 6,9 j176 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,9 j48 sp0 f10 L93350 [Bird] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 18,9 j240 sp0 f10 L93350 [was] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,9 j48 sp0 f10 L93350 [a] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 24,9 j176 sp0 f10 L93350 [elven] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 30,9 j48 sp0 f10 L93350 [civilization] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 43,9 j176 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 46,9 j48 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 50,9 j112 sp0 f10 L93350 [Cyclopean] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 60,9 j240 sp0 f10 L93350 [Universes.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,11 j176 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,9 [The Maroon Bird was a elven civilization of the Cyclopean Universes.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,11 j48 sp0 f10 L93350 [1,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 8,11 j112 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 12,11 j48 sp0 f10 L93350 [elf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 16,11 j112 sp0 f10 L93350 [Mina] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 21,11 j112 sp0 f10 L93350 [Dreamwaves] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 32,11 j112 sp0 f10 L93350 [became] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 39,11 j240 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 43,11 j240 sp0 f10 L93350 [diplomat] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 52,11 j176 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 55,11 j176 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 59,11 j176 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 66,11 j240 sp0 f10 L93350 [Bird.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,13 j48 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 13 pieces at 2,11 [In 1, the elf Mina Dreamwaves became the diplomat of The Maroon Bird.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,13 j176 sp0 f10 L93350 [1,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 8,13 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 12,13 j240 sp0 f10 L93350 [elf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 16,13 j48 sp0 f10 L93350 [Inale] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,13 j112 sp0 f10 L93350 [Musicwheeled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 35,13 j240 sp0 f10 L93350 [became] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 42,13 j48 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 46,13 j112 sp0 f10 L93350 [acolyte] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 54,13 j112 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 57,13 j48 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 61,13 j48 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 68,13 j48 sp0 f10 L93350 [Bird.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,15 j48 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 13 pieces at 2,13 [In 1, the elf Inale Musicwheeled became the acolyte of The Maroon Bird.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,15 j112 sp0 f10 L93350 [1,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 8,15 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 12,15 j176 sp0 f10 L93350 [elf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 16,15 j48 sp0 f10 L93350 [Eletha] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 23,15 j112 sp0 f10 L93350 [Glimmerdrill] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 36,15 j240 sp0 f10 L93350 [became] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 43,15 j240 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 47,15 j112 sp0 f10 L93350 [queen] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 53,15 j176 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 56,15 j112 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 60,15 j240 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 67,15 j48 sp0 f10 L93350 [Bird.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,17 j112 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 13 pieces at 2,15 [In 1, the elf Eletha Glimmerdrill became the queen of The Maroon Bird.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,17 j176 sp0 f10 L93350 [1,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 8,17 j240 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 12,17 j112 sp0 f10 L93350 [elf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 16,17 j48 sp0 f10 L93350 [Ula] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 20,17 j48 sp0 f10 L93350 [Oracleembraced] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 35,17 j240 sp0 f10 L93350 [became] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 42,17 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 46,17 j176 sp0 f10 L93350 [princess] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 55,17 j48 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 58,17 j240 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 62,17 j112 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 69,17 j48 sp0 f10 L93350 [Bird.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,19 j176 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 13 pieces at 2,17 [In 1, the elf Ula Oracleembraced became the princess of The Maroon Bird.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,19 j176 sp0 f10 L93350 [1,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 8,19 j240 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 12,19 j240 sp0 f10 L93350 [elf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 16,19 j240 sp0 f10 L93350 [Thithu] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 23,19 j176 sp0 f10 L93350 [Lilacsilks] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 34,19 j48 sp0 f10 L93350 [became] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 41,19 j240 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 45,19 j240 sp0 f10 L93350 [druid] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 51,19 j48 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 54,19 j176 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 58,19 j240 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 65,19 j48 sp0 f10 L93350 [Bird.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,21 j112 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 13 pieces at 2,19 [In 1, the elf Thithu Lilacsilks became the druid of The Maroon Bird.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,21 j176 sp0 f10 L93350 [1,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 8,21 j112 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 12,21 j112 sp0 f10 L93350 [Birth] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 18,21 j240 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 21,21 j112 sp0 f10 L93350 [Morning] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 29,21 j240 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 32,21 j112 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 36,21 j176 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 43,21 j48 sp0 f10 L93350 [Bird] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 48,21 j176 sp0 f10 L93350 [founded] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 56,21 j176 sp0 f10 L93350 [Honormountain.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,23 j48 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 12 pieces at 2,21 [In 1, The Birth of Morning of The Maroon Bird founded Honormountain.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,23 j240 sp0 f10 L93350 [1,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 8,23 j48 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 12,23 j48 sp0 f10 L93350 [Birth] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 18,23 j112 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 21,23 j112 sp0 f10 L93350 [Morning] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 29,23 j112 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 32,23 j48 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 36,23 j48 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 43,23 j112 sp0 f10 L93350 [Bird] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 48,23 j112 sp0 f10 L93350 [constructed] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 60,23 j48 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 64,23 j48 sp0 f10 L93350 [Glacial] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 72,23 j176 sp0 f10 L93350 [Dates] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 78,23 j240 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 81,23 j112 sp0 f10 L93350 [Honormountain.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,25 j176 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 16 pieces at 2,23 [In 1, The Birth of Morning of The Maroon Bird constructed The Glacial Dates in Honormountain.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,25 j176 sp0 f10 L93350 [1,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 8,25 j176 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 12,25 j112 sp0 f10 L93350 [Rhyming] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 20,25 j112 sp0 f10 L93350 [Spring] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 27,25 j240 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 30,25 j176 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 34,25 j48 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 41,25 j176 sp0 f10 L93350 [Bird] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 46,25 j240 sp0 f10 L93350 [founded] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 54,25 j112 sp0 f10 L93350 [Mirthfullimbs.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,27 j176 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,25 [In 1, The Rhyming Spring of The Maroon Bird founded Mirthfullimbs.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,27 j112 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,27 j48 sp0 f10 L93350 [early] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 15,27 j48 sp0 f10 L93350 [summer] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,27 j176 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 25,27 j240 sp0 f10 L93350 [1,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 28,27 j240 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 32,27 j240 sp0 f10 L93350 [hydra] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 38,27 j48 sp0 f10 L93350 [Raunchgolds] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 50,27 j48 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 54,27 j240 sp0 f10 L93350 [Rag] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 58,27 j48 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 61,27 j112 sp0 f10 L93350 [Births] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 68,27 j176 sp0 f10 L93350 [routed] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 75,27 j240 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 79,27 j112 sp0 f10 L93350 [Birth] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 85,27 j48 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 88,27 j112 sp0 f10 L93350 [Morning] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 96,27 j112 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 99,27 j240 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 103,27 j176 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 110,27 j240 sp0 f10 L93350 [Bird] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 115,27 j176 sp0 f10 L93350 [and] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 119,27 j240 sp0 f10 L93350 [destroyed] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 129,27 j112 sp0 f10 L93350 [Honormountain.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,29 j48 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 25 pieces at 2,27 [In the early summer of 1, the hydra Raunchgolds the Rag of Births routed The Birth of Morning of The Maroon Bird and destroyed Honormountain.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,29 j176 sp0 f10 L93350 [2,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 8,29 j48 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 12,29 j176 sp0 f10 L93350 [elf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 16,29 j176 sp0 f10 L93350 [Themiyi] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 24,29 j240 sp0 f10 L93350 [Senseheather] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 37,29 j48 sp0 f10 L93350 [became] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 44,29 j48 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 48,29 j176 sp0 f10 L93350 [diplomat] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 57,29 j48 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 60,29 j112 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 64,29 j240 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 71,29 j240 sp0 f10 L93350 [Bird.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,31 j112 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 13 pieces at 2,29 [In 2, the elf Themiyi Senseheather became the diplomat of The Maroon Bird.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,31 j176 sp0 f10 L93350 [2,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 8,31 j112 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 12,31 j240 sp0 f10 L93350 [elf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 16,31 j112 sp0 f10 L93350 [Nemo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 21,31 j176 sp0 f10 L93350 [Roofglacier] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 33,31 j48 sp0 f10 L93350 [became] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 40,31 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 44,31 j240 sp0 f10 L93350 [acolyte] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 52,31 j48 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 55,31 j176 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 59,31 j48 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 66,31 j240 sp0 f10 L93350 [Bird.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,33 j240 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 13 pieces at 2,31 [In 2, the elf Nemo Roofglacier became the acolyte of The Maroon Bird.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,33 j112 sp0 f10 L93350 [2,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 8,33 j48 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 12,33 j240 sp0 f10 L93350 [elf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 16,33 j112 sp0 f10 L93350 [Calovi] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 23,33 j176 sp0 f10 L93350 [Dencharmed] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 34,33 j240 sp0 f10 L93350 [became] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 41,33 j112 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 45,33 j48 sp0 f10 L93350 [queen] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 51,33 j176 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 54,33 j112 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 58,33 j176 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 65,33 j240 sp0 f10 L93350 [Bird.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,35 j176 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 13 pieces at 2,33 [In 2, the elf Calovi Dencharmed became the queen of The Maroon Bird.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,35 j48 sp0 f10 L93350 [2,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 8,35 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 12,35 j112 sp0 f10 L93350 [elf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 16,35 j240 sp0 f10 L93350 [Zepave] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 23,35 j48 sp0 f10 L93350 [Colortails] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 34,35 j240 sp0 f10 L93350 [became] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 41,35 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 45,35 j48 sp0 f10 L93350 [princess] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 54,35 j112 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 57,35 j112 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 61,35 j176 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 68,35 j240 sp0 f10 L93350 [Bird.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,37 j48 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 13 pieces at 2,35 [In 2, the elf Zepave Colortails became the princess of The Maroon Bird.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,37 j240 sp0 f10 L93350 [2,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 8,37 j112 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 12,37 j112 sp0 f10 L93350 [elf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 16,37 j176 sp0 f10 L93350 [Vadane] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 23,37 j112 sp0 f10 L93350 [Strikevipers] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 36,37 j112 sp0 f10 L93350 [became] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 43,37 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 47,37 j96 sp0 f10 L93350 [druid] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 53,37 j32 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 56,37 j32 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 60,37 j160 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 67,37 j224 sp0 f10 L93350 [Bird.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,39 j160 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 13 pieces at 2,37 [In 2, the elf Vadane Strikevipers became the druid of The Maroon Bird.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,39 j160 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,39 j32 sp0 f10 L93350 [early] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 15,39 j224 sp0 f10 L93350 [winter] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,39 j96 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 25,39 j160 sp0 f10 L93350 [4,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 28,39 j224 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 32,39 j224 sp0 f10 L93350 [ettin] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 38,39 j32 sp0 f10 L93350 [Tec?k] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 44,39 j32 sp0 f10 L93350 [Gleamplays] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 55,39 j96 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 59,39 j160 sp0 f10 L93350 [Reason] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 66,39 j96 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 69,39 j32 sp0 f10 L93350 [Scribing] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 78,39 j224 sp0 f10 L93350 [became] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 85,39 j96 sp0 f10 L93350 [an] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 88,39 j96 sp0 f10 L93350 [enemy] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,39 j224 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 97,39 j224 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 101,39 j32 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 108,39 j160 sp0 f10 L93350 [Bird.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,41 j160 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 21 pieces at 2,39 [In the early winter of 4, the ettin Tec?k Gleamplays the Reason of Scribing became an enemy of The Maroon Bird.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,41 j160 sp0 f10 L93350 [7,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 8,41 j160 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 12,41 j96 sp0 f10 L93350 [Snake] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 18,41 j160 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 21,41 j160 sp0 f10 L93350 [Portents] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 30,41 j96 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 33,41 j224 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 37,41 j32 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 44,41 j224 sp0 f10 L93350 [Bird] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 49,41 j32 sp0 f10 L93350 [launched] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 58,41 j32 sp0 f10 L93350 [an] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 61,41 j32 sp0 f10 L93350 [expedition] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 72,41 j224 sp0 f10 L93350 [to] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 75,41 j32 sp0 f10 L93350 [reclaim] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 83,41 j32 sp0 f10 L93350 [Honormountain.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,43 j96 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 16 pieces at 2,41 [In 7, The Snake of Portents of The Maroon Bird launched an expedition to reclaim Honormountain.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,43 j160 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,43 j160 sp0 f10 L93350 [late] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 14,43 j160 sp0 f10 L93350 [summer] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 21,43 j96 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 24,43 j96 sp0 f10 L93350 [13,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 28,43 j224 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 32,43 j32 sp0 f10 L93350 [lumbering] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 42,43 j224 sp0 f10 L93350 [horror] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 49,43 j96 sp0 f10 L93350 [One] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 53,43 j96 sp0 f10 L93350 [Deathdusts] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 64,43 j160 sp0 f10 L93350 [became] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 71,43 j160 sp0 f10 L93350 [an] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 74,43 j224 sp0 f10 L93350 [enemy] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 80,43 j160 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 83,43 j224 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 87,43 j32 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,43 j160 sp0 f10 L93350 [Bird.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,45 j96 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 18 pieces at 2,43 [In the late summer of 13, the lumbering horror One Deathdusts became an enemy of The Maroon Bird.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,45 j224 sp0 f10 L93350 [15,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,45 j160 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,45 j160 sp0 f10 L93350 [Snake] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,45 j160 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,45 j224 sp0 f10 L93350 [Portents] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 31,45 j160 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 34,45 j96 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 38,45 j160 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 45,45 j224 sp0 f10 L93350 [Bird] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 50,45 j32 sp0 f10 L93350 [constructed] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 62,45 j160 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 66,45 j32 sp0 f10 L93350 [Snack] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 72,45 j224 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 75,45 j32 sp0 f10 L93350 [Glimmering] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 86,45 j224 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 89,45 j96 sp0 f10 L93350 [Honormountain.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,47 j160 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 17 pieces at 2,45 [In 15, The Snake of Portents of The Maroon Bird constructed The Snack of Glimmering in Honormountain.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,47 j160 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,47 j160 sp0 f10 L93350 [midspring] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,47 j160 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,47 j224 sp0 f10 L93350 [17,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 26,47 j160 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 30,47 j224 sp0 f10 L93350 [hydra] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 36,47 j224 sp0 f10 L93350 [Raunchgolds] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 48,47 j32 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 52,47 j160 sp0 f10 L93350 [Rag] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 56,47 j96 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 59,47 j32 sp0 f10 L93350 [Births] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 66,47 j160 sp0 f10 L93350 [became] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 73,47 j224 sp0 f10 L93350 [an] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 76,47 j32 sp0 f10 L93350 [enemy] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 82,47 j160 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 85,47 j224 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 89,47 j160 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 96,47 j96 sp0 f10 L93350 [Bird.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,49 j32 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 19 pieces at 2,47 [In the midspring of 17, the hydra Raunchgolds the Rag of Births became an enemy of The Maroon Bird.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,49 j96 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,49 j96 sp0 f10 L93350 [early] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 15,49 j224 sp0 f10 L93350 [spring] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,49 j224 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 25,49 j32 sp0 f10 L93350 [20,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 29,49 j32 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 33,49 j96 sp0 f10 L93350 [mate] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 38,49 j96 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 41,49 j96 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 45,49 j160 sp0 f10 L93350 [lumbering] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 55,49 j96 sp0 f10 L93350 [horror] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 62,49 j96 sp0 f10 L93350 [Efami] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 68,49 j224 sp0 f10 L93350 [Romanceleap] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 80,49 j96 sp0 f10 L93350 [became] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 87,49 j224 sp0 f10 L93350 [an] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,49 j224 sp0 f10 L93350 [enemy] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 96,49 j96 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 99,49 j96 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 103,49 j224 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 110,49 j224 sp0 f10 L93350 [Bird.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,51 j160 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 21 pieces at 2,49 [In the early spring of 20, the mate of the lumbering horror Efami Romanceleap became an enemy of The Maroon Bird.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,51 j224 sp0 f10 L93350 [24,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,51 j224 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,51 j32 sp0 f10 L93350 [Sly] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 17,51 j96 sp0 f10 L93350 [Heathers] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 26,51 j224 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 29,51 j32 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 33,51 j32 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 40,51 j96 sp0 f10 L93350 [Bird] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 45,51 j48 sp0 f10 L93350 [founded] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 53,51 j240 sp0 f10 L93350 [Floweraces.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,53 j176 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,51 [In 24, The Sly Heathers of The Maroon Bird founded Floweraces.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,53 j48 sp0 f10 L93350 [25,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,53 j176 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,53 j48 sp0 f10 L93350 [Connected] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 23,53 j48 sp0 f10 L93350 [Cloud] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 29,53 j112 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 32,53 j240 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 36,53 j112 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 43,53 j48 sp0 f10 L93350 [Bird] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 48,53 j240 sp0 f10 L93350 [founded] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 56,53 j112 sp0 f10 L93350 [Fernmother.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,55 j176 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,53 [In 25, The Connected Cloud of The Maroon Bird founded Fernmother.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,55 j112 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,55 j240 sp0 f10 L93350 [early] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 15,55 j48 sp0 f10 L93350 [summer] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,55 j240 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 25,55 j112 sp0 f10 L93350 [26,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 29,55 j240 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 33,55 j48 sp0 f10 L93350 [hydra] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 39,55 j48 sp0 f10 L93350 [Efili] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 45,55 j112 sp0 f10 L93350 [Sterntop] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 54,55 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 58,55 j112 sp0 f10 L93350 [Pride] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 64,55 j176 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 67,55 j48 sp0 f10 L93350 [Matching] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 76,55 j48 sp0 f10 L93350 [became] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 83,55 j176 sp0 f10 L93350 [an] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 86,55 j240 sp0 f10 L93350 [enemy] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 92,55 j240 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 95,55 j240 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 99,55 j176 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 106,55 j48 sp0 f10 L93350 [Bird.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,57 j48 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 21 pieces at 2,55 [In the early summer of 26, the hydra Efili Sterntop the Pride of Matching became an enemy of The Maroon Bird.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,57 j48 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,57 j240 sp0 f10 L93350 [midautumn] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,57 j48 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,57 j240 sp0 f10 L93350 [29,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 26,57 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 30,57 j176 sp0 f10 L93350 [elf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 34,57 j240 sp0 f10 L93350 [Pili] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 39,57 j112 sp0 f10 L93350 [Thundereddweller] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 56,57 j176 sp0 f10 L93350 [fooled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 63,57 j176 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 67,57 j240 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 74,57 j240 sp0 f10 L93350 [Bird] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 79,57 j48 sp0 f10 L93350 [into] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 84,57 j48 sp0 f10 L93350 [believing] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,57 j48 sp0 f10 L93350 [she] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 98,57 j176 sp0 f10 L93350 [was] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 102,57 j112 sp0 f10 L93350 ["the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 107,57 j112 sp0 f10 L93350 [elf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 111,57 j240 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 115,57 j240 sp0 f10 L93350 [monster] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 123,57 j176 sp0 f10 L93350 [slayer] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 130,57 j48 sp0 f10 L93350 [Mafi] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 135,57 j240 sp0 f10 L93350 [Rockgood] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 144,57 j112 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 147,57 j240 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 151,57 j240 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,58 j48 sp0 f10 L93350 [Bird".] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,60 j48 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 28 pieces at 2,57 [In the midautumn of 29, the elf Pili Thundereddweller fooled The Maroon Bird into believing she was "the elf the monster slayer Mafi Rockgood of The Maroon Bird".]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,60 j240 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,60 j240 sp0 f10 L93350 [early] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 15,60 j112 sp0 f10 L93350 [autumn] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,60 j240 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 25,60 j48 sp0 f10 L93350 [33,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 29,60 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 33,60 j48 sp0 f10 L93350 [elf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 37,60 j48 sp0 f10 L93350 [Fale] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 42,60 j112 sp0 f10 L93350 [Tressedgills] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 55,60 j240 sp0 f10 L93350 [fooled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 62,60 j240 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 66,60 j160 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 73,60 j224 sp0 f10 L93350 [Bird] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 78,60 j96 sp0 f10 L93350 [into] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 83,60 j224 sp0 f10 L93350 [believing] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 93,60 j224 sp0 f10 L93350 [she] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 97,60 j96 sp0 f10 L93350 [was] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 101,60 j160 sp0 f10 L93350 ["the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 106,60 j160 sp0 f10 L93350 [elf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 110,60 j224 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 114,60 j160 sp0 f10 L93350 [scholar] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 122,60 j160 sp0 f10 L93350 [Niri] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 127,60 j32 sp0 f10 L93350 [Liferoots] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 137,60 j32 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 140,60 j224 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 144,60 j160 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 151,60 j96 sp0 f10 L93350 [Bird".] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,62 j96 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 28 pieces at 2,60 [In the early autumn of 33, the elf Fale Tressedgills fooled The Maroon Bird into believing she was "the elf the scholar Niri Liferoots of The Maroon Bird".]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,62 j32 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,62 j160 sp0 f10 L93350 [midautumn] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,62 j96 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,62 j160 sp0 f10 L93350 [34,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 26,62 j160 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 30,62 j96 sp0 f10 L93350 [lumbering] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 40,62 j224 sp0 f10 L93350 [horror] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 47,62 j176 sp0 f10 L93350 [Ebr?] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 52,62 j240 sp0 f10 L93350 [Nightumbras] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 64,62 j176 sp0 f10 L93350 [became] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 71,62 j48 sp0 f10 L93350 [an] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 74,62 j112 sp0 f10 L93350 [enemy] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 80,62 j176 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 83,62 j112 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 87,62 j176 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,62 j48 sp0 f10 L93350 [Bird.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,64 j48 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 17 pieces at 2,62 [In the midautumn of 34, the lumbering horror Ebr? Nightumbras became an enemy of The Maroon Bird.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,64 j176 sp0 f10 L93350 [39,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,64 j240 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,64 j176 sp0 f10 L93350 [Roses] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,64 j240 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,64 j176 sp0 f10 L93350 [Splashing] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 32,64 j112 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 35,64 j48 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 39,64 j176 sp0 f10 L93350 [Maroon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 46,64 j176 sp0 f10 L93350 [Bird] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 51,64 j224 sp0 f10 L93350 [founded] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 59,64 j160 sp0 f10 L93350 [Jumpedsling.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+flush 12 pieces at 2,64 [In 39, The Roses of Splashing of The Maroon Bird founded Jumpedsling.]
+==== end of frame 3

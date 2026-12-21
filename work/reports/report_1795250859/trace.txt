@@ -1,0 +1,106 @@
+trace: <hook> x,y j<just> sp<space> f<flag> L<layer> [source] <callers>; -> what was drawn and why
+trace 0 76,20 j99 sp0 fa48ff849 Le3a50 [Select a game type to begin!] <105d191 af4f47 8ff535 9009e9>
+  -> short at 76 [Выберите режим игры!] en28 ru20 full0 budget0 next-startNone rule d1 dict [Select a game type to begin!]
+trace 0 86,23 j112 sp0 fa48ff849 Le3a50 [Fortress] <105d560 af4f47 8ff535 9009e9>
+  -> short at 86 [Крепость] en8 ru8 full0 budget0 next-startNone rule d1 dict [Fortress]
+trace 0 85,26 j112 sp0 fa48ff849 Le3a50 [Adventurer] <105d560 af4f47 8ff535 9009e9>
+  -> full at 85 [Приключенец] en10 ru8 full11 budget26 next-startNone rule d1 dict [Adventurer]
+trace 0 66,38 j112 sp0 f31 Le3a50 [Directly control a single individual or party.] <105e267 af4f47 8ff535 9009e9>
+  -> short at 66 [Напрямую управлять одним лицом или группой.] en46 ru43 full0 budget0 next-startNone rule d1 dict [Directly control a single individual or party.]
+trace 0 66,39 j14 sp0 f31 Le3a50 [] <105e267 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,40 j0 sp0 f31 Le3a50 [Follow destiny or strike out on your own.  ] <105e267 af4f47 8ff535 9009e9>
+  -> short at 66 [Следуйте судьбе или идите своим путём.  ] en43 ru40 full0 budget0 next-startNone rule d2 dict [Follow destiny or strike out on your own.]
+trace 0 66,41 j11 sp0 f31 Le3a50 [Explore, quest, fight, and perform.  Visit your ] <105e267 af4f47 8ff535 9009e9>
+  -> short at 66 [Исследуйте, выполняйте поручения, сражайтесь и выступайте. Visit your ] en48 ru70 full0 budget0 next-startNone rule d4 dict [Explore], d3 dict [Explore, quest, fight, and perform.]
+trace 0 66,42 j11 sp0 f31 Le3a50 [own retired and ruined settlements.  Serve a ] <105e267 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,43 j100 sp0 f31 Le3a50 [deity or become a creature of the night.] <105e267 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 66,44 j0 sp0 f31 Le3a50 [] <105e267 af4f47 8ff535 9009e9>
+flush 2 pieces at 66,42 [own retired and ruined settlements.  Serve a deity or become a creature of the night.]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,45 j0 sp0 f31 Le3a50 [You can play a sequence of fortresses and ] <105e267 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,46 j67 sp0 f31 Le3a50 [adventurers in the same world.  Uncover ] <105e267 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 66,47 j0 sp0 f31 Le3a50 [locations and artifacts for the benefit of your ] <105e267 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 66,48 j0 sp0 f31 Le3a50 [future fortresses.] <105e267 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 86,29 j112 sp0 f31 Le3a50 [Legends] <105d560 af4f47 8ff535 9009e9>
+flush 4 pieces at 66,45 [You can play a sequence of fortresses and adventurers in the same world.  Uncover locations and artifacts for the benefit of your future fortresses.]
+  -> short at 86 [Легенды] en7 ru7 full0 budget0 next-startNone rule d1 dict [Legends]
+trace 0 81,32 j67 sp0 f31 Le3a50 [Back to title menu] <105d446 af4f47 8ff535 9009e9>
+  -> short at 81 [В главное меню] en18 ru14 full0 budget0 next-startNone rule d1 dict [Back to title menu]
+==== end of frame 1
+trace 0 76,20 j108 sp0 fa48ff849 L94010 [Select a game type to begin!] <105d191 af4f47 8ff535 9009e9>
+  -> short at 76 [Выберите режим игры!] en28 ru20 full0 budget0 next-startNone rule d1 dict [Select a game type to begin!]
+trace 0 86,23 j112 sp0 fa48ff849 L94010 [Fortress] <105d560 af4f47 8ff535 9009e9>
+  -> short at 86 [Крепость] en8 ru8 full0 budget0 next-startNone rule d1 dict [Fortress]
+trace 0 85,26 j112 sp0 fa48ff849 L94010 [Adventurer] <105d560 af4f47 8ff535 9009e9>
+  -> full at 85 [Приключенец] en10 ru8 full11 budget26 next-startNone rule d1 dict [Adventurer]
+trace 0 66,38 j112 sp0 f31 L94010 [Directly control a single individual or party.] <105e267 af4f47 8ff535 9009e9>
+  -> short at 66 [Напрямую управлять одним лицом или группой.] en46 ru43 full0 budget0 next-startNone rule d1 dict [Directly control a single individual or party.]
+trace 0 66,39 j14 sp0 f31 L94010 [] <105e267 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,40 j0 sp0 f31 L94010 [Follow destiny or strike out on your own.  ] <105e267 af4f47 8ff535 9009e9>
+  -> short at 66 [Следуйте судьбе или идите своим путём.  ] en43 ru40 full0 budget0 next-startNone rule d2 dict [Follow destiny or strike out on your own.]
+trace 0 66,41 j11 sp0 f31 L94010 [Explore, quest, fight, and perform.  Visit your ] <105e267 af4f47 8ff535 9009e9>
+  -> short at 66 [Исследуйте, выполняйте поручения, сражайтесь и выступайте. Visit your ] en48 ru70 full0 budget0 next-startNone rule d4 dict [Explore], d3 dict [Explore, quest, fight, and perform.]
+trace 0 66,42 j11 sp0 f31 L94010 [own retired and ruined settlements.  Serve a ] <105e267 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,43 j100 sp0 f31 L94010 [deity or become a creature of the night.] <105e267 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 66,44 j0 sp0 f31 L94010 [] <105e267 af4f47 8ff535 9009e9>
+flush 2 pieces at 66,42 [own retired and ruined settlements.  Serve a deity or become a creature of the night.]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,45 j0 sp0 f31 L94010 [You can play a sequence of fortresses and ] <105e267 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,46 j100 sp0 f31 L94010 [adventurers in the same world.  Uncover ] <105e267 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 66,47 j0 sp0 f31 L94010 [locations and artifacts for the benefit of your ] <105e267 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 66,48 j0 sp0 f31 L94010 [future fortresses.] <105e267 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 86,29 j112 sp0 f31 L94010 [Legends] <105d560 af4f47 8ff535 9009e9>
+flush 4 pieces at 66,45 [You can play a sequence of fortresses and adventurers in the same world.  Uncover locations and artifacts for the benefit of your future fortresses.]
+  -> short at 86 [Легенды] en7 ru7 full0 budget0 next-startNone rule d1 dict [Legends]
+trace 0 81,32 j100 sp0 f31 L94010 [Back to title menu] <105d446 af4f47 8ff535 9009e9>
+  -> short at 81 [В главное меню] en18 ru14 full0 budget0 next-startNone rule d1 dict [Back to title menu]
+==== end of frame 2
+trace 0 76,20 j67 sp0 fa48ff849 Le3a50 [Select a game type to begin!] <105d191 af4f47 8ff535 9009e9>
+  -> short at 76 [Выберите режим игры!] en28 ru20 full0 budget0 next-startNone rule d1 dict [Select a game type to begin!]
+trace 0 86,23 j112 sp0 fa48ff849 Le3a50 [Fortress] <105d560 af4f47 8ff535 9009e9>
+  -> short at 86 [Крепость] en8 ru8 full0 budget0 next-startNone rule d1 dict [Fortress]
+trace 0 85,26 j112 sp0 fa48ff849 Le3a50 [Adventurer] <105d560 af4f47 8ff535 9009e9>
+  -> full at 85 [Приключенец] en10 ru8 full11 budget26 next-startNone rule d1 dict [Adventurer]
+trace 0 66,38 j112 sp0 f31 Le3a50 [Directly control a single individual or party.] <105e267 af4f47 8ff535 9009e9>
+  -> short at 66 [Напрямую управлять одним лицом или группой.] en46 ru43 full0 budget0 next-startNone rule d1 dict [Directly control a single individual or party.]
+trace 0 66,39 j14 sp0 f31 Le3a50 [] <105e267 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,40 j0 sp0 f31 Le3a50 [Follow destiny or strike out on your own.  ] <105e267 af4f47 8ff535 9009e9>
+  -> short at 66 [Следуйте судьбе или идите своим путём.  ] en43 ru40 full0 budget0 next-startNone rule d2 dict [Follow destiny or strike out on your own.]
+trace 0 66,41 j11 sp0 f31 Le3a50 [Explore, quest, fight, and perform.  Visit your ] <105e267 af4f47 8ff535 9009e9>
+  -> short at 66 [Исследуйте, выполняйте поручения, сражайтесь и выступайте. Visit your ] en48 ru70 full0 budget0 next-startNone rule d4 dict [Explore], d3 dict [Explore, quest, fight, and perform.]
+trace 0 66,42 j11 sp0 f31 Le3a50 [own retired and ruined settlements.  Serve a ] <105e267 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,43 j67 sp0 f31 Le3a50 [deity or become a creature of the night.] <105e267 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 66,44 j0 sp0 f31 Le3a50 [] <105e267 af4f47 8ff535 9009e9>
+flush 2 pieces at 66,42 [own retired and ruined settlements.  Serve a deity or become a creature of the night.]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,45 j0 sp0 f31 Le3a50 [You can play a sequence of fortresses and ] <105e267 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,46 j67 sp0 f31 Le3a50 [adventurers in the same world.  Uncover ] <105e267 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 66,47 j0 sp0 f31 Le3a50 [locations and artifacts for the benefit of your ] <105e267 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 66,48 j0 sp0 f31 Le3a50 [future fortresses.] <105e267 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 86,29 j112 sp0 f31 Le3a50 [Legends] <105d560 af4f47 8ff535 9009e9>
+flush 4 pieces at 66,45 [You can play a sequence of fortresses and adventurers in the same world.  Uncover locations and artifacts for the benefit of your future fortresses.]
+  -> short at 86 [Легенды] en7 ru7 full0 budget0 next-startNone rule d1 dict [Legends]
+trace 0 81,32 j112 sp0 f31 Le3a50 [Back to title menu] <105d446 af4f47 8ff535 9009e9>
+  -> short at 81 [В главное меню] en18 ru14 full0 budget0 next-startNone rule d1 dict [Back to title menu]
+==== end of frame 3

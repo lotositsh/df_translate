@@ -1,44 +1,45 @@
-# Dwarf Fortress 53.17 Localization
+# dfrus: русификатор Dwarf Fortress (Steam)
 
-A build based on [df-steam-hook-rs](https://github.com/dfint/df-steam-hook-rs) for **Dwarf Fortress 53.17 (Steam)**.
+Русский перевод, который не ломает вёрстку, согласует слова в составных фразах и переключается на английский прямо в игре.
 
-## What's new
+Версия русификатора: **1.2** (2026-12-01).
 
-- fixed Cyrillic letters;
-- proper names;
-- added dictionaries, including template phrases with substituted names and words (`{1}`, `{2}`);
-- new font.
+Поддерживаемая версия игры: **Dwarf Fortress 53.17 (Steam, Windows 64-bit)**. На другой версии русификатор сам отключается, игра запускается на английском, причина пишется в `dfrus\dfrus.log`.
 
-## Important
+## Установка
+1. Закройте игру.
+2. Запустите в папке русификатора:
+   двойной щелчок по `install.cmd` (или `powershell -ExecutionPolicy Bypass -File install.ps1`)
+   Если игра не найдена автоматически, укажите папку: `-GamePath "D:\SteamLibrary\steamapps\common\Dwarf Fortress"`.
+3. Запустите игру как обычно.
 
-The new font comes at a price: **it most likely will not work in ASCII mode (without a tileset).** Please use the Steam version with the regular graphics mode.
+Что делает установщик: кладёт в папку игры `dfhooks_dfrus.dll` и папку `dfrus\`. Если в папке игры нет загрузчика модулей `dfhooks.dll`, добавляет его (это открытый компонент проекта DFHack, лицензия MIT, см. `redist\`). Существующий `dfhooks.dll` не перезаписывается никогда. Файлы самой игры, сырые данные и сохранения не изменяются.
 
-## Installation
+## Удаление
+Закройте игру и запустите `dfrus\uninstall.ps1` в папке игры (или `uninstall.ps1` из папки русификатора). Скрипт возвращает папку игры к состоянию до установки. Если какой-то файл после установки изменился (обновление Steam, DFHack), скрипт его не трогает и сообщает об этом.
 
-Copy the contents of the build into the game folder (next to `Dwarf Fortress.exe`):
+## Переключение языка
+**Ctrl+F2** в любой момент игры: русский <-> английский, без перезапуска. Выбор запоминается в `dfrus\config.txt` (`lang=ru` или `lang=en`). Сохранения от языка не зависят: перевод подставляется только при выводе на экран.
 
-```
-Dwarf Fortress/
-  dfhooks_dfint.dll
-  data/art/curses_640x300.png     font
-  dfint-data/                     dictionaries and settings
-```
+**Ctrl+F3**: перевод боевых сообщений (удары, раны, уклонения в отчётах и журнале боя) отдельно от остального интерфейса. По умолчанию они переведены; после нажатия показываются на английском, весь остальной текст остаётся русским. Выбор запоминается в `dfrus\config.txt` (`combat=ru` или `combat=en`).
 
-If you use DFHack, do not overwrite its `dfhooks.dll`.
+После переключения в левом верхнем углу на две секунды появляется метка с текущим состоянием.
 
-To go back to English, delete the added files and restore the original font through Steam: Properties → Installed Files → Verify integrity of game files.
+## Отчёт об ошибке
+Увидели неверную строку (английский текст, обрезанное слово, текст за рамкой) — наведите на неё курсор, если это подсказка, и нажмите **Ctrl+F10**. Русификатор создаст папку `dfrus\report_<число>\` в папке игры: текст экрана (`screen.txt`, `top.txt`), слои (`layers.txt`) и запись трёх следующих кадров (`trace.txt`: какая строка откуда нарисована, каким правилом переведена, почему сокращена). Пришлите эту папку целиком вместо скриншота. Клавиша не занята ни игрой, ни DFHack.
 
-## Issues
+## DFHack
+DFHack не нужен, но работает вместе с русификатором. Инструменты DFHack читают память игры, а там текст остаётся английским; затронуты только те, что читают текст с экрана. Интерфейс самого DFHack не переводится.
 
-If something is still in English, set `log_level = 1` in `dfint-data/config.toml`, run the game and send `dfint-data/dfint-log.log`. The `MISS` lines in it show untranslated phrases.
+## Имена
+Сгенерированные имена (дварфы, эльфы, гоблины, люди, крепости, цивилизации, места, артефакты) пишутся кириллицей: «Урист Кадолгешуд». Прозвища и названия переводятся по смыслу, каждое слово с заглавной; названия мест и книг в кавычках «…». Имена склоняются по правилам русского языка.
 
-## ❤️ Support the Project
+## Известные ограничения
+- Классический ASCII-режим отображения не поддерживается: часть символов псевдографики занята кириллицей, пока включён русский язык.
+- Поиск и поля ввода работают по английскому тексту игры.
+- Перевод никогда не обрезается и не сокращается: если полный русский текст не помещается в поле, там остаётся английский (например, Hard, Death, Sand в узких полях). Непереведённые строки тоже остаются английскими.
+- Сообщения о персонажах, названных по имени, построены без форм рода: игра не передаёт пол вместе с именем, а ошибочное окончание хуже нейтральной фразы («Urist McAxe: гибель в бою.»). Для животных и описаний с «он/она» род соблюдается.
+- Цветные слова внутри длинных текстов справки после перевода показываются одним цветом.
+- После обновления игры русификатор отключается до выхода обновления под новую версию.
 
-If you find this project useful and would like to support its development, donations are appreciated.
-
-
-### Tron (TRX)
-
-```
-TCDS3V5V7rWuxdab9SLCDRXz7LTwZKMzfB
-```
+Состояние перевода и проверок: `PLAN.md` (история до 2026-11-20: `docs/PROGRESS.md`).

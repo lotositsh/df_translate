@@ -1,0 +1,343 @@
+trace: <hook> x,y j<just> sp<space> f<flag> L<layer> [source] <callers>; -> what was drawn and why
+trace 0 18,0 j0 sp0 f5 L8d020 [Mengamas] <3fc6c1 8d66ab af4f47 8ff535 9009e9>
+  -> short at 18 [Менгамас] en8 ru8 full0 budget0 next-startNone rule 
+trace 0 18,1 j0 sp0 f5 L8d020 [Lashdepth] <3fc7a9 8d66ab af4f47 8ff535 9009e9>
+  -> short at 18 [«Глубина плети»] en9 ru15 full0 budget0 next-startNone rule 
+trace 0 18,2 j0 sp0 f5 L8d020 [Outpost] <3fc872 8d66ab af4f47 8ff535 9009e9>
+  -> short at 18 [Форпост] en7 ru7 full0 budget0 next-startNone rule d1 dict [Outpost]
+trace 0 38,0 j0 sp0 f5 L8d020 [Pop] <3fcc03 8d66ab af4f47 8ff535 9009e9>
+trace 0 40,2 j0 sp0 f5 L8d020 [7] <3fcc6e 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 43,2 j0 sp0 f5 L8d020 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 46,2 j0 sp0 f5 L8d020 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 49,2 j0 sp0 f5 L8d020 [1] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 52,2 j0 sp0 f5 L8d020 [6] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 55,2 j0 sp0 f5 L8d020 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 58,2 j0 sp0 f5 L8d020 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 61,2 j0 sp0 f5 L8d020 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 75,0 j0 sp0 f5 L8d020 [Food] <3fd07b 8d66ab af4f47 8ff535 9009e9>
+  -> short at 75 [Еда] en4 ru3 full0 budget0 next-startNone rule d1 dict [Food]
+trace 0 76,2 j0 sp0 f5 L8d020 [~50] <3fd752 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 81,0 j0 sp0 f5 L8d020 [Drink] <3fd173 8d66ab af4f47 8ff535 9009e9>
+flush 1 pieces at 76,2 [~50]
+  -> short at 81 [Питьё] en5 ru5 full0 budget0 next-startNone rule d1 dict [Drink]
+trace 0 83,2 j0 sp0 f5 L8d020 [~60] <3fd752 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,1 j0 sp0 f5 L8d020 [Stocks] <3fd7cd 8d66ab af4f47 8ff535 9009e9>
+flush 1 pieces at 83,2 [~60]
+  -> short at 66 [Запасы] en6 ru6 full0 budget0 next-startNone rule d1 dict [Stocks]
+trace 0 97,0 j0 sp0 f5 L8d020 [19th Granite] <3fd964 8d66ab af4f47 8ff535 9009e9>
+  -> short at 97 [19 гранита] en12 ru10 full0 budget0 next-startNone rule d1 pattern #19328 [{1}th Granite]
+trace 0 97,1 j0 sp0 f5 L8d020 [Early Spring] <3fda4b 8d66ab af4f47 8ff535 9009e9>
+  -> short at 97 [Начало весны] en12 ru12 full0 budget0 next-startNone rule d1 pattern #20093 [Early Spring]
+trace 0 97,2 j0 sp0 f5 L8d020 [Year 100] <3fdaa0 8d66ab af4f47 8ff535 9009e9>
+  -> short at 97 [Год 100] en8 ru7 full0 budget0 next-startNone rule d1 pattern #20105 [Year {1}]
+trace 0 132,16 j0 sp0 f5 L8d020 [Elevation 1] <3fedc1 8d66ab af4f47 8ff535 9009e9>
+  -> short at 132 [Высота 1] en11 ru8 full0 budget0 next-startNone rule d1 pattern #16301 [Elevation {1}]
+trace 0 66,6 j0 sp0 fc L8d020 [Lorbam Ethabtulon, Peasant] <15d28f 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 66 [Лорбам Этабтулон, Крестьянин] en26 ru28 full0 budget0 next-startNone rule d2 dict [Peasant], d1 pattern #21760 [{1}, {2}]
+trace 0 67,7 j0 sp0 fc L8d020 [Lorbam Rinsedroads] <15d89d 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 67 [Лорбам Ополоснутые Дороги] en18 ru25 full0 budget0 next-startNone rule 
+trace 0 66,9 j111 sp0 f71bf0904 L8d020 [No job] <13a9696 15ed6e 403aa6 8d66ab af4f47 8ff535>
+  -> full at 66 [Нет задания] en6 ru5 full11 budget41 next-startNone rule d1 dict [No job]
+trace 2 55,15 j0 sp0 f8 L8d020 [Overview] <160fb2 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 55 [Обзор] en8 ru5 full0 budget0 next-startNone rule d1 dict [Overview]
+trace 2 55,16 j0 sp0 f10 L8d020 [Overview] <160fb2 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 55 [Обзор] en8 ru5 full0 budget0 next-startNone rule d1 dict [Overview]
+trace 2 66,15 j0 sp0 f8 L8d020 [Items] <161000 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 66 [Вещи] en5 ru4 full8 budget5 next-startNone rule d1 dict [Items]
+trace 2 66,16 j0 sp0 f10 L8d020 [Items] <161000 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 66 [Вещи] en5 ru4 full8 budget5 next-startNone rule d1 dict [Items]
+trace 2 74,15 j0 sp0 f8 L8d020 [Health] <16104e 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 74 [Раны] en6 ru4 full0 budget0 next-startNone rule d1 dict [Health]
+trace 2 74,16 j0 sp0 f10 L8d020 [Health] <16104e 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 74 [Раны] en6 ru4 full0 budget0 next-startNone rule d1 dict [Health]
+trace 2 83,15 j0 sp0 f8 L8d020 [Skills] <16109c 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 83 [Навыки] en6 ru6 full0 budget0 next-startNone rule d1 dict [Skills]
+trace 2 83,16 j0 sp0 f10 L8d020 [Skills] <16109c 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 83 [Навыки] en6 ru6 full0 budget0 next-startNone rule d1 dict [Skills]
+trace 2 92,15 j0 sp0 f8 L8d020 [Rooms] <1610ea 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 5) at 92 en5 ru7 next-startNone rule d1 dict [Rooms]
+trace 2 92,16 j0 sp0 f10 L8d020 [Rooms] <1610ea 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 5) at 92 en5 ru7 next-startNone rule d1 dict [Rooms]
+trace 2 100,15 j0 sp0 f8 L8d020 [Labor] <161138 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 100 [Труд] en5 ru4 full6 budget5 next-startNone rule d1 dict [Labor]
+trace 2 100,16 j0 sp0 f10 L8d020 [Labor] <161138 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 100 [Труд] en5 ru4 full6 budget5 next-startNone rule d1 dict [Labor]
+trace 2 55,13 j0 sp0 f8 L8d020 [Relations] <161186 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 55 [Отношения] en9 ru9 full0 budget0 next-startNone rule d1 dict [Relations]
+trace 2 55,14 j0 sp0 f10 L8d020 [Relations] <161186 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 55 [Отношения] en9 ru9 full0 budget0 next-startNone rule d1 dict [Relations]
+trace 2 67,13 j0 sp0 f8 L8d020 [Groups] <1611d4 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 67 [Группы] en6 ru6 full0 budget0 next-startNone rule d1 dict [Groups]
+trace 2 67,14 j0 sp0 f10 L8d020 [Groups] <1611d4 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 67 [Группы] en6 ru6 full0 budget0 next-startNone rule d1 dict [Groups]
+trace 2 76,13 j0 sp0 f8 L8d020 [Military] <161222 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 76 [Войска] en8 ru6 full0 budget0 next-startNone rule d1 dict [Military]
+trace 2 76,14 j0 sp0 f10 L8d020 [Military] <161222 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 76 [Войска] en8 ru6 full0 budget0 next-startNone rule d1 dict [Military]
+trace 2 87,13 j0 sp0 f8 L8d020 [Thoughts] <161270 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 87 [Мысли] en8 ru5 full0 budget0 next-startNone rule d1 dict [Thoughts]
+trace 2 87,14 j0 sp0 f10 L8d020 [Thoughts] <161270 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 87 [Мысли] en8 ru5 full0 budget0 next-startNone rule d1 dict [Thoughts]
+trace 2 98,13 j0 sp0 f8 L8d020 [Personality] <1612bb 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 98 [Характер] en11 ru8 full0 budget0 next-startNone rule d1 dict [Personality]
+trace 2 98,14 j0 sp0 f10 L8d020 [Personality] <1612bb 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 98 [Характер] en11 ru8 full0 budget0 next-startNone rule d1 dict [Personality]
+trace 2 55,17 j0 sp0 f8 L8d020 [Labor] <16ede3 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 55 [Труд] en5 ru4 full6 budget5 next-startNone rule d1 dict [Labor]
+trace 2 55,18 j0 sp0 f10 L8d020 [Labor] <16ede3 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 55 [Труд] en5 ru4 full6 budget5 next-startNone rule d1 dict [Labor]
+trace 2 63,17 j0 sp0 f8 L8d020 [Combat] <16ee31 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 63 [Бой] en6 ru3 full0 budget0 next-startNone rule d1 dict [Combat]
+trace 2 63,18 j0 sp0 f10 L8d020 [Combat] <16ee31 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 63 [Бой] en6 ru3 full0 budget0 next-startNone rule d1 dict [Combat]
+trace 2 72,17 j0 sp0 f8 L8d020 [Social] <16ee7f 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 6) at 72 en6 ru7 next-startNone rule d1 dict [Social]
+trace 2 72,18 j0 sp0 f10 L8d020 [Social] <16ee7f 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 6) at 72 en6 ru7 next-startNone rule d1 dict [Social]
+trace 2 81,17 j0 sp0 f8 L8d020 [Other skills] <16eecd 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 81 [Иные навыки] en12 ru11 full13 budget12 next-startNone rule d1 dict [Other skills]
+trace 2 81,18 j0 sp0 f10 L8d020 [Other skills] <16eecd 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 81 [Иные навыки] en12 ru11 full13 budget12 next-startNone rule d1 dict [Other skills]
+trace 2 96,17 j0 sp0 f8 L8d020 [Knowledge] <16ef18 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 96 [Знания] en9 ru6 full0 budget0 next-startNone rule d1 dict [Knowledge]
+trace 2 96,18 j0 sp0 f10 L8d020 [Knowledge] <16ef18 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 96 [Знания] en9 ru6 full0 budget0 next-startNone rule d1 dict [Knowledge]
+==== end of frame 1
+trace 0 18,0 j0 sp0 f5 L547a0 [Mengamas] <3fc6c1 8d66ab af4f47 8ff535 9009e9>
+  -> short at 18 [Менгамас] en8 ru8 full0 budget0 next-startNone rule 
+trace 0 18,1 j0 sp0 f5 L547a0 [Lashdepth] <3fc7a9 8d66ab af4f47 8ff535 9009e9>
+  -> short at 18 [«Глубина плети»] en9 ru15 full0 budget0 next-startNone rule 
+trace 0 18,2 j0 sp0 f5 L547a0 [Outpost] <3fc872 8d66ab af4f47 8ff535 9009e9>
+  -> short at 18 [Форпост] en7 ru7 full0 budget0 next-startNone rule d1 dict [Outpost]
+trace 0 38,0 j0 sp0 f5 L547a0 [Pop] <3fcc03 8d66ab af4f47 8ff535 9009e9>
+trace 0 40,2 j0 sp0 f5 L547a0 [7] <3fcc6e 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 43,2 j0 sp0 f5 L547a0 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 46,2 j0 sp0 f5 L547a0 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 49,2 j0 sp0 f5 L547a0 [1] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 52,2 j0 sp0 f5 L547a0 [6] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 55,2 j0 sp0 f5 L547a0 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 58,2 j0 sp0 f5 L547a0 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 61,2 j0 sp0 f5 L547a0 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 75,0 j0 sp0 f5 L547a0 [Food] <3fd07b 8d66ab af4f47 8ff535 9009e9>
+  -> short at 75 [Еда] en4 ru3 full0 budget0 next-startNone rule d1 dict [Food]
+trace 0 76,2 j0 sp0 f5 L547a0 [~50] <3fd752 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 81,0 j0 sp0 f5 L547a0 [Drink] <3fd173 8d66ab af4f47 8ff535 9009e9>
+flush 1 pieces at 76,2 [~50]
+  -> short at 81 [Питьё] en5 ru5 full0 budget0 next-startNone rule d1 dict [Drink]
+trace 0 83,2 j0 sp0 f5 L547a0 [~60] <3fd752 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,1 j0 sp0 f5 L547a0 [Stocks] <3fd7cd 8d66ab af4f47 8ff535 9009e9>
+flush 1 pieces at 83,2 [~60]
+  -> short at 66 [Запасы] en6 ru6 full0 budget0 next-startNone rule d1 dict [Stocks]
+trace 0 97,0 j0 sp0 f5 L547a0 [19th Granite] <3fd964 8d66ab af4f47 8ff535 9009e9>
+  -> short at 97 [19 гранита] en12 ru10 full0 budget0 next-startNone rule d1 pattern #19328 [{1}th Granite]
+trace 0 97,1 j0 sp0 f5 L547a0 [Early Spring] <3fda4b 8d66ab af4f47 8ff535 9009e9>
+  -> short at 97 [Начало весны] en12 ru12 full0 budget0 next-startNone rule d1 pattern #20093 [Early Spring]
+trace 0 97,2 j0 sp0 f5 L547a0 [Year 100] <3fdaa0 8d66ab af4f47 8ff535 9009e9>
+  -> short at 97 [Год 100] en8 ru7 full0 budget0 next-startNone rule d1 pattern #20105 [Year {1}]
+trace 0 132,16 j0 sp0 f5 L547a0 [Elevation 1] <3fedc1 8d66ab af4f47 8ff535 9009e9>
+  -> short at 132 [Высота 1] en11 ru8 full0 budget0 next-startNone rule d1 pattern #16301 [Elevation {1}]
+trace 0 66,6 j0 sp0 fc L547a0 [Lorbam Ethabtulon, Peasant] <15d28f 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 66 [Лорбам Этабтулон, Крестьянин] en26 ru28 full0 budget0 next-startNone rule d2 dict [Peasant], d1 pattern #21760 [{1}, {2}]
+trace 0 67,7 j0 sp0 fc L547a0 [Lorbam Rinsedroads] <15d89d 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 67 [Лорбам Ополоснутые Дороги] en18 ru25 full0 budget0 next-startNone rule 
+trace 0 66,9 j111 sp0 f71bf0904 L547a0 [No job] <13a9696 15ed6e 403aa6 8d66ab af4f47 8ff535>
+  -> full at 66 [Нет задания] en6 ru5 full11 budget41 next-startNone rule d1 dict [No job]
+trace 2 55,15 j0 sp0 f8 L547a0 [Overview] <160fb2 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 55 [Обзор] en8 ru5 full0 budget0 next-startNone rule d1 dict [Overview]
+trace 2 55,16 j0 sp0 f10 L547a0 [Overview] <160fb2 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 55 [Обзор] en8 ru5 full0 budget0 next-startNone rule d1 dict [Overview]
+trace 2 66,15 j0 sp0 f8 L547a0 [Items] <161000 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 66 [Вещи] en5 ru4 full8 budget5 next-startNone rule d1 dict [Items]
+trace 2 66,16 j0 sp0 f10 L547a0 [Items] <161000 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 66 [Вещи] en5 ru4 full8 budget5 next-startNone rule d1 dict [Items]
+trace 2 74,15 j0 sp0 f8 L547a0 [Health] <16104e 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 74 [Раны] en6 ru4 full0 budget0 next-startNone rule d1 dict [Health]
+trace 2 74,16 j0 sp0 f10 L547a0 [Health] <16104e 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 74 [Раны] en6 ru4 full0 budget0 next-startNone rule d1 dict [Health]
+trace 2 83,15 j0 sp0 f8 L547a0 [Skills] <16109c 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 83 [Навыки] en6 ru6 full0 budget0 next-startNone rule d1 dict [Skills]
+trace 2 83,16 j0 sp0 f10 L547a0 [Skills] <16109c 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 83 [Навыки] en6 ru6 full0 budget0 next-startNone rule d1 dict [Skills]
+trace 2 92,15 j0 sp0 f8 L547a0 [Rooms] <1610ea 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 5) at 92 en5 ru7 next-startNone rule d1 dict [Rooms]
+trace 2 92,16 j0 sp0 f10 L547a0 [Rooms] <1610ea 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 5) at 92 en5 ru7 next-startNone rule d1 dict [Rooms]
+trace 2 100,15 j0 sp0 f8 L547a0 [Labor] <161138 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 100 [Труд] en5 ru4 full6 budget5 next-startNone rule d1 dict [Labor]
+trace 2 100,16 j0 sp0 f10 L547a0 [Labor] <161138 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 100 [Труд] en5 ru4 full6 budget5 next-startNone rule d1 dict [Labor]
+trace 2 55,13 j0 sp0 f8 L547a0 [Relations] <161186 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 55 [Отношения] en9 ru9 full0 budget0 next-startNone rule d1 dict [Relations]
+trace 2 55,14 j0 sp0 f10 L547a0 [Relations] <161186 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 55 [Отношения] en9 ru9 full0 budget0 next-startNone rule d1 dict [Relations]
+trace 2 67,13 j0 sp0 f8 L547a0 [Groups] <1611d4 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 67 [Группы] en6 ru6 full0 budget0 next-startNone rule d1 dict [Groups]
+trace 2 67,14 j0 sp0 f10 L547a0 [Groups] <1611d4 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 67 [Группы] en6 ru6 full0 budget0 next-startNone rule d1 dict [Groups]
+trace 2 76,13 j0 sp0 f8 L547a0 [Military] <161222 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 76 [Войска] en8 ru6 full0 budget0 next-startNone rule d1 dict [Military]
+trace 2 76,14 j0 sp0 f10 L547a0 [Military] <161222 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 76 [Войска] en8 ru6 full0 budget0 next-startNone rule d1 dict [Military]
+trace 2 87,13 j0 sp0 f8 L547a0 [Thoughts] <161270 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 87 [Мысли] en8 ru5 full0 budget0 next-startNone rule d1 dict [Thoughts]
+trace 2 87,14 j0 sp0 f10 L547a0 [Thoughts] <161270 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 87 [Мысли] en8 ru5 full0 budget0 next-startNone rule d1 dict [Thoughts]
+trace 2 98,13 j0 sp0 f8 L547a0 [Personality] <1612bb 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 98 [Характер] en11 ru8 full0 budget0 next-startNone rule d1 dict [Personality]
+trace 2 98,14 j0 sp0 f10 L547a0 [Personality] <1612bb 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 98 [Характер] en11 ru8 full0 budget0 next-startNone rule d1 dict [Personality]
+trace 2 55,17 j0 sp0 f8 L547a0 [Labor] <16ede3 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 55 [Труд] en5 ru4 full6 budget5 next-startNone rule d1 dict [Labor]
+trace 2 55,18 j0 sp0 f10 L547a0 [Labor] <16ede3 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 55 [Труд] en5 ru4 full6 budget5 next-startNone rule d1 dict [Labor]
+trace 2 63,17 j0 sp0 f8 L547a0 [Combat] <16ee31 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 63 [Бой] en6 ru3 full0 budget0 next-startNone rule d1 dict [Combat]
+trace 2 63,18 j0 sp0 f10 L547a0 [Combat] <16ee31 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 63 [Бой] en6 ru3 full0 budget0 next-startNone rule d1 dict [Combat]
+trace 2 72,17 j0 sp0 f8 L547a0 [Social] <16ee7f 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 6) at 72 en6 ru7 next-startNone rule d1 dict [Social]
+trace 2 72,18 j0 sp0 f10 L547a0 [Social] <16ee7f 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 6) at 72 en6 ru7 next-startNone rule d1 dict [Social]
+trace 2 81,17 j0 sp0 f8 L547a0 [Other skills] <16eecd 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 81 [Иные навыки] en12 ru11 full13 budget12 next-startNone rule d1 dict [Other skills]
+trace 2 81,18 j0 sp0 f10 L547a0 [Other skills] <16eecd 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 81 [Иные навыки] en12 ru11 full13 budget12 next-startNone rule d1 dict [Other skills]
+trace 2 96,17 j0 sp0 f8 L547a0 [Knowledge] <16ef18 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 96 [Знания] en9 ru6 full0 budget0 next-startNone rule d1 dict [Knowledge]
+trace 2 96,18 j0 sp0 f10 L547a0 [Knowledge] <16ef18 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 96 [Знания] en9 ru6 full0 budget0 next-startNone rule d1 dict [Knowledge]
+==== end of frame 2
+trace 0 18,0 j0 sp0 f5 L8d020 [Mengamas] <3fc6c1 8d66ab af4f47 8ff535 9009e9>
+  -> short at 18 [Менгамас] en8 ru8 full0 budget0 next-startNone rule 
+trace 0 18,1 j0 sp0 f5 L8d020 [Lashdepth] <3fc7a9 8d66ab af4f47 8ff535 9009e9>
+  -> short at 18 [«Глубина плети»] en9 ru15 full0 budget0 next-startNone rule 
+trace 0 18,2 j0 sp0 f5 L8d020 [Outpost] <3fc872 8d66ab af4f47 8ff535 9009e9>
+  -> short at 18 [Форпост] en7 ru7 full0 budget0 next-startNone rule d1 dict [Outpost]
+trace 0 38,0 j0 sp0 f5 L8d020 [Pop] <3fcc03 8d66ab af4f47 8ff535 9009e9>
+trace 0 40,2 j0 sp0 f5 L8d020 [7] <3fcc6e 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 43,2 j0 sp0 f5 L8d020 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 46,2 j0 sp0 f5 L8d020 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 49,2 j0 sp0 f5 L8d020 [1] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 52,2 j0 sp0 f5 L8d020 [6] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 55,2 j0 sp0 f5 L8d020 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 58,2 j0 sp0 f5 L8d020 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 61,2 j0 sp0 f5 L8d020 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 75,0 j0 sp0 f5 L8d020 [Food] <3fd07b 8d66ab af4f47 8ff535 9009e9>
+  -> short at 75 [Еда] en4 ru3 full0 budget0 next-startNone rule d1 dict [Food]
+trace 0 76,2 j0 sp0 f5 L8d020 [~50] <3fd752 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 81,0 j0 sp0 f5 L8d020 [Drink] <3fd173 8d66ab af4f47 8ff535 9009e9>
+flush 1 pieces at 76,2 [~50]
+  -> short at 81 [Питьё] en5 ru5 full0 budget0 next-startNone rule d1 dict [Drink]
+trace 0 83,2 j0 sp0 f5 L8d020 [~60] <3fd752 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,1 j0 sp0 f5 L8d020 [Stocks] <3fd7cd 8d66ab af4f47 8ff535 9009e9>
+flush 1 pieces at 83,2 [~60]
+  -> short at 66 [Запасы] en6 ru6 full0 budget0 next-startNone rule d1 dict [Stocks]
+trace 0 97,0 j0 sp0 f5 L8d020 [19th Granite] <3fd964 8d66ab af4f47 8ff535 9009e9>
+  -> short at 97 [19 гранита] en12 ru10 full0 budget0 next-startNone rule d1 pattern #19328 [{1}th Granite]
+trace 0 97,1 j0 sp0 f5 L8d020 [Early Spring] <3fda4b 8d66ab af4f47 8ff535 9009e9>
+  -> short at 97 [Начало весны] en12 ru12 full0 budget0 next-startNone rule d1 pattern #20093 [Early Spring]
+trace 0 97,2 j0 sp0 f5 L8d020 [Year 100] <3fdaa0 8d66ab af4f47 8ff535 9009e9>
+  -> short at 97 [Год 100] en8 ru7 full0 budget0 next-startNone rule d1 pattern #20105 [Year {1}]
+trace 0 132,16 j0 sp0 f5 L8d020 [Elevation 1] <3fedc1 8d66ab af4f47 8ff535 9009e9>
+  -> short at 132 [Высота 1] en11 ru8 full0 budget0 next-startNone rule d1 pattern #16301 [Elevation {1}]
+trace 0 66,6 j0 sp0 fc L8d020 [Lorbam Ethabtulon, Peasant] <15d28f 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 66 [Лорбам Этабтулон, Крестьянин] en26 ru28 full0 budget0 next-startNone rule d2 dict [Peasant], d1 pattern #21760 [{1}, {2}]
+trace 0 67,7 j0 sp0 fc L8d020 [Lorbam Rinsedroads] <15d89d 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 67 [Лорбам Ополоснутые Дороги] en18 ru25 full0 budget0 next-startNone rule 
+trace 0 66,9 j111 sp0 f71bf0904 L8d020 [No job] <13a9696 15ed6e 403aa6 8d66ab af4f47 8ff535>
+  -> full at 66 [Нет задания] en6 ru5 full11 budget41 next-startNone rule d1 dict [No job]
+trace 2 55,15 j0 sp0 f8 L8d020 [Overview] <160fb2 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 55 [Обзор] en8 ru5 full0 budget0 next-startNone rule d1 dict [Overview]
+trace 2 55,16 j0 sp0 f10 L8d020 [Overview] <160fb2 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 55 [Обзор] en8 ru5 full0 budget0 next-startNone rule d1 dict [Overview]
+trace 2 66,15 j0 sp0 f8 L8d020 [Items] <161000 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 66 [Вещи] en5 ru4 full8 budget5 next-startNone rule d1 dict [Items]
+trace 2 66,16 j0 sp0 f10 L8d020 [Items] <161000 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 66 [Вещи] en5 ru4 full8 budget5 next-startNone rule d1 dict [Items]
+trace 2 74,15 j0 sp0 f8 L8d020 [Health] <16104e 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 74 [Раны] en6 ru4 full0 budget0 next-startNone rule d1 dict [Health]
+trace 2 74,16 j0 sp0 f10 L8d020 [Health] <16104e 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 74 [Раны] en6 ru4 full0 budget0 next-startNone rule d1 dict [Health]
+trace 2 83,15 j0 sp0 f8 L8d020 [Skills] <16109c 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 83 [Навыки] en6 ru6 full0 budget0 next-startNone rule d1 dict [Skills]
+trace 2 83,16 j0 sp0 f10 L8d020 [Skills] <16109c 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 83 [Навыки] en6 ru6 full0 budget0 next-startNone rule d1 dict [Skills]
+trace 2 92,15 j0 sp0 f8 L8d020 [Rooms] <1610ea 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 5) at 92 en5 ru7 next-startNone rule d1 dict [Rooms]
+trace 2 92,16 j0 sp0 f10 L8d020 [Rooms] <1610ea 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 5) at 92 en5 ru7 next-startNone rule d1 dict [Rooms]
+trace 2 100,15 j0 sp0 f8 L8d020 [Labor] <161138 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 100 [Труд] en5 ru4 full6 budget5 next-startNone rule d1 dict [Labor]
+trace 2 100,16 j0 sp0 f10 L8d020 [Labor] <161138 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 100 [Труд] en5 ru4 full6 budget5 next-startNone rule d1 dict [Labor]
+trace 2 55,13 j0 sp0 f8 L8d020 [Relations] <161186 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 55 [Отношения] en9 ru9 full0 budget0 next-startNone rule d1 dict [Relations]
+trace 2 55,14 j0 sp0 f10 L8d020 [Relations] <161186 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 55 [Отношения] en9 ru9 full0 budget0 next-startNone rule d1 dict [Relations]
+trace 2 67,13 j0 sp0 f8 L8d020 [Groups] <1611d4 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 67 [Группы] en6 ru6 full0 budget0 next-startNone rule d1 dict [Groups]
+trace 2 67,14 j0 sp0 f10 L8d020 [Groups] <1611d4 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 67 [Группы] en6 ru6 full0 budget0 next-startNone rule d1 dict [Groups]
+trace 2 76,13 j0 sp0 f8 L8d020 [Military] <161222 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 76 [Войска] en8 ru6 full0 budget0 next-startNone rule d1 dict [Military]
+trace 2 76,14 j0 sp0 f10 L8d020 [Military] <161222 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 76 [Войска] en8 ru6 full0 budget0 next-startNone rule d1 dict [Military]
+trace 2 87,13 j0 sp0 f8 L8d020 [Thoughts] <161270 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 87 [Мысли] en8 ru5 full0 budget0 next-startNone rule d1 dict [Thoughts]
+trace 2 87,14 j0 sp0 f10 L8d020 [Thoughts] <161270 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 87 [Мысли] en8 ru5 full0 budget0 next-startNone rule d1 dict [Thoughts]
+trace 2 98,13 j0 sp0 f8 L8d020 [Personality] <1612bb 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 98 [Характер] en11 ru8 full0 budget0 next-startNone rule d1 dict [Personality]
+trace 2 98,14 j0 sp0 f10 L8d020 [Personality] <1612bb 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 98 [Характер] en11 ru8 full0 budget0 next-startNone rule d1 dict [Personality]
+trace 2 55,17 j0 sp0 f8 L8d020 [Labor] <16ede3 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 55 [Труд] en5 ru4 full6 budget5 next-startNone rule d1 dict [Labor]
+trace 2 55,18 j0 sp0 f10 L8d020 [Labor] <16ede3 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 55 [Труд] en5 ru4 full6 budget5 next-startNone rule d1 dict [Labor]
+trace 2 63,17 j0 sp0 f8 L8d020 [Combat] <16ee31 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 63 [Бой] en6 ru3 full0 budget0 next-startNone rule d1 dict [Combat]
+trace 2 63,18 j0 sp0 f10 L8d020 [Combat] <16ee31 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 63 [Бой] en6 ru3 full0 budget0 next-startNone rule d1 dict [Combat]
+trace 2 72,17 j0 sp0 f8 L8d020 [Social] <16ee7f 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 6) at 72 en6 ru7 next-startNone rule d1 dict [Social]
+trace 2 72,18 j0 sp0 f10 L8d020 [Social] <16ee7f 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 6) at 72 en6 ru7 next-startNone rule d1 dict [Social]
+trace 2 81,17 j0 sp0 f8 L8d020 [Other skills] <16eecd 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 81 [Иные навыки] en12 ru11 full13 budget12 next-startNone rule d1 dict [Other skills]
+trace 2 81,18 j0 sp0 f10 L8d020 [Other skills] <16eecd 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 81 [Иные навыки] en12 ru11 full13 budget12 next-startNone rule d1 dict [Other skills]
+trace 2 96,17 j0 sp0 f8 L8d020 [Knowledge] <16ef18 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 96 [Знания] en9 ru6 full0 budget0 next-startNone rule d1 dict [Knowledge]
+trace 2 96,18 j0 sp0 f10 L8d020 [Knowledge] <16ef18 403aa6 8d66ab af4f47 8ff535 9009e9>
+  -> short at 96 [Знания] en9 ru6 full0 budget0 next-startNone rule d1 dict [Knowledge]
+==== end of frame 3

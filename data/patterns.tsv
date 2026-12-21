@@ -1,0 +1,397 @@
+# en pattern with slots {id:np|any|num}	ru template: {id}, {id:case[,cap]}, {id?m|f|n|pl}
+# job names in cancel announcements: "Construct Bed" is a job, not a bed of a construct
+Construct {1:np}	Изготовить: {1:nom}
+Dig	Копать
+History Seed: {1:any}	Семя истории: {1}
+The {1:np} attacks the {2:np}!	{1:nom,cap} {1?атакует|атакует|атакует|атакуют} {2:acc}!
+# third column: flags (c = centered line)
+Histories of {1:np} and {2:np}	Истории {1:gen} и {2:gen}	c
+# arena/unit lists: name, then a sex symbol or other tail ("Aardvark, ")
+# arena side panel (drawn in pieces, joined by the hook)
+Elevation {1:num}	Высота {1}
+Morale/Fear Off	Мораль/страх: выключены
+Morale/Fear On	Мораль/страх: включены
+# skill not learned (arena creature skills tab)
+Not {1:tr}	{1}: нет
+Hotkey: {1:any}	Клавиша: {1}
+# settings screen
+Range: {1:num} to {2:num}	Диапазон: {1}-{2}
+Track playing: {1:any}	Сейчас играет: {1}
+Desired grid height for scaling (default = {1:num})	Желаемая высота сетки (по умолчанию {1})
+Desired grid width for scaling (default = {1:num})	Желаемая ширина сетки (по умолчанию {1})
+{1:num} saves	{1} {1?сохранение|сохранения|сохранений}
+{1:np} (Tame)	{1:nom,cap} ({1?ручной|ручная|ручное|ручные})
+"I have been considering {1:any}."	«Я всё думаю о {1}.»
+{1:num} to {2:num}	{1}-{2}
+Ore of {1:np}	Руда: {1:nom}
+{1:np} nuggets	Самородки: {1:nom}
+You must appoint a {1:tr} to create a squad.	Чтобы создать отряд, назначьте должность: {1}.
+{1:np}, {2:any} (Tame)	{1:nom,cap}, {2} ({1?ручной|ручная|ручное|ручные})
+{1:tr} ({2:num}%)	{1} ({2}%)
+{1:tr}: {2:num} of {3:num}	{1}: {2} из {3}
+{1:any}, expedition leader	{1}, глава экспедиции
+{1:any} expedition leader	{1}, глава экспедиции
+# a tile's contents (hover list): "A smear of dwarf blood", "Afrovenator Man 1's corpse"
+A smear of {1:any}'s {2:np}	Мазок: {2:nom} ({1})
+A smear of {1:np}	Мазок: {1:nom}
+a smear of {1:any}'s {2:np}	Мазок: {2:nom} ({1})
+a smear of {1:np}	Мазок: {1:nom}
+A covering of {1:any}'s {2:np}	Покров: {2:nom} ({1})
+A covering of {1:np}	Покров: {1:nom}
+a covering of {1:any}'s {2:np}	Покров: {2:nom} ({1})
+a covering of {1:np}	Покров: {1:nom}
+A coating of {1:any}'s {2:np}	Налёт: {2:nom} ({1})
+A coating of {1:np}	Налёт: {1:nom}
+a coating of {1:any}'s {2:np}	Налёт: {2:nom} ({1})
+a coating of {1:np}	Налёт: {1:nom}
+A spatter of {1:any}'s {2:np}	Брызги: {2:nom} ({1})
+A spatter of {1:np}	Брызги: {1:nom}
+a spatter of {1:any}'s {2:np}	Брызги: {2:nom} ({1})
+a spatter of {1:np}	Брызги: {1:nom}
+A specks of {1:any}'s {2:np}	Крапины: {2:nom} ({1})
+A specks of {1:np}	Крапины: {1:nom}
+a specks of {1:any}'s {2:np}	Крапины: {2:nom} ({1})
+a specks of {1:np}	Крапины: {1:nom}
+A dusting of {1:any}'s {2:np}	Налёт: {2:nom} ({1})
+A dusting of {1:np}	Налёт: {1:nom}
+a dusting of {1:any}'s {2:np}	Налёт: {2:nom} ({1})
+a dusting of {1:np}	Налёт: {1:nom}
+A pool of {1:any}'s {2:np}	Лужа: {2:nom} ({1})
+A pool of {1:np}	Лужа: {1:nom}
+a pool of {1:any}'s {2:np}	Лужа: {2:nom} ({1})
+a pool of {1:np}	Лужа: {1:nom}
+{1:unit}'s corpse	Труп: {1}
+The {1:unit}'s corpse	Труп: {1}
+{1:any}'s corpse	Труп: {1}
+{1:unit}'s remains	Останки: {1}
+The {1:unit}'s remains	Останки: {1}
+{1:any}'s remains	Останки: {1}
+{1:unit}'s skeleton	Скелет: {1}
+The {1:unit}'s skeleton	Скелет: {1}
+{1:any}'s skeleton	Скелет: {1}
+{1:unit}'s skull	Череп: {1}
+The {1:unit}'s skull	Череп: {1}
+{1:any}'s skull	Череп: {1}
+A pile of {1:np}	Куча: {1:nom}
+a pile of {1:np}	Куча: {1:nom}
+{1:unit}'s mangled corpse	Изуродованный труп: {1}
+{1:unit}'s partially rotten corpse	Полусгнивший труп: {1}
+{1:unit}'s rotten corpse	Сгнивший труп: {1}
+# contaminants on a body: "coating of Urdim's dwarf tears"
+smear of {1:any}'s {2:np}	мазок: {2:nom} ({1})
+smear of {1:np}	мазок: {1:nom}
+covering of {1:any}'s {2:np}	покров: {2:nom} ({1})
+covering of {1:np}	покров: {1:nom}
+coating of {1:any}'s {2:np}	налёт: {2:nom} ({1})
+coating of {1:np}	налёт: {1:nom}
+spatter of {1:any}'s {2:np}	брызги: {2:nom} ({1})
+spatter of {1:np}	брызги: {1:nom}
+specks of {1:any}'s {2:np}	крапины: {2:nom} ({1})
+specks of {1:np}	крапины: {1:nom}
+dusting of {1:any}'s {2:np}	налёт: {2:nom} ({1})
+dusting of {1:np}	налёт: {1:nom}
+I've been {1:@mood}.	У меня всё {1}.
+I feel {1:@mood}.	Чувствую себя {1}.
+Everything's {1:@mood}.	Всё {1}.
+I'm doing {1:@mood}.	Дела идут {1}.
+# designation size: " 1 x 1 " (x is the multiplication sign; Cyrillic х reads the same)
+{1:num} x {2:num}	{1} х {2}
+ {1:num} x {2:num}	 {1} х {2}
+Stockpile #{1:num}	Склад #{1}
+Click a tile to place the {1:tr}.	Щёлкните клетку, куда поставить: {1}.
+# missing building material: "Needs " / "No access to " + the job item, then a hint row " - mine rock or chop trees"
+# adventurer creation, the race button ("Select dwarf")
+Select {1:np}	Выбрать {1:acc}
+# adventurer creation, the background (exe 0x167fa00..: "You are a newly-minted " + post + " of the great " + lord +
+# " in " + site + ", a " + site kind; then the religion sentence). Gender-free: the adventurer's sex is not in the line
+You are a newly-minted {1:np} of the great {2:unit} in {3:any}, a {4:tr}.	Вы недавно стали {1:ins} великого {2:gen} в {3:prep} ({4}).
+You are a newly-minted {1:np} of {2:unit} in {3:any}, a {4:tr}.	Вы недавно стали {1:ins} у {2:gen} в {3:prep} ({4}).
+Destiny is calling!	Судьба зовёт!
+# the skills tab, attributes above or below the race's average
+Above average {1:@attr}	{1}: выше среднего
+Below average {1:@attr}	{1}: ниже среднего
+# adventure talk: a greeting with the listener's name ("Hello Kima.")
+{1:@greet} {2:unit}.	{1}, {2}.
+Well, let's see...  we've got {1:@trouble+}.	Что ж, посмотрим... у нас тут {1}.
+we've got {1:@trouble+}.	у нас тут {1}.
+Tell me about {1:@troublep}.	Расскажите о {1}.
+Ask about {1:@troublep}	Спросить о {1}
+# the missing treasure: who wants it back and where it was last heard of (exe " wants " + item + " returned to " + site;
+# "Last I heard, it was held by " + holder). Gender-free: the speaker and the item are unknown; a site in the
+# prepositional (a site name in the accusative declines as a being: «в Тюленя ястреба»)
+{1:unit} wants {2:any} the {3:np} returned to {4:any}.	{1:nom,cap} хочет вернуть {2} ({3:nom}) на место, в {4:prep}.
+{1:unit} wants {2:any} the {3:np} returned.	{1:nom,cap} хочет вернуть {2} ({3:nom}).
+{1:unit} wants {2:any} returned to {3:any}.	{1:nom,cap} хочет вернуть {2} на место, в {3:prep}.
+Last I heard, it was held by {1:unit}.	По последним слухам, это у {1:gen}.
+Last I saw, it was held by {1:unit}.	В последний раз это видели у {1:gen}.
+Last I heard, it was in {1:any}.	По последним слухам, это в {1:prep}.
+Last I saw, it was in {1:any}.	В последний раз это видели в {1:prep}.
+Last I heard, you held it.	По последним слухам, это у вас.
+# "Ask about the local ruler": the group that rules and the one who leads it (exe " rules "); a site in the dative
+# or nominative only (a site name declines as a being in the accusative)
+{1:any} rules {2:any}.	{2}: власть у {1:gen}.
+# the next-topic menu: where a figure is, the way to a site
+Ask for the whereabouts of {1:unit}	Спросить, где {1}
+Ask for directions to {1:any}	Спросить дорогу к {1:dat}
+# "Mention incident or rumor": a rumor of where someone is (a figure, a group)
+Spread rumor of {1:any}'s presence in {2:any}	Распустить слух, что {1} в {2:prep}
+Spread rumor of {1:any}'s absence from {2:any}	Распустить слух об отсутствии {1:gen} в {2:prep}
+Spread rumor of {1:any}'s destruction	Распустить слух о разрушении {1:gen}
+Spread rumor of {1:any}'s death	Распустить слух о смерти {1:gen}
+Spread rumor of your reunion with {1:unit}	Распустить слух о вашем воссоединении с {1:ins}
+Spread rumor of the occupation of {1:any}	Распустить слух об оккупации {1:gen}
+Spread rumor of your possession of {1:any}	Распустить слух, что {1} у вас
+Spread rumor of your lack of possession of {1:any}	Распустить слух, что {1} не у вас
+Spread rumor of the abduction of {1:unit}	Распустить слух о похищении {1:gen}
+Spread rumor of your abduction	Распустить слух о вашем похищении
+Spread rumor of the insurrection	Распустить слух о восстании
+Bring up the death of {1:unit}	Вспомнить о смерти {1:gen}
+Bring up your death	Вспомнить о своей смерти
+Bring up your reunion with {1:unit}	Вспомнить о воссоединении с {1:ins}
+Discuss the missing artifact {1:any}	Обсудить пропавший артефакт {1}
+# adventurer inventory: a container with what it is made of ("Filled waterskin (wombat leather)"), and coins named for
+# their civilization and ruler ("Threteldur Shem Cerogujeg gold coin")
+Filled {1:np} ({2:np})	Наполненн{1?ый|ая|ое|ые} {1:nom} ({2:nom})
+{1:any} {2:adj} coin	{2:f} монета ({1})
+{1:any} {2:adj} coins	{2:pl} монеты ({1})
+# civilization choice: the description under the map
+This is a {1:np} civilization inhabiting {2:@numl} locations with a population of {3:@pop}.	Это цивилизация ({1:nom}): поселений - {2}, население - {3}.
+This is a {1:np} civilization inhabiting {2:num} locations with a population of {3:@pop}.	Это цивилизация ({1:nom}): поселений - {2}, население - {3}.
+This is a {1:np} civilization inhabiting one location with a population of {3:@pop}.	Это цивилизация ({1:nom}): одно поселение, население - {3}.
+{1:any} is settled in the indicated locations above.	{1}: поселения отмечены на карте выше.
+{1:np} live in the indicated locations above.	{1:nom,cap}: места обитания отмечены на карте выше.
+You are an ardent worshipper of {1:unit}, the god of {2:@bsphere+}, and you belong to {3:any}.	Вы истово почитаете {1:acc} (бог; сферы: {2}); вы состоите в {3:prep}.
+You are an ardent worshipper of {1:unit}, the god of {2:@bsphere+}.	Вы истово почитаете {1:acc} (бог; сферы: {2}).
+You are an ardent worshipper of {1:unit}, the {5:np} god of {2:@bsphere+}, and you belong to {3:any}.	Вы истово почитаете {1:acc} (бог; сферы: {2}); вы состоите в {3:prep}.
+You are an ardent worshipper of {1:unit}, the {5:np} god of {2:@bsphere+}.	Вы истово почитаете {1:acc} (бог; сферы: {2}).
+You are an ardent worshipper of {1:unit}, the goddess of {2:@bsphere+}, and you belong to {3:any}.	Вы истово почитаете {1:acc} (богиня; сферы: {2}); вы состоите в {3:prep}.
+You are an ardent worshipper of {1:unit}, the goddess of {2:@bsphere+}.	Вы истово почитаете {1:acc} (богиня; сферы: {2}).
+You are an ardent worshipper of {1:unit}, the {5:np} goddess of {2:@bsphere+}, and you belong to {3:any}.	Вы истово почитаете {1:acc} (богиня; сферы: {2}); вы состоите в {3:prep}.
+You are an ardent worshipper of {1:unit}, the {5:np} goddess of {2:@bsphere+}.	Вы истово почитаете {1:acc} (богиня; сферы: {2}).
+You are an ardent worshipper of {1:unit}, the deity of {2:@bsphere+}, and you belong to {3:any}.	Вы истово почитаете {1:acc} (божество; сферы: {2}); вы состоите в {3:prep}.
+You are an ardent worshipper of {1:unit}, the deity of {2:@bsphere+}.	Вы истово почитаете {1:acc} (божество; сферы: {2}).
+You are an ardent worshipper of {1:unit}, the {5:np} deity of {2:@bsphere+}, and you belong to {3:any}.	Вы истово почитаете {1:acc} (божество; сферы: {2}); вы состоите в {3:prep}.
+You are an ardent worshipper of {1:unit}, the {5:np} deity of {2:@bsphere+}.	Вы истово почитаете {1:acc} (божество; сферы: {2}).
+You are a faithful worshipper of {1:unit}, the god of {2:@bsphere+}, and you belong to {3:any}.	Вы преданно почитаете {1:acc} (бог; сферы: {2}); вы состоите в {3:prep}.
+You are a faithful worshipper of {1:unit}, the god of {2:@bsphere+}.	Вы преданно почитаете {1:acc} (бог; сферы: {2}).
+You are a faithful worshipper of {1:unit}, the {5:np} god of {2:@bsphere+}, and you belong to {3:any}.	Вы преданно почитаете {1:acc} (бог; сферы: {2}); вы состоите в {3:prep}.
+You are a faithful worshipper of {1:unit}, the {5:np} god of {2:@bsphere+}.	Вы преданно почитаете {1:acc} (бог; сферы: {2}).
+You are a faithful worshipper of {1:unit}, the goddess of {2:@bsphere+}, and you belong to {3:any}.	Вы преданно почитаете {1:acc} (богиня; сферы: {2}); вы состоите в {3:prep}.
+You are a faithful worshipper of {1:unit}, the goddess of {2:@bsphere+}.	Вы преданно почитаете {1:acc} (богиня; сферы: {2}).
+You are a faithful worshipper of {1:unit}, the {5:np} goddess of {2:@bsphere+}, and you belong to {3:any}.	Вы преданно почитаете {1:acc} (богиня; сферы: {2}); вы состоите в {3:prep}.
+You are a faithful worshipper of {1:unit}, the {5:np} goddess of {2:@bsphere+}.	Вы преданно почитаете {1:acc} (богиня; сферы: {2}).
+You are a faithful worshipper of {1:unit}, the deity of {2:@bsphere+}, and you belong to {3:any}.	Вы преданно почитаете {1:acc} (божество; сферы: {2}); вы состоите в {3:prep}.
+You are a faithful worshipper of {1:unit}, the deity of {2:@bsphere+}.	Вы преданно почитаете {1:acc} (божество; сферы: {2}).
+You are a faithful worshipper of {1:unit}, the {5:np} deity of {2:@bsphere+}, and you belong to {3:any}.	Вы преданно почитаете {1:acc} (божество; сферы: {2}); вы состоите в {3:prep}.
+You are a faithful worshipper of {1:unit}, the {5:np} deity of {2:@bsphere+}.	Вы преданно почитаете {1:acc} (божество; сферы: {2}).
+You are a casual worshipper of {1:unit}, the god of {2:@bsphere+}, and you belong to {3:any}.	Вы изредка почитаете {1:acc} (бог; сферы: {2}); вы состоите в {3:prep}.
+You are a casual worshipper of {1:unit}, the god of {2:@bsphere+}.	Вы изредка почитаете {1:acc} (бог; сферы: {2}).
+You are a casual worshipper of {1:unit}, the {5:np} god of {2:@bsphere+}, and you belong to {3:any}.	Вы изредка почитаете {1:acc} (бог; сферы: {2}); вы состоите в {3:prep}.
+You are a casual worshipper of {1:unit}, the {5:np} god of {2:@bsphere+}.	Вы изредка почитаете {1:acc} (бог; сферы: {2}).
+You are a casual worshipper of {1:unit}, the goddess of {2:@bsphere+}, and you belong to {3:any}.	Вы изредка почитаете {1:acc} (богиня; сферы: {2}); вы состоите в {3:prep}.
+You are a casual worshipper of {1:unit}, the goddess of {2:@bsphere+}.	Вы изредка почитаете {1:acc} (богиня; сферы: {2}).
+You are a casual worshipper of {1:unit}, the {5:np} goddess of {2:@bsphere+}, and you belong to {3:any}.	Вы изредка почитаете {1:acc} (богиня; сферы: {2}); вы состоите в {3:prep}.
+You are a casual worshipper of {1:unit}, the {5:np} goddess of {2:@bsphere+}.	Вы изредка почитаете {1:acc} (богиня; сферы: {2}).
+You are a casual worshipper of {1:unit}, the deity of {2:@bsphere+}, and you belong to {3:any}.	Вы изредка почитаете {1:acc} (божество; сферы: {2}); вы состоите в {3:prep}.
+You are a casual worshipper of {1:unit}, the deity of {2:@bsphere+}.	Вы изредка почитаете {1:acc} (божество; сферы: {2}).
+You are a casual worshipper of {1:unit}, the {5:np} deity of {2:@bsphere+}, and you belong to {3:any}.	Вы изредка почитаете {1:acc} (божество; сферы: {2}); вы состоите в {3:prep}.
+You are a casual worshipper of {1:unit}, the {5:np} deity of {2:@bsphere+}.	Вы изредка почитаете {1:acc} (божество; сферы: {2}).
+You are a dubious worshipper of {1:unit}, the god of {2:@bsphere+}, and you belong to {3:any}.	Вы без особой веры почитаете {1:acc} (бог; сферы: {2}); вы состоите в {3:prep}.
+You are a dubious worshipper of {1:unit}, the god of {2:@bsphere+}.	Вы без особой веры почитаете {1:acc} (бог; сферы: {2}).
+You are a dubious worshipper of {1:unit}, the {5:np} god of {2:@bsphere+}, and you belong to {3:any}.	Вы без особой веры почитаете {1:acc} (бог; сферы: {2}); вы состоите в {3:prep}.
+You are a dubious worshipper of {1:unit}, the {5:np} god of {2:@bsphere+}.	Вы без особой веры почитаете {1:acc} (бог; сферы: {2}).
+You are a dubious worshipper of {1:unit}, the goddess of {2:@bsphere+}, and you belong to {3:any}.	Вы без особой веры почитаете {1:acc} (богиня; сферы: {2}); вы состоите в {3:prep}.
+You are a dubious worshipper of {1:unit}, the goddess of {2:@bsphere+}.	Вы без особой веры почитаете {1:acc} (богиня; сферы: {2}).
+You are a dubious worshipper of {1:unit}, the {5:np} goddess of {2:@bsphere+}, and you belong to {3:any}.	Вы без особой веры почитаете {1:acc} (богиня; сферы: {2}); вы состоите в {3:prep}.
+You are a dubious worshipper of {1:unit}, the {5:np} goddess of {2:@bsphere+}.	Вы без особой веры почитаете {1:acc} (богиня; сферы: {2}).
+You are a dubious worshipper of {1:unit}, the deity of {2:@bsphere+}, and you belong to {3:any}.	Вы без особой веры почитаете {1:acc} (божество; сферы: {2}); вы состоите в {3:prep}.
+You are a dubious worshipper of {1:unit}, the deity of {2:@bsphere+}.	Вы без особой веры почитаете {1:acc} (божество; сферы: {2}).
+You are a dubious worshipper of {1:unit}, the {5:np} deity of {2:@bsphere+}, and you belong to {3:any}.	Вы без особой веры почитаете {1:acc} (божество; сферы: {2}); вы состоите в {3:prep}.
+You are a dubious worshipper of {1:unit}, the {5:np} deity of {2:@bsphere+}.	Вы без особой веры почитаете {1:acc} (божество; сферы: {2}).
+# the civilization button and list ("Select Threteldur", "From Threteldur, The Fatal Empire")
+Select {1:unit}	Выбрать: {1}
+From {1:unit}, {2:any}	Из {1:gen}, {2}
+Needs {1:tr}	Нужно: {1}
+No access to {1:tr}	Нет доступа: {1}
+# world screen, artifacts: "Last held by " + the holder (race, title, name)
+Last held by the {1:np} {2:unit}	Последний владелец: {1:nom} {2}
+Last held by {1:any}	Последний владелец: {1}
+{1:any}, "{2:any}", male {3:np}	{1}, «{2}», {3:nom} (м)
+{1:any}, "{2:any}", female {3:np}	{1}, «{2}», {3:nom} (ж)
+{1:any}, "{2:any}", {3:np}	{1}, «{2}», {3:nom}
+{1:any}, "{2:any}"	{1}, «{2}»
+{1:any} (member)	{1} (член группы)
+{1:any} (enemy)	{1} (враг)
+{1:any} (former member)	{1} (бывший член группы)
+{1:any} (militant worshippers)	{1} (воинствующие почитатели)
+{1:any} (religious worshippers)	{1} (почитатели)
+{1:any} (associated civilization)	{1} (связанная цивилизация)
+{1:any} the {2:np}, b. {3:num} d. {4:num}, {5:@numl} kill	{1}, {2:nom}, годы жизни: {3}-{4}, убийства: {5}
+{1:any} the {2:np}, b. {3:num} d. {4:num}, {5:@numl} kills	{1}, {2:nom}, годы жизни: {3}-{4}, убийства: {5}
+{1:any} the {2:np}, b. {3:num} d. {4:num}, {5:num} kill	{1}, {2:nom}, годы жизни: {3}-{4}, убийства: {5}
+{1:any} the {2:np}, b. {3:num} d. {4:num}, {5:num} kills	{1}, {2:nom}, годы жизни: {3}-{4}, убийства: {5}
+{1:any} the {2:np}, b. {3:num}, {4:@numl} kill	{1}, {2:nom}, год рождения: {3}, убийства: {4}
+{1:any} the {2:np}, b. {3:num}, {4:@numl} kills	{1}, {2:nom}, год рождения: {3}, убийства: {4}
+{1:any} the {2:np}, b. {3:num}, {4:num} kill	{1}, {2:nom}, год рождения: {3}, убийства: {4}
+{1:any} the {2:np}, b. {3:num}, {4:num} kills	{1}, {2:nom}, год рождения: {3}, убийства: {4}
+{1:any} the {2:np}, d. {3:num}, {4:@numl} kill	{1}, {2:nom}, год смерти: {3}, убийства: {4}
+{1:any} the {2:np}, d. {3:num}, {4:@numl} kills	{1}, {2:nom}, год смерти: {3}, убийства: {4}
+{1:any} the {2:np}, d. {3:num}, {4:num} kill	{1}, {2:nom}, год смерти: {3}, убийства: {4}
+{1:any} the {2:np}, d. {3:num}, {4:num} kills	{1}, {2:nom}, год смерти: {3}, убийства: {4}
+{1:any} the {2:np}, b. {3:num} d. {4:num}	{1}, {2:nom}, годы жизни: {3}-{4}
+{1:any} the {2:np}, b. {3:num}	{1}, {2:nom}, год рождения: {3}
+{1:any} the {2:np}, d. {3:num}	{1}, {2:nom}, год смерти: {3}
+{1:any} was a {2:np}.	{1} — {2:nom}.
+{1:any} was an {2:np}.	{1} — {2:nom}.
+{1:any} was a {2:np} in {3:any}.	{1} — {2:nom} в {3}.
+{1:any} was an {2:np} in {3:any}.	{1} — {2:nom} в {3}.
+# a figure's page, the birth sentence (user's legends 2026-12-05): "Utes Graspruthless was a goblin born in 29. She was
+# the eldest daughter of A and B." Parents in the nominative: a woman's name with a consonant ending must not decline
+{1:any} was a {2:np} born in {3:num}.	{1} — {2:nom}, год рождения: {3}.
+{1:any} was an {2:np} born in {3:num}.	{1} — {2:nom}, год рождения: {3}.
+She was the {1:@kin} of {2:any} and {3:any}.	Она — {1}; родители: {2} и {3}.
+She was the {1:@kin} of {2:any}.	Она — {1}; родитель: {2}.
+He was the {1:@kin} of {2:any} and {3:any}.	Он — {1}; родители: {2} и {3}.
+He was the {1:@kin} of {2:any}.	Он — {1}; родитель: {2}.
+It was the {1:@kin} of {2:any} and {3:any}.	Оно — {1}; родители: {2} и {3}.
+It was the {1:@kin} of {2:any}.	Оно — {1}; родитель: {2}.
+# the related figures list: "Momuz Laborglazed, eldest daughter, b. 68 d. 77" (the list splits at the commas), and the
+# groups list "The Hatchets of Sitting (mayor, 67-77)"
+b. {1:num} d. {2:num}	годы жизни: {1}-{2}
+b. {1:num}	год рождения: {1}
+{1:any} ({2:np}, {3:num}-{4:num})	{1} ({2:nom}, {3}-{4})
+# kill lists (legends figure page): number words from @numw/@numl (data/m1/sb_numbers.tsv)
+{1:@numw} Notable Kill	Значимые убийства: {1}
+{1:@numw} Notable Kills	Значимые убийства: {1}
+{1:@numw} Other Kill	Прочие убийства: {1}
+{1:@numw} Other Kills	Прочие убийства: {1}
+{1:@numw} Kill	Убийства: {1}
+{1:@numw} Kills	Убийства: {1}
+{1:num} Notable Kills	Значимые убийства: {1}
+{1:num} Other Kills	Прочие убийства: {1}
+{1:num} Kills	Убийства: {1}
+One {1:np} () in {2:any}	{1:nom,cap} в {2}
+One {1:np} ({2:any}) in {3:any}	{1:nom,cap} ({2}) в {3}
+{1:@numw} {2:np} () in {3:any}	{2:nom,cap} в {3}: {1}
+{1:@numw} {2:np} ({3:any}) in {4:any}	{2:nom,cap} ({3}) в {4}: {1}
+{1:num} {2:np} () in {3:any}	{2:nom,cap} в {3}: {1}
+{1:num} {2:np} ({3:any}) in {4:any}	{2:nom,cap} ({3}) в {4}: {1}
+Explore the history of {1:any}.	История мира {1}.
+# the date column of legends lists ("d. " + "63" drawn as pieces, joined)
+b. {1:num} d. {2:num}	годы жизни: {1}-{2}
+b. {1:num}	год рождения: {1}
+d. {1:num}	год смерти: {1}
+Water [{1:num}/{2:num}]	Вода [{1}/{2}]
+Salt water [{1:num}/{2:num}]	Солёная вода [{1}/{2}]
+Stagnant water [{1:num}/{2:num}]	Стоячая вода [{1}/{2}]
+Stagnant salt water [{1:num}/{2:num}]	Стоячая солёная вода [{1}/{2}]
+Magma [{1:num}/{2:num}]	Магма [{1}/{2}]
+{1:tr} ({2:num} of {3:num})	{1} ({2} из {3})
+{1:num}% occupied	занято на {1}%
+[Requires {1:tr}]	[Нужно: {1}]
+Make pair of {1:np}	Изготовить пару {1:gen}
+Make {1:@numl} {2:np}	Изготовить {2:acc} ({1} шт.)
+Make {1:np}	Изготовить {1:acc}
+Encrust {1:np} with {2:np}	Инкрустировать {1:acc} {2:ins}
+Sew {1:np} image	Вышить изображение: {1:nom}
+Sew {1:tr} image	Вышить изображение: {1}
+The {1:any} makes up the bulk of the instrument.	Основа инструмента: {1}.
+[Requires {1:np}]	[Нужно: {1:nom}]
+[Requires {1:tr}]	[Нужно: {1}]
+{1:num} {2:np}	{2:nom,cap}: {1}
+most exalted {1:word}	{1?высокочтимый|высокочтимая|высокочтимое|высокочтимые} {1:nom}
+most high {1:word}	{1?высочайший|высочайшая|высочайшее|высочайшие} {1:nom}
+most holy {1:word}	{1?святейший|святейшая|святейшее|святейшие} {1:nom}
+most sacred {1:word}	{1?священнейший|священнейшая|священнейшее|священнейшие} {1:nom}
+Room completed ({1:num} of {2:num})	Комнат готово: {1} из {2}
+Placing caves... ({1:num} rejected)	Размещение пещер... (отклонено: {1})
+Your party of seven is to make an outpost for the glory of all of {1:any}.	Вашему отряду из семи дварфов предстоит основать форпост во славу всего народа {1}.
+Whether by bolt, plow or hook, provide for your {1:np}.	Стрелой, плугом или крюком обеспечьте всем необходимым своих {1:acc}.
+Enough time to delve secure lodgings, ere the {1:np} get hungry.	Времени хватит, чтобы вырыть надёжное жильё, пока {1:nom} не проголодались.
+A new chapter of dwarven history begins here at this place, {1:any}, "{2:any}".	Здесь, в {1} («{2}»), начинается новая глава истории дварфов.
+{1:np}'s Workshop	Мастерская {1:gen}
+{1:np}'s Forge	Кузница {1:gen}
+{1:np}'s Shop	Мастерская {1:gen}
+prepared {1:np}	{1:nom}
+{1:np}'s milk	молоко {1:gen}
+chopped {1:np} liver	рубленая печень {1:gen}
+chopped {1:np} livers	рубленая печень {1:gen}
+{1:tr} [{2:num}]	{1} [{2}]
+Prepared {1:np}	{1:nom,cap}
+Chopped {1:np} liver	Рубленая печень {1:gen}
+Chopped {1:np} livers	Рубленая печень {1:gen}
+{1:any} to load a macro.	{1} - загрузить макрос.
+{1:any} to play back a recorded macro.	{1} - воспроизвести записанный макрос.
+{1:any} to record/stop recording a macro.	{1} - начать или остановить запись макроса.
+{1:any} to save a macro to a file.	{1} - сохранить макрос в файл.
+Main: Hot Key {1:num}	Главное: горячая клавиша {1}
+String: Character {1:num}	Строка: символ {1}
+# key names stay as printed on the key: Shift+Enter is not Shift+Войти (Enter alone is a button label)
+Shift+Enter	Shift+Enter
+Shift+Tab	Shift+Tab
+Shift+Esc	Shift+Esc
+Shift+Escape	Shift+Escape
+Shift+Backspace	Shift+Backspace
+Shift+Insert	Shift+Insert
+Shift+Delete	Shift+Delete
+Shift+Home	Shift+Home
+Shift+End	Shift+End
+Shift+PgUp	Shift+PgUp
+Shift+PgDn	Shift+PgDn
+Shift+Page Up	Shift+Page Up
+Shift+Page Down	Shift+Page Down
+Ctrl+Enter	Ctrl+Enter
+Ctrl+Tab	Ctrl+Tab
+Ctrl+Esc	Ctrl+Esc
+Ctrl+Escape	Ctrl+Escape
+Ctrl+Backspace	Ctrl+Backspace
+Ctrl+Insert	Ctrl+Insert
+Ctrl+Delete	Ctrl+Delete
+Ctrl+Home	Ctrl+Home
+Ctrl+End	Ctrl+End
+Ctrl+PgUp	Ctrl+PgUp
+Ctrl+PgDn	Ctrl+PgDn
+Ctrl+Page Up	Ctrl+Page Up
+Ctrl+Page Down	Ctrl+Page Down
+Alt+Enter	Alt+Enter
+Alt+Tab	Alt+Tab
+Alt+Esc	Alt+Esc
+Alt+Escape	Alt+Escape
+Alt+Backspace	Alt+Backspace
+Alt+Insert	Alt+Insert
+Alt+Delete	Alt+Delete
+Alt+Home	Alt+Home
+Alt+End	Alt+End
+Alt+PgUp	Alt+PgUp
+Alt+PgDn	Alt+PgDn
+Alt+Page Up	Alt+Page Up
+Alt+Page Down	Alt+Page Down
+Shift+{1:tr}	Shift+{1}
+Ctrl+{1:tr}	Ctrl+{1}
+Alt+{1:tr}	Alt+{1}
+# unit list statuses after a name (exe " (Caged)", " (Chained)", ...; live capture L4 "Merchant (Caged)")
+{1:tr} (Caged)	{1} (в клетке)
+{1:tr} (Chained)	{1} (на цепи)
+{1:tr} (location no longer in zone)	{1} (место вне зоны)
+{1:tr} (cannot follow order)	{1} (не может выполнить приказ)
+{1:tr} (not following order)	{1} (не выполняет приказ)
+# labels composed with a number (live capture L7; exe pieces " saves" (load list: «Записей: 2» fits its 10 cells, 2026-12-04), "skill picks left", " assigned", " present",
+# "Custom Detail ", "  Prepare for the Journey to ", the embark materials table Granite..Moonstone)
+{1:@numw} saves	Записей: {1}
+{1:num} skill picks left	Осталось выборов навыков: {1}
+Skills ({1:num})	Навыки ({1})
+{1:num} assigned {2:num} present	Назначено: {1}, на месте: {2}
+{1:num} assigned	Назначено: {1}
+{1:num} present	На месте: {1}
+Custom Detail {1:num}	Своя деталь {1}
+Prepare for the Journey to {1:any}	Подготовка к походу: {1}
+{1:num}/{2:num} completed	{1}/{2} готово
+{1:@embmat} {2:num}	{1} {2}
+# a ramp the game marks unusable in the tile hover (exe 'Unusable '; live capture L5)
+Unusable {1:tr}	{1} (нельзя использовать)
+# W8 (live6_prep_confirm_remain): exe " points remain!" / " unpicked skill" + "s!" after the count
+{1:num} points remain!	Осталось {1} {1?очко|очка|очков}!
+{1:num} point remains!	Осталось {1} {1?очко|очка|очков}!
+{1:num} unpicked skills!	Не выбрано {1} {1?навык|навыка|навыков}!
+{1:num} unpicked skill!	Не выбрано {1} {1?навык|навыка|навыков}!
+{1:np} mangled corpse	изуродованный труп {1:gen}

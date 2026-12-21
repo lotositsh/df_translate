@@ -1,0 +1,322 @@
+trace: <hook> x,y j<just> sp<space> f<flag> L<layer> [source] <callers>; -> what was drawn and why
+trace 2 6,4 j0 sp0 f8 L4c3e0 [Athsernun?r,...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 6 en15 ru27 next-startNone rule 
+trace 2 6,5 j0 sp0 f10 L4c3e0 [Athsernun?r,...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 6 en15 ru27 next-startNone rule 
+trace 2 26,4 j0 sp0 f8 L4c3e0 [Pev?meli Dim...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 26 en15 ru55 next-startNone rule 
+trace 2 26,5 j0 sp0 f10 L4c3e0 [Pev?meli Dim...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 26 en15 ru55 next-startNone rule 
+trace 2 49,4 j112 sp0 f8 L4c3e0 [Artifacts] <d5797a af4f47 8ff535 9009e9>
+  -> short at 49 [Артефакты] en9 ru9 full0 budget0 next-startNone rule d1 dict [Artifacts]
+trace 2 49,5 j9 sp0 f10 L4c3e0 [Artifacts] <d5797a af4f47 8ff535 9009e9>
+  -> short at 49 [Артефакты] en9 ru9 full0 budget0 next-startNone rule d1 dict [Artifacts]
+trace 2 66,4 j0 sp0 f8 L4c3e0 [Omristokil, ...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 66 [Омристокил, ...] en15 ru15 full0 budget0 next-startNone rule 
+trace 2 66,5 j0 sp0 f10 L4c3e0 [Omristokil, ...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 66 [Омристокил, ...] en15 ru15 full0 budget0 next-startNone rule 
+trace 2 86,4 j0 sp0 f8 L4c3e0 [?gashobot, "...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 86 [Агашобот, ...] en15 ru13 full0 budget0 next-startNone rule 
+trace 2 86,5 j0 sp0 f10 L4c3e0 [?gashobot, "...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 86 [Агашобот, ...] en15 ru13 full0 budget0 next-startNone rule 
+trace 2 106,4 j0 sp0 f8 L4c3e0 [Anbanzon An?...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 106 [Анбанзон Ану...] en15 ru15 full0 budget0 next-startNone rule d2 pattern #51024 [{1}.], d3 pattern #51024 [{1}.], d2 pattern #51024 [{1}.], d1 pattern #51024 [{1}.]
+trace 2 106,5 j0 sp0 f10 L4c3e0 [Anbanzon An?...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 106 [Анбанзон Ану...] en15 ru15 full0 budget0 next-startNone rule d2 pattern #51024 [{1}.], d3 pattern #51024 [{1}.], d2 pattern #51024 [{1}.], d1 pattern #51024 [{1}.]
+trace 2 126,4 j0 sp0 f8 L4c3e0 [Codices, scr...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 126 [Кодексы, ...] en15 ru12 full0 budget0 next-startNone rule 
+trace 2 126,5 j0 sp0 f10 L4c3e0 [Codices, scr...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 126 [Кодексы, ...] en15 ru12 full0 budget0 next-startNone rule 
+trace 0 59,2 j1 sp0 f10 L4c3e0 [Explore the history of The Cyclopean Universes.] <d57c18 af4f47 8ff535 9009e9>
+  -> short at 59 [История мира «Циклопические вселенные».] en47 ru39 full0 budget0 next-startNone rule d1 pattern #16435 [Explore the history of {1}.]
+trace 0 157,2 j112 sp0 f10 L4c3e0 [Done] <d57cfb af4f47 8ff535 9009e9>
+  -> short at 157 [ОК] en4 ru2 full6 budget6 next-startNone rule d1 dict [Done]
+trace 0 4,2 j112 sp0 f10 L4c3e0 [Export XML] <d57e9c af4f47 8ff535 9009e9>
+  -> full at 4 [Экспорт XML] en10 ru9 full11 budget12 next-startNone rule d1 dict [Export XML]
+trace 0 72,7 j4 sp0 f10 L4c3e0 [Codices, scrolls, etc.] <d58524 af4f47 8ff535 9009e9>
+  -> short at 72 [Кодексы, свитки и т.п.] en22 ru22 full0 budget0 next-startNone rule d1 dict [Codices, scrolls, etc.]
+trace 0 4,10 j46 sp0 f10 L4c3e0 [...] <d58881 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 3,13 j1 sp0 f10 L4c3e0 [Sethalshash Shos?lmeden, "Spiderhells the Fragrant Tribe"] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [Сеталшаш Шоселмеден, «Ады паука, благоуханное племя»] en57 ru52 full0 budget0 next-startNone rule d1 pattern #16394 [{1}, "{2}"]
+trace 0 140,13 j15 sp0 f10 L4c3e0 [Hornblende Slab] <d59e78 af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 20) at 140 en15 ru24 next-startNone rule 
+trace 0 3,16 j1 sp0 f10 L4c3e0 [Cethanewo Ifebonuwetha, "Gutcloaks the Confusing Dungeon"] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [Кетанево Ифебонувета, «Плащи кишки, путаное подземелье»] en57 ru55 full0 budget0 next-startNone rule d1 pattern #16394 [{1}, "{2}"]
+trace 0 140,16 j0 sp0 f10 L4c3e0 [Native Aluminum ...] <d59e78 af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 20) at 140 en19 ru23 next-startNone rule d2 pattern #51024 [{1}.], d3 pattern #51024 [{1}.], d2 pattern #51024 [{1}.], d1 pattern #51024 [{1}.]
+trace 0 3,19 j1 sp0 f10 L4c3e0 [?la Snumud, "The Leader of Dominion"] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [Ола Снумуд, «Вождь владычества»] en36 ru31 full0 budget0 next-startNone rule d1 pattern #16394 [{1}, "{2}"]
+trace 0 140,19 j10 sp0 f10 L4c3e0 [Steel Slab] <d59e78 af4f47 8ff535 9009e9>
+  -> short at 140 [Стальная плита] en10 ru14 full0 budget0 next-startNone rule 
+trace 0 3,22 j1 sp0 f10 L4c3e0 [Uklaquula, "Frothedsnot"] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [Уклакуула, «Вспененная сопля»] en24 ru29 full0 budget0 next-startNone rule d1 pattern #16394 [{1}, "{2}"]
+trace 0 140,22 j14 sp0 f10 L4c3e0 [Periclase Slab] <d59e78 af4f47 8ff535 9009e9>
+  -> short at 140 [Периклазовая плита] en14 ru18 full0 budget0 next-startNone rule 
+trace 0 3,25 j1 sp0 f10 L4c3e0 [Ustru Zursmu, "The Larva of Barbarians"] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [Устру Зурсму, «Личинка варваров»] en39 ru32 full0 budget0 next-startNone rule d1 pattern #16394 [{1}, "{2}"]
+trace 0 140,25 j12 sp0 f10 L4c3e0 [Olivine Slab] <d59e78 af4f47 8ff535 9009e9>
+  -> short at 140 [Оливиновая плита] en12 ru16 full0 budget0 next-startNone rule 
+trace 0 3,28 j0 sp0 f10 L4c3e0 [On The Goblin] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [О сути гоблина] en13 ru14 full0 budget0 next-startNone rule d1 pattern #15056 [On {1}]
+trace 0 140,28 j0 sp0 f10 L4c3e0 [Claro Opal-bound...] <d59e78 af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 20) at 140 en19 ru21 next-startNone rule 
+trace 0 3,31 j0 sp0 f10 L4c3e0 [A Treatise On The Denial] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [Трактат о природе отрицания] en24 ru27 full0 budget0 next-startNone rule d1 pattern #14982 [A Treatise On {1}]
+trace 0 140,31 j0 sp0 f10 L4c3e0 [Cherry Opal-boun...] <d59e78 af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 20) at 140 en19 ru21 next-startNone rule 
+trace 0 3,34 j0 sp0 f10 L4c3e0 [Start Your Day With Malicewring] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [Начните день с выжимания злобы] en31 ru30 full0 budget0 next-startNone rule d1 pattern #15068 [Start Your Day With {1}]
+trace 0 140,34 j0 sp0 f10 L4c3e0 [Sandstone-bound ...] <d59e78 af4f47 8ff535 9009e9>
+  -> short at 140 [Кодекс: песчаник] en19 ru16 full31 budget21 next-startNone rule 
+trace 0 3,37 j1 sp0 f10 L4c3e0 [Momuzvesh, "Cryptdust"] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [Момузвеш, «Пыль склепа»] en22 ru23 full0 budget0 next-startNone rule d1 pattern #16394 [{1}, "{2}"]
+trace 0 140,37 j13 sp0 f10 L4c3e0 [Chromite Slab] <d59e78 af4f47 8ff535 9009e9>
+  -> short at 140 [Хромитовая плита] en13 ru16 full0 budget0 next-startNone rule 
+trace 0 3,40 j1 sp0 f10 L4c3e0 [Genlathn?kor, "Seducedead"] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [Генлатнокор, «Мертвецы соблазнения»] en26 ru35 full0 budget0 next-startNone rule d1 pattern #16394 [{1}, "{2}"]
+trace 0 140,40 j13 sp0 f10 L4c3e0 [Ilmenite Slab] <d59e78 af4f47 8ff535 9009e9>
+  -> short at 140 [Ильменитовая плита] en13 ru18 full0 budget0 next-startNone rule 
+trace 0 3,43 j0 sp0 f10 L4c3e0 [The Art Of Hardness] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [Искусство твёрдости] en19 ru19 full0 budget0 next-startNone rule d1 pattern #15071 [The Art Of {1}]
+trace 0 140,43 j0 sp0 f10 L4c3e0 [Giant Raven Parc...] <d59e78 af4f47 8ff535 9009e9>
+  -> short at 140 [Гигантский ворон...] en19 ru19 full0 budget0 next-startNone rule 
+trace 0 3,46 j0 sp0 f10 L4c3e0 [At One With Quickghosts] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [В единстве с духом быстрых призраков] en23 ru36 full0 budget0 next-startNone rule d1 pattern #14994 [At One With {1}]
+trace 0 140,46 j0 sp0 f10 L4c3e0 [Forgotten Beast ...] <d59e78 af4f47 8ff535 9009e9>
+  -> short at 140 [Забытый зверь ...] en19 ru17 full0 budget0 next-startNone rule d3 dict [Forgotten Beast], d4 dict [Forgotten Beast], d2 pattern #51024 [{1}.], d5 dict [Forgotten Beast], d3 pattern #51024 [{1}.], d2 pattern #51024 [{1}.], d1 pattern #51024 [{1}.]
+trace 0 3,49 j192 sp0 f10 L4c3e0 [Taremzimesh, "The Fated Phantom"] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [Таремзимеш, «Обречённый призрак»] en32 ru32 full0 budget0 next-startNone rule d1 pattern #16394 [{1}, "{2}"]
+trace 0 140,49 j15 sp0 f10 L4c3e0 [Lay Pewter Slab] <d59e78 af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 20) at 140 en15 ru30 next-startNone rule 
+trace 0 3,52 j0 sp0 f10 L4c3e0 [The Dark Fortress And More] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [Тёмная крепость и многое другое] en26 ru31 full0 budget0 next-startNone rule d1 pattern #15130 [{1} And More]
+trace 0 140,52 j0 sp0 f10 L4c3e0 [Aquamarine-bound...] <d59e78 af4f47 8ff535 9009e9>
+  -> short at 140 [Кодекс: аквамарин] en19 ru17 full32 budget21 next-startNone rule 
+trace 0 3,55 j0 sp0 f10 L4c3e0 [Unusual Cooperation] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [Необычное сотрудничество] en19 ru24 full0 budget0 next-startNone rule d1 pattern #15123 [Unusual {1}]
+trace 0 140,55 j0 sp0 f10 L4c3e0 [Clear Diamond-bo...] <d59e78 af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 20) at 140 en19 ru24 next-startNone rule 
+trace 0 3,58 j0 sp0 f10 L4c3e0 [Pathways To Union] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [Пути союза] en17 ru10 full0 budget0 next-startNone rule d1 pattern #15058 [Pathways To {1}]
+trace 0 140,58 j0 sp0 f10 L4c3e0 [Pink Garnet-boun...] <d59e78 af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 20) at 140 en19 ru22 next-startNone rule 
+trace 0 3,61 j0 sp0 f10 L4c3e0 [A Treatise On Hardness] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [Трактат о природе твёрдости] en22 ru27 full0 budget0 next-startNone rule d1 pattern #14982 [A Treatise On {1}]
+trace 0 140,61 j0 sp0 f10 L4c3e0 [Bat Parchment Sc...] <d59e78 af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 20) at 140 en19 ru25 next-startNone rule 
+==== end of frame 1
+trace 2 6,4 j0 sp0 f8 L84360 [Athsernun?r,...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 6 en15 ru27 next-startNone rule 
+trace 2 6,5 j0 sp0 f10 L84360 [Athsernun?r,...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 6 en15 ru27 next-startNone rule 
+trace 2 26,4 j0 sp0 f8 L84360 [Pev?meli Dim...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 26 en15 ru55 next-startNone rule 
+trace 2 26,5 j0 sp0 f10 L84360 [Pev?meli Dim...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 26 en15 ru55 next-startNone rule 
+trace 2 49,4 j112 sp0 f8 L84360 [Artifacts] <d5797a af4f47 8ff535 9009e9>
+  -> short at 49 [Артефакты] en9 ru9 full0 budget0 next-startNone rule d1 dict [Artifacts]
+trace 2 49,5 j9 sp0 f10 L84360 [Artifacts] <d5797a af4f47 8ff535 9009e9>
+  -> short at 49 [Артефакты] en9 ru9 full0 budget0 next-startNone rule d1 dict [Artifacts]
+trace 2 66,4 j0 sp0 f8 L84360 [Omristokil, ...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 66 [Омристокил, ...] en15 ru15 full0 budget0 next-startNone rule 
+trace 2 66,5 j0 sp0 f10 L84360 [Omristokil, ...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 66 [Омристокил, ...] en15 ru15 full0 budget0 next-startNone rule 
+trace 2 86,4 j0 sp0 f8 L84360 [?gashobot, "...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 86 [Агашобот, ...] en15 ru13 full0 budget0 next-startNone rule 
+trace 2 86,5 j0 sp0 f10 L84360 [?gashobot, "...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 86 [Агашобот, ...] en15 ru13 full0 budget0 next-startNone rule 
+trace 2 106,4 j0 sp0 f8 L84360 [Anbanzon An?...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 106 [Анбанзон Ану...] en15 ru15 full0 budget0 next-startNone rule d2 pattern #51024 [{1}.], d3 pattern #51024 [{1}.], d2 pattern #51024 [{1}.], d1 pattern #51024 [{1}.]
+trace 2 106,5 j0 sp0 f10 L84360 [Anbanzon An?...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 106 [Анбанзон Ану...] en15 ru15 full0 budget0 next-startNone rule d2 pattern #51024 [{1}.], d3 pattern #51024 [{1}.], d2 pattern #51024 [{1}.], d1 pattern #51024 [{1}.]
+trace 2 126,4 j0 sp0 f8 L84360 [Codices, scr...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 126 [Кодексы, ...] en15 ru12 full0 budget0 next-startNone rule 
+trace 2 126,5 j0 sp0 f10 L84360 [Codices, scr...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 126 [Кодексы, ...] en15 ru12 full0 budget0 next-startNone rule 
+trace 0 59,2 j1 sp0 f10 L84360 [Explore the history of The Cyclopean Universes.] <d57c18 af4f47 8ff535 9009e9>
+  -> short at 59 [История мира «Циклопические вселенные».] en47 ru39 full0 budget0 next-startNone rule d1 pattern #16435 [Explore the history of {1}.]
+trace 0 157,2 j112 sp0 f10 L84360 [Done] <d57cfb af4f47 8ff535 9009e9>
+  -> short at 157 [ОК] en4 ru2 full6 budget6 next-startNone rule d1 dict [Done]
+trace 0 4,2 j112 sp0 f10 L84360 [Export XML] <d57e9c af4f47 8ff535 9009e9>
+  -> full at 4 [Экспорт XML] en10 ru9 full11 budget12 next-startNone rule d1 dict [Export XML]
+trace 0 72,7 j4 sp0 f10 L84360 [Codices, scrolls, etc.] <d58524 af4f47 8ff535 9009e9>
+  -> short at 72 [Кодексы, свитки и т.п.] en22 ru22 full0 budget0 next-startNone rule d1 dict [Codices, scrolls, etc.]
+trace 0 4,10 j46 sp0 f10 L84360 [...] <d58881 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 3,13 j1 sp0 f10 L84360 [Sethalshash Shos?lmeden, "Spiderhells the Fragrant Tribe"] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [Сеталшаш Шоселмеден, «Ады паука, благоуханное племя»] en57 ru52 full0 budget0 next-startNone rule d1 pattern #16394 [{1}, "{2}"]
+trace 0 140,13 j15 sp0 f10 L84360 [Hornblende Slab] <d59e78 af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 20) at 140 en15 ru24 next-startNone rule 
+trace 0 3,16 j1 sp0 f10 L84360 [Cethanewo Ifebonuwetha, "Gutcloaks the Confusing Dungeon"] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [Кетанево Ифебонувета, «Плащи кишки, путаное подземелье»] en57 ru55 full0 budget0 next-startNone rule d1 pattern #16394 [{1}, "{2}"]
+trace 0 140,16 j0 sp0 f10 L84360 [Native Aluminum ...] <d59e78 af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 20) at 140 en19 ru23 next-startNone rule d2 pattern #51024 [{1}.], d3 pattern #51024 [{1}.], d2 pattern #51024 [{1}.], d1 pattern #51024 [{1}.]
+trace 0 3,19 j1 sp0 f10 L84360 [?la Snumud, "The Leader of Dominion"] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [Ола Снумуд, «Вождь владычества»] en36 ru31 full0 budget0 next-startNone rule d1 pattern #16394 [{1}, "{2}"]
+trace 0 140,19 j10 sp0 f10 L84360 [Steel Slab] <d59e78 af4f47 8ff535 9009e9>
+  -> short at 140 [Стальная плита] en10 ru14 full0 budget0 next-startNone rule 
+trace 0 3,22 j1 sp0 f10 L84360 [Uklaquula, "Frothedsnot"] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [Уклакуула, «Вспененная сопля»] en24 ru29 full0 budget0 next-startNone rule d1 pattern #16394 [{1}, "{2}"]
+trace 0 140,22 j14 sp0 f10 L84360 [Periclase Slab] <d59e78 af4f47 8ff535 9009e9>
+  -> short at 140 [Периклазовая плита] en14 ru18 full0 budget0 next-startNone rule 
+trace 0 3,25 j1 sp0 f10 L84360 [Ustru Zursmu, "The Larva of Barbarians"] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [Устру Зурсму, «Личинка варваров»] en39 ru32 full0 budget0 next-startNone rule d1 pattern #16394 [{1}, "{2}"]
+trace 0 140,25 j12 sp0 f10 L84360 [Olivine Slab] <d59e78 af4f47 8ff535 9009e9>
+  -> short at 140 [Оливиновая плита] en12 ru16 full0 budget0 next-startNone rule 
+trace 0 3,28 j0 sp0 f10 L84360 [On The Goblin] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [О сути гоблина] en13 ru14 full0 budget0 next-startNone rule d1 pattern #15056 [On {1}]
+trace 0 140,28 j0 sp0 f10 L84360 [Claro Opal-bound...] <d59e78 af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 20) at 140 en19 ru21 next-startNone rule 
+trace 0 3,31 j0 sp0 f10 L84360 [A Treatise On The Denial] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [Трактат о природе отрицания] en24 ru27 full0 budget0 next-startNone rule d1 pattern #14982 [A Treatise On {1}]
+trace 0 140,31 j0 sp0 f10 L84360 [Cherry Opal-boun...] <d59e78 af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 20) at 140 en19 ru21 next-startNone rule 
+trace 0 3,34 j0 sp0 f10 L84360 [Start Your Day With Malicewring] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [Начните день с выжимания злобы] en31 ru30 full0 budget0 next-startNone rule d1 pattern #15068 [Start Your Day With {1}]
+trace 0 140,34 j0 sp0 f10 L84360 [Sandstone-bound ...] <d59e78 af4f47 8ff535 9009e9>
+  -> short at 140 [Кодекс: песчаник] en19 ru16 full31 budget21 next-startNone rule 
+trace 0 3,37 j1 sp0 f10 L84360 [Momuzvesh, "Cryptdust"] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [Момузвеш, «Пыль склепа»] en22 ru23 full0 budget0 next-startNone rule d1 pattern #16394 [{1}, "{2}"]
+trace 0 140,37 j13 sp0 f10 L84360 [Chromite Slab] <d59e78 af4f47 8ff535 9009e9>
+  -> short at 140 [Хромитовая плита] en13 ru16 full0 budget0 next-startNone rule 
+trace 0 3,40 j1 sp0 f10 L84360 [Genlathn?kor, "Seducedead"] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [Генлатнокор, «Мертвецы соблазнения»] en26 ru35 full0 budget0 next-startNone rule d1 pattern #16394 [{1}, "{2}"]
+trace 0 140,40 j13 sp0 f10 L84360 [Ilmenite Slab] <d59e78 af4f47 8ff535 9009e9>
+  -> short at 140 [Ильменитовая плита] en13 ru18 full0 budget0 next-startNone rule 
+trace 0 3,43 j0 sp0 f10 L84360 [The Art Of Hardness] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [Искусство твёрдости] en19 ru19 full0 budget0 next-startNone rule d1 pattern #15071 [The Art Of {1}]
+trace 0 140,43 j0 sp0 f10 L84360 [Giant Raven Parc...] <d59e78 af4f47 8ff535 9009e9>
+  -> short at 140 [Гигантский ворон...] en19 ru19 full0 budget0 next-startNone rule 
+trace 0 3,46 j0 sp0 f10 L84360 [At One With Quickghosts] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [В единстве с духом быстрых призраков] en23 ru36 full0 budget0 next-startNone rule d1 pattern #14994 [At One With {1}]
+trace 0 140,46 j0 sp0 f10 L84360 [Forgotten Beast ...] <d59e78 af4f47 8ff535 9009e9>
+  -> short at 140 [Забытый зверь ...] en19 ru17 full0 budget0 next-startNone rule d3 dict [Forgotten Beast], d4 dict [Forgotten Beast], d2 pattern #51024 [{1}.], d5 dict [Forgotten Beast], d3 pattern #51024 [{1}.], d2 pattern #51024 [{1}.], d1 pattern #51024 [{1}.]
+trace 0 3,49 j192 sp0 f10 L84360 [Taremzimesh, "The Fated Phantom"] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [Таремзимеш, «Обречённый призрак»] en32 ru32 full0 budget0 next-startNone rule d1 pattern #16394 [{1}, "{2}"]
+trace 0 140,49 j15 sp0 f10 L84360 [Lay Pewter Slab] <d59e78 af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 20) at 140 en15 ru30 next-startNone rule 
+trace 0 3,52 j0 sp0 f10 L84360 [The Dark Fortress And More] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [Тёмная крепость и многое другое] en26 ru31 full0 budget0 next-startNone rule d1 pattern #15130 [{1} And More]
+trace 0 140,52 j0 sp0 f10 L84360 [Aquamarine-bound...] <d59e78 af4f47 8ff535 9009e9>
+  -> short at 140 [Кодекс: аквамарин] en19 ru17 full32 budget21 next-startNone rule 
+trace 0 3,55 j0 sp0 f10 L84360 [Unusual Cooperation] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [Необычное сотрудничество] en19 ru24 full0 budget0 next-startNone rule d1 pattern #15123 [Unusual {1}]
+trace 0 140,55 j0 sp0 f10 L84360 [Clear Diamond-bo...] <d59e78 af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 20) at 140 en19 ru24 next-startNone rule 
+trace 0 3,58 j0 sp0 f10 L84360 [Pathways To Union] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [Пути союза] en17 ru10 full0 budget0 next-startNone rule d1 pattern #15058 [Pathways To {1}]
+trace 0 140,58 j0 sp0 f10 L84360 [Pink Garnet-boun...] <d59e78 af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 20) at 140 en19 ru22 next-startNone rule 
+trace 0 3,61 j0 sp0 f10 L84360 [A Treatise On Hardness] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [Трактат о природе твёрдости] en22 ru27 full0 budget0 next-startNone rule d1 pattern #14982 [A Treatise On {1}]
+trace 0 140,61 j0 sp0 f10 L84360 [Bat Parchment Sc...] <d59e78 af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 20) at 140 en19 ru25 next-startNone rule 
+==== end of frame 2
+trace 2 6,4 j0 sp0 f8 L4c3e0 [Athsernun?r,...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 6 en15 ru27 next-startNone rule 
+trace 2 6,5 j0 sp0 f10 L4c3e0 [Athsernun?r,...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 6 en15 ru27 next-startNone rule 
+trace 2 26,4 j0 sp0 f8 L4c3e0 [Pev?meli Dim...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 26 en15 ru55 next-startNone rule 
+trace 2 26,5 j0 sp0 f10 L4c3e0 [Pev?meli Dim...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 26 en15 ru55 next-startNone rule 
+trace 2 49,4 j112 sp0 f8 L4c3e0 [Artifacts] <d5797a af4f47 8ff535 9009e9>
+  -> short at 49 [Артефакты] en9 ru9 full0 budget0 next-startNone rule d1 dict [Artifacts]
+trace 2 49,5 j9 sp0 f10 L4c3e0 [Artifacts] <d5797a af4f47 8ff535 9009e9>
+  -> short at 49 [Артефакты] en9 ru9 full0 budget0 next-startNone rule d1 dict [Artifacts]
+trace 2 66,4 j0 sp0 f8 L4c3e0 [Omristokil, ...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 66 [Омристокил, ...] en15 ru15 full0 budget0 next-startNone rule 
+trace 2 66,5 j0 sp0 f10 L4c3e0 [Omristokil, ...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 66 [Омристокил, ...] en15 ru15 full0 budget0 next-startNone rule 
+trace 2 86,4 j0 sp0 f8 L4c3e0 [?gashobot, "...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 86 [Агашобот, ...] en15 ru13 full0 budget0 next-startNone rule 
+trace 2 86,5 j0 sp0 f10 L4c3e0 [?gashobot, "...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 86 [Агашобот, ...] en15 ru13 full0 budget0 next-startNone rule 
+trace 2 106,4 j0 sp0 f8 L4c3e0 [Anbanzon An?...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 106 [Анбанзон Ану...] en15 ru15 full0 budget0 next-startNone rule d2 pattern #51024 [{1}.], d3 pattern #51024 [{1}.], d2 pattern #51024 [{1}.], d1 pattern #51024 [{1}.]
+trace 2 106,5 j0 sp0 f10 L4c3e0 [Anbanzon An?...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 106 [Анбанзон Ану...] en15 ru15 full0 budget0 next-startNone rule d2 pattern #51024 [{1}.], d3 pattern #51024 [{1}.], d2 pattern #51024 [{1}.], d1 pattern #51024 [{1}.]
+trace 2 126,4 j0 sp0 f8 L4c3e0 [Codices, scr...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 126 [Кодексы, ...] en15 ru12 full0 budget0 next-startNone rule 
+trace 2 126,5 j0 sp0 f10 L4c3e0 [Codices, scr...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 126 [Кодексы, ...] en15 ru12 full0 budget0 next-startNone rule 
+trace 0 59,2 j1 sp0 f10 L4c3e0 [Explore the history of The Cyclopean Universes.] <d57c18 af4f47 8ff535 9009e9>
+  -> short at 59 [История мира «Циклопические вселенные».] en47 ru39 full0 budget0 next-startNone rule d1 pattern #16435 [Explore the history of {1}.]
+trace 0 157,2 j112 sp0 f10 L4c3e0 [Done] <d57cfb af4f47 8ff535 9009e9>
+  -> short at 157 [ОК] en4 ru2 full6 budget6 next-startNone rule d1 dict [Done]
+trace 0 4,2 j112 sp0 f10 L4c3e0 [Export XML] <d57e9c af4f47 8ff535 9009e9>
+  -> full at 4 [Экспорт XML] en10 ru9 full11 budget12 next-startNone rule d1 dict [Export XML]
+trace 0 72,7 j4 sp0 f10 L4c3e0 [Codices, scrolls, etc.] <d58524 af4f47 8ff535 9009e9>
+  -> short at 72 [Кодексы, свитки и т.п.] en22 ru22 full0 budget0 next-startNone rule d1 dict [Codices, scrolls, etc.]
+trace 0 4,10 j46 sp0 f10 L4c3e0 [...] <d58881 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 3,13 j1 sp0 f10 L4c3e0 [Sethalshash Shos?lmeden, "Spiderhells the Fragrant Tribe"] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [Сеталшаш Шоселмеден, «Ады паука, благоуханное племя»] en57 ru52 full0 budget0 next-startNone rule d1 pattern #16394 [{1}, "{2}"]
+trace 0 140,13 j15 sp0 f10 L4c3e0 [Hornblende Slab] <d59e78 af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 20) at 140 en15 ru24 next-startNone rule 
+trace 0 3,16 j1 sp0 f10 L4c3e0 [Cethanewo Ifebonuwetha, "Gutcloaks the Confusing Dungeon"] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [Кетанево Ифебонувета, «Плащи кишки, путаное подземелье»] en57 ru55 full0 budget0 next-startNone rule d1 pattern #16394 [{1}, "{2}"]
+trace 0 140,16 j0 sp0 f10 L4c3e0 [Native Aluminum ...] <d59e78 af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 20) at 140 en19 ru23 next-startNone rule d2 pattern #51024 [{1}.], d3 pattern #51024 [{1}.], d2 pattern #51024 [{1}.], d1 pattern #51024 [{1}.]
+trace 0 3,19 j1 sp0 f10 L4c3e0 [?la Snumud, "The Leader of Dominion"] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [Ола Снумуд, «Вождь владычества»] en36 ru31 full0 budget0 next-startNone rule d1 pattern #16394 [{1}, "{2}"]
+trace 0 140,19 j10 sp0 f10 L4c3e0 [Steel Slab] <d59e78 af4f47 8ff535 9009e9>
+  -> short at 140 [Стальная плита] en10 ru14 full0 budget0 next-startNone rule 
+trace 0 3,22 j1 sp0 f10 L4c3e0 [Uklaquula, "Frothedsnot"] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [Уклакуула, «Вспененная сопля»] en24 ru29 full0 budget0 next-startNone rule d1 pattern #16394 [{1}, "{2}"]
+trace 0 140,22 j14 sp0 f10 L4c3e0 [Periclase Slab] <d59e78 af4f47 8ff535 9009e9>
+  -> short at 140 [Периклазовая плита] en14 ru18 full0 budget0 next-startNone rule 
+trace 0 3,25 j1 sp0 f10 L4c3e0 [Ustru Zursmu, "The Larva of Barbarians"] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [Устру Зурсму, «Личинка варваров»] en39 ru32 full0 budget0 next-startNone rule d1 pattern #16394 [{1}, "{2}"]
+trace 0 140,25 j12 sp0 f10 L4c3e0 [Olivine Slab] <d59e78 af4f47 8ff535 9009e9>
+  -> short at 140 [Оливиновая плита] en12 ru16 full0 budget0 next-startNone rule 
+trace 0 3,28 j0 sp0 f10 L4c3e0 [On The Goblin] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [О сути гоблина] en13 ru14 full0 budget0 next-startNone rule d1 pattern #15056 [On {1}]
+trace 0 140,28 j0 sp0 f10 L4c3e0 [Claro Opal-bound...] <d59e78 af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 20) at 140 en19 ru21 next-startNone rule 
+trace 0 3,31 j0 sp0 f10 L4c3e0 [A Treatise On The Denial] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [Трактат о природе отрицания] en24 ru27 full0 budget0 next-startNone rule d1 pattern #14982 [A Treatise On {1}]
+trace 0 140,31 j0 sp0 f10 L4c3e0 [Cherry Opal-boun...] <d59e78 af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 20) at 140 en19 ru21 next-startNone rule 
+trace 0 3,34 j0 sp0 f10 L4c3e0 [Start Your Day With Malicewring] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [Начните день с выжимания злобы] en31 ru30 full0 budget0 next-startNone rule d1 pattern #15068 [Start Your Day With {1}]
+trace 0 140,34 j0 sp0 f10 L4c3e0 [Sandstone-bound ...] <d59e78 af4f47 8ff535 9009e9>
+  -> short at 140 [Кодекс: песчаник] en19 ru16 full31 budget21 next-startNone rule 
+trace 0 3,37 j1 sp0 f10 L4c3e0 [Momuzvesh, "Cryptdust"] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [Момузвеш, «Пыль склепа»] en22 ru23 full0 budget0 next-startNone rule d1 pattern #16394 [{1}, "{2}"]
+trace 0 140,37 j13 sp0 f10 L4c3e0 [Chromite Slab] <d59e78 af4f47 8ff535 9009e9>
+  -> short at 140 [Хромитовая плита] en13 ru16 full0 budget0 next-startNone rule 
+trace 0 3,40 j1 sp0 f10 L4c3e0 [Genlathn?kor, "Seducedead"] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [Генлатнокор, «Мертвецы соблазнения»] en26 ru35 full0 budget0 next-startNone rule d1 pattern #16394 [{1}, "{2}"]
+trace 0 140,40 j13 sp0 f10 L4c3e0 [Ilmenite Slab] <d59e78 af4f47 8ff535 9009e9>
+  -> short at 140 [Ильменитовая плита] en13 ru18 full0 budget0 next-startNone rule 
+trace 0 3,43 j0 sp0 f10 L4c3e0 [The Art Of Hardness] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [Искусство твёрдости] en19 ru19 full0 budget0 next-startNone rule d1 pattern #15071 [The Art Of {1}]
+trace 0 140,43 j0 sp0 f10 L4c3e0 [Giant Raven Parc...] <d59e78 af4f47 8ff535 9009e9>
+  -> short at 140 [Гигантский ворон...] en19 ru19 full0 budget0 next-startNone rule 
+trace 0 3,46 j0 sp0 f10 L4c3e0 [At One With Quickghosts] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [В единстве с духом быстрых призраков] en23 ru36 full0 budget0 next-startNone rule d1 pattern #14994 [At One With {1}]
+trace 0 140,46 j0 sp0 f10 L4c3e0 [Forgotten Beast ...] <d59e78 af4f47 8ff535 9009e9>
+  -> short at 140 [Забытый зверь ...] en19 ru17 full0 budget0 next-startNone rule d3 dict [Forgotten Beast], d4 dict [Forgotten Beast], d2 pattern #51024 [{1}.], d5 dict [Forgotten Beast], d3 pattern #51024 [{1}.], d2 pattern #51024 [{1}.], d1 pattern #51024 [{1}.]
+trace 0 3,49 j192 sp0 f10 L4c3e0 [Taremzimesh, "The Fated Phantom"] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [Таремзимеш, «Обречённый призрак»] en32 ru32 full0 budget0 next-startNone rule d1 pattern #16394 [{1}, "{2}"]
+trace 0 140,49 j15 sp0 f10 L4c3e0 [Lay Pewter Slab] <d59e78 af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 20) at 140 en15 ru30 next-startNone rule 
+trace 0 3,52 j0 sp0 f10 L4c3e0 [The Dark Fortress And More] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [Тёмная крепость и многое другое] en26 ru31 full0 budget0 next-startNone rule d1 pattern #15130 [{1} And More]
+trace 0 140,52 j0 sp0 f10 L4c3e0 [Aquamarine-bound...] <d59e78 af4f47 8ff535 9009e9>
+  -> short at 140 [Кодекс: аквамарин] en19 ru17 full32 budget21 next-startNone rule 
+trace 0 3,55 j0 sp0 f10 L4c3e0 [Unusual Cooperation] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [Необычное сотрудничество] en19 ru24 full0 budget0 next-startNone rule d1 pattern #15123 [Unusual {1}]
+trace 0 140,55 j0 sp0 f10 L4c3e0 [Clear Diamond-bo...] <d59e78 af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 20) at 140 en19 ru24 next-startNone rule 
+trace 0 3,58 j0 sp0 f10 L4c3e0 [Pathways To Union] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [Пути союза] en17 ru10 full0 budget0 next-startNone rule d1 pattern #15058 [Pathways To {1}]
+trace 0 140,58 j0 sp0 f10 L4c3e0 [Pink Garnet-boun...] <d59e78 af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 20) at 140 en19 ru22 next-startNone rule 
+trace 0 3,61 j0 sp0 f10 L4c3e0 [A Treatise On Hardness] <d59de8 af4f47 8ff535 9009e9>
+  -> short at 3 [Трактат о природе твёрдости] en22 ru27 full0 budget0 next-startNone rule d1 pattern #14982 [A Treatise On {1}]
+trace 0 140,61 j0 sp0 f10 L4c3e0 [Bat Parchment Sc...] <d59e78 af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 20) at 140 en19 ru25 next-startNone rule 
+==== end of frame 3

@@ -1,0 +1,95 @@
+[C:6:0:1]Fertilizer[C:7:0:0] is not needed to farm.	[C:6:0:1]Удобрение[C:7:0:0] для фермы не нужно.				
+And remember: [C:2:0:1]Losing is fun, and now it's personal![C:7:0:0]	И помните: [C:2:0:1]Поражение - весело, и теперь это личное![C:7:0:0]				
+[C:6:0:1]Meat[C:7:0:0] from [C:2:0:0]Livestock[C:7:0:0] you slaughter is a source of food. 	[C:6:0:1]Мясо[C:7:0:0] забитого [C:2:0:0]скота[C:7:0:0] - источник еды. 				
+[C:6:0:0]Coffers[C:7:0:0] inside the [C:1:0:1]Tavern[C:7:0:0].  Optionally you can place [C:6:0:0]Tables[C:7:0:0] and [C:6:0:0]Chairs[C:7:0:0] where your residents can eat. 	[C:6:0:0]Ларцы[C:7:0:0] в [C:1:0:1]таверне[C:7:0:0]. По желанию поставьте [C:6:0:0]столы[C:7:0:0] и [C:6:0:0]стулья[C:7:0:0], где жильцы смогут поесть. 				
+Citizens are restricted by using their [C:5:0:1]Specialization[C:7:0:0] button. 	Жителей ограничивают кнопкой [C:5:0:1]Специализация[C:7:0:0]. 				
+The [C:5:0:1]Help[C:7:0:0] button at the top of the screen contains more guides. 	Кнопка [C:5:0:1]Помощь[C:7:0:0] вверху экрана содержит другие руководства. 				
+[C:6:0:1]Skins[C:7:0:0] are tanned at the [C:6:0:0]Tanner's Shop[C:7:0:0], and made into [C:6:0:1]Clothing[C:7:0:0] at the [C:6:0:0]Leather Works[C:7:0:0].	[C:6:0:1]Шкуры[C:7:0:0] дубят в [C:6:0:0]дубильне[C:7:0:0], а [C:6:0:1]одежду[C:7:0:0] шьют в [C:6:0:0]кожевенной мастерской[C:7:0:0].				
+[C:3:0:1].Some sluggishness	[C:3:0:1].Лёгкая вялость				
+To easily see which ramps go up or down, click the [C:5:0:1]Ramp Vision[C:7:0:0] button by the minimap.	Чтобы видеть, где пандусы вверх или вниз, нажмите [C:5:0:1]Вид пандусов[C:7:0:0] у миникарты.				
+Eventually the [C:6:0:1]Clothing[C:7:0:0] that your residents start with will rot away. 	Со временем [C:6:0:1]одежда[C:7:0:0], с которой пришли жильцы, истлеет. 				
+Some [C:6:0:1]Refuse[C:7:0:0] can be put to use, for instance [C:6:0:1]Shells[C:7:0:0] can be turned into [C:6:0:1]Crafts[C:7:0:0]. 	Часть [C:6:0:1]мусора[C:7:0:0] пригодна в дело: [C:6:0:1]раковины[C:7:0:0] идут на [C:6:0:1]поделки[C:7:0:0]. 				
+[C:5:0:1].Minor rot	[C:5:0:1].Гниение				
+Click [C:5:0:1]Workshops[C:7:0:0] -> [C:5:0:1]Carpenter[C:7:0:0] and place the shop in an empty area on the surface or underground.	Нажмите [C:5:0:1]Мастерские[C:7:0:0] -> [C:5:0:1]Плотницкая[C:7:0:0] и поставьте её на поверхности или под землёй.				
+[C:2:0:1]You have been ordered to drive 			frag	continuation of a longer game-built text	
+(and some other things like [C:6:0:1]Sand[C:7:0:0]).  [C:6:0:1]Bins[C:7:0:0] hold just about everything else except [C:6:0:1]Furniture[C:7:0:0], [C:6:0:1]Wood[C:7:0:0] and [C:6:0:1]Boulders[C:7:0:0]. 			frag	continuation of a longer game-built text	
+If the [C:5:0:1]Stockpile[C:7:0:0] menu is still open, you can close it now by right-clicking.  Right-clicking can 			frag	continuation of a longer game-built text	
+It can be useful to assign all of your civilians to a safe emergency [C:1:0:0]Burrow[C:7:0:0] which you activate in case of intruders.	Всех гражданских стоит приписать к безопасной [C:1:0:0]норе[C:7:0:0], которую включают при вторжении.				
+then designate [C:6:0:1]Items[C:7:0:0] for [C:3:0:1]Dumping[C:7:0:0]. 			frag	continuation of a longer game-built text	
+You can also add [C:6:0:0]Chests[C:7:0:0] or [C:6:0:0]Coffers[C:7:0:0] to hold [C:6:0:1]Musical Instruments[C:7:0:0] that the faithful will use. 	Можно добавить [C:6:0:0]сундуки[C:7:0:0] или [C:6:0:0]ларцы[C:7:0:0] для [C:6:0:1]музыкальных инструментов[C:7:0:0] верующих. 				
+One [C:6:0:1]Minecart[C:7:0:0] can be assigned to each route, and workers will move the vehicle from [C:6:0:0]Track Stop[C:7:0:0] to [C:6:0:0]Track Stop[C:7:0:0] according to conditions you specify.	На каждый маршрут можно назначить одну [C:6:0:1]вагонетку[C:7:0:0], и рабочие возят её от [C:6:0:0]остановки[C:7:0:0] до [C:6:0:0]остановки[C:7:0:0] по заданным условиям.				
+[C:6:0:0].Moderate frost-bite	[C:6:0:0].Среднее обморожение				[C:6:0:0].Умеренное обморожение
+[C:6:0:1]Plump Helmets[C:7:0:0] are edible and the default [C:6:0:0]Wagon[C:7:0:0] comes with [C:6:0:1]Plump Helmet Spawn[C:7:0:0], which are their "seeds".	[C:6:0:1]Толстошлемники[C:7:0:0] съедобны, а в [C:6:0:0]фургоне[C:7:0:0] есть [C:6:0:1]споры толстошлемника[C:7:0:0] - их «семена».				
+[C:4:0:1]Received 			frag	continuation of a longer game-built text	
+.[C:2:0:1]Needs sutures	.[C:2:0:1]Нужны швы				
+[C:6:0:0]Workshops[C:7:0:0] are one of many buildings you can place with the highlighted [C:5:0:1]Build[C:7:0:0] button.  Click it now.	[C:6:0:0]Мастерские[C:7:0:0] - одно из многих зданий, что ставятся кнопкой [C:5:0:1]Строить[C:7:0:0]. Нажмите её сейчас.				
+You can also assign [C:5:0:0]Performers[C:7:0:0] to the [C:1:0:1]Temple[C:7:0:0] and even [C:5:0:0]Priests[C:7:0:0] once the [C:1:0:1]Temple[C:7:0:0] becomes more established.	Можно назначить [C:5:0:0]артистов[C:7:0:0] в [C:1:0:1]храм[C:7:0:0], а когда [C:1:0:1]храм[C:7:0:0] окрепнет, и [C:5:0:0]жрецов[C:7:0:0].				
+[C:4:0:1].Major artery torn	[C:4:0:1].Разрыв артерии				
+need [C:6:0:1]Charcoal[C:7:0:0] from the [C:6:0:0]Wood Furnace[C:7:0:0] to start the process.			frag	continuation of a longer game-built text	
+[C:6:0:0].Moderate melting	[C:6:0:0].Умеренное плавление				
+gather [C:6:0:1]Silk[C:7:0:0], or tan [C:6:0:1]Skins[C:7:0:0] for [C:6:0:1]Leather[C:7:0:0]. 			frag	continuation of a longer game-built text	
+The [C:5:0:1]Equipment[C:7:0:0] menu allows you to customize the uniforms of the selected squads. 	Меню [C:5:0:1]Снаряжение[C:7:0:0] настраивает форму выбранных отрядов. 				
+[C:3:0:1]Slightly numb	[C:3:0:1]Онемение				
+Certain [C:3:0:0]Zones[C:7:0:0] like [C:3:0:0]Bedrooms[C:7:0:0] can be placed several at a time. 	Некоторые [C:3:0:0]зоны[C:7:0:0], например [C:3:0:0]спальни[C:7:0:0], ставятся группами. 				
+[C:4:0:1]Very hungry	[C:4:0:1]Мучит голод				
+Once the [C:6:0:0]Still[C:7:0:0] is constructed, click on it and add the task [C:3:0:1]Brew Drink from Plant (or fruit)[C:7:0:0].  If you have no suitable [C:6:0:1]Plants[C:7:0:0], you 			frag	continuation of a longer game-built text	
+In order to make [C:6:0:1]Metal Bars[C:7:0:0] for the [C:2:0:0]Metalsmith[C:7:0:0], you must smelt [C:6:0:1]Ore[C:7:0:0]. 	Чтобы делать [C:6:0:1]слитки[C:7:0:0] для [C:2:0:0]кузнеца[C:7:0:0], нужно плавить [C:6:0:1]руду[C:7:0:0]. 				
+[C:6:0:0].Moderate blistering	[C:6:0:0].Умеренные волдыри				
+Click here and make sure you have a [C:2:0:0]			frag	continuation of a longer game-built text	
+.[C:6:0:1]Needs immobilization	.[C:6:0:1]Нужна иммобилизация				
+[C:4:0:1]Thirsty!	[C:4:0:1]Жажда!				
+[C:6:0:0].Dented	[C:6:0:0].Помято				
+[C:6:0:1]Ability to grasp lost	[C:6:0:1]Хватка утрачена				
+[C:7:0:1]Butchering[C:7:0:0]	[C:7:0:1]Разделка[C:7:0:0]				
+] or [C:2:0:1]roll the mouse wheel[C:7:0:0].  Hold shift to move faster.			frag	continuation of a longer game-built text	
+%.  [C:4:0:1]This export agreement only applies to trades next year, not with any merchants currently present.	%. [C:4:0:1]Это соглашение об экспорте действует лишь на торги в следующем году, не на нынешних купцов.				
+Dig a rectangle underground big enough for a large [C:6:0:0]Stockpile[C:7:0:0] and some [C:6:0:0]Workshops[C:7:0:0].  	Выкопайте под землёй прямоугольник для большого [C:6:0:0]склада[C:7:0:0] и нескольких [C:6:0:0]мастерских[C:7:0:0].  				
+[C:6:0:1].Sprained ligament	[C:6:0:1].Растяжение связки				
+that you increase the value of the temple by decorating or adding [C:6:0:0]Furniture[C:7:0:0] like [C:6:0:0]Statues[C:7:0:0]. 			frag	continuation of a longer game-built text	
+If unpaused, your workers should start unloading the wagon into the [C:6:0:0]Stockpile[C:7:0:0].  	Если снять паузу, рабочие начнут разгружать фургон на [C:6:0:0]склад[C:7:0:0].  				
+Click on the [C:6:0:0]Farmplot[C:7:0:0] you placed to pull up the [C:5:0:1]Farming[C:7:0:0] menu.	Нажмите на [C:6:0:0]грядку[C:7:0:0], чтобы открыть меню [C:5:0:1]Фермерство[C:7:0:0].				
+Trading is very similar to trading with a [C:5:0:1]Broker[C:7:0:0] in Fortress mode.  You can select any item in a store, or most 			frag	continuation of a longer game-built text	
+  [C:7:0:0]This is common knowledge where you are from.	  [C:7:0:0]Это общеизвестно там, откуда вы родом.				
+[C:6:0:1]Thirsty	[C:6:0:1]Жажда				
+[C:4:0:1]Vision lost	[C:4:0:1]Слепота				
+[C:6:0:0]Wells[C:7:0:0] require a [C:6:0:1]Bucket[C:7:0:0], [C:6:0:1]Blocks[C:7:0:0], a [C:6:0:1]Rope[C:7:0:0] or [C:6:0:1]Chain[C:7:0:0], and [C:6:0:1]Mechanisms[C:7:0:0].  They can be built over 			frag	continuation of a longer game-built text	
+There you can select which [C:2:0:0]Animals[C:7:0:0] to slaughter.  You may need to minimize the tutorial to see the [C:5:0:1]Slaughter[C:7:0:0] buttons.	Здесь выбирают, каких [C:2:0:0]животных[C:7:0:0] забивать. Возможно, надо свернуть обучение, чтобы увидеть кнопки [C:5:0:1]Забой[C:7:0:0].				
+Before you start chopping down trees you may want to create a dedicated [C:6:0:0]Wood Stockpile[C:7:0:0].  	Прежде чем рубить деревья, создайте отдельный [C:6:0:0]склад дерева[C:7:0:0].  				
+[C:6:0:1]Had 			frag	continuation of a longer game-built text	
+may try [C:5:0:1]Planting[C:7:0:0] or [C:5:0:1]Gathering[C:7:0:0]. 			frag	continuation of a longer game-built text	
+And remember: [C:2:0:1]Losing is fun![C:7:0:0]	Помните: [C:2:0:1]Поражение - весело![C:7:0:0]				
+You can limit work orders to a number of [C:6:0:0]Workshops[C:7:0:0]. 	Заказы можно ограничить числом [C:6:0:0]мастерских[C:7:0:0]. 				
+[C:VAR:MEETING:ACTOR][VAR:NATIVENAME:MEETING:ACTOR]:  Greetings, noble dwarf.  There is much to discuss.	[C:VAR:MEETING:ACTOR][VAR:NATIVENAME:MEETING:ACTOR]: Приветствую, знатный дварф. Есть что обсудить.				
+[C:6:0:0].Serious frost-bite	[C:6:0:0].Серьёзное обморожение				
+[C:6:0:0].Serious condensation	[C:6:0:0].Сильная конденсация				[C:6:0:0].Серьёзная конденсация
+It is possible to survive by gathering plants outside.  Do this by selecting the [C:5:0:1]Gathering[C:7:0:0] order. 	Выжить можно, собирая растения снаружи. Для этого выберите приказ [C:5:0:1]Сбор[C:7:0:0]. 				
+Merit deserves a reward, and I come empowered to establish this colony as an official land of our realm.[B]	Заслуга достойна награды, и я уполномочен объявить эту колонию официальной землёй нашего государства.[B]				
+The orders can be found at the bottom of the [C:5:0:1]Squad[C:7:0:0] menu when somebody is selected.  You can make a [C:3:0:1]Kill[C:7:0:0] order and confirm it. 	Приказы внизу меню [C:5:0:1]Отряд[C:7:0:0], когда кто-то выбран. Можно отдать приказ [C:3:0:1]Убить[C:7:0:0] и подтвердить. 				
+These work orders are set to complete a certain number of [C:3:0:1]Tasks[C:7:0:0] and can be given start conditions.	Эти заказы выполняют заданное число [C:3:0:1]задач[C:7:0:0] и могут иметь условия начала.				
+[C:6:0:0].Serious boiling	[C:6:0:0].Сильное кипение				[C:6:0:0].Серьёзное кипение
+To make sure they spend their free time down there you will need to use the [C:5:0:1]Zones[C:7:0:0] menu to create a [C:3:0:0]Meeting Area[C:7:0:0]. 	Чтобы они проводили там досуг, создайте в меню [C:5:0:1]Зоны[C:7:0:0] [C:3:0:0]место сбора[C:7:0:0]. 				
+The task also requires a [C:6:0:1]Barrel[C:7:0:0] from the [C:6:0:0]Carpenter's Workshop[C:7:0:0]. 	Для задания нужна [C:6:0:1]бочка[C:7:0:0] из [C:6:0:0]плотницкой мастерской[C:7:0:0]. 				
+[C:VAR:MEETING:ACTOR][VAR:NATIVENAME:MEETING:ACTOR]: Well then, we have finalized the import agreement.  Feel free to go over the documents.[B]	[C:VAR:MEETING:ACTOR][VAR:NATIVENAME:MEETING:ACTOR]: Что ж, соглашение об импорте заключено. Можете просмотреть документы.[B]				
+While it is possible to trade for [C:6:0:1]Clothing[C:7:0:0], [C:6:0:1]Cloth[C:7:0:0], or [C:6:0:1]Leather[C:7:0:0], you can also farm [C:6:0:1]Pigtails[C:7:0:0], 			frag	continuation of a longer game-built text	
+[C:4:0:1]Starving	[C:4:0:1]Голодает				
+Then from the [C:5:0:1]Squad[C:7:0:0] menu you can assign your first squad, led by the [C:5:0:0]Commander[C:7:0:0].  First you must 			frag	continuation of a longer game-built text	
+Chop down more trees if necessary.  Unpause and wait for the [C:6:0:1]Bed[C:7:0:0] to be completed.	Срубите ещё деревьев, если надо. Снимите паузу и ждите, пока достроят [C:6:0:1]кровать[C:7:0:0].				
+Note that if you have a [C:5:0:0]Broker[C:7:0:0] the value of each good with be shown if their skill is high enough.	Учтите: при наличии [C:5:0:0]маклера[C:7:0:0] стоимость товаров видна, если навык достаточно высок.				
+If you find that your stockpiles are filling up too fast, you can create room by building [C:6:0:1]Bins[C:7:0:0], 			frag	continuation of a longer game-built text	
+.[C:6:0:1]Needs setting	.[C:6:0:1]Вправление				
+weave [C:6:0:1]Cloth[C:7:0:0] at the [C:6:0:0]Loom[C:7:0:0], then make [C:6:0:1]Clothing[C:7:0:0] at the [C:6:0:0]Clothier[C:7:0:0]. 			frag	continuation of a longer game-built text	
+[C:3:0:0]Meeting Areas[C:7:0:0] are [C:3:0:0]Zones[C:7:0:0] where your citizens gather when not working or taking care of their needs. 	[C:3:0:0]Места сбора[C:7:0:0] - это [C:3:0:0]зоны[C:7:0:0], где жители собираются в свободное время. 				
+[C:7:0:1]Temples[C:7:0:0]	[C:7:0:1]Храмы[C:7:0:0]				
+[C:5:0:1].Gelded	[C:5:0:1].Кастрация				
+[C:4:0:1]Bleeding stopped	[C:4:0:1]Кровь не течёт				
+Once the shop is built, open the [C:5:0:1]Creatures[C:7:0:0] info menu.  From there select the [C:5:0:1]Pets/Livestock[C:7:0:0] tab. 	Когда мастерская построена, откройте меню [C:5:0:1]Существа[C:7:0:0]. Там выберите вкладку [C:5:0:1]Питомцы/Скот[C:7:0:0]. 				
+If you have some [C:6:0:1]Wood[C:7:0:0] stockpiled, you'll be able to place a [C:6:0:0]Carpenter's Workshop[C:7:0:0].  	При запасе [C:6:0:1]дерева[C:7:0:0] можно поставить [C:6:0:0]плотницкую мастерскую[C:7:0:0].  				
+[C:3:0:1]Paralyzed	[C:3:0:1]Паралич				
+and [C:5:0:0]Scribes[C:7:0:0] to record them. Beware!  Some knowledge is dangerous.			frag	continuation of a longer game-built text	
+If you don't have a [C:5:0:0]Bookkeeper[C:7:0:0], or they don't have an [C:3:0:0]Office[C:7:0:0] to work in, numbers may be approximate.	Без [C:5:0:0]счетовода[C:7:0:0] или [C:3:0:0]кабинета[C:7:0:0] для него числа могут быть приблизительными.				
+[C:7:0:1].Minor pain	[C:7:0:1].Лёгкая боль				
+[C:6:0:0].Moderate boiling	[C:6:0:0].Среднее кипение				[C:6:0:0].Умеренное кипение
+[C:VAR:MEETING:ACTOR][VAR:NATIVENAME:MEETING:ACTOR]:  You have disrespected the trees in this area, but this is what we have come to expect from your stunted kind.  Further abuse cannot be tolerated.  Let this be a warning to you.	[C:VAR:MEETING:ACTOR][VAR:NATIVENAME:MEETING:ACTOR]: Вы не уважаете здешние деревья, но от вашего мелкого племени другого и не ждали. Новых обид не потерпим. Пусть это будет вам предупреждением.				
+This includes everything from [C:6:0:1]Bones[C:7:0:0] and other [C:6:0:1]Remains[C:7:0:0] to worn-out [C:6:0:1]Clothing[C:7:0:0]. 	Сюда входит всё: от [C:6:0:1]костей[C:7:0:0] и прочих [C:6:0:1]останков[C:7:0:0] до рваной [C:6:0:1]одежды[C:7:0:0]. 				
+[C:6:0:1]Vision impaired	[C:6:0:1]Слабое зрение				
+Gathered [C:6:0:1]Silk[C:7:0:0] can go directly to the [C:6:0:0]Loom[C:7:0:0].	Собранный [C:6:0:1]шёлк[C:7:0:0] сразу несут на [C:6:0:0]станок[C:7:0:0].				

@@ -1,0 +1,25 @@
+- [quality]/[building] lines (25-28): adjective gender unknown, so both slots are in genitive; "his own" is rendered "в своём владении" (gender-neutral, same for f).
+- Line 102 uses {1:prep} (adjective + "столовой", feminine); assumes the engine supports :prep.
+- Line 39 "[meet]" and line 51 "[varying]" are unknown game words; used bare {1} / {1:gen}. Check what they hold.
+- Line 94/95 "[quality food]/[quality drink]": whole phrase as one slot, written "после того, как поел/выпил: {1}"; no case.
+- Lines 36/37: dead [somebody] rendered as "умершего/умершим {1}" with a bare name.
+- Line 41 keeps the source typo "bu" in the English column.
+- Feminine differs only where the verb/adjective agrees; "увлёкшись" etc. are the same.
+Case tags: I used :abl for the prepositional case (в {1:abl} спальне) and :dat, :acc, :gen, :ins elsewhere; confirm the engine accepts abl/dat/acc, rename if the prepositional tag differs.
+[quality] as an adjective in "sleeing in a [quality] bedroom", "[quality] room", "[quality] tomb", "[quality] item": assumed a declining adjective, agreed with the following noun (bedroom/room/item: abl or acc as written; tomb: acc fem).
+[level] of [value]: assumed [level] is an adjective ("осознав {1:acc} уровень ценности «{2}»"); if it is a noun phrase like "high level", reword.
+[research], [book], [topic], [a baby], [a toy] kept as bare/declined as written; [a baby] left bare ("после рождения {1}"), [topic] genitive after "изучения"/dative after "обучения".
+[skill] wrapped in guillemets after "навыка/навыку/навык"; drop the word "навык" if the skill name already reads alone.
+[relative]/[relation]: treated as game nouns that decline (gen/ins).
+"giving somebody water/food" given as "дал кому-то воды/еды" (partitive genitive); "after having a drink without a goblet": past tense gendered.
+Typos copied as-is: sleeing, afer.
+- "remembering ", "dwelling upon ", "reliving " (trailing space kept): not emotions, no wiki entry; English and Russian left empty.
+- "existential crisis": no wiki entry; Russian is my own (экзистенциальный кризис), English column empty.
+- Wiki table gives one Russian word to several emotions. By the user's decision (2026-11-14) each emotion gets its own word, chosen by meaning: Fright=испуг, Dismay=смятение, Happiness=счастье, Exhilaration=воодушевление, Elation=душевный подъём, Anger=злость (Wrath=гнев), Zeal=пыл, Disillusionment=утрата иллюзий, Loathing=омерзение, Hopelessness=безнадёжность, Glee=задор, Gaiety=веселье (Jolly=весёлость), Terror=смертельный страх, Joy=радость (Pleasure=удовольствие).
+- "Что-либо" for "anything"; "*" removed from "Мрачное удовлетворение*". Multi-term wiki names ("Страх, отчаяние") kept whole, each noun in the accusative.
+- Genitive-looking forms: ласка->ласку, нега->негу, обида->обиду, агония->агонию; ё added (раздражённость, удовлетворённость, стеснённость, весёлость).
+- "after [varying]" -> «время после {1:gen}»; "due to [syndrome]" -> «то, что произошло из-за {1:gen}»; "from afar" -> «то, что было издалека» (no event known, guess).
+- Markers kept as in ru columns; "-ing" lines whose ru used {1:ins}/{1:gen} etc. keep them (e.g. «овладение {1:ins}», «беседу с {1:ins}»).
+- Lines 223/224 keep the source's gender assignment (spouse/lover of the opposite sex).
+- Clauses with «то, как ...» used where no natural noun exists; accusative of animate objects inside them is the genitive form.
+- Mortification = жгучий стыд (user, 2026-11-14: by meaning and by its stress effect). In DFHack emotion_type the stress divider grows weaker along the shame family: Embarrassment 8 (смущение), Shame 4 (стыд), Humiliation 4 (унижение), Mortification 2. So Mortification is the strongest shame, not numbness: «омертвение» and «выгорание» point to Emptiness (пустоту).

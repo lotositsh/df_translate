@@ -1,0 +1,394 @@
+trace: <hook> x,y j<just> sp<space> f<flag> L<layer> [source] <callers>; -> what was drawn and why
+trace 0 113,65 j0 sp0 f1 Ld2020 [Find embark location] <10634ab af4f47 8ff535 9009e9>
+  -> short at 113 [Найти место высадки] en20 ru19 full0 budget0 next-startNone rule d1 dict [Find embark location]
+trace 0 136,65 j0 sp0 f1 Ld2020 [Reclaim/unretire] <106368d af4f47 8ff535 9009e9>
+  -> short at 136 [Вернуть/занять] en16 ru14 full0 budget0 next-startNone rule d1 dict [Reclaim/unretire]
+trace 0 155,65 j0 sp0 f1 Ld2020 [Choose origin civilization] <1063847 af4f47 8ff535 9009e9>
+  -> short at 155 [Выбор родной цивилизации] en26 ru24 full0 budget0 next-startNone rule d1 dict [Choose origin civilization]
+trace 0 48,60 j0 sp0 f1 Ld2020 [Click the map to zoom in and choose your embark location.] <1063992 af4f47 8ff535 9009e9>
+  -> short at 48 [Щёлкните по карте: приблизить и выбрать место высадки.] en57 ru54 full0 budget0 next-startNone rule d1 dict [Click the map to zoom in and choose your embark location.]
+trace 0 48,61 j0 sp0 f1 Ld2020 [To recenter, press ] <10639e0 af4f47 8ff535 9009e9>
+  -> wrapped over 2 rows at 48 room 19 [Чтобы вернуть / центр, нажмите] rule d2 dict [To recenter, press]
+trace 0 61,61 j29 sp0 f77 Ld2020 [w] <c5123f 1063a01 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 62,61 j31 sp0 f61 Ld2020 [a] <c5123f 1063a15 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 63,61 j30 sp0 f73 Ld2020 [s] <c5123f 1063a29 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 64,61 j32 sp0 f64 Ld2020 [d] <c5123f 1063a3d af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 65,61 j0 sp0 f1 Ld2020 [ or hold+drag the middle mouse button.] <1063a6a af4f47 8ff535 9009e9>
+  -> short at 65 [ или зажмите среднюю кнопку мыши и тяните.] en38 ru42 full0 budget0 next-startNone rule d2 dict [or hold+drag the middle mouse button.]
+trace 0 144,1 j0 sp36 f1 Ld2020 [The Cyclopean Water] <1063db1 af4f47 8ff535 9009e9>
+  -> short at 144 [«Циклопическая вода»] en19 ru20 full0 budget0 next-startNone rule 
+trace 0 144,4 j0 sp0 f1 Ld2020 [Tropical Ocean] <10644f7 af4f47 8ff535 9009e9>
+  -> short at 144 [Тропический океан] en14 ru17 full0 budget0 next-startNone rule d1 dict [Tropical Ocean]
+trace 0 144,5 j3 sp0 f1 Ld2020 [Temperature: ] <1064aa3 af4f47 8ff535 9009e9>
+  -> short at 144 [Температура: ] en13 ru13 full0 budget0 next-startNone rule d2 dict [Temperature:]
+trace 0 157,5 j0 sp0 f1 Ld2020 [Hot] <1064c32 af4f47 8ff535 9009e9>
+  -> short at 157 [Жарко] en3 ru5 full0 budget0 next-startNone rule d1 dict [Hot]
+trace 0 144,6 j3 sp0 f1 Ld2020 [Trees: ] <1064cd7 af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 7) at 144 en7 ru9 next-startSome((151, 1)) rule d2 dict [Trees:]
+trace 0 151,6 j0 sp0 f1 Ld2020 [None] <1064e7d af4f47 8ff535 9009e9>
+  -> short at 151 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 144,7 j3 sp0 f1 Ld2020 [Other Vegetation: ] <1064ee3 af4f47 8ff535 9009e9>
+  -> short at 144 [Прочая флора: ] en18 ru14 full23 budget0 next-startNone rule d2 dict [Other Vegetation:]
+trace 0 158,7 j0 sp0 f1 Ld2020 [None] <1065037 af4f47 8ff535 9009e9>
+  -> short at 158 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 144,8 j3 sp0 f1 Ld2020 [Surroundings: ] <10650a0 af4f47 8ff535 9009e9>
+  -> short at 144 [Окрестности: ] en14 ru13 full0 budget0 next-startNone rule d2 dict [Surroundings:]
+trace 0 157,8 j0 sp0 f1 Ld2020 [Calm] <1065157 af4f47 8ff535 9009e9>
+  -> short at 157 [Тихо] en4 ru4 full8 budget0 next-startNone rule d1 dict [Calm]
+trace 0 144,17 j0 sp0 f1 Ld2020 [Little soil] <10665ed af4f47 8ff535 9009e9>
+  -> short at 144 [Мало почвы] en11 ru10 full0 budget0 next-startNone rule d1 dict [Little soil]
+trace 0 144,18 j0 sp0 f1 Ld2020 [Light aquifer] <106684a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 13) at 144 en13 ru22 next-startSome((158, 1)) rule d1 dict [Light aquifer]
+trace 0 144,19 j0 sp0 f1 Ld2020 [Iron] <10669a5 af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 4) at 144 en4 ru6 next-startSome((149, 1)) rule 
+trace 0 149,19 j0 sp0 f1 Ld2020 [Gold] <10669a5 af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 4) at 149 en4 ru6 next-startSome((154, 1)) rule 
+trace 0 154,19 j0 sp0 f1 Ld2020 [Silver] <10669a5 af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 6) at 154 en6 ru7 next-startSome((161, 1)) rule 
+trace 0 161,19 j0 sp0 f1 Ld2020 [Copper] <10669a5 af4f47 8ff535 9009e9>
+  -> short at 161 [Медь] en6 ru4 full0 budget0 next-startNone rule 
+trace 0 168,19 j0 sp0 f1 Ld2020 [Zinc] <10669a5 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 144,20 j0 sp0 f1 Ld2020 [Platinum] <1066a6d af4f47 8ff535 9009e9>
+flush 2 pieces at 161,19 [Copper Zinc]
+  -> short at 144 [Платина] en8 ru7 full0 budget0 next-startNone rule 
+trace 0 153,20 j0 sp0 f1 Ld2020 [Tin] <10669a5 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 157,20 j0 sp0 f1 Ld2020 [Lead] <10669a5 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 144,21 j0 sp0 f1 Ld2020 [Flux stone layer] <1066b3c af4f47 8ff535 9009e9>
+flush 3 pieces at 144,20 [Platinum Tin Lead]
+  -> short at 144 [Слой флюса] en16 ru10 full20 budget0 next-startNone rule d1 dict [Flux stone layer]
+trace 0 144,25 j179 sp0 f0 Ld2020 [Neighbors:] <108faa1 1066b8e af4f47 8ff535 9009e9>
+  -> short at 144 [Соседи:] en10 ru7 full0 budget0 next-startNone rule d1 dict [Neighbors:]
+trace 0 144,27 j15 sp16 f1 Ld2020 [Elves] <108fc0b 1066b8e af4f47 8ff535 9009e9>
+  -> short at 144 [Эльфы] en5 ru5 full0 budget0 next-startNone rule 
+trace 0 154,27 j15 sp0 f1 Ld2020 [Two thousand] <1090043 1066b8e af4f47 8ff535 9009e9>
+  -> short at 154 [Две тысячи] en12 ru10 full0 budget0 next-startNone rule d1 pattern #20741 [Two thousand]
+trace 0 145,28 j128 sp36 f1 Ld2020 [Nearest site: A day's travel west] <109031b 1066b8e af4f47 8ff535 9009e9>
+  -> short at 145 [До них: день пути на запад] en33 ru26 full0 budget0 next-startNone rule d1 pattern #20792 [Nearest site: A day's travel west]
+trace 0 144,29 j15 sp16 f1 Ld2020 [Humans] <108fc0b 1066b8e af4f47 8ff535 9009e9>
+  -> short at 144 [Люди] en6 ru4 full0 budget0 next-startNone rule 
+trace 0 154,29 j15 sp0 f1 Ld2020 [Two thousand] <1090043 1066b8e af4f47 8ff535 9009e9>
+  -> short at 154 [Две тысячи] en12 ru10 full0 budget0 next-startNone rule d1 pattern #20741 [Two thousand]
+trace 0 145,30 j128 sp36 f1 Ld2020 [Nearest site: A day's travel north] <109031b 1066b8e af4f47 8ff535 9009e9>
+  -> short at 145 [До них: день пути на север] en34 ru26 full0 budget0 next-startNone rule d1 pattern #20994 [Nearest site: A day's travel north]
+trace 0 144,31 j15 sp16 f1 Ld2020 [Goblins] <108fc0b 1066b8e af4f47 8ff535 9009e9>
+  -> short at 144 [Гоблины] en7 ru7 full0 budget0 next-startNone rule 
+trace 0 154,31 j31 sp0 f1 Ld2020 [Hostile, four thousand] <1090043 1066b8e af4f47 8ff535 9009e9>
+  -> short at 154 [Враждебны, четыре тысячи] en22 ru24 full0 budget0 next-startNone rule d1 pattern #20748 [Hostile, four thousand]
+trace 0 145,32 j128 sp36 f1 Ld2020 [Nearest site: A day's travel north] <109031b 1066b8e af4f47 8ff535 9009e9>
+  -> short at 145 [До них: день пути на север] en34 ru26 full0 budget0 next-startNone rule d1 pattern #20994 [Nearest site: A day's travel north]
+trace 0 140,3 j0 sp0 f23 Ld2020 [X Dimension] <1067ac2 af4f47 8ff535 9009e9>
+  -> short at 140 [Размер по X] en11 ru11 full0 budget0 next-startNone rule d1 dict [X Dimension]
+trace 0 158,3 j0 sp0 f23 Ld2020 [4] <1068011 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 140,6 j0 sp0 f23 Ld2020 [Y Dimension] <1067afc af4f47 8ff535 9009e9>
+  -> short at 140 [Размер по Y] en11 ru11 full0 budget0 next-startNone rule d1 dict [Y Dimension]
+trace 0 158,6 j0 sp0 f23 Ld2020 [4] <1068011 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 140,9 j0 sp0 f23 Ld2020 [Savagery] <1067b36 af4f47 8ff535 9009e9>
+  -> short at 140 [Дикость] en8 ru7 full0 budget0 next-startNone rule d1 dict [Savagery]
+trace 0 158,9 j0 sp0 f23 Ld2020 [N/A] <106812d af4f47 8ff535 9009e9>
+  -> short at 158 [нет] en3 ru3 full0 budget0 next-startNone rule d1 dict [N/A]
+trace 0 140,12 j0 sp0 f23 Ld2020 [Spirit] <1067b70 af4f47 8ff535 9009e9>
+  -> short at 140 [Дух] en6 ru3 full0 budget0 next-startNone rule d1 dict [Spirit]
+trace 0 158,12 j0 sp0 f23 Ld2020 [N/A] <1068249 af4f47 8ff535 9009e9>
+  -> short at 158 [нет] en3 ru3 full0 budget0 next-startNone rule d1 dict [N/A]
+trace 0 140,15 j0 sp0 f23 Ld2020 [Elevation] <1067baa af4f47 8ff535 9009e9>
+  -> short at 140 [Высота] en9 ru6 full0 budget0 next-startNone rule d1 dict [Elevation]
+trace 0 158,15 j0 sp0 f23 Ld2020 [N/A] <1068365 af4f47 8ff535 9009e9>
+  -> short at 158 [нет] en3 ru3 full0 budget0 next-startNone rule d1 dict [N/A]
+trace 0 140,18 j0 sp0 f23 Ld2020 [Temperature] <1067be4 af4f47 8ff535 9009e9>
+  -> short at 140 [Температура] en11 ru11 full0 budget0 next-startNone rule d1 dict [Temperature]
+trace 0 158,18 j0 sp0 f23 Ld2020 [N/A] <1068365 af4f47 8ff535 9009e9>
+  -> short at 158 [нет] en3 ru3 full0 budget0 next-startNone rule d1 dict [N/A]
+trace 0 140,21 j0 sp0 f23 Ld2020 [Rain] <1067c1e af4f47 8ff535 9009e9>
+  -> full at 140 [Дождь] en4 ru4 full5 budget18 next-startNone rule d1 dict [Rain]
+trace 0 158,21 j0 sp0 f23 Ld2020 [N/A] <1068365 af4f47 8ff535 9009e9>
+  -> short at 158 [нет] en3 ru3 full0 budget0 next-startNone rule d1 dict [N/A]
+trace 0 140,24 j0 sp0 f23 Ld2020 [Drainage] <1067c58 af4f47 8ff535 9009e9>
+  -> short at 140 [Дренаж] en8 ru6 full0 budget0 next-startNone rule d1 dict [Drainage]
+trace 0 158,24 j0 sp0 f23 Ld2020 [N/A] <1068365 af4f47 8ff535 9009e9>
+  -> short at 158 [нет] en3 ru3 full0 budget0 next-startNone rule d1 dict [N/A]
+trace 0 140,27 j0 sp0 f23 Ld2020 [Flux Stone Layer] <1067c92 af4f47 8ff535 9009e9>
+  -> short at 140 [Слой флюс-камня] en16 ru15 full0 budget0 next-startNone rule d1 dict [Flux Stone Layer]
+trace 0 158,27 j0 sp0 f23 Ld2020 [N/A] <106843e af4f47 8ff535 9009e9>
+  -> short at 158 [нет] en3 ru3 full0 budget0 next-startNone rule d1 dict [N/A]
+trace 0 140,30 j0 sp0 f23 Ld2020 [Aquifer (Light)] <1067ccc af4f47 8ff535 9009e9>
+  -> short at 140 [Аквифер (слабый)] en15 ru16 full0 budget0 next-startNone rule d1 dict [Aquifer (Light)]
+trace 0 158,30 j0 sp0 f23 Ld2020 [N/A] <106843e af4f47 8ff535 9009e9>
+  -> short at 158 [нет] en3 ru3 full0 budget0 next-startNone rule d1 dict [N/A]
+trace 0 140,33 j0 sp0 f23 Ld2020 [Aquifer (Heavy)] <1067d06 af4f47 8ff535 9009e9>
+  -> short at 140 [Аквифер (много)] en15 ru15 full25 budget18 next-startNone rule d1 dict [Aquifer (Heavy)]
+trace 0 158,33 j0 sp0 f23 Ld2020 [N/A] <106843e af4f47 8ff535 9009e9>
+  -> short at 158 [нет] en3 ru3 full0 budget0 next-startNone rule d1 dict [N/A]
+trace 0 174,37 j0 sp0 f0 Ld2020 [Begin] <1068eaf af4f47 8ff535 9009e9>
+  -> short at 174 [Старт] en5 ru5 full0 budget0 next-startNone rule d1 dict [Begin]
+==== end of frame 1
+trace 0 113,65 j0 sp0 f1 Lf3490 [Find embark location] <10634ab af4f47 8ff535 9009e9>
+  -> short at 113 [Найти место высадки] en20 ru19 full0 budget0 next-startNone rule d1 dict [Find embark location]
+trace 0 136,65 j0 sp0 f1 Lf3490 [Reclaim/unretire] <106368d af4f47 8ff535 9009e9>
+  -> short at 136 [Вернуть/занять] en16 ru14 full0 budget0 next-startNone rule d1 dict [Reclaim/unretire]
+trace 0 155,65 j0 sp0 f1 Lf3490 [Choose origin civilization] <1063847 af4f47 8ff535 9009e9>
+  -> short at 155 [Выбор родной цивилизации] en26 ru24 full0 budget0 next-startNone rule d1 dict [Choose origin civilization]
+trace 0 48,60 j0 sp0 f1 Lf3490 [Click the map to zoom in and choose your embark location.] <1063992 af4f47 8ff535 9009e9>
+  -> short at 48 [Щёлкните по карте: приблизить и выбрать место высадки.] en57 ru54 full0 budget0 next-startNone rule d1 dict [Click the map to zoom in and choose your embark location.]
+trace 0 48,61 j0 sp0 f1 Lf3490 [To recenter, press ] <10639e0 af4f47 8ff535 9009e9>
+  -> short at 48 [Чтобы вернуть центр, нажмите ] en19 ru29 full0 budget0 next-startNone rule d2 dict [To recenter, press]
+trace 0 77,61 j29 sp0 f77 Lf3490 [w] <c5123f 1063a01 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 78,61 j31 sp0 f61 Lf3490 [a] <c5123f 1063a15 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 79,61 j30 sp0 f73 Lf3490 [s] <c5123f 1063a29 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 80,61 j32 sp0 f64 Lf3490 [d] <c5123f 1063a3d af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 81,61 j0 sp0 f1 Lf3490 [ or hold+drag the middle mouse button.] <1063a6a af4f47 8ff535 9009e9>
+  -> short at 81 [ или зажмите среднюю кнопку мыши и тяните.] en38 ru42 full0 budget0 next-startNone rule d2 dict [or hold+drag the middle mouse button.]
+trace 0 144,1 j0 sp36 f1 Lf3490 [The Cyclopean Water] <1063db1 af4f47 8ff535 9009e9>
+  -> short at 144 [«Циклопическая вода»] en19 ru20 full0 budget0 next-startNone rule 
+trace 0 144,4 j0 sp0 f1 Lf3490 [Tropical Ocean] <10644f7 af4f47 8ff535 9009e9>
+  -> short at 144 [Тропический океан] en14 ru17 full0 budget0 next-startNone rule d1 dict [Tropical Ocean]
+trace 0 144,5 j3 sp0 f1 Lf3490 [Temperature: ] <1064aa3 af4f47 8ff535 9009e9>
+  -> short at 144 [Температура: ] en13 ru13 full0 budget0 next-startNone rule d2 dict [Temperature:]
+trace 0 157,5 j0 sp0 f1 Lf3490 [Hot] <1064c32 af4f47 8ff535 9009e9>
+  -> short at 157 [Жарко] en3 ru5 full0 budget0 next-startNone rule d1 dict [Hot]
+trace 0 144,6 j3 sp0 f1 Lf3490 [Trees: ] <1064cd7 af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 7) at 144 en7 ru9 next-startSome((151, 1)) rule d2 dict [Trees:]
+trace 0 151,6 j0 sp0 f1 Lf3490 [None] <1064e7d af4f47 8ff535 9009e9>
+  -> short at 151 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 144,7 j3 sp0 f1 Lf3490 [Other Vegetation: ] <1064ee3 af4f47 8ff535 9009e9>
+  -> short at 144 [Прочая флора: ] en18 ru14 full23 budget0 next-startNone rule d2 dict [Other Vegetation:]
+trace 0 158,7 j0 sp0 f1 Lf3490 [None] <1065037 af4f47 8ff535 9009e9>
+  -> short at 158 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 144,8 j3 sp0 f1 Lf3490 [Surroundings: ] <10650a0 af4f47 8ff535 9009e9>
+  -> short at 144 [Окрестности: ] en14 ru13 full0 budget0 next-startNone rule d2 dict [Surroundings:]
+trace 0 157,8 j0 sp0 f1 Lf3490 [Calm] <1065157 af4f47 8ff535 9009e9>
+  -> short at 157 [Тихо] en4 ru4 full8 budget0 next-startNone rule d1 dict [Calm]
+trace 0 144,17 j0 sp0 f1 Lf3490 [Little soil] <10665ed af4f47 8ff535 9009e9>
+  -> short at 144 [Мало почвы] en11 ru10 full0 budget0 next-startNone rule d1 dict [Little soil]
+trace 0 144,18 j0 sp0 f1 Lf3490 [Light aquifer] <106684a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 13) at 144 en13 ru22 next-startSome((158, 1)) rule d1 dict [Light aquifer]
+trace 0 144,19 j0 sp0 f1 Lf3490 [Iron] <10669a5 af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 4) at 144 en4 ru6 next-startSome((149, 1)) rule 
+trace 0 149,19 j0 sp0 f1 Lf3490 [Gold] <10669a5 af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 4) at 149 en4 ru6 next-startSome((154, 1)) rule 
+trace 0 154,19 j0 sp0 f1 Lf3490 [Silver] <10669a5 af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 6) at 154 en6 ru7 next-startSome((161, 1)) rule 
+trace 0 161,19 j0 sp0 f1 Lf3490 [Copper] <10669a5 af4f47 8ff535 9009e9>
+  -> short at 161 [Медь] en6 ru4 full0 budget0 next-startNone rule 
+trace 0 168,19 j0 sp0 f1 Lf3490 [Zinc] <10669a5 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 144,20 j0 sp0 f1 Lf3490 [Platinum] <1066a6d af4f47 8ff535 9009e9>
+flush 2 pieces at 161,19 [Copper Zinc]
+  -> short at 144 [Платина] en8 ru7 full0 budget0 next-startNone rule 
+trace 0 153,20 j0 sp0 f1 Lf3490 [Tin] <10669a5 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 157,20 j0 sp0 f1 Lf3490 [Lead] <10669a5 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 144,21 j0 sp0 f1 Lf3490 [Flux stone layer] <1066b3c af4f47 8ff535 9009e9>
+flush 3 pieces at 144,20 [Platinum Tin Lead]
+  -> short at 144 [Слой флюса] en16 ru10 full20 budget0 next-startNone rule d1 dict [Flux stone layer]
+trace 0 144,25 j179 sp0 f0 Lf3490 [Neighbors:] <108faa1 1066b8e af4f47 8ff535 9009e9>
+  -> short at 144 [Соседи:] en10 ru7 full0 budget0 next-startNone rule d1 dict [Neighbors:]
+trace 0 144,27 j15 sp16 f1 Lf3490 [Elves] <108fc0b 1066b8e af4f47 8ff535 9009e9>
+  -> short at 144 [Эльфы] en5 ru5 full0 budget0 next-startNone rule 
+trace 0 154,27 j15 sp0 f1 Lf3490 [Two thousand] <1090043 1066b8e af4f47 8ff535 9009e9>
+  -> short at 154 [Две тысячи] en12 ru10 full0 budget0 next-startNone rule d1 pattern #20741 [Two thousand]
+trace 0 145,28 j128 sp36 f1 Lf3490 [Nearest site: A day's travel west] <109031b 1066b8e af4f47 8ff535 9009e9>
+  -> short at 145 [До них: день пути на запад] en33 ru26 full0 budget0 next-startNone rule d1 pattern #20792 [Nearest site: A day's travel west]
+trace 0 144,29 j15 sp16 f1 Lf3490 [Humans] <108fc0b 1066b8e af4f47 8ff535 9009e9>
+  -> short at 144 [Люди] en6 ru4 full0 budget0 next-startNone rule 
+trace 0 154,29 j15 sp0 f1 Lf3490 [Two thousand] <1090043 1066b8e af4f47 8ff535 9009e9>
+  -> short at 154 [Две тысячи] en12 ru10 full0 budget0 next-startNone rule d1 pattern #20741 [Two thousand]
+trace 0 145,30 j128 sp36 f1 Lf3490 [Nearest site: A day's travel north] <109031b 1066b8e af4f47 8ff535 9009e9>
+  -> short at 145 [До них: день пути на север] en34 ru26 full0 budget0 next-startNone rule d1 pattern #20994 [Nearest site: A day's travel north]
+trace 0 144,31 j15 sp16 f1 Lf3490 [Goblins] <108fc0b 1066b8e af4f47 8ff535 9009e9>
+  -> short at 144 [Гоблины] en7 ru7 full0 budget0 next-startNone rule 
+trace 0 154,31 j31 sp0 f1 Lf3490 [Hostile, four thousand] <1090043 1066b8e af4f47 8ff535 9009e9>
+  -> short at 154 [Враждебны, четыре тысячи] en22 ru24 full0 budget0 next-startNone rule d1 pattern #20748 [Hostile, four thousand]
+trace 0 145,32 j128 sp36 f1 Lf3490 [Nearest site: A day's travel north] <109031b 1066b8e af4f47 8ff535 9009e9>
+  -> short at 145 [До них: день пути на север] en34 ru26 full0 budget0 next-startNone rule d1 pattern #20994 [Nearest site: A day's travel north]
+trace 0 140,3 j0 sp0 f23 Lf3490 [X Dimension] <1067ac2 af4f47 8ff535 9009e9>
+  -> short at 140 [Размер по X] en11 ru11 full0 budget0 next-startNone rule d1 dict [X Dimension]
+trace 0 158,3 j0 sp0 f23 Lf3490 [4] <1068011 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 140,6 j0 sp0 f23 Lf3490 [Y Dimension] <1067afc af4f47 8ff535 9009e9>
+  -> short at 140 [Размер по Y] en11 ru11 full0 budget0 next-startNone rule d1 dict [Y Dimension]
+trace 0 158,6 j0 sp0 f23 Lf3490 [4] <1068011 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 140,9 j0 sp0 f23 Lf3490 [Savagery] <1067b36 af4f47 8ff535 9009e9>
+  -> short at 140 [Дикость] en8 ru7 full0 budget0 next-startNone rule d1 dict [Savagery]
+trace 0 158,9 j0 sp0 f23 Lf3490 [N/A] <106812d af4f47 8ff535 9009e9>
+  -> short at 158 [нет] en3 ru3 full0 budget0 next-startNone rule d1 dict [N/A]
+trace 0 140,12 j0 sp0 f23 Lf3490 [Spirit] <1067b70 af4f47 8ff535 9009e9>
+  -> short at 140 [Дух] en6 ru3 full0 budget0 next-startNone rule d1 dict [Spirit]
+trace 0 158,12 j0 sp0 f23 Lf3490 [N/A] <1068249 af4f47 8ff535 9009e9>
+  -> short at 158 [нет] en3 ru3 full0 budget0 next-startNone rule d1 dict [N/A]
+trace 0 140,15 j0 sp0 f23 Lf3490 [Elevation] <1067baa af4f47 8ff535 9009e9>
+  -> short at 140 [Высота] en9 ru6 full0 budget0 next-startNone rule d1 dict [Elevation]
+trace 0 158,15 j0 sp0 f23 Lf3490 [N/A] <1068365 af4f47 8ff535 9009e9>
+  -> short at 158 [нет] en3 ru3 full0 budget0 next-startNone rule d1 dict [N/A]
+trace 0 140,18 j0 sp0 f23 Lf3490 [Temperature] <1067be4 af4f47 8ff535 9009e9>
+  -> short at 140 [Температура] en11 ru11 full0 budget0 next-startNone rule d1 dict [Temperature]
+trace 0 158,18 j0 sp0 f23 Lf3490 [N/A] <1068365 af4f47 8ff535 9009e9>
+  -> short at 158 [нет] en3 ru3 full0 budget0 next-startNone rule d1 dict [N/A]
+trace 0 140,21 j0 sp0 f23 Lf3490 [Rain] <1067c1e af4f47 8ff535 9009e9>
+  -> full at 140 [Дождь] en4 ru4 full5 budget18 next-startNone rule d1 dict [Rain]
+trace 0 158,21 j0 sp0 f23 Lf3490 [N/A] <1068365 af4f47 8ff535 9009e9>
+  -> short at 158 [нет] en3 ru3 full0 budget0 next-startNone rule d1 dict [N/A]
+trace 0 140,24 j0 sp0 f23 Lf3490 [Drainage] <1067c58 af4f47 8ff535 9009e9>
+  -> short at 140 [Дренаж] en8 ru6 full0 budget0 next-startNone rule d1 dict [Drainage]
+trace 0 158,24 j0 sp0 f23 Lf3490 [N/A] <1068365 af4f47 8ff535 9009e9>
+  -> short at 158 [нет] en3 ru3 full0 budget0 next-startNone rule d1 dict [N/A]
+trace 0 140,27 j0 sp0 f23 Lf3490 [Flux Stone Layer] <1067c92 af4f47 8ff535 9009e9>
+  -> short at 140 [Слой флюс-камня] en16 ru15 full0 budget0 next-startNone rule d1 dict [Flux Stone Layer]
+trace 0 158,27 j0 sp0 f23 Lf3490 [N/A] <106843e af4f47 8ff535 9009e9>
+  -> short at 158 [нет] en3 ru3 full0 budget0 next-startNone rule d1 dict [N/A]
+trace 0 140,30 j0 sp0 f23 Lf3490 [Aquifer (Light)] <1067ccc af4f47 8ff535 9009e9>
+  -> short at 140 [Аквифер (слабый)] en15 ru16 full0 budget0 next-startNone rule d1 dict [Aquifer (Light)]
+trace 0 158,30 j0 sp0 f23 Lf3490 [N/A] <106843e af4f47 8ff535 9009e9>
+  -> short at 158 [нет] en3 ru3 full0 budget0 next-startNone rule d1 dict [N/A]
+trace 0 140,33 j0 sp0 f23 Lf3490 [Aquifer (Heavy)] <1067d06 af4f47 8ff535 9009e9>
+  -> short at 140 [Аквифер (много)] en15 ru15 full25 budget18 next-startNone rule d1 dict [Aquifer (Heavy)]
+trace 0 158,33 j0 sp0 f23 Lf3490 [N/A] <106843e af4f47 8ff535 9009e9>
+  -> short at 158 [нет] en3 ru3 full0 budget0 next-startNone rule d1 dict [N/A]
+trace 0 174,37 j0 sp0 f0 Lf3490 [Begin] <1068eaf af4f47 8ff535 9009e9>
+  -> short at 174 [Старт] en5 ru5 full0 budget0 next-startNone rule d1 dict [Begin]
+==== end of frame 2
+trace 0 113,65 j0 sp0 f1 Ld2020 [Find embark location] <10634ab af4f47 8ff535 9009e9>
+  -> short at 113 [Найти место высадки] en20 ru19 full0 budget0 next-startNone rule d1 dict [Find embark location]
+trace 0 136,65 j0 sp0 f1 Ld2020 [Reclaim/unretire] <106368d af4f47 8ff535 9009e9>
+  -> short at 136 [Вернуть/занять] en16 ru14 full0 budget0 next-startNone rule d1 dict [Reclaim/unretire]
+trace 0 155,65 j0 sp0 f1 Ld2020 [Choose origin civilization] <1063847 af4f47 8ff535 9009e9>
+  -> short at 155 [Выбор родной цивилизации] en26 ru24 full0 budget0 next-startNone rule d1 dict [Choose origin civilization]
+trace 0 48,60 j0 sp0 f1 Ld2020 [Click the map to zoom in and choose your embark location.] <1063992 af4f47 8ff535 9009e9>
+  -> short at 48 [Щёлкните по карте: приблизить и выбрать место высадки.] en57 ru54 full0 budget0 next-startNone rule d1 dict [Click the map to zoom in and choose your embark location.]
+trace 0 48,61 j0 sp0 f1 Ld2020 [To recenter, press ] <10639e0 af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 28) at 48 en19 ru29 next-startSome((77, 1)) rule d2 dict [To recenter, press]
+trace 0 67,61 j29 sp0 f77 Ld2020 [w] <c5123f 1063a01 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 68,61 j31 sp0 f61 Ld2020 [a] <c5123f 1063a15 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 69,61 j30 sp0 f73 Ld2020 [s] <c5123f 1063a29 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 70,61 j32 sp0 f64 Ld2020 [d] <c5123f 1063a3d af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 71,61 j0 sp0 f1 Ld2020 [ or hold+drag the middle mouse button.] <1063a6a af4f47 8ff535 9009e9>
+  -> short at 71 [ или зажмите среднюю кнопку мыши и тяните.] en38 ru42 full0 budget0 next-startNone rule d2 dict [or hold+drag the middle mouse button.]
+trace 0 144,1 j0 sp36 f1 Ld2020 [The Cyclopean Water] <1063db1 af4f47 8ff535 9009e9>
+  -> short at 144 [«Циклопическая вода»] en19 ru20 full0 budget0 next-startNone rule 
+trace 0 144,4 j0 sp0 f1 Ld2020 [Tropical Ocean] <10644f7 af4f47 8ff535 9009e9>
+  -> short at 144 [Тропический океан] en14 ru17 full0 budget0 next-startNone rule d1 dict [Tropical Ocean]
+trace 0 144,5 j3 sp0 f1 Ld2020 [Temperature: ] <1064aa3 af4f47 8ff535 9009e9>
+  -> short at 144 [Температура: ] en13 ru13 full0 budget0 next-startNone rule d2 dict [Temperature:]
+trace 0 157,5 j0 sp0 f1 Ld2020 [Hot] <1064c32 af4f47 8ff535 9009e9>
+  -> short at 157 [Жарко] en3 ru5 full0 budget0 next-startNone rule d1 dict [Hot]
+trace 0 144,6 j3 sp0 f1 Ld2020 [Trees: ] <1064cd7 af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 7) at 144 en7 ru9 next-startSome((151, 1)) rule d2 dict [Trees:]
+trace 0 151,6 j0 sp0 f1 Ld2020 [None] <1064e7d af4f47 8ff535 9009e9>
+  -> short at 151 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 144,7 j3 sp0 f1 Ld2020 [Other Vegetation: ] <1064ee3 af4f47 8ff535 9009e9>
+  -> short at 144 [Прочая флора: ] en18 ru14 full23 budget0 next-startNone rule d2 dict [Other Vegetation:]
+trace 0 158,7 j0 sp0 f1 Ld2020 [None] <1065037 af4f47 8ff535 9009e9>
+  -> short at 158 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 144,8 j3 sp0 f1 Ld2020 [Surroundings: ] <10650a0 af4f47 8ff535 9009e9>
+  -> short at 144 [Окрестности: ] en14 ru13 full0 budget0 next-startNone rule d2 dict [Surroundings:]
+trace 0 157,8 j0 sp0 f1 Ld2020 [Calm] <1065157 af4f47 8ff535 9009e9>
+  -> short at 157 [Тихо] en4 ru4 full8 budget0 next-startNone rule d1 dict [Calm]
+trace 0 144,17 j0 sp0 f1 Ld2020 [Little soil] <10665ed af4f47 8ff535 9009e9>
+  -> short at 144 [Мало почвы] en11 ru10 full0 budget0 next-startNone rule d1 dict [Little soil]
+trace 0 144,18 j0 sp0 f1 Ld2020 [Light aquifer] <106684a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 13) at 144 en13 ru22 next-startSome((158, 1)) rule d1 dict [Light aquifer]
+trace 0 144,19 j0 sp0 f1 Ld2020 [Iron] <10669a5 af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 4) at 144 en4 ru6 next-startSome((149, 1)) rule 
+trace 0 149,19 j0 sp0 f1 Ld2020 [Gold] <10669a5 af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 4) at 149 en4 ru6 next-startSome((154, 1)) rule 
+trace 0 154,19 j0 sp0 f1 Ld2020 [Silver] <10669a5 af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 6) at 154 en6 ru7 next-startSome((161, 1)) rule 
+trace 0 161,19 j0 sp0 f1 Ld2020 [Copper] <10669a5 af4f47 8ff535 9009e9>
+  -> short at 161 [Медь] en6 ru4 full0 budget0 next-startNone rule 
+trace 0 168,19 j0 sp0 f1 Ld2020 [Zinc] <10669a5 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 144,20 j0 sp0 f1 Ld2020 [Platinum] <1066a6d af4f47 8ff535 9009e9>
+flush 2 pieces at 161,19 [Copper Zinc]
+  -> short at 144 [Платина] en8 ru7 full0 budget0 next-startNone rule 
+trace 0 153,20 j0 sp0 f1 Ld2020 [Tin] <10669a5 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 157,20 j0 sp0 f1 Ld2020 [Lead] <10669a5 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 144,21 j0 sp0 f1 Ld2020 [Flux stone layer] <1066b3c af4f47 8ff535 9009e9>
+flush 3 pieces at 144,20 [Platinum Tin Lead]
+  -> short at 144 [Слой флюса] en16 ru10 full20 budget0 next-startNone rule d1 dict [Flux stone layer]
+trace 0 144,25 j179 sp0 f0 Ld2020 [Neighbors:] <108faa1 1066b8e af4f47 8ff535 9009e9>
+  -> short at 144 [Соседи:] en10 ru7 full0 budget0 next-startNone rule d1 dict [Neighbors:]
+trace 0 144,27 j15 sp16 f1 Ld2020 [Elves] <108fc0b 1066b8e af4f47 8ff535 9009e9>
+  -> short at 144 [Эльфы] en5 ru5 full0 budget0 next-startNone rule 
+trace 0 154,27 j15 sp0 f1 Ld2020 [Two thousand] <1090043 1066b8e af4f47 8ff535 9009e9>
+  -> short at 154 [Две тысячи] en12 ru10 full0 budget0 next-startNone rule d1 pattern #20741 [Two thousand]
+trace 0 145,28 j128 sp36 f1 Ld2020 [Nearest site: A day's travel west] <109031b 1066b8e af4f47 8ff535 9009e9>
+  -> short at 145 [До них: день пути на запад] en33 ru26 full0 budget0 next-startNone rule d1 pattern #20792 [Nearest site: A day's travel west]
+trace 0 144,29 j15 sp16 f1 Ld2020 [Humans] <108fc0b 1066b8e af4f47 8ff535 9009e9>
+  -> short at 144 [Люди] en6 ru4 full0 budget0 next-startNone rule 
+trace 0 154,29 j15 sp0 f1 Ld2020 [Two thousand] <1090043 1066b8e af4f47 8ff535 9009e9>
+  -> short at 154 [Две тысячи] en12 ru10 full0 budget0 next-startNone rule d1 pattern #20741 [Two thousand]
+trace 0 145,30 j128 sp36 f1 Ld2020 [Nearest site: A day's travel north] <109031b 1066b8e af4f47 8ff535 9009e9>
+  -> short at 145 [До них: день пути на север] en34 ru26 full0 budget0 next-startNone rule d1 pattern #20994 [Nearest site: A day's travel north]
+trace 0 144,31 j15 sp16 f1 Ld2020 [Goblins] <108fc0b 1066b8e af4f47 8ff535 9009e9>
+  -> short at 144 [Гоблины] en7 ru7 full0 budget0 next-startNone rule 
+trace 0 154,31 j31 sp0 f1 Ld2020 [Hostile, four thousand] <1090043 1066b8e af4f47 8ff535 9009e9>
+  -> short at 154 [Враждебны, четыре тысячи] en22 ru24 full0 budget0 next-startNone rule d1 pattern #20748 [Hostile, four thousand]
+trace 0 145,32 j128 sp36 f1 Ld2020 [Nearest site: A day's travel north] <109031b 1066b8e af4f47 8ff535 9009e9>
+  -> short at 145 [До них: день пути на север] en34 ru26 full0 budget0 next-startNone rule d1 pattern #20994 [Nearest site: A day's travel north]
+trace 0 140,3 j0 sp0 f23 Ld2020 [X Dimension] <1067ac2 af4f47 8ff535 9009e9>
+  -> short at 140 [Размер по X] en11 ru11 full0 budget0 next-startNone rule d1 dict [X Dimension]
+trace 0 158,3 j0 sp0 f23 Ld2020 [4] <1068011 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 140,6 j0 sp0 f23 Ld2020 [Y Dimension] <1067afc af4f47 8ff535 9009e9>
+  -> short at 140 [Размер по Y] en11 ru11 full0 budget0 next-startNone rule d1 dict [Y Dimension]
+trace 0 158,6 j0 sp0 f23 Ld2020 [4] <1068011 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 140,9 j0 sp0 f23 Ld2020 [Savagery] <1067b36 af4f47 8ff535 9009e9>
+  -> short at 140 [Дикость] en8 ru7 full0 budget0 next-startNone rule d1 dict [Savagery]
+trace 0 158,9 j0 sp0 f23 Ld2020 [N/A] <106812d af4f47 8ff535 9009e9>
+  -> short at 158 [нет] en3 ru3 full0 budget0 next-startNone rule d1 dict [N/A]
+trace 0 140,12 j0 sp0 f23 Ld2020 [Spirit] <1067b70 af4f47 8ff535 9009e9>
+  -> short at 140 [Дух] en6 ru3 full0 budget0 next-startNone rule d1 dict [Spirit]
+trace 0 158,12 j0 sp0 f23 Ld2020 [N/A] <1068249 af4f47 8ff535 9009e9>
+  -> short at 158 [нет] en3 ru3 full0 budget0 next-startNone rule d1 dict [N/A]
+trace 0 140,15 j0 sp0 f23 Ld2020 [Elevation] <1067baa af4f47 8ff535 9009e9>
+  -> short at 140 [Высота] en9 ru6 full0 budget0 next-startNone rule d1 dict [Elevation]
+trace 0 158,15 j0 sp0 f23 Ld2020 [N/A] <1068365 af4f47 8ff535 9009e9>
+  -> short at 158 [нет] en3 ru3 full0 budget0 next-startNone rule d1 dict [N/A]
+trace 0 140,18 j0 sp0 f23 Ld2020 [Temperature] <1067be4 af4f47 8ff535 9009e9>
+  -> short at 140 [Температура] en11 ru11 full0 budget0 next-startNone rule d1 dict [Temperature]
+trace 0 158,18 j0 sp0 f23 Ld2020 [N/A] <1068365 af4f47 8ff535 9009e9>
+  -> short at 158 [нет] en3 ru3 full0 budget0 next-startNone rule d1 dict [N/A]
+trace 0 140,21 j0 sp0 f23 Ld2020 [Rain] <1067c1e af4f47 8ff535 9009e9>
+  -> full at 140 [Дождь] en4 ru4 full5 budget18 next-startNone rule d1 dict [Rain]
+trace 0 158,21 j0 sp0 f23 Ld2020 [N/A] <1068365 af4f47 8ff535 9009e9>
+  -> short at 158 [нет] en3 ru3 full0 budget0 next-startNone rule d1 dict [N/A]
+trace 0 140,24 j0 sp0 f23 Ld2020 [Drainage] <1067c58 af4f47 8ff535 9009e9>
+  -> short at 140 [Дренаж] en8 ru6 full0 budget0 next-startNone rule d1 dict [Drainage]
+trace 0 158,24 j0 sp0 f23 Ld2020 [N/A] <1068365 af4f47 8ff535 9009e9>
+  -> short at 158 [нет] en3 ru3 full0 budget0 next-startNone rule d1 dict [N/A]
+trace 0 140,27 j0 sp0 f23 Ld2020 [Flux Stone Layer] <1067c92 af4f47 8ff535 9009e9>
+  -> short at 140 [Слой флюс-камня] en16 ru15 full0 budget0 next-startNone rule d1 dict [Flux Stone Layer]
+trace 0 158,27 j0 sp0 f23 Ld2020 [N/A] <106843e af4f47 8ff535 9009e9>
+  -> short at 158 [нет] en3 ru3 full0 budget0 next-startNone rule d1 dict [N/A]
+trace 0 140,30 j0 sp0 f23 Ld2020 [Aquifer (Light)] <1067ccc af4f47 8ff535 9009e9>
+  -> short at 140 [Аквифер (слабый)] en15 ru16 full0 budget0 next-startNone rule d1 dict [Aquifer (Light)]
+trace 0 158,30 j0 sp0 f23 Ld2020 [N/A] <106843e af4f47 8ff535 9009e9>
+  -> short at 158 [нет] en3 ru3 full0 budget0 next-startNone rule d1 dict [N/A]
+trace 0 140,33 j0 sp0 f23 Ld2020 [Aquifer (Heavy)] <1067d06 af4f47 8ff535 9009e9>
+  -> short at 140 [Аквифер (много)] en15 ru15 full25 budget18 next-startNone rule d1 dict [Aquifer (Heavy)]
+trace 0 158,33 j0 sp0 f23 Ld2020 [N/A] <106843e af4f47 8ff535 9009e9>
+  -> short at 158 [нет] en3 ru3 full0 budget0 next-startNone rule d1 dict [N/A]
+trace 0 174,37 j0 sp0 f0 Ld2020 [Begin] <1068eaf af4f47 8ff535 9009e9>
+  -> short at 174 [Старт] en5 ru5 full0 budget0 next-startNone rule d1 dict [Begin]
+==== end of frame 3

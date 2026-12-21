@@ -1,0 +1,296 @@
+ abandoned the settlement of 
+ abducted 
+ accepted a peace offer from 
+ accepted currency of whatever realm you are in for a precis
+ became childhood friends
+ became embroiled in a dispute over 
+ became friends 
+ became infatuated with 
+ became the primary criminal organization
+ began in 
+ began operating at the direction of 
+ constructed a masterful 
+ created a masterful 
+ created a masterful engraving
+ created a masterpiece 
+ created by an unknown artisan
+ created.
+ died
+ escaped from 
+ fled
+ fled 
+ fled before the attack.
+ fled from the area just before an army
+ fought in 
+ fought with and subdued 
+ gave up on their occupation of 
+ held a deep hatred of 
+ held by 
+ held firm.
+ made a copy of the original 
+ made a poor plan
+ made an agreement with 
+ made an outright foolish plan
+ made contact with 
+ made the task seem more possible.
+ performed in retrograde
+ performed in succession
+ ransomed 
+ razed 
+ reclaimed 
+ refused 
+ refused an offer of peace from 
+ refused to give a name
+ refused to reveal anything and was released.
+ ruled the world.
+ sent me to 
+ sent me to engage 
+ sentenced to 
+ struck by a ball of flames!
+ took the life of 
+ was a null pointer.
+ was a time after civilization had
+ was a time when the 
+ was abandoned
+ was abandoned.
+ was abducted
+ was accepted by 
+ was acquired
+ was arrested
+ was asked
+ was bent toward supernatural vengeance upon 
+ was brought back from the dead
+ was confiscated
+ was conquered
+ was crucial to the coup.
+ was destroyed
+ was destroyed.
+ was disturbed from eternal rest
+ was dropped by 
+ was enslaved by
+ was expelled
+ was expelled.
+ was forced to make a hasty escape
+ was forced to retreat from 
+ was given away
+ was given away.
+ was hidden in 
+ was hired 
+ was ignored
+ was ignored.
+ was imprisoned by
+ was inherited
+ was known to be
+ was made to 
+ was no 'songName' property.
+ was not found, using first tissue instead
+ was performed
+ was playing: 
+ was preached
+ was recited
+ was recognized and arrested
+ was recovered
+ was recovered by 
+ was rejected by 
+ was rejected.
+ was released.
+ was sanctified
+ was seen being passed to a thief!
+ was seen being stolen!
+ was sent to 
+ was slain
+ was the only great power in the world.
+ was the place for a good drink.
+ was the place for long-term scholarship.
+ was the place for prayer.
+ was the place to admire fine architecture.
+ was the place to enjoy oneself.
+ was the place to entertain people.
+ was the place to look for long-term work.
+ was the place to perform research.
+ was the victor.
+ was told
+ was waged by 
+ were a population within 
+ were defeated at 
+ were destroyed
+ were expelled
+ were hired 
+ were taken by a mood to act against their better judgment a
+ were the only great powers in the world.
+ were unable to complete the 
+abandoned (75,50,20), border (50,50,50)
+abducted hf
+accepted in admiration of power
+accepted out of loyalty to
+attacked by zombie possible relative
+became crazed
+became obsessed with 
+became obsessed with an inscrutable goal
+became parent
+became romantically involved with
+became the deceased spouse of
+became the former spouse of
+became the parent of
+became the pet of
+became the spouse of the deceased 
+began an apprenticeship under
+began dreaming of attaining rank in society
+began dreaming of becoming a legendary warrior
+began dreaming of bringing peace to the world
+began dreaming of crafting a masterwork
+began dreaming of creating a great work of art
+began dreaming of falling in love
+began dreaming of making a great discovery
+began dreaming of mastering a skill
+began dreaming of seeing the great natural wonders of the wo
+began dreaming of starting a family
+began hunting great beasts
+began to
+began to skulk and brood
+began traveling with
+began worshipping
+constructed by selection of degrees from the fundamental sca
+created a masterful illustration
+created a masterful image set
+created by pressing 
+decided to become a baby-snatcher, operating
+decided to become a mercenary, operating
+destroyed building
+destroyed our homes
+devoured our livestock
+died
+died after colliding with an obstacle
+died after colliding with an obstacle.
+died in a cage
+died in a cage.
+died in a trap
+died in magma
+died in the cold
+died in the dark
+died in the dark.
+died in the heat
+died in the heat.
+died of an illness
+died of old age
+died of old age.
+died of thirst
+died of thirst.
+died_season_count
+died_year
+escaped from
+escaped from the prisons of
+escaped from the slavery of
+fled
+fled into
+fled to
+held by 
+killed somebody in training accident
+made a blackmail threat, due to embezzlement
+made a fortune
+made a great show of flattery
+made a masterful improvement
+made a persuasive argument
+made a threat
+made complaint
+made flattering remarks
+made light conversation
+made peace with
+made several jokes
+performed horrible experiments
+performed in incident
+performed in retrograde
+performed in succession
+stole livestock from
+stole our treasures
+stole treasure and livestock from
+stole treasure from
+struck.  
+took up residence
+took up residence in
+was a failure
+was a great success
+was a natural loner and refused to listen
+was a resounding failure
+was a spectacular failure
+was a truly grand success
+was an embarrassing failure
+was banished by 
+was banished by a 
+was beheaded
+was bound to serve
+was brought to the justice of
+was buried alive
+was burned alive
+was burned to death by 
+was burned to death by a 
+was commissioned by
+was crucified
+was crushed
+was crushed by a bridge
+was crushed by a drawbridge
+was crushed by a rock
+was crushed under a collapsing ceiling
+was curious about 
+was denied an apprenticeship under
+was discarded in
+was drained of blood
+was drowned
+was encased in cooling lava
+was encased in cooling magma
+was encased in ice
+was entombed in
+was executed
+was executed by drowning
+was failed
+was fed to beasts
+was hacked to pieces
+was highly successful
+was impaled on spikes
+was imprisoned by
+was imprisoned in
+was in 
+was intellectually stubborn and refused to listen
+was kidnapped
+was killed by a flying object
+was killed by a vehicle
+was killed by falling rocks
+was killed by spikes
+was left out in the air
+was left out to suffocate
+was murdered
+was naturally inclined to speak
+was no longer imprisoned by
+was not afraid and refused
+was not successful
+was once
+was overcome by greed
+was overthrown after an insurrection
+was possessed
+was put to rest
+was rescued
+was scalded to death
+was scared to death
+was scuttled
+was shot and killed
+was sired by
+was slain
+was slaughtered
+was striken by melancholy
+was swayed by the emotional appeal
+was taken by a fell mood
+was the very first to discover
+was too afraid not to comply
+was too ambitious to accept death and agreed
+was too envious of others to face death and agreed
+was too proud to accept death and agreed
+was too unsettled by death to face it and agreed
+was too vain to accept death and agreed
+was unaffected by the comments and refused
+was unafraid in the moment
+was unafraid of
+was unswayed by the emotional appeal and refused
+was wildly successful beyond any expectations
+was willing to accept eventual death and refused
+were added for the counteroffer:
+wrote written content

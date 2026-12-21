@@ -1,0 +1,66 @@
+add hf entity link
+add hf hf link
+add hf site link
+agreement formed
+artifact claim formed
+artifact created
+artifact found
+artifact given
+artifact lost
+artifact possessed
+artifact stored
+assume identity
+attacked site
+body abused
+ceremony
+change hf body state
+change hf job
+change hf state
+changed creature type
+competition
+create entity position
+created site
+created structure
+created world construction
+creature devoured
+entity alliance formed
+entity created
+failed frame attempt
+failed intrigue corruption
+field battle
+gamble
+hf abducted
+hf attacked site
+hf convicted
+hf destroyed site
+hf died
+hf equipment purchase
+hf gains secret goal
+hf learns secret
+hf new pet
+hf prayed inside structure
+hf preach
+hf recruited unit type for entity
+hf relationship denied
+hf reunion
+hf simple battle event
+hf travel
+hf wounded
+hfs formed intrigue relationship
+hfs formed reputation relationship
+item stolen
+knowledge discovered
+new site leader
+peace accepted
+peace rejected
+performance
+plundered site
+procession
+razed structure
+reclaim site
+regionpop incorporated into entity
+remove hf entity link
+remove hf hf link
+remove hf site link
+site dispute
+written content composed

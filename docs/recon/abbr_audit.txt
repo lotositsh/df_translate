@@ -1,0 +1,26 @@
+310 uses, 192 distinct
+13 тропич | data/m1\001.tsv:148: Tropical Shrubland -> Тропич. кустарники
+9 неизв | data/m1\002.tsv:343: Unknown book -> Неизв. книга
+8 экон | data/m1\002.tsv:156: Economy trade trigger 3 -> Экон. порог торговли 3
+8 приключ | data/m1\003.tsv:174: Walking spreads spatter (adv mode) -> Ходьба разносит грязь (приключ.)
+6 клав | data/m1\002.tsv:100: Move keyboard cursor up, fast -> Курсор клав. вверх, быстро
+6 историч | data/m1\003.tsv:137: Historical figure # -> Историч. лицо #
+5 безым | data/m1\002.tsv:32: Unnamed bedroom -> Безым. спальня
+5 верт | data/m1\002.tsv:195: Vertical Axle -> Верт. вал
+5 магм | data/m1\004.tsv:61: Magma Kiln -> Магм. печь
+4 презир | data/m1\001.tsv:103: Disdains commerce -> Презир. торговлю
+4 цивилиз | data/m1\001.tsv:153: Civilized World Population -> Население цивилиз. мира
+4 гориз | data/m1\002.tsv:125: Horizontal keyboard scroll tiles (fast) -> Гориз. сдвиг клавишами, клеток (быстро)
+4 умолч | data/m1\002.tsv:280: Default high traffic path cost -> Умолч. цена оживлённого пути
+4 хирург | data/m1\003.tsv:159: Surgical Instruments -> Хирург. инструменты
+4 снаряж | data/m1\005.tsv:72: Equip/orders only -> Снаряж./приказы
+4 жидк | data/m1\008.tsv:142: Arena: Fluids, water -> Арена: жидк., вода
+4 станд | data/m1\009.tsv:178: Graphical FPS cap (default 50) -> Лимит графич. FPS (станд. 50)
+4 раст | data/m1\010.tsv:292: Cloth (Plant) -> Ткань (раст.)
+3 уменьш | data/m1\001.tsv:179: Storage path decrease (barrel combine) -> Уменьш. пути хранения (бочки)
+3 предм | data/m1\002.tsv:81: Forbid your death items -> Запретить предм. смерти
+3 легенд | data/m1\003.tsv:265: Legendary hero -> Легенд. герой
+3 инстр | data/m1\004.tsv:33: Mural Instruments -> Инстр. фрески
+3 эконом | data/m1\004.tsv:63: Nearby site linked economically -> Соседнее место: эконом. связь
+3 вторж | data/m1\006.tsv:14: Invader death aversion (one death) -> Страх смерти у вторж. (одна)
+3 осад | data/m1\009.tsv:83: Siege Engine -> Осад. машина

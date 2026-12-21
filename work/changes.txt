@@ -1,0 +1,266 @@
+Became quicker to love.
+[C:7:0:0]Became [C:5:0:1]quicker to love[C:7:0:0].
+Became slower to love.
+[C:7:0:0]Became [C:5:0:1]slower to love[C:7:0:0].
+Became more hateful.
+[C:7:0:0]Became [C:5:0:1]more hateful[C:7:0:0].
+Became slower to hate.
+[C:7:0:0]Became [C:5:0:1]slower to hate[C:7:0:0].
+Became more envious.
+[C:7:0:0]Became [C:5:0:1]more envious[C:7:0:0].
+Became less envious.
+[C:7:0:0]Became [C:5:0:1]less envious[C:7:0:0].
+Became more cheerful.
+[C:7:0:0]Became [C:5:0:1]more cheerful[C:7:0:0].
+Became less cheerful.
+[C:7:0:0]Became [C:5:0:1]less cheerful[C:7:0:0].
+Became more depressed.
+[C:7:0:0]Became [C:5:0:1]more depressed[C:7:0:0].
+Became less depressed.
+[C:7:0:0]Became [C:5:0:1]less depressed[C:7:0:0].
+Became more angry.
+[C:7:0:0]Became [C:5:0:1]more angry[C:7:0:0].
+Became less angry.
+[C:7:0:0]Became [C:5:0:1]less angry[C:7:0:0].
+Became more anxious.
+[C:7:0:0]Became [C:5:0:1]more anxious[C:7:0:0].
+Became less anxious.
+[C:7:0:0]Became [C:5:0:1]less anxious[C:7:0:0].
+Became more lustful.
+[C:7:0:0]Became [C:5:0:1]more lustful[C:7:0:0].
+Became less lustful.
+[C:7:0:0]Became [C:5:0:1]less lustful[C:7:0:0].
+Became more prone to stress.
+[C:7:0:0]Became [C:5:0:1]more prone to stress[C:7:0:0].
+Became more resilient.
+[C:7:0:0]Became [C:5:0:1]more resilient[C:7:0:0].
+Became greedier.
+[C:7:0:0]Became [C:5:0:1]greedier[C:7:0:0].
+Became less greedy.
+[C:7:0:0]Became [C:5:0:1]less greedy[C:7:0:0].
+Became less temperate.
+[C:7:0:0]Became [C:5:0:1]less temperate[C:7:0:0].
+Became more temperate.
+[C:7:0:0]Became [C:5:0:1]more temperate[C:7:0:0].
+Became more likely to brawl.
+[C:7:0:0]Became [C:5:0:1]more likely to brawl[C:7:0:0].
+Became less likely to fight.
+[C:7:0:0]Became [C:5:0:1]less likely to fight[C:7:0:0].
+Became more stubborn.
+[C:7:0:0]Became [C:5:0:1]more stubborn[C:7:0:0].
+Became less stubborn.
+[C:7:0:0]Became [C:5:0:1]less stubborn[C:7:0:0].
+Became more industrious.
+[C:7:0:0]Became [C:5:0:1]more industrious[C:7:0:0].
+Became less wasteful.
+[C:7:0:0]Became [C:5:0:1]less wasteful[C:7:0:0].
+Became more prone to discord.
+[C:7:0:0]Became [C:5:0:1]more prone to discord[C:7:0:0].
+Became less prone to discord.
+[C:7:0:0]Became [C:5:0:1]less prone to discord[C:7:0:0].
+Became less quarrelsome.
+[C:7:0:0]Became [C:5:0:1]less quarrelsome[C:7:0:0].
+Became more quarrelsome.
+[C:7:0:0]Became [C:5:0:1]more quarrelsome[C:7:0:0].
+Became more polite.
+[C:7:0:0]Became [C:5:0:1]more polite[C:7:0:0].
+Became more rude.
+[C:7:0:0]Became [C:5:0:1]more rude[C:7:0:0].
+Became less reliant on advice.
+[C:7:0:0]Became [C:5:0:1]less reliant on advice[C:7:0:0].
+Became less disdainful of advice.
+[C:7:0:0]Became [C:5:0:1]less disdainful of advice[C:7:0:0].
+Became more fearless.
+[C:7:0:0]Became [C:5:0:1]more fearless[C:7:0:0].
+Became more fearful.
+[C:7:0:0]Became [C:5:0:1]more fearful[C:7:0:0].
+Became more confident.
+[C:7:0:0]Became [C:5:0:1]more confident[C:7:0:0].
+Became less confident.
+[C:7:0:0]Became [C:5:0:1]less confident[C:7:0:0].
+Became more vain.
+[C:7:0:0]Became [C:5:0:1]more vain[C:7:0:0].
+Became less vain.
+[C:7:0:0]Became [C:5:0:1]less vain[C:7:0:0].
+Became more ambitious.
+[C:7:0:0]Became [C:5:0:1]more ambitious[C:7:0:0].
+Became less ambitious.
+[C:7:0:0]Became [C:5:0:1]less ambitious[C:7:0:0].
+Became more gracious.
+[C:7:0:0]Became [C:5:0:1]more gracious[C:7:0:0].
+Became less gracious.
+[C:7:0:0]Became [C:5:0:1]less gracious[C:7:0:0].
+Became more extravagant.
+[C:7:0:0]Became [C:5:0:1]more extravagant[C:7:0:0].
+Became more austere.
+[C:7:0:0]Became [C:5:0:1]more austere[C:7:0:0].
+Became more zany.
+[C:7:0:0]Became [C:5:0:1]more zany[C:7:0:0].
+Became more humorless.
+[C:7:0:0]Became [C:5:0:1]more humorless[C:7:0:0].
+Became more vengeful.
+[C:7:0:0]Became [C:5:0:1]more vengeful[C:7:0:0].
+Became less vengeful.
+[C:7:0:0]Became [C:5:0:1]less vengeful[C:7:0:0].
+Became more proud.
+[C:7:0:0]Became [C:5:0:1]more proud[C:7:0:0].
+Became less proud.
+[C:7:0:0]Became [C:5:0:1]less proud[C:7:0:0].
+Became more cruel.
+[C:7:0:0]Became [C:5:0:1]more cruel[C:7:0:0].
+Became more merciful.
+[C:7:0:0]Became [C:5:0:1]more merciful[C:7:0:0].
+Became more single-minded.
+[C:7:0:0]Became [C:5:0:1]more single-minded[C:7:0:0].
+Became more scatterbrained.
+[C:7:0:0]Became [C:5:0:1]more scatterbrained[C:7:0:0].
+Became more hopeful.
+[C:7:0:0]Became [C:5:0:1]more hopeful[C:7:0:0].
+Became less hopeful.
+[C:7:0:0]Became [C:5:0:1]less hopeful[C:7:0:0].
+Became more curious.
+[C:7:0:0]Became [C:5:0:1]more curious[C:7:0:0].
+Became less curious.
+[C:7:0:0]Became [C:5:0:1]less curious[C:7:0:0].
+Became more bashful.
+[C:7:0:0]Became [C:5:0:1]more bashful[C:7:0:0].
+Became more shameless.
+[C:7:0:0]Became [C:5:0:1]more shameless[C:7:0:0].
+Became more private.
+[C:7:0:0]Became [C:5:0:1]more private[C:7:0:0].
+Became less private.
+[C:7:0:0]Became [C:5:0:1]less private[C:7:0:0].
+Became more of a perfectionist.
+[C:7:0:0]Became [C:5:0:1]more of a perfectionist[C:7:0:0].
+Became less attentive to details.
+[C:7:0:0]Became [C:5:0:1]less attentive to details[C:7:0:0].
+Became more obstinate.
+[C:7:0:0]Became [C:5:0:1]more obstinate[C:7:0:0].
+Became more acquiescing.
+[C:7:0:0]Became [C:5:0:1]more acquiescing[C:7:0:0].
+Became more tolerant.
+[C:7:0:0]Became [C:5:0:1]more tolerant[C:7:0:0].
+Became less tolerant.
+[C:7:0:0]Became [C:5:0:1]less tolerant[C:7:0:0].
+Became more emotionally obsessive.
+[C:7:0:0]Became [C:5:0:1]more emotionally obsessive[C:7:0:0].
+Became more emotionally distant.
+[C:7:0:0]Became [C:5:0:1]more emotionally distant[C:7:0:0].
+Became more swayed by others' emotions.
+[C:7:0:0]Became [C:5:0:1]more swayed by others' emotions[C:7:0:0].
+Became less swayed by others' emotions.
+[C:7:0:0]Became [C:5:0:1]less swayed by others' emotions[C:7:0:0].
+Became more altruistic.
+[C:7:0:0]Became [C:5:0:1]more altruistic[C:7:0:0].
+Became less altruistic.
+[C:7:0:0]Became [C:5:0:1]less altruistic[C:7:0:0].
+Became more dutiful.
+[C:7:0:0]Became [C:5:0:1]more dutiful[C:7:0:0].
+Became less dutiful.
+[C:7:0:0]Became [C:5:0:1]less dutiful[C:7:0:0].
+Became less cautious.
+[C:7:0:0]Became [C:5:0:1]less cautious[C:7:0:0].
+Became more cautious.
+[C:7:0:0]Became [C:5:0:1]more cautious[C:7:0:0].
+Became more orderly.
+[C:7:0:0]Became [C:5:0:1]more orderly[C:7:0:0].
+Became less orderly.
+[C:7:0:0]Became [C:5:0:1]less orderly[C:7:0:0].
+Became more trusting.
+[C:7:0:0]Became [C:5:0:1]more trusting[C:7:0:0].
+Became less trusting.
+[C:7:0:0]Became [C:5:0:1]less trusting[C:7:0:0].
+Became more gregarious.
+[C:7:0:0]Became [C:5:0:1]more gregarious[C:7:0:0].
+Became more of a loner.
+[C:7:0:0]Became [C:5:0:1]more of a loner[C:7:0:0].
+Became more overbearing.
+[C:7:0:0]Became [C:5:0:1]more overbearing[C:7:0:0].
+Became less assertive.
+[C:7:0:0]Became [C:5:0:1]less assertive[C:7:0:0].
+Became more frenetic.
+[C:7:0:0]Became [C:5:0:1]more frenetic[C:7:0:0].
+Became more leisurely.
+[C:7:0:0]Became [C:5:0:1]more leisurely[C:7:0:0].
+Became more of a thrill-seeker.
+[C:7:0:0]Became [C:5:0:1]more of a thrill-seeker[C:7:0:0].
+Became inclined to avoid excitement.
+[C:7:0:0]Became [C:5:0:1]inclined to avoid excitement[C:7:0:0].
+Became more prone to flights of fancy.
+[C:7:0:0]Became [C:5:0:1]more prone to flights of fancy[C:7:0:0].
+Became more fact-oriented.
+[C:7:0:0]Became [C:5:0:1]more fact-oriented[C:7:0:0].
+Became more inclined to the abstract.
+[C:7:0:0]Became [C:5:0:1]more inclined to the abstract[C:7:0:0].
+Became less inclined to the abstract.
+[C:7:0:0]Became [C:5:0:1]less inclined to the abstract[C:7:0:0].
+Became more artistically inclined.
+[C:7:0:0]Became [C:5:0:1]more artistically inclined[C:7:0:0].
+Became less artistically inclined.
+[C:7:0:0]Became [C:5:0:1]less artistically inclined[C:7:0:0].
+Learned to value law.
+Became quicker to love and learned to value law.
+Learned to disdain loyalty.
+Became slower to love and learned to disdain loyalty.
+Learned to value family.
+Became more hateful and learned to value family.
+Learned to disdain friendship.
+Became slower to hate and learned to disdain friendship.
+Learned to value power.
+Became more envious and learned to value power.
+Learned to disdain truth.
+Became less envious and learned to disdain truth.
+Learned to value cunning.
+Became more cheerful and learned to value cunning.
+Learned to disdain eloquence.
+Became less cheerful and learned to disdain eloquence.
+Learned to value fairness.
+Became more depressed and learned to value fairness.
+Learned to disdain decorum.
+Became less depressed and learned to disdain decorum.
+Learned to value tradition.
+Became more angry and learned to value tradition.
+Learned to disdain artwork.
+Became less angry and learned to disdain artwork.
+Learned to value cooperation.
+Became more anxious and learned to value cooperation.
+Learned to disdain independence.
+Became less anxious and learned to disdain independence.
+Learned to value stoicism.
+Became more lustful and learned to value stoicism.
+Learned to disdain introspection.
+Became less lustful and learned to disdain introspection.
+Learned to value self-control.
+Became more prone to stress and learned to value self-control.
+Learned to disdain tranquility.
+Became more resilient and learned to disdain tranquility.
+Learned to value harmony.
+Became greedier and learned to value harmony.
+Learned to disdain merriment.
+Became less greedy and learned to disdain merriment.
+Learned to value craftsmanship.
+Became less temperate and learned to value craftsmanship.
+Learned to disdain martial prowess.
+Became more temperate and learned to disdain martial prowess.
+Learned to value skill.
+Became more likely to brawl and learned to value skill.
+Learned to disdain hard work.
+Became less likely to fight and learned to disdain hard work.
+Learned to value sacrifice.
+Became more stubborn and learned to value sacrifice.
+Learned to disdain competition.
+Became less stubborn and learned to disdain competition.
+Learned to value perseverance.
+Became more industrious and learned to value perseverance.
+Learned to disdain leisure time.
+Became less wasteful and learned to disdain leisure time.
+Learned to value commerce.
+Became more prone to discord and learned to value commerce.
+Learned to disdain romance.
+Became less prone to discord and learned to disdain romance.
+Learned to value nature.
+Became less quarrelsome and learned to value nature.
+Learned to disdain peace.
+Became more quarrelsome and learned to disdain peace.
+Learned to value knowledge.
+Became more polite and learned to value knowledge.

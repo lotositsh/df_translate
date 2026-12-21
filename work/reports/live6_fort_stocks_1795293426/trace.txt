@@ -1,0 +1,619 @@
+trace: <hook> x,y j<just> sp<space> f<flag> L<layer> [source] <callers>; -> what was drawn and why
+trace 0 18,0 j0 sp0 f4 L19010 [Estilfeb] <3fc6c1 8d66ab af4f47 8ff535 9009e9>
+  -> short at 18 [Эстилфеб] en8 ru8 full0 budget0 next-startNone rule 
+trace 0 18,1 j0 sp0 f4 L19010 [Whirlarrow] <3fc7a9 8d66ab af4f47 8ff535 9009e9>
+  -> short at 18 [«Стрела кружения»] en10 ru17 full0 budget0 next-startNone rule 
+trace 0 18,2 j0 sp0 f4 L19010 [Outpost] <3fc872 8d66ab af4f47 8ff535 9009e9>
+  -> short at 18 [Форпост] en7 ru7 full0 budget0 next-startNone rule d1 dict [Outpost]
+trace 0 38,0 j0 sp0 f4 L19010 [Pop] <3fcc03 8d66ab af4f47 8ff535 9009e9>
+trace 0 40,2 j0 sp0 f4 L19010 [7] <3fcc6e 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 43,2 j0 sp0 f4 L19010 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 46,2 j0 sp0 f4 L19010 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 49,2 j0 sp0 f4 L19010 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 52,2 j0 sp0 f4 L19010 [7] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 55,2 j0 sp0 f4 L19010 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 58,2 j0 sp0 f4 L19010 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 61,2 j0 sp0 f4 L19010 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 75,0 j0 sp0 f4 L19010 [Food] <3fd07b 8d66ab af4f47 8ff535 9009e9>
+  -> short at 75 [Еда] en4 ru3 full0 budget0 next-startNone rule d1 dict [Food]
+trace 0 76,2 j0 sp0 f4 L19010 [~60] <3fd752 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 81,0 j0 sp0 f4 L19010 [Drink] <3fd173 8d66ab af4f47 8ff535 9009e9>
+flush 1 pieces at 76,2 [~60]
+  -> short at 81 [Питьё] en5 ru5 full0 budget0 next-startNone rule d1 dict [Drink]
+trace 0 83,2 j0 sp0 f4 L19010 [~60] <3fd752 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 88,0 j0 sp0 f4 L19010 [Seeds] <3fd26b 8d66ab af4f47 8ff535 9009e9>
+flush 1 pieces at 83,2 [~60]
+  -> short at 88 [Семена] en5 ru6 full0 budget0 next-startNone rule d1 dict [Seeds]
+trace 0 90,2 j0 sp0 f4 L19010 [~30] <3fd752 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 96,0 j0 sp0 f4 L19010 [Meat] <3fd362 8d66ab af4f47 8ff535 9009e9>
+flush 1 pieces at 90,2 [~30]
+  -> short at 96 [Мясо] en4 ru4 full0 budget0 next-startNone rule d1 dict [Meat]
+trace 0 97,2 j0 sp0 f4 L19010 [~20] <3fd752 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 103,0 j0 sp0 f4 L19010 [Fish] <3fd459 8d66ab af4f47 8ff535 9009e9>
+flush 1 pieces at 97,2 [~20]
+  -> short at 103 [Рыба] en4 ru4 full0 budget0 next-startNone rule d1 dict [Fish]
+trace 0 104,2 j0 sp0 f4 L19010 [~20] <3fd752 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 109,0 j0 sp0 f4 L19010 [Plant] <3fd551 8d66ab af4f47 8ff535 9009e9>
+flush 1 pieces at 104,2 [~20]
+  -> short at 108 [Растения] en5 ru8 full0 budget0 next-startNone rule d1 dict [Plant]
+trace 0 111,2 j0 sp0 f4 L19010 [~30] <3fd752 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 116,0 j0 sp0 f4 L19010 [Other] <3fd649 8d66ab af4f47 8ff535 9009e9>
+flush 1 pieces at 111,2 [~30]
+  -> short at 116 [Иное] en5 ru4 full0 budget0 next-startNone rule d1 dict [Other]
+trace 0 120,2 j0 sp0 f4 L19010 [2] <3fd752 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,1 j0 sp0 f4 L19010 [Stocks] <3fd7cd 8d66ab af4f47 8ff535 9009e9>
+  -> short at 66 [Запасы] en6 ru6 full0 budget0 next-startNone rule d1 dict [Stocks]
+trace 0 129,0 j0 sp0 f4 L19010 [20th Granite] <3fd964 8d66ab af4f47 8ff535 9009e9>
+  -> short at 129 [20 гранита] en12 ru10 full0 budget0 next-startNone rule d1 pattern #19328 [{1}th Granite]
+trace 0 129,1 j0 sp0 f4 L19010 [Early Spring] <3fda4b 8d66ab af4f47 8ff535 9009e9>
+  -> short at 129 [Начало весны] en12 ru12 full0 budget0 next-startNone rule d1 pattern #20093 [Early Spring]
+trace 0 129,2 j0 sp0 f4 L19010 [Year 100] <3fdaa0 8d66ab af4f47 8ff535 9009e9>
+  -> short at 129 [Год 100] en8 ru7 full0 budget0 next-startNone rule d1 pattern #20105 [Year {1}]
+trace 0 164,16 j0 sp0 f5 L19010 [Elevation 39] <3fedc1 8d66ab af4f47 8ff535 9009e9>
+  -> short at 164 [Высота 39] en12 ru9 full0 budget0 next-startNone rule d1 pattern #16301 [Elevation {1}]
+trace 0 8,7 j15 sp0 fffffffff L19010 [Ammunition] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Боеприпасы] en10 ru10 full0 budget0 next-startNone rule 
+trace 0 43,7 j15 sp0 fffffffff L19010 [None] <3aad1a 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 43 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 8,10 j15 sp0 fffffffff L19010 [Amulets] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Амулеты] en7 ru7 full0 budget0 next-startNone rule 
+trace 0 43,10 j15 sp0 fffffffff L19010 [None] <3aad1a 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 43 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 8,13 j15 sp0 fffffffff L19010 [Animal traps] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Ловушки для животных] en12 ru20 full0 budget0 next-startNone rule 
+trace 0 43,13 j15 sp0 fffffffff L19010 [None] <3aad1a 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 43 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 8,16 j15 sp0 fffffffff L19010 [Anvils] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Наковальни] en6 ru10 full0 budget0 next-startNone rule d1 dict [Anvils]
+trace 0 43,16 j0 sp0 fffffffff L19010 [1] <3aacc6 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 8,19 j15 sp0 fffffffff L19010 [Armor] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Броня] en5 ru5 full0 budget0 next-startNone rule d1 dict [Armor]
+trace 0 43,19 j0 sp0 fffffffff L19010 [7] <3aacc6 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 8,22 j15 sp0 fffffffff L19010 [Armor stands] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Стойки для доспехов] en12 ru19 full0 budget0 next-startNone rule 
+trace 0 43,22 j15 sp0 fffffffff L19010 [None] <3aad1a 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 43 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 8,25 j15 sp0 fffffffff L19010 [Backpacks] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Рюкзаки] en9 ru7 full0 budget0 next-startNone rule d1 dict [Backpacks]
+trace 0 43,25 j15 sp0 fffffffff L19010 [None] <3aad1a 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 43 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 8,28 j15 sp0 fffffffff L19010 [Bags] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Мешки] en4 ru5 full0 budget0 next-startNone rule 
+trace 0 43,28 j0 sp0 fffffffff L19010 [~] <3aac6e 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 44,28 j1 sp0 fffffffff L19010 [10] <3aacc6 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 8,31 j31 sp0 fffffffff L19010 [Ballista arrow heads] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+flush 1 pieces at 44,28 [10]
+  -> short at 8 [Головы из стрелы баллисты] en20 ru25 full0 budget0 next-startNone rule 
+trace 0 43,31 j31 sp0 fffffffff L19010 [None] <3aad1a 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 43 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 8,34 j15 sp0 fffffffff L19010 [Ballista parts] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Детали баллисты] en14 ru15 full0 budget0 next-startNone rule 
+trace 0 43,34 j15 sp0 fffffffff L19010 [None] <3aad1a 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 43 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 8,37 j15 sp0 fffffffff L19010 [Barrels] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Бочки] en7 ru5 full0 budget0 next-startNone rule d1 dict [Barrels]
+trace 0 43,37 j0 sp0 fffffffff L19010 [~] <3aac6e 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 44,37 j1 sp0 fffffffff L19010 [20] <3aacc6 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 8,40 j15 sp0 fffffffff L19010 [Bars] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+flush 1 pieces at 44,37 [20]
+  -> short at 8 [Слитки] en4 ru6 full0 budget0 next-startNone rule 
+trace 0 43,40 j15 sp0 fffffffff L19010 [None] <3aad1a 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 43 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 8,43 j15 sp0 fffffffff L19010 [Beds] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Кровати] en4 ru7 full0 budget0 next-startNone rule 
+trace 0 43,43 j15 sp0 fffffffff L19010 [None] <3aad1a 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 43 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 8,46 j15 sp0 fffffffff L19010 [Bins] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Ящики] en4 ru5 full0 budget0 next-startNone rule 
+trace 0 43,46 j15 sp0 fffffffff L19010 [None] <3aad1a 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 43 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 8,49 j15 sp0 fffffffff L19010 [Blocks] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Блоки] en6 ru5 full0 budget0 next-startNone rule d1 dict [Blocks]
+trace 0 43,49 j15 sp0 fffffffff L19010 [None] <3aad1a 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 43 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 8,52 j15 sp0 fffffffff L19010 [Body parts] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Части тела] en10 ru10 full0 budget0 next-startNone rule d1 dict [Body parts]
+trace 0 43,52 j15 sp0 fffffffff L19010 [None] <3aad1a 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 43 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 8,55 j31 sp0 fffffffff L19010 [Bolt thrower parts] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Детали болтомёта] en18 ru16 full0 budget0 next-startNone rule d1 dict [Bolt thrower parts]
+trace 0 43,55 j31 sp0 fffffffff L19010 [None] <3aad1a 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 43 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 8,58 j15 sp0 fffffffff L19010 [Boulders] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Валуны] en8 ru6 full0 budget0 next-startNone rule 
+trace 0 43,58 j15 sp0 fffffffff L19010 [None] <3aad1a 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 43 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 8,61 j15 sp0 fffffffff L19010 [Boxes] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Коробки] en5 ru7 full0 budget0 next-startNone rule 
+trace 0 43,61 j15 sp0 fffffffff L19010 [None] <3aad1a 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 43 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 58,7 j46 sp0 fffffff00 L19010 [...] <3ab1a7 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 118,7 j0 sp0 fcd0ff090 L8d150 [Stocks] <1ebf07 8d6a48 af4f47 8ff535 9009e9>
+  -> short at 118 [Запасы] en6 ru6 full0 budget0 next-startNone rule d1 dict [Stocks]
+trace 1 93,11 j0 sp0 fcd0ff090 L8d150 [Здесь] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 99,11 j0 sp0 fcd0ff090 L8d150 [видны] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 105,11 j0 sp0 fcd0ff090 L8d150 [все] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 109,11 j0 sp0 fcd0ff090 L8d150 [предметы] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 118,11 j0 sp0 fcd0ff090 L8d150 [в] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 120,11 j0 sp0 fcd0ff090 L8d150 [крепости.] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 130,11 j0 sp0 fcd0ff090 L8d150 [Щёлкайте] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 139,11 j0 sp0 fcd0ff090 L8d150 [по] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 93,12 j0 sp0 fcd0ff090 L8d150 [заголовкам,] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 105,12 j0 sp0 fcd0ff090 L8d150 [чтобы] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 111,12 j0 sp0 fcd0ff090 L8d150 [свернуть] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 120,12 j0 sp0 fcd0ff090 L8d150 [и] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 122,12 j0 sp0 fcd0ff090 L8d150 [развернуть.] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 92,10 j0 sp0 fcd0ff090 L8d150 [] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 93,14 j0 sp0 fcd0ff090 L8d150 [Без] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 97,14 j0 sp0 fcd0ff090 L8d150 [счетовода] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 107,14 j0 sp0 fcd0ff090 L8d150 [или] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 111,14 j0 sp0 fcd0ff090 L8d150 [кабинета] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 120,14 j0 sp0 fcd0ff090 L8d150 [для] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 124,14 j0 sp0 fcd0ff090 L8d150 [него] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 129,14 j0 sp0 fcd0ff090 L8d150 [числа] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 135,14 j0 sp0 fcd0ff090 L8d150 [могут] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 141,14 j0 sp0 fcd0ff090 L8d150 [быть] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 93,15 j0 sp0 fcd0ff090 L8d150 [приблизительными.] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 111,18 j0 sp0 fcd0ff090 L8d150 [Don't show again] <1f2083 8d6a48 af4f47 8ff535 9009e9>
+  -> short at 111 [Не показывать] en16 ru13 full20 budget19 next-startNone rule d1 dict [Don't show again]
+trace 1 119,23 j0 sp0 fcd0ff090 L8d150 [Okay] <1f3cc4 8d6a48 af4f47 8ff535 9009e9>
+  -> short at 119 [Ок] en4 ru2 full0 budget0 next-startNone rule d1 dict [Okay]
+==== end of frame 1
+trace 0 18,0 j0 sp0 f4 L43020 [Estilfeb] <3fc6c1 8d66ab af4f47 8ff535 9009e9>
+  -> short at 18 [Эстилфеб] en8 ru8 full0 budget0 next-startNone rule 
+trace 0 18,1 j0 sp0 f4 L43020 [Whirlarrow] <3fc7a9 8d66ab af4f47 8ff535 9009e9>
+  -> short at 18 [«Стрела кружения»] en10 ru17 full0 budget0 next-startNone rule 
+trace 0 18,2 j0 sp0 f4 L43020 [Outpost] <3fc872 8d66ab af4f47 8ff535 9009e9>
+  -> short at 18 [Форпост] en7 ru7 full0 budget0 next-startNone rule d1 dict [Outpost]
+trace 0 38,0 j0 sp0 f4 L43020 [Pop] <3fcc03 8d66ab af4f47 8ff535 9009e9>
+trace 0 40,2 j0 sp0 f4 L43020 [7] <3fcc6e 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 43,2 j0 sp0 f4 L43020 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 46,2 j0 sp0 f4 L43020 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 49,2 j0 sp0 f4 L43020 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 52,2 j0 sp0 f4 L43020 [7] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 55,2 j0 sp0 f4 L43020 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 58,2 j0 sp0 f4 L43020 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 61,2 j0 sp0 f4 L43020 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 75,0 j0 sp0 f4 L43020 [Food] <3fd07b 8d66ab af4f47 8ff535 9009e9>
+  -> short at 75 [Еда] en4 ru3 full0 budget0 next-startNone rule d1 dict [Food]
+trace 0 76,2 j0 sp0 f4 L43020 [~60] <3fd752 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 81,0 j0 sp0 f4 L43020 [Drink] <3fd173 8d66ab af4f47 8ff535 9009e9>
+flush 1 pieces at 76,2 [~60]
+  -> short at 81 [Питьё] en5 ru5 full0 budget0 next-startNone rule d1 dict [Drink]
+trace 0 83,2 j0 sp0 f4 L43020 [~60] <3fd752 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 88,0 j0 sp0 f4 L43020 [Seeds] <3fd26b 8d66ab af4f47 8ff535 9009e9>
+flush 1 pieces at 83,2 [~60]
+  -> short at 88 [Семена] en5 ru6 full0 budget0 next-startNone rule d1 dict [Seeds]
+trace 0 90,2 j0 sp0 f4 L43020 [~30] <3fd752 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 96,0 j0 sp0 f4 L43020 [Meat] <3fd362 8d66ab af4f47 8ff535 9009e9>
+flush 1 pieces at 90,2 [~30]
+  -> short at 96 [Мясо] en4 ru4 full0 budget0 next-startNone rule d1 dict [Meat]
+trace 0 97,2 j0 sp0 f4 L43020 [~20] <3fd752 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 103,0 j0 sp0 f4 L43020 [Fish] <3fd459 8d66ab af4f47 8ff535 9009e9>
+flush 1 pieces at 97,2 [~20]
+  -> short at 103 [Рыба] en4 ru4 full0 budget0 next-startNone rule d1 dict [Fish]
+trace 0 104,2 j0 sp0 f4 L43020 [~20] <3fd752 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 109,0 j0 sp0 f4 L43020 [Plant] <3fd551 8d66ab af4f47 8ff535 9009e9>
+flush 1 pieces at 104,2 [~20]
+  -> short at 108 [Растения] en5 ru8 full0 budget0 next-startNone rule d1 dict [Plant]
+trace 0 111,2 j0 sp0 f4 L43020 [~30] <3fd752 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 116,0 j0 sp0 f4 L43020 [Other] <3fd649 8d66ab af4f47 8ff535 9009e9>
+flush 1 pieces at 111,2 [~30]
+  -> short at 116 [Иное] en5 ru4 full0 budget0 next-startNone rule d1 dict [Other]
+trace 0 120,2 j0 sp0 f4 L43020 [2] <3fd752 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,1 j0 sp0 f4 L43020 [Stocks] <3fd7cd 8d66ab af4f47 8ff535 9009e9>
+  -> short at 66 [Запасы] en6 ru6 full0 budget0 next-startNone rule d1 dict [Stocks]
+trace 0 129,0 j0 sp0 f4 L43020 [20th Granite] <3fd964 8d66ab af4f47 8ff535 9009e9>
+  -> short at 129 [20 гранита] en12 ru10 full0 budget0 next-startNone rule d1 pattern #19328 [{1}th Granite]
+trace 0 129,1 j0 sp0 f4 L43020 [Early Spring] <3fda4b 8d66ab af4f47 8ff535 9009e9>
+  -> short at 129 [Начало весны] en12 ru12 full0 budget0 next-startNone rule d1 pattern #20093 [Early Spring]
+trace 0 129,2 j0 sp0 f4 L43020 [Year 100] <3fdaa0 8d66ab af4f47 8ff535 9009e9>
+  -> short at 129 [Год 100] en8 ru7 full0 budget0 next-startNone rule d1 pattern #20105 [Year {1}]
+trace 0 164,16 j0 sp0 f5 L43020 [Elevation 39] <3fedc1 8d66ab af4f47 8ff535 9009e9>
+  -> short at 164 [Высота 39] en12 ru9 full0 budget0 next-startNone rule d1 pattern #16301 [Elevation {1}]
+trace 0 8,7 j15 sp0 fffffffff L43020 [Ammunition] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Боеприпасы] en10 ru10 full0 budget0 next-startNone rule 
+trace 0 43,7 j15 sp0 fffffffff L43020 [None] <3aad1a 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 43 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 8,10 j15 sp0 fffffffff L43020 [Amulets] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Амулеты] en7 ru7 full0 budget0 next-startNone rule 
+trace 0 43,10 j15 sp0 fffffffff L43020 [None] <3aad1a 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 43 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 8,13 j15 sp0 fffffffff L43020 [Animal traps] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Ловушки для животных] en12 ru20 full0 budget0 next-startNone rule 
+trace 0 43,13 j15 sp0 fffffffff L43020 [None] <3aad1a 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 43 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 8,16 j15 sp0 fffffffff L43020 [Anvils] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Наковальни] en6 ru10 full0 budget0 next-startNone rule d1 dict [Anvils]
+trace 0 43,16 j0 sp0 fffffffff L43020 [1] <3aacc6 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 8,19 j15 sp0 fffffffff L43020 [Armor] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Броня] en5 ru5 full0 budget0 next-startNone rule d1 dict [Armor]
+trace 0 43,19 j0 sp0 fffffffff L43020 [7] <3aacc6 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 8,22 j15 sp0 fffffffff L43020 [Armor stands] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Стойки для доспехов] en12 ru19 full0 budget0 next-startNone rule 
+trace 0 43,22 j15 sp0 fffffffff L43020 [None] <3aad1a 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 43 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 8,25 j15 sp0 fffffffff L43020 [Backpacks] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Рюкзаки] en9 ru7 full0 budget0 next-startNone rule d1 dict [Backpacks]
+trace 0 43,25 j15 sp0 fffffffff L43020 [None] <3aad1a 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 43 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 8,28 j15 sp0 fffffffff L43020 [Bags] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Мешки] en4 ru5 full0 budget0 next-startNone rule 
+trace 0 43,28 j0 sp0 fffffffff L43020 [~] <3aac6e 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 44,28 j1 sp0 fffffffff L43020 [10] <3aacc6 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 8,31 j31 sp0 fffffffff L43020 [Ballista arrow heads] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+flush 1 pieces at 44,28 [10]
+  -> short at 8 [Головы из стрелы баллисты] en20 ru25 full0 budget0 next-startNone rule 
+trace 0 43,31 j31 sp0 fffffffff L43020 [None] <3aad1a 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 43 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 8,34 j15 sp0 fffffffff L43020 [Ballista parts] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Детали баллисты] en14 ru15 full0 budget0 next-startNone rule 
+trace 0 43,34 j15 sp0 fffffffff L43020 [None] <3aad1a 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 43 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 8,37 j15 sp0 fffffffff L43020 [Barrels] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Бочки] en7 ru5 full0 budget0 next-startNone rule d1 dict [Barrels]
+trace 0 43,37 j0 sp0 fffffffff L43020 [~] <3aac6e 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 44,37 j1 sp0 fffffffff L43020 [20] <3aacc6 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 8,40 j15 sp0 fffffffff L43020 [Bars] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+flush 1 pieces at 44,37 [20]
+  -> short at 8 [Слитки] en4 ru6 full0 budget0 next-startNone rule 
+trace 0 43,40 j15 sp0 fffffffff L43020 [None] <3aad1a 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 43 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 8,43 j15 sp0 fffffffff L43020 [Beds] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Кровати] en4 ru7 full0 budget0 next-startNone rule 
+trace 0 43,43 j15 sp0 fffffffff L43020 [None] <3aad1a 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 43 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 8,46 j15 sp0 fffffffff L43020 [Bins] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Ящики] en4 ru5 full0 budget0 next-startNone rule 
+trace 0 43,46 j15 sp0 fffffffff L43020 [None] <3aad1a 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 43 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 8,49 j15 sp0 fffffffff L43020 [Blocks] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Блоки] en6 ru5 full0 budget0 next-startNone rule d1 dict [Blocks]
+trace 0 43,49 j15 sp0 fffffffff L43020 [None] <3aad1a 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 43 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 8,52 j15 sp0 fffffffff L43020 [Body parts] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Части тела] en10 ru10 full0 budget0 next-startNone rule d1 dict [Body parts]
+trace 0 43,52 j15 sp0 fffffffff L43020 [None] <3aad1a 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 43 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 8,55 j31 sp0 fffffffff L43020 [Bolt thrower parts] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Детали болтомёта] en18 ru16 full0 budget0 next-startNone rule d1 dict [Bolt thrower parts]
+trace 0 43,55 j31 sp0 fffffffff L43020 [None] <3aad1a 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 43 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 8,58 j15 sp0 fffffffff L43020 [Boulders] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Валуны] en8 ru6 full0 budget0 next-startNone rule 
+trace 0 43,58 j15 sp0 fffffffff L43020 [None] <3aad1a 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 43 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 8,61 j15 sp0 fffffffff L43020 [Boxes] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Коробки] en5 ru7 full0 budget0 next-startNone rule 
+trace 0 43,61 j15 sp0 fffffffff L43020 [None] <3aad1a 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 43 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 58,7 j46 sp0 fffffff00 L43020 [...] <3ab1a7 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 118,7 j0 sp0 fcd0ff090 Lba810 [Stocks] <1ebf07 8d6a48 af4f47 8ff535 9009e9>
+  -> short at 118 [Запасы] en6 ru6 full0 budget0 next-startNone rule d1 dict [Stocks]
+trace 1 93,11 j0 sp0 fcd0ff090 Lba810 [Здесь] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 99,11 j0 sp0 fcd0ff090 Lba810 [видны] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 105,11 j0 sp0 fcd0ff090 Lba810 [все] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 109,11 j0 sp0 fcd0ff090 Lba810 [предметы] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 118,11 j0 sp0 fcd0ff090 Lba810 [в] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 120,11 j0 sp0 fcd0ff090 Lba810 [крепости.] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 130,11 j0 sp0 fcd0ff090 Lba810 [Щёлкайте] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 139,11 j0 sp0 fcd0ff090 Lba810 [по] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 93,12 j0 sp0 fcd0ff090 Lba810 [заголовкам,] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 105,12 j0 sp0 fcd0ff090 Lba810 [чтобы] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 111,12 j0 sp0 fcd0ff090 Lba810 [свернуть] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 120,12 j0 sp0 fcd0ff090 Lba810 [и] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 122,12 j0 sp0 fcd0ff090 Lba810 [развернуть.] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 92,10 j0 sp0 fcd0ff090 Lba810 [] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 93,14 j0 sp0 fcd0ff090 Lba810 [Без] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 97,14 j0 sp0 fcd0ff090 Lba810 [счетовода] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 107,14 j0 sp0 fcd0ff090 Lba810 [или] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 111,14 j0 sp0 fcd0ff090 Lba810 [кабинета] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 120,14 j0 sp0 fcd0ff090 Lba810 [для] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 124,14 j0 sp0 fcd0ff090 Lba810 [него] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 129,14 j0 sp0 fcd0ff090 Lba810 [числа] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 135,14 j0 sp0 fcd0ff090 Lba810 [могут] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 141,14 j0 sp0 fcd0ff090 Lba810 [быть] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 93,15 j0 sp0 fcd0ff090 Lba810 [приблизительными.] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 111,18 j0 sp0 fcd0ff090 Lba810 [Don't show again] <1f2083 8d6a48 af4f47 8ff535 9009e9>
+  -> short at 111 [Не показывать] en16 ru13 full20 budget19 next-startNone rule d1 dict [Don't show again]
+trace 1 119,23 j0 sp0 fcd0ff090 Lba810 [Okay] <1f3cc4 8d6a48 af4f47 8ff535 9009e9>
+  -> short at 119 [Ок] en4 ru2 full0 budget0 next-startNone rule d1 dict [Okay]
+==== end of frame 2
+trace 0 18,0 j0 sp0 f4 L19010 [Estilfeb] <3fc6c1 8d66ab af4f47 8ff535 9009e9>
+  -> short at 18 [Эстилфеб] en8 ru8 full0 budget0 next-startNone rule 
+trace 0 18,1 j0 sp0 f4 L19010 [Whirlarrow] <3fc7a9 8d66ab af4f47 8ff535 9009e9>
+  -> short at 18 [«Стрела кружения»] en10 ru17 full0 budget0 next-startNone rule 
+trace 0 18,2 j0 sp0 f4 L19010 [Outpost] <3fc872 8d66ab af4f47 8ff535 9009e9>
+  -> short at 18 [Форпост] en7 ru7 full0 budget0 next-startNone rule d1 dict [Outpost]
+trace 0 38,0 j0 sp0 f4 L19010 [Pop] <3fcc03 8d66ab af4f47 8ff535 9009e9>
+trace 0 40,2 j0 sp0 f4 L19010 [7] <3fcc6e 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 43,2 j0 sp0 f4 L19010 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 46,2 j0 sp0 f4 L19010 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 49,2 j0 sp0 f4 L19010 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 52,2 j0 sp0 f4 L19010 [7] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 55,2 j0 sp0 f4 L19010 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 58,2 j0 sp0 f4 L19010 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 61,2 j0 sp0 f4 L19010 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 75,0 j0 sp0 f4 L19010 [Food] <3fd07b 8d66ab af4f47 8ff535 9009e9>
+  -> short at 75 [Еда] en4 ru3 full0 budget0 next-startNone rule d1 dict [Food]
+trace 0 76,2 j0 sp0 f4 L19010 [~60] <3fd752 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 81,0 j0 sp0 f4 L19010 [Drink] <3fd173 8d66ab af4f47 8ff535 9009e9>
+flush 1 pieces at 76,2 [~60]
+  -> short at 81 [Питьё] en5 ru5 full0 budget0 next-startNone rule d1 dict [Drink]
+trace 0 83,2 j0 sp0 f4 L19010 [~60] <3fd752 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 88,0 j0 sp0 f4 L19010 [Seeds] <3fd26b 8d66ab af4f47 8ff535 9009e9>
+flush 1 pieces at 83,2 [~60]
+  -> short at 88 [Семена] en5 ru6 full0 budget0 next-startNone rule d1 dict [Seeds]
+trace 0 90,2 j0 sp0 f4 L19010 [~30] <3fd752 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 96,0 j0 sp0 f4 L19010 [Meat] <3fd362 8d66ab af4f47 8ff535 9009e9>
+flush 1 pieces at 90,2 [~30]
+  -> short at 96 [Мясо] en4 ru4 full0 budget0 next-startNone rule d1 dict [Meat]
+trace 0 97,2 j0 sp0 f4 L19010 [~20] <3fd752 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 103,0 j0 sp0 f4 L19010 [Fish] <3fd459 8d66ab af4f47 8ff535 9009e9>
+flush 1 pieces at 97,2 [~20]
+  -> short at 103 [Рыба] en4 ru4 full0 budget0 next-startNone rule d1 dict [Fish]
+trace 0 104,2 j0 sp0 f4 L19010 [~20] <3fd752 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 109,0 j0 sp0 f4 L19010 [Plant] <3fd551 8d66ab af4f47 8ff535 9009e9>
+flush 1 pieces at 104,2 [~20]
+  -> short at 108 [Растения] en5 ru8 full0 budget0 next-startNone rule d1 dict [Plant]
+trace 0 111,2 j0 sp0 f4 L19010 [~30] <3fd752 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 116,0 j0 sp0 f4 L19010 [Other] <3fd649 8d66ab af4f47 8ff535 9009e9>
+flush 1 pieces at 111,2 [~30]
+  -> short at 116 [Иное] en5 ru4 full0 budget0 next-startNone rule d1 dict [Other]
+trace 0 120,2 j0 sp0 f4 L19010 [2] <3fd752 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,1 j0 sp0 f4 L19010 [Stocks] <3fd7cd 8d66ab af4f47 8ff535 9009e9>
+  -> short at 66 [Запасы] en6 ru6 full0 budget0 next-startNone rule d1 dict [Stocks]
+trace 0 129,0 j0 sp0 f4 L19010 [20th Granite] <3fd964 8d66ab af4f47 8ff535 9009e9>
+  -> short at 129 [20 гранита] en12 ru10 full0 budget0 next-startNone rule d1 pattern #19328 [{1}th Granite]
+trace 0 129,1 j0 sp0 f4 L19010 [Early Spring] <3fda4b 8d66ab af4f47 8ff535 9009e9>
+  -> short at 129 [Начало весны] en12 ru12 full0 budget0 next-startNone rule d1 pattern #20093 [Early Spring]
+trace 0 129,2 j0 sp0 f4 L19010 [Year 100] <3fdaa0 8d66ab af4f47 8ff535 9009e9>
+  -> short at 129 [Год 100] en8 ru7 full0 budget0 next-startNone rule d1 pattern #20105 [Year {1}]
+trace 0 164,16 j0 sp0 f5 L19010 [Elevation 39] <3fedc1 8d66ab af4f47 8ff535 9009e9>
+  -> short at 164 [Высота 39] en12 ru9 full0 budget0 next-startNone rule d1 pattern #16301 [Elevation {1}]
+trace 0 8,7 j15 sp0 fffffffff L19010 [Ammunition] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Боеприпасы] en10 ru10 full0 budget0 next-startNone rule 
+trace 0 43,7 j15 sp0 fffffffff L19010 [None] <3aad1a 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 43 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 8,10 j15 sp0 fffffffff L19010 [Amulets] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Амулеты] en7 ru7 full0 budget0 next-startNone rule 
+trace 0 43,10 j15 sp0 fffffffff L19010 [None] <3aad1a 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 43 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 8,13 j15 sp0 fffffffff L19010 [Animal traps] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Ловушки для животных] en12 ru20 full0 budget0 next-startNone rule 
+trace 0 43,13 j15 sp0 fffffffff L19010 [None] <3aad1a 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 43 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 8,16 j15 sp0 fffffffff L19010 [Anvils] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Наковальни] en6 ru10 full0 budget0 next-startNone rule d1 dict [Anvils]
+trace 0 43,16 j0 sp0 fffffffff L19010 [1] <3aacc6 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 8,19 j15 sp0 fffffffff L19010 [Armor] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Броня] en5 ru5 full0 budget0 next-startNone rule d1 dict [Armor]
+trace 0 43,19 j0 sp0 fffffffff L19010 [7] <3aacc6 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 8,22 j15 sp0 fffffffff L19010 [Armor stands] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Стойки для доспехов] en12 ru19 full0 budget0 next-startNone rule 
+trace 0 43,22 j15 sp0 fffffffff L19010 [None] <3aad1a 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 43 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 8,25 j15 sp0 fffffffff L19010 [Backpacks] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Рюкзаки] en9 ru7 full0 budget0 next-startNone rule d1 dict [Backpacks]
+trace 0 43,25 j15 sp0 fffffffff L19010 [None] <3aad1a 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 43 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 8,28 j15 sp0 fffffffff L19010 [Bags] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Мешки] en4 ru5 full0 budget0 next-startNone rule 
+trace 0 43,28 j0 sp0 fffffffff L19010 [~] <3aac6e 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 44,28 j1 sp0 fffffffff L19010 [10] <3aacc6 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 8,31 j31 sp0 fffffffff L19010 [Ballista arrow heads] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+flush 1 pieces at 44,28 [10]
+  -> short at 8 [Головы из стрелы баллисты] en20 ru25 full0 budget0 next-startNone rule 
+trace 0 43,31 j31 sp0 fffffffff L19010 [None] <3aad1a 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 43 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 8,34 j15 sp0 fffffffff L19010 [Ballista parts] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Детали баллисты] en14 ru15 full0 budget0 next-startNone rule 
+trace 0 43,34 j15 sp0 fffffffff L19010 [None] <3aad1a 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 43 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 8,37 j15 sp0 fffffffff L19010 [Barrels] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Бочки] en7 ru5 full0 budget0 next-startNone rule d1 dict [Barrels]
+trace 0 43,37 j0 sp0 fffffffff L19010 [~] <3aac6e 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 44,37 j1 sp0 fffffffff L19010 [20] <3aacc6 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 8,40 j15 sp0 fffffffff L19010 [Bars] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+flush 1 pieces at 44,37 [20]
+  -> short at 8 [Слитки] en4 ru6 full0 budget0 next-startNone rule 
+trace 0 43,40 j15 sp0 fffffffff L19010 [None] <3aad1a 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 43 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 8,43 j15 sp0 fffffffff L19010 [Beds] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Кровати] en4 ru7 full0 budget0 next-startNone rule 
+trace 0 43,43 j15 sp0 fffffffff L19010 [None] <3aad1a 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 43 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 8,46 j15 sp0 fffffffff L19010 [Bins] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Ящики] en4 ru5 full0 budget0 next-startNone rule 
+trace 0 43,46 j15 sp0 fffffffff L19010 [None] <3aad1a 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 43 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 8,49 j15 sp0 fffffffff L19010 [Blocks] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Блоки] en6 ru5 full0 budget0 next-startNone rule d1 dict [Blocks]
+trace 0 43,49 j15 sp0 fffffffff L19010 [None] <3aad1a 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 43 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 8,52 j15 sp0 fffffffff L19010 [Body parts] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Части тела] en10 ru10 full0 budget0 next-startNone rule d1 dict [Body parts]
+trace 0 43,52 j15 sp0 fffffffff L19010 [None] <3aad1a 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 43 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 8,55 j31 sp0 fffffffff L19010 [Bolt thrower parts] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Детали болтомёта] en18 ru16 full0 budget0 next-startNone rule d1 dict [Bolt thrower parts]
+trace 0 43,55 j31 sp0 fffffffff L19010 [None] <3aad1a 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 43 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 8,58 j15 sp0 fffffffff L19010 [Boulders] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Валуны] en8 ru6 full0 budget0 next-startNone rule 
+trace 0 43,58 j15 sp0 fffffffff L19010 [None] <3aad1a 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 43 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 8,61 j15 sp0 fffffffff L19010 [Boxes] <3aabab 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 8 [Коробки] en5 ru7 full0 budget0 next-startNone rule 
+trace 0 43,61 j15 sp0 fffffffff L19010 [None] <3aad1a 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> short at 43 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 58,7 j46 sp0 fffffff00 L19010 [...] <3ab1a7 403be4 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 118,7 j0 sp0 fcd0ff090 L8d150 [Stocks] <1ebf07 8d6a48 af4f47 8ff535 9009e9>
+  -> short at 118 [Запасы] en6 ru6 full0 budget0 next-startNone rule d1 dict [Stocks]
+trace 1 93,11 j0 sp0 fcd0ff090 L8d150 [Здесь] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 99,11 j0 sp0 fcd0ff090 L8d150 [видны] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 105,11 j0 sp0 fcd0ff090 L8d150 [все] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 109,11 j0 sp0 fcd0ff090 L8d150 [предметы] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 118,11 j0 sp0 fcd0ff090 L8d150 [в] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 120,11 j0 sp0 fcd0ff090 L8d150 [крепости.] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 130,11 j0 sp0 fcd0ff090 L8d150 [Щёлкайте] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 139,11 j0 sp0 fcd0ff090 L8d150 [по] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 93,12 j0 sp0 fcd0ff090 L8d150 [заголовкам,] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 105,12 j0 sp0 fcd0ff090 L8d150 [чтобы] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 111,12 j0 sp0 fcd0ff090 L8d150 [свернуть] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 120,12 j0 sp0 fcd0ff090 L8d150 [и] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 122,12 j0 sp0 fcd0ff090 L8d150 [развернуть.] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 92,10 j0 sp0 fcd0ff090 L8d150 [] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 93,14 j0 sp0 fcd0ff090 L8d150 [Без] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 97,14 j0 sp0 fcd0ff090 L8d150 [счетовода] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 107,14 j0 sp0 fcd0ff090 L8d150 [или] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 111,14 j0 sp0 fcd0ff090 L8d150 [кабинета] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 120,14 j0 sp0 fcd0ff090 L8d150 [для] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 124,14 j0 sp0 fcd0ff090 L8d150 [него] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 129,14 j0 sp0 fcd0ff090 L8d150 [числа] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 135,14 j0 sp0 fcd0ff090 L8d150 [могут] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 141,14 j0 sp0 fcd0ff090 L8d150 [быть] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 93,15 j0 sp0 fcd0ff090 L8d150 [приблизительными.] <1f1fec 8d6a48 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 1 111,18 j0 sp0 fcd0ff090 L8d150 [Don't show again] <1f2083 8d6a48 af4f47 8ff535 9009e9>
+  -> short at 111 [Не показывать] en16 ru13 full20 budget19 next-startNone rule d1 dict [Don't show again]
+trace 1 119,23 j0 sp0 fcd0ff090 L8d150 [Okay] <1f3cc4 8d6a48 af4f47 8ff535 9009e9>
+  -> short at 119 [Ок] en4 ru2 full0 budget0 next-startNone rule d1 dict [Okay]
+==== end of frame 3

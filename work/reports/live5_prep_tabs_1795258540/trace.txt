@@ -1,0 +1,535 @@
+trace: <hook> x,y j<just> sp<space> f<flag> L<layer> [source] <callers>; -> what was drawn and why
+trace 0 62,0 j42 sp77 f20b1cd90 L93350 [  Prepare for the Journey to Absambomrek  ] <8d87a7 1071601 af4f47 8ff535 9009e9>
+  -> short at 62 [  Подготовка к походу: Абсамбомрек  ] en42 ru36 full0 budget0 next-startNone rule d3 pattern #16538 [Prepare for the Journey to {1}]
+trace 0 13,62 j0 sp0 f10 L93350 [Fortress Name] <10741dc af4f47 8ff535 9009e9>
+  -> full at 13 [Название крепости] en13 ru12 full17 budget19 next-startNone rule d1 dict [Fortress Name]
+trace 0 40,62 j0 sp0 f10 L93350 [Group Name] <10741dc af4f47 8ff535 9009e9>
+  -> short at 40 [Имя группы] en10 ru10 full0 budget0 next-startNone rule d1 dict [Group Name]
+trace 0 64,62 j0 sp0 f10 L93350 [Group Symbol] <10741dc af4f47 8ff535 9009e9>
+  -> short at 64 [Знак группы] en12 ru11 full0 budget0 next-startNone rule d1 dict [Group Symbol]
+trace 0 91,62 j0 sp0 f10 L93350 [Problems] <10741dc af4f47 8ff535 9009e9>
+  -> short at 91 [Проблемы] en8 ru8 full0 budget0 next-startNone rule d1 dict [Problems]
+trace 0 114,62 j0 sp0 f10 L93350 [Save Profile] <10741dc af4f47 8ff535 9009e9>
+  -> short at 114 [Сохранить профиль] en12 ru17 full0 budget0 next-startNone rule d1 dict [Save Profile]
+trace 0 141,62 j0 sp0 f10 L93350 [Embark!] <10741dc af4f47 8ff535 9009e9>
+  -> short at 141 [В путь!] en7 ru7 full0 budget0 next-startNone rule d1 dict [Embark!]
+trace 0 37,5 j0 sp0 f1 L93350 [Your Citizens] <107488c af4f47 8ff535 9009e9>
+  -> short at 37 [Ваши жители] en13 ru11 full0 budget0 next-startNone rule d1 dict [Your Citizens]
+trace 0 90,5 j0 sp0 f1 L93350 [Available Skills] <10748ff af4f47 8ff535 9009e9>
+  -> short at 90 [Доступные навыки] en16 ru16 full0 budget0 next-startNone rule d1 dict [Available Skills]
+trace 0 133,5 j0 sp0 f1 L93350 [10] <10749e2 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 136,5 j0 sp0 f1 L93350 [skill picks left] <1074a43 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 14,9 j0 sp0 f5 L93350 [Obok Othilducim, Peasant] <1075076 af4f47 8ff535 9009e9>
+flush 2 pieces at 133,5 [10 skill picks left]
+  -> short at 14 [Обок Отилдуким, Крестьянин] en24 ru26 full0 budget0 next-startNone rule d2 dict [Peasant], d1 pattern #21760 [{1}, {2}]
+trace 0 59,9 j0 sp0 f5 L93350 [Skills (10)] <10752d9 af4f47 8ff535 9009e9>
+  -> short at 59 [Навыки (10)] en11 ru11 full0 budget0 next-startNone rule d1 pattern #16533 [Skills ({1})]
+trace 0 74,9 j0 sp0 f5 L93350 [View] <10754e3 af4f47 8ff535 9009e9>
+  -> short at 74 [Вид] en4 ru3 full0 budget0 next-startNone rule d1 dict [View]
+trace 0 14,12 j0 sp0 f5 L93350 [Cerol Sebs?rrith, Peasant] <1075076 af4f47 8ff535 9009e9>
+  -> short at 14 [Керол Себсуррит, Крестьянин] en25 ru27 full0 budget0 next-startNone rule d2 dict [Peasant], d1 pattern #21760 [{1}, {2}]
+trace 0 59,12 j0 sp0 f5 L93350 [Skills (10)] <10752d9 af4f47 8ff535 9009e9>
+  -> short at 59 [Навыки (10)] en11 ru11 full0 budget0 next-startNone rule d1 pattern #16533 [Skills ({1})]
+trace 0 74,12 j0 sp0 f5 L93350 [View] <10754e3 af4f47 8ff535 9009e9>
+  -> short at 74 [Вид] en4 ru3 full0 budget0 next-startNone rule d1 dict [View]
+trace 0 14,15 j0 sp0 f5 L93350 [Asmel Ottandoren, Peasant] <1075076 af4f47 8ff535 9009e9>
+  -> short at 14 [Асмел Оттандорен, Крестьянин] en25 ru28 full0 budget0 next-startNone rule d2 dict [Peasant], d1 pattern #21760 [{1}, {2}]
+trace 0 59,15 j0 sp0 f5 L93350 [Skills (10)] <10752d9 af4f47 8ff535 9009e9>
+  -> short at 59 [Навыки (10)] en11 ru11 full0 budget0 next-startNone rule d1 pattern #16533 [Skills ({1})]
+trace 0 74,15 j0 sp0 f5 L93350 [View] <10754e3 af4f47 8ff535 9009e9>
+  -> short at 74 [Вид] en4 ru3 full0 budget0 next-startNone rule d1 dict [View]
+trace 0 14,18 j0 sp0 f5 L93350 [Kogan Storlutmomuz, Peasant] <1075076 af4f47 8ff535 9009e9>
+  -> short at 14 [Коган Сторлутмомуз, Крестьянин] en27 ru30 full0 budget0 next-startNone rule d2 dict [Peasant], d1 pattern #21760 [{1}, {2}]
+trace 0 59,18 j0 sp0 f5 L93350 [Skills (10)] <10752d9 af4f47 8ff535 9009e9>
+  -> short at 59 [Навыки (10)] en11 ru11 full0 budget0 next-startNone rule d1 pattern #16533 [Skills ({1})]
+trace 0 74,18 j0 sp0 f5 L93350 [View] <10754e3 af4f47 8ff535 9009e9>
+  -> short at 74 [Вид] en4 ru3 full0 budget0 next-startNone rule d1 dict [View]
+trace 0 14,21 j0 sp0 f5 L93350 [Medtob Nakasmedtob, Peasant] <1075076 af4f47 8ff535 9009e9>
+  -> short at 14 [Медтоб Накасмедтоб, Крестьянин] en27 ru30 full0 budget0 next-startNone rule d2 dict [Peasant], d1 pattern #21760 [{1}, {2}]
+trace 0 59,21 j0 sp0 f5 L93350 [Skills (10)] <10752d9 af4f47 8ff535 9009e9>
+  -> short at 59 [Навыки (10)] en11 ru11 full0 budget0 next-startNone rule d1 pattern #16533 [Skills ({1})]
+trace 0 74,21 j0 sp0 f5 L93350 [View] <10754e3 af4f47 8ff535 9009e9>
+  -> short at 74 [Вид] en4 ru3 full0 budget0 next-startNone rule d1 dict [View]
+trace 0 14,24 j0 sp0 f5 L93350 [Urdim Vab?ksedur, Peasant] <1075076 af4f47 8ff535 9009e9>
+  -> short at 14 [Урдим Вабокседур, Крестьянин] en25 ru28 full0 budget0 next-startNone rule d2 dict [Peasant], d1 pattern #21760 [{1}, {2}]
+trace 0 59,24 j0 sp0 f5 L93350 [Skills (10)] <10752d9 af4f47 8ff535 9009e9>
+  -> short at 59 [Навыки (10)] en11 ru11 full0 budget0 next-startNone rule d1 pattern #16533 [Skills ({1})]
+trace 0 74,24 j0 sp0 f5 L93350 [View] <10754e3 af4f47 8ff535 9009e9>
+  -> short at 74 [Вид] en4 ru3 full0 budget0 next-startNone rule d1 dict [View]
+trace 0 14,27 j0 sp0 f5 L93350 [Ed?m Limult?sed, Peasant] <1075076 af4f47 8ff535 9009e9>
+  -> short at 14 [Эдем Лимултосед, Крестьянин] en24 ru27 full0 budget0 next-startNone rule d2 dict [Peasant], d1 pattern #21760 [{1}, {2}]
+trace 0 59,27 j0 sp0 f5 L93350 [Skills (10)] <10752d9 af4f47 8ff535 9009e9>
+  -> short at 59 [Навыки (10)] en11 ru11 full0 budget0 next-startNone rule d1 pattern #16533 [Skills ({1})]
+trace 0 74,27 j0 sp0 f5 L93350 [View] <10754e3 af4f47 8ff535 9009e9>
+  -> short at 74 [Вид] en4 ru3 full0 budget0 next-startNone rule d1 dict [View]
+trace 0 90,9 j3 sp0 f1 L93350 [Not] <1075d26 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,9 j3 sp0 f1 L93350 [ ] <1075d5f af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,9 j0 sp0 f1 L93350 [Miner] <1075dec af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,12 j3 sp0 f1 L93350 [Not] <1075d26 af4f47 8ff535 9009e9>
+flush 3 pieces at 90,9 [Not Miner]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,12 j3 sp0 f1 L93350 [ ] <1075d5f af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,12 j0 sp0 f1 L93350 [Woodcutter] <1075dec af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,15 j3 sp0 f1 L93350 [Not] <1075d26 af4f47 8ff535 9009e9>
+flush 3 pieces at 90,12 [Not Woodcutter]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,15 j3 sp0 f1 L93350 [ ] <1075d5f af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,15 j0 sp0 f1 L93350 [Carpenter] <1075dec af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,18 j3 sp0 f1 L93350 [Not] <1075d26 af4f47 8ff535 9009e9>
+flush 3 pieces at 90,15 [Not Carpenter]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,18 j3 sp0 f1 L93350 [ ] <1075d5f af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,18 j0 sp0 f1 L93350 [Mason] <1075dec af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,21 j3 sp0 f1 L93350 [Not] <1075d26 af4f47 8ff535 9009e9>
+flush 3 pieces at 90,18 [Not Mason]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,21 j3 sp0 f1 L93350 [ ] <1075d5f af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,21 j0 sp0 f1 L93350 [Weaponsmith] <1075dec af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,24 j3 sp0 f1 L93350 [Not] <1075d26 af4f47 8ff535 9009e9>
+flush 3 pieces at 90,21 [Not Weaponsmith]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,24 j3 sp0 f1 L93350 [ ] <1075d5f af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,24 j0 sp0 f1 L93350 [Bowyer] <1075dec af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,27 j3 sp0 f1 L93350 [Not] <1075d26 af4f47 8ff535 9009e9>
+flush 3 pieces at 90,24 [Not Bowyer]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,27 j3 sp0 f1 L93350 [ ] <1075d5f af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,27 j0 sp0 f1 L93350 [Armorsmith] <1075dec af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,30 j3 sp0 f1 L93350 [Not] <1075d26 af4f47 8ff535 9009e9>
+flush 3 pieces at 90,27 [Not Armorsmith]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,30 j3 sp0 f1 L93350 [ ] <1075d5f af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,30 j0 sp0 f1 L93350 [Blacksmith] <1075dec af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,33 j3 sp0 f1 L93350 [Not] <1075d26 af4f47 8ff535 9009e9>
+flush 3 pieces at 90,30 [Not Blacksmith]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,33 j3 sp0 f1 L93350 [ ] <1075d5f af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,33 j0 sp0 f1 L93350 [Furnace Operator] <1075dec af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,36 j3 sp0 f1 L93350 [Not] <1075d26 af4f47 8ff535 9009e9>
+flush 3 pieces at 90,33 [Not Furnace Operator]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,36 j3 sp0 f1 L93350 [ ] <1075d5f af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,36 j0 sp0 f1 L93350 [Wood Burner] <1075dec af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,39 j3 sp0 f1 L93350 [Not] <1075d26 af4f47 8ff535 9009e9>
+flush 3 pieces at 90,36 [Not Wood Burner]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,39 j3 sp0 f1 L93350 [ ] <1075d5f af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,39 j0 sp0 f1 L93350 [Fisherdwarf] <1075dec af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,42 j3 sp0 f1 L93350 [Not] <1075d26 af4f47 8ff535 9009e9>
+flush 3 pieces at 90,39 [Not Fisherdwarf]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,42 j3 sp0 f1 L93350 [ ] <1075d5f af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,42 j0 sp0 f1 L93350 [Butcher] <1075dec af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,45 j3 sp0 f1 L93350 [Not] <1075d26 af4f47 8ff535 9009e9>
+flush 3 pieces at 90,42 [Not Butcher]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,45 j3 sp0 f1 L93350 [ ] <1075d5f af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,45 j0 sp0 f1 L93350 [Planter] <1075dec af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,48 j3 sp0 f1 L93350 [Not] <1075d26 af4f47 8ff535 9009e9>
+flush 3 pieces at 90,45 [Not Planter]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,48 j3 sp0 f1 L93350 [ ] <1075d5f af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,48 j0 sp0 f1 L93350 [Brewer] <1075dec af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,51 j3 sp0 f1 L93350 [Not] <1075d26 af4f47 8ff535 9009e9>
+flush 3 pieces at 90,48 [Not Brewer]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,51 j3 sp0 f1 L93350 [ ] <1075d5f af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,51 j0 sp0 f1 L93350 [Gem Cutter] <1075dec af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,54 j3 sp0 f1 L93350 [Not] <1075d26 af4f47 8ff535 9009e9>
+flush 3 pieces at 90,51 [Not Gem Cutter]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,54 j3 sp0 f1 L93350 [ ] <1075d5f af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,54 j0 sp0 f1 L93350 [Gem Setter] <1075dec af4f47 8ff535 9009e9>
+  -> running text
+flush 3 pieces at 90,54 [Not Gem Setter]
+==== end of frame 1
+trace 0 62,0 j42 sp77 f10 Lea9b0 [  Prepare for the Journey to Absambomrek  ] <8d87a7 1071601 af4f47 8ff535 9009e9>
+  -> short at 62 [  Подготовка к походу: Абсамбомрек  ] en42 ru36 full0 budget0 next-startNone rule d3 pattern #16538 [Prepare for the Journey to {1}]
+trace 0 13,62 j0 sp0 f0 Lea9b0 [Fortress Name] <10741dc af4f47 8ff535 9009e9>
+  -> full at 13 [Название крепости] en13 ru12 full17 budget19 next-startNone rule d1 dict [Fortress Name]
+trace 0 40,62 j0 sp0 f0 Lea9b0 [Group Name] <10741dc af4f47 8ff535 9009e9>
+  -> short at 40 [Имя группы] en10 ru10 full0 budget0 next-startNone rule d1 dict [Group Name]
+trace 0 64,62 j0 sp0 f0 Lea9b0 [Group Symbol] <10741dc af4f47 8ff535 9009e9>
+  -> short at 64 [Знак группы] en12 ru11 full0 budget0 next-startNone rule d1 dict [Group Symbol]
+trace 0 91,62 j0 sp0 f0 Lea9b0 [Problems] <10741dc af4f47 8ff535 9009e9>
+  -> short at 91 [Проблемы] en8 ru8 full0 budget0 next-startNone rule d1 dict [Problems]
+trace 0 114,62 j0 sp0 f0 Lea9b0 [Save Profile] <10741dc af4f47 8ff535 9009e9>
+  -> short at 114 [Сохранить профиль] en12 ru17 full0 budget0 next-startNone rule d1 dict [Save Profile]
+trace 0 141,62 j0 sp0 f0 Lea9b0 [Embark!] <10741dc af4f47 8ff535 9009e9>
+  -> short at 141 [В путь!] en7 ru7 full0 budget0 next-startNone rule d1 dict [Embark!]
+trace 0 37,5 j0 sp0 f1 Lea9b0 [Your Citizens] <107488c af4f47 8ff535 9009e9>
+  -> short at 37 [Ваши жители] en13 ru11 full0 budget0 next-startNone rule d1 dict [Your Citizens]
+trace 0 90,5 j0 sp0 f1 Lea9b0 [Available Skills] <10748ff af4f47 8ff535 9009e9>
+  -> short at 90 [Доступные навыки] en16 ru16 full0 budget0 next-startNone rule d1 dict [Available Skills]
+trace 0 133,5 j0 sp0 f1 Lea9b0 [10] <10749e2 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 136,5 j0 sp0 f1 Lea9b0 [skill picks left] <1074a43 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 14,9 j0 sp0 f5 Lea9b0 [Obok Othilducim, Peasant] <1075076 af4f47 8ff535 9009e9>
+flush 2 pieces at 133,5 [10 skill picks left]
+  -> short at 14 [Обок Отилдуким, Крестьянин] en24 ru26 full0 budget0 next-startNone rule d2 dict [Peasant], d1 pattern #21760 [{1}, {2}]
+trace 0 59,9 j0 sp0 f5 Lea9b0 [Skills (10)] <10752d9 af4f47 8ff535 9009e9>
+  -> short at 59 [Навыки (10)] en11 ru11 full0 budget0 next-startNone rule d1 pattern #16533 [Skills ({1})]
+trace 0 74,9 j0 sp0 f5 Lea9b0 [View] <10754e3 af4f47 8ff535 9009e9>
+  -> short at 74 [Вид] en4 ru3 full0 budget0 next-startNone rule d1 dict [View]
+trace 0 14,12 j0 sp0 f5 Lea9b0 [Cerol Sebs?rrith, Peasant] <1075076 af4f47 8ff535 9009e9>
+  -> short at 14 [Керол Себсуррит, Крестьянин] en25 ru27 full0 budget0 next-startNone rule d2 dict [Peasant], d1 pattern #21760 [{1}, {2}]
+trace 0 59,12 j0 sp0 f5 Lea9b0 [Skills (10)] <10752d9 af4f47 8ff535 9009e9>
+  -> short at 59 [Навыки (10)] en11 ru11 full0 budget0 next-startNone rule d1 pattern #16533 [Skills ({1})]
+trace 0 74,12 j0 sp0 f5 Lea9b0 [View] <10754e3 af4f47 8ff535 9009e9>
+  -> short at 74 [Вид] en4 ru3 full0 budget0 next-startNone rule d1 dict [View]
+trace 0 14,15 j0 sp0 f5 Lea9b0 [Asmel Ottandoren, Peasant] <1075076 af4f47 8ff535 9009e9>
+  -> short at 14 [Асмел Оттандорен, Крестьянин] en25 ru28 full0 budget0 next-startNone rule d2 dict [Peasant], d1 pattern #21760 [{1}, {2}]
+trace 0 59,15 j0 sp0 f5 Lea9b0 [Skills (10)] <10752d9 af4f47 8ff535 9009e9>
+  -> short at 59 [Навыки (10)] en11 ru11 full0 budget0 next-startNone rule d1 pattern #16533 [Skills ({1})]
+trace 0 74,15 j0 sp0 f5 Lea9b0 [View] <10754e3 af4f47 8ff535 9009e9>
+  -> short at 74 [Вид] en4 ru3 full0 budget0 next-startNone rule d1 dict [View]
+trace 0 14,18 j0 sp0 f5 Lea9b0 [Kogan Storlutmomuz, Peasant] <1075076 af4f47 8ff535 9009e9>
+  -> short at 14 [Коган Сторлутмомуз, Крестьянин] en27 ru30 full0 budget0 next-startNone rule d2 dict [Peasant], d1 pattern #21760 [{1}, {2}]
+trace 0 59,18 j0 sp0 f5 Lea9b0 [Skills (10)] <10752d9 af4f47 8ff535 9009e9>
+  -> short at 59 [Навыки (10)] en11 ru11 full0 budget0 next-startNone rule d1 pattern #16533 [Skills ({1})]
+trace 0 74,18 j0 sp0 f5 Lea9b0 [View] <10754e3 af4f47 8ff535 9009e9>
+  -> short at 74 [Вид] en4 ru3 full0 budget0 next-startNone rule d1 dict [View]
+trace 0 14,21 j0 sp0 f5 Lea9b0 [Medtob Nakasmedtob, Peasant] <1075076 af4f47 8ff535 9009e9>
+  -> short at 14 [Медтоб Накасмедтоб, Крестьянин] en27 ru30 full0 budget0 next-startNone rule d2 dict [Peasant], d1 pattern #21760 [{1}, {2}]
+trace 0 59,21 j0 sp0 f5 Lea9b0 [Skills (10)] <10752d9 af4f47 8ff535 9009e9>
+  -> short at 59 [Навыки (10)] en11 ru11 full0 budget0 next-startNone rule d1 pattern #16533 [Skills ({1})]
+trace 0 74,21 j0 sp0 f5 Lea9b0 [View] <10754e3 af4f47 8ff535 9009e9>
+  -> short at 74 [Вид] en4 ru3 full0 budget0 next-startNone rule d1 dict [View]
+trace 0 14,24 j0 sp0 f5 Lea9b0 [Urdim Vab?ksedur, Peasant] <1075076 af4f47 8ff535 9009e9>
+  -> short at 14 [Урдим Вабокседур, Крестьянин] en25 ru28 full0 budget0 next-startNone rule d2 dict [Peasant], d1 pattern #21760 [{1}, {2}]
+trace 0 59,24 j0 sp0 f5 Lea9b0 [Skills (10)] <10752d9 af4f47 8ff535 9009e9>
+  -> short at 59 [Навыки (10)] en11 ru11 full0 budget0 next-startNone rule d1 pattern #16533 [Skills ({1})]
+trace 0 74,24 j0 sp0 f5 Lea9b0 [View] <10754e3 af4f47 8ff535 9009e9>
+  -> short at 74 [Вид] en4 ru3 full0 budget0 next-startNone rule d1 dict [View]
+trace 0 14,27 j0 sp0 f5 Lea9b0 [Ed?m Limult?sed, Peasant] <1075076 af4f47 8ff535 9009e9>
+  -> short at 14 [Эдем Лимултосед, Крестьянин] en24 ru27 full0 budget0 next-startNone rule d2 dict [Peasant], d1 pattern #21760 [{1}, {2}]
+trace 0 59,27 j0 sp0 f5 Lea9b0 [Skills (10)] <10752d9 af4f47 8ff535 9009e9>
+  -> short at 59 [Навыки (10)] en11 ru11 full0 budget0 next-startNone rule d1 pattern #16533 [Skills ({1})]
+trace 0 74,27 j0 sp0 f5 Lea9b0 [View] <10754e3 af4f47 8ff535 9009e9>
+  -> short at 74 [Вид] en4 ru3 full0 budget0 next-startNone rule d1 dict [View]
+trace 0 90,9 j3 sp0 f1 Lea9b0 [Not] <1075d26 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,9 j3 sp0 f1 Lea9b0 [ ] <1075d5f af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,9 j0 sp0 f1 Lea9b0 [Miner] <1075dec af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,12 j3 sp0 f1 Lea9b0 [Not] <1075d26 af4f47 8ff535 9009e9>
+flush 3 pieces at 90,9 [Not Miner]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,12 j3 sp0 f1 Lea9b0 [ ] <1075d5f af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,12 j0 sp0 f1 Lea9b0 [Woodcutter] <1075dec af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,15 j3 sp0 f1 Lea9b0 [Not] <1075d26 af4f47 8ff535 9009e9>
+flush 3 pieces at 90,12 [Not Woodcutter]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,15 j3 sp0 f1 Lea9b0 [ ] <1075d5f af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,15 j0 sp0 f1 Lea9b0 [Carpenter] <1075dec af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,18 j3 sp0 f1 Lea9b0 [Not] <1075d26 af4f47 8ff535 9009e9>
+flush 3 pieces at 90,15 [Not Carpenter]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,18 j3 sp0 f1 Lea9b0 [ ] <1075d5f af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,18 j0 sp0 f1 Lea9b0 [Mason] <1075dec af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,21 j3 sp0 f1 Lea9b0 [Not] <1075d26 af4f47 8ff535 9009e9>
+flush 3 pieces at 90,18 [Not Mason]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,21 j3 sp0 f1 Lea9b0 [ ] <1075d5f af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,21 j0 sp0 f1 Lea9b0 [Weaponsmith] <1075dec af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,24 j3 sp0 f1 Lea9b0 [Not] <1075d26 af4f47 8ff535 9009e9>
+flush 3 pieces at 90,21 [Not Weaponsmith]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,24 j3 sp0 f1 Lea9b0 [ ] <1075d5f af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,24 j0 sp0 f1 Lea9b0 [Bowyer] <1075dec af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,27 j3 sp0 f1 Lea9b0 [Not] <1075d26 af4f47 8ff535 9009e9>
+flush 3 pieces at 90,24 [Not Bowyer]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,27 j3 sp0 f1 Lea9b0 [ ] <1075d5f af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,27 j0 sp0 f1 Lea9b0 [Armorsmith] <1075dec af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,30 j3 sp0 f1 Lea9b0 [Not] <1075d26 af4f47 8ff535 9009e9>
+flush 3 pieces at 90,27 [Not Armorsmith]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,30 j3 sp0 f1 Lea9b0 [ ] <1075d5f af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,30 j0 sp0 f1 Lea9b0 [Blacksmith] <1075dec af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,33 j3 sp0 f1 Lea9b0 [Not] <1075d26 af4f47 8ff535 9009e9>
+flush 3 pieces at 90,30 [Not Blacksmith]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,33 j3 sp0 f1 Lea9b0 [ ] <1075d5f af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,33 j0 sp0 f1 Lea9b0 [Furnace Operator] <1075dec af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,36 j3 sp0 f1 Lea9b0 [Not] <1075d26 af4f47 8ff535 9009e9>
+flush 3 pieces at 90,33 [Not Furnace Operator]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,36 j3 sp0 f1 Lea9b0 [ ] <1075d5f af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,36 j0 sp0 f1 Lea9b0 [Wood Burner] <1075dec af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,39 j3 sp0 f1 Lea9b0 [Not] <1075d26 af4f47 8ff535 9009e9>
+flush 3 pieces at 90,36 [Not Wood Burner]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,39 j3 sp0 f1 Lea9b0 [ ] <1075d5f af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,39 j0 sp0 f1 Lea9b0 [Fisherdwarf] <1075dec af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,42 j3 sp0 f1 Lea9b0 [Not] <1075d26 af4f47 8ff535 9009e9>
+flush 3 pieces at 90,39 [Not Fisherdwarf]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,42 j3 sp0 f1 Lea9b0 [ ] <1075d5f af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,42 j0 sp0 f1 Lea9b0 [Butcher] <1075dec af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,45 j3 sp0 f1 Lea9b0 [Not] <1075d26 af4f47 8ff535 9009e9>
+flush 3 pieces at 90,42 [Not Butcher]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,45 j3 sp0 f1 Lea9b0 [ ] <1075d5f af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,45 j0 sp0 f1 Lea9b0 [Planter] <1075dec af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,48 j3 sp0 f1 Lea9b0 [Not] <1075d26 af4f47 8ff535 9009e9>
+flush 3 pieces at 90,45 [Not Planter]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,48 j3 sp0 f1 Lea9b0 [ ] <1075d5f af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,48 j0 sp0 f1 Lea9b0 [Brewer] <1075dec af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,51 j3 sp0 f1 Lea9b0 [Not] <1075d26 af4f47 8ff535 9009e9>
+flush 3 pieces at 90,48 [Not Brewer]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,51 j3 sp0 f1 Lea9b0 [ ] <1075d5f af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,51 j0 sp0 f1 Lea9b0 [Gem Cutter] <1075dec af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,54 j3 sp0 f1 Lea9b0 [Not] <1075d26 af4f47 8ff535 9009e9>
+flush 3 pieces at 90,51 [Not Gem Cutter]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,54 j3 sp0 f1 Lea9b0 [ ] <1075d5f af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,54 j0 sp0 f1 Lea9b0 [Gem Setter] <1075dec af4f47 8ff535 9009e9>
+  -> running text
+flush 3 pieces at 90,54 [Not Gem Setter]
+==== end of frame 2
+trace 0 62,0 j42 sp77 f10 L93350 [  Prepare for the Journey to Absambomrek  ] <8d87a7 1071601 af4f47 8ff535 9009e9>
+  -> short at 62 [  Подготовка к походу: Абсамбомрек  ] en42 ru36 full0 budget0 next-startNone rule d3 pattern #16538 [Prepare for the Journey to {1}]
+trace 0 13,62 j0 sp0 f0 L93350 [Fortress Name] <10741dc af4f47 8ff535 9009e9>
+  -> full at 13 [Название крепости] en13 ru12 full17 budget19 next-startNone rule d1 dict [Fortress Name]
+trace 0 40,62 j0 sp0 f0 L93350 [Group Name] <10741dc af4f47 8ff535 9009e9>
+  -> short at 40 [Имя группы] en10 ru10 full0 budget0 next-startNone rule d1 dict [Group Name]
+trace 0 64,62 j0 sp0 f0 L93350 [Group Symbol] <10741dc af4f47 8ff535 9009e9>
+  -> short at 64 [Знак группы] en12 ru11 full0 budget0 next-startNone rule d1 dict [Group Symbol]
+trace 0 91,62 j0 sp0 f0 L93350 [Problems] <10741dc af4f47 8ff535 9009e9>
+  -> short at 91 [Проблемы] en8 ru8 full0 budget0 next-startNone rule d1 dict [Problems]
+trace 0 114,62 j0 sp0 f0 L93350 [Save Profile] <10741dc af4f47 8ff535 9009e9>
+  -> short at 114 [Сохранить профиль] en12 ru17 full0 budget0 next-startNone rule d1 dict [Save Profile]
+trace 0 141,62 j0 sp0 f0 L93350 [Embark!] <10741dc af4f47 8ff535 9009e9>
+  -> short at 141 [В путь!] en7 ru7 full0 budget0 next-startNone rule d1 dict [Embark!]
+trace 0 37,5 j0 sp0 f1 L93350 [Your Citizens] <107488c af4f47 8ff535 9009e9>
+  -> short at 37 [Ваши жители] en13 ru11 full0 budget0 next-startNone rule d1 dict [Your Citizens]
+trace 0 90,5 j0 sp0 f1 L93350 [Available Skills] <10748ff af4f47 8ff535 9009e9>
+  -> short at 90 [Доступные навыки] en16 ru16 full0 budget0 next-startNone rule d1 dict [Available Skills]
+trace 0 133,5 j0 sp0 f1 L93350 [10] <10749e2 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 136,5 j0 sp0 f1 L93350 [skill picks left] <1074a43 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 14,9 j0 sp0 f5 L93350 [Obok Othilducim, Peasant] <1075076 af4f47 8ff535 9009e9>
+flush 2 pieces at 133,5 [10 skill picks left]
+  -> short at 14 [Обок Отилдуким, Крестьянин] en24 ru26 full0 budget0 next-startNone rule d2 dict [Peasant], d1 pattern #21760 [{1}, {2}]
+trace 0 59,9 j0 sp0 f5 L93350 [Skills (10)] <10752d9 af4f47 8ff535 9009e9>
+  -> short at 59 [Навыки (10)] en11 ru11 full0 budget0 next-startNone rule d1 pattern #16533 [Skills ({1})]
+trace 0 74,9 j0 sp0 f5 L93350 [View] <10754e3 af4f47 8ff535 9009e9>
+  -> short at 74 [Вид] en4 ru3 full0 budget0 next-startNone rule d1 dict [View]
+trace 0 14,12 j0 sp0 f5 L93350 [Cerol Sebs?rrith, Peasant] <1075076 af4f47 8ff535 9009e9>
+  -> short at 14 [Керол Себсуррит, Крестьянин] en25 ru27 full0 budget0 next-startNone rule d2 dict [Peasant], d1 pattern #21760 [{1}, {2}]
+trace 0 59,12 j0 sp0 f5 L93350 [Skills (10)] <10752d9 af4f47 8ff535 9009e9>
+  -> short at 59 [Навыки (10)] en11 ru11 full0 budget0 next-startNone rule d1 pattern #16533 [Skills ({1})]
+trace 0 74,12 j0 sp0 f5 L93350 [View] <10754e3 af4f47 8ff535 9009e9>
+  -> short at 74 [Вид] en4 ru3 full0 budget0 next-startNone rule d1 dict [View]
+trace 0 14,15 j0 sp0 f5 L93350 [Asmel Ottandoren, Peasant] <1075076 af4f47 8ff535 9009e9>
+  -> short at 14 [Асмел Оттандорен, Крестьянин] en25 ru28 full0 budget0 next-startNone rule d2 dict [Peasant], d1 pattern #21760 [{1}, {2}]
+trace 0 59,15 j0 sp0 f5 L93350 [Skills (10)] <10752d9 af4f47 8ff535 9009e9>
+  -> short at 59 [Навыки (10)] en11 ru11 full0 budget0 next-startNone rule d1 pattern #16533 [Skills ({1})]
+trace 0 74,15 j0 sp0 f5 L93350 [View] <10754e3 af4f47 8ff535 9009e9>
+  -> short at 74 [Вид] en4 ru3 full0 budget0 next-startNone rule d1 dict [View]
+trace 0 14,18 j0 sp0 f5 L93350 [Kogan Storlutmomuz, Peasant] <1075076 af4f47 8ff535 9009e9>
+  -> short at 14 [Коган Сторлутмомуз, Крестьянин] en27 ru30 full0 budget0 next-startNone rule d2 dict [Peasant], d1 pattern #21760 [{1}, {2}]
+trace 0 59,18 j0 sp0 f5 L93350 [Skills (10)] <10752d9 af4f47 8ff535 9009e9>
+  -> short at 59 [Навыки (10)] en11 ru11 full0 budget0 next-startNone rule d1 pattern #16533 [Skills ({1})]
+trace 0 74,18 j0 sp0 f5 L93350 [View] <10754e3 af4f47 8ff535 9009e9>
+  -> short at 74 [Вид] en4 ru3 full0 budget0 next-startNone rule d1 dict [View]
+trace 0 14,21 j0 sp0 f5 L93350 [Medtob Nakasmedtob, Peasant] <1075076 af4f47 8ff535 9009e9>
+  -> short at 14 [Медтоб Накасмедтоб, Крестьянин] en27 ru30 full0 budget0 next-startNone rule d2 dict [Peasant], d1 pattern #21760 [{1}, {2}]
+trace 0 59,21 j0 sp0 f5 L93350 [Skills (10)] <10752d9 af4f47 8ff535 9009e9>
+  -> short at 59 [Навыки (10)] en11 ru11 full0 budget0 next-startNone rule d1 pattern #16533 [Skills ({1})]
+trace 0 74,21 j0 sp0 f5 L93350 [View] <10754e3 af4f47 8ff535 9009e9>
+  -> short at 74 [Вид] en4 ru3 full0 budget0 next-startNone rule d1 dict [View]
+trace 0 14,24 j0 sp0 f5 L93350 [Urdim Vab?ksedur, Peasant] <1075076 af4f47 8ff535 9009e9>
+  -> short at 14 [Урдим Вабокседур, Крестьянин] en25 ru28 full0 budget0 next-startNone rule d2 dict [Peasant], d1 pattern #21760 [{1}, {2}]
+trace 0 59,24 j0 sp0 f5 L93350 [Skills (10)] <10752d9 af4f47 8ff535 9009e9>
+  -> short at 59 [Навыки (10)] en11 ru11 full0 budget0 next-startNone rule d1 pattern #16533 [Skills ({1})]
+trace 0 74,24 j0 sp0 f5 L93350 [View] <10754e3 af4f47 8ff535 9009e9>
+  -> short at 74 [Вид] en4 ru3 full0 budget0 next-startNone rule d1 dict [View]
+trace 0 14,27 j0 sp0 f5 L93350 [Ed?m Limult?sed, Peasant] <1075076 af4f47 8ff535 9009e9>
+  -> short at 14 [Эдем Лимултосед, Крестьянин] en24 ru27 full0 budget0 next-startNone rule d2 dict [Peasant], d1 pattern #21760 [{1}, {2}]
+trace 0 59,27 j0 sp0 f5 L93350 [Skills (10)] <10752d9 af4f47 8ff535 9009e9>
+  -> short at 59 [Навыки (10)] en11 ru11 full0 budget0 next-startNone rule d1 pattern #16533 [Skills ({1})]
+trace 0 74,27 j0 sp0 f5 L93350 [View] <10754e3 af4f47 8ff535 9009e9>
+  -> short at 74 [Вид] en4 ru3 full0 budget0 next-startNone rule d1 dict [View]
+trace 0 90,9 j3 sp0 f1 L93350 [Not] <1075d26 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,9 j3 sp0 f1 L93350 [ ] <1075d5f af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,9 j0 sp0 f1 L93350 [Miner] <1075dec af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,12 j3 sp0 f1 L93350 [Not] <1075d26 af4f47 8ff535 9009e9>
+flush 3 pieces at 90,9 [Not Miner]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,12 j3 sp0 f1 L93350 [ ] <1075d5f af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,12 j0 sp0 f1 L93350 [Woodcutter] <1075dec af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,15 j3 sp0 f1 L93350 [Not] <1075d26 af4f47 8ff535 9009e9>
+flush 3 pieces at 90,12 [Not Woodcutter]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,15 j3 sp0 f1 L93350 [ ] <1075d5f af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,15 j0 sp0 f1 L93350 [Carpenter] <1075dec af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,18 j3 sp0 f1 L93350 [Not] <1075d26 af4f47 8ff535 9009e9>
+flush 3 pieces at 90,15 [Not Carpenter]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,18 j3 sp0 f1 L93350 [ ] <1075d5f af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,18 j0 sp0 f1 L93350 [Mason] <1075dec af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,21 j3 sp0 f1 L93350 [Not] <1075d26 af4f47 8ff535 9009e9>
+flush 3 pieces at 90,18 [Not Mason]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,21 j3 sp0 f1 L93350 [ ] <1075d5f af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,21 j0 sp0 f1 L93350 [Weaponsmith] <1075dec af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,24 j3 sp0 f1 L93350 [Not] <1075d26 af4f47 8ff535 9009e9>
+flush 3 pieces at 90,21 [Not Weaponsmith]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,24 j3 sp0 f1 L93350 [ ] <1075d5f af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,24 j0 sp0 f1 L93350 [Bowyer] <1075dec af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,27 j3 sp0 f1 L93350 [Not] <1075d26 af4f47 8ff535 9009e9>
+flush 3 pieces at 90,24 [Not Bowyer]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,27 j3 sp0 f1 L93350 [ ] <1075d5f af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,27 j0 sp0 f1 L93350 [Armorsmith] <1075dec af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,30 j3 sp0 f1 L93350 [Not] <1075d26 af4f47 8ff535 9009e9>
+flush 3 pieces at 90,27 [Not Armorsmith]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,30 j3 sp0 f1 L93350 [ ] <1075d5f af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,30 j0 sp0 f1 L93350 [Blacksmith] <1075dec af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,33 j3 sp0 f1 L93350 [Not] <1075d26 af4f47 8ff535 9009e9>
+flush 3 pieces at 90,30 [Not Blacksmith]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,33 j3 sp0 f1 L93350 [ ] <1075d5f af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,33 j0 sp0 f1 L93350 [Furnace Operator] <1075dec af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,36 j3 sp0 f1 L93350 [Not] <1075d26 af4f47 8ff535 9009e9>
+flush 3 pieces at 90,33 [Not Furnace Operator]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,36 j3 sp0 f1 L93350 [ ] <1075d5f af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,36 j0 sp0 f1 L93350 [Wood Burner] <1075dec af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,39 j3 sp0 f1 L93350 [Not] <1075d26 af4f47 8ff535 9009e9>
+flush 3 pieces at 90,36 [Not Wood Burner]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,39 j3 sp0 f1 L93350 [ ] <1075d5f af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,39 j0 sp0 f1 L93350 [Fisherdwarf] <1075dec af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,42 j3 sp0 f1 L93350 [Not] <1075d26 af4f47 8ff535 9009e9>
+flush 3 pieces at 90,39 [Not Fisherdwarf]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,42 j3 sp0 f1 L93350 [ ] <1075d5f af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,42 j0 sp0 f1 L93350 [Butcher] <1075dec af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,45 j3 sp0 f1 L93350 [Not] <1075d26 af4f47 8ff535 9009e9>
+flush 3 pieces at 90,42 [Not Butcher]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,45 j3 sp0 f1 L93350 [ ] <1075d5f af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,45 j0 sp0 f1 L93350 [Planter] <1075dec af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,48 j3 sp0 f1 L93350 [Not] <1075d26 af4f47 8ff535 9009e9>
+flush 3 pieces at 90,45 [Not Planter]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,48 j3 sp0 f1 L93350 [ ] <1075d5f af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,48 j0 sp0 f1 L93350 [Brewer] <1075dec af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,51 j3 sp0 f1 L93350 [Not] <1075d26 af4f47 8ff535 9009e9>
+flush 3 pieces at 90,48 [Not Brewer]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,51 j3 sp0 f1 L93350 [ ] <1075d5f af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,51 j0 sp0 f1 L93350 [Gem Cutter] <1075dec af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,54 j3 sp0 f1 L93350 [Not] <1075d26 af4f47 8ff535 9009e9>
+flush 3 pieces at 90,51 [Not Gem Cutter]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,54 j3 sp0 f1 L93350 [ ] <1075d5f af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,54 j0 sp0 f1 L93350 [Gem Setter] <1075dec af4f47 8ff535 9009e9>
+  -> running text
+flush 3 pieces at 90,54 [Not Gem Setter]
+==== end of frame 3

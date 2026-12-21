@@ -1,0 +1,2647 @@
+trace: <hook> x,y j<just> sp<space> f<flag> L<layer> [source] <callers>; -> what was drawn and why
+trace 2 6,4 j0 sp0 f8 L93350 [Sethalshash ...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 6 [Сеталшаш ...] en15 ru12 full0 budget0 next-startNone rule d2 pattern #51024 [{1}.], d3 pattern #51024 [{1}.], d2 pattern #51024 [{1}.], d1 pattern #51024 [{1}.]
+trace 2 6,5 j0 sp0 f10 L93350 [Sethalshash ...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 6 [Сеталшаш ...] en15 ru12 full0 budget0 next-startNone rule d2 pattern #51024 [{1}.], d3 pattern #51024 [{1}.], d2 pattern #51024 [{1}.], d1 pattern #51024 [{1}.]
+trace 2 26,4 j0 sp0 f8 L93350 [Cethanewo If...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 26 en15 ru55 next-startNone rule 
+trace 2 26,5 j0 sp0 f10 L93350 [Cethanewo If...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 26 en15 ru55 next-startNone rule 
+trace 2 46,4 j0 sp0 f8 L93350 [?la Snumud, ...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 46 [Ола Снумуд, ...] en15 ru15 full0 budget0 next-startNone rule 
+trace 2 46,5 j0 sp0 f10 L93350 [?la Snumud, ...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 46 [Ола Снумуд, ...] en15 ru15 full0 budget0 next-startNone rule 
+trace 2 70,4 j112 sp0 f8 L93350 [Regions] <d5797a af4f47 8ff535 9009e9>
+  -> short at 70 [Регионы] en7 ru7 full0 budget0 next-startNone rule d1 dict [Regions]
+trace 2 70,5 j0 sp0 f10 L93350 [Regions] <d5797a af4f47 8ff535 9009e9>
+  -> short at 70 [Регионы] en7 ru7 full0 budget0 next-startNone rule d1 dict [Regions]
+trace 2 86,4 j0 sp0 f8 L93350 [Zubxodu, "Th...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 86 [Зубксоду, ...] en15 ru13 full0 budget0 next-startNone rule 
+trace 2 86,5 j0 sp0 f10 L93350 [Zubxodu, "Th...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 86 [Зубксоду, ...] en15 ru13 full0 budget0 next-startNone rule 
+trace 2 106,4 j0 sp0 f8 L93350 [Tor Em, "The...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 106 [Тор Эм, ...] en15 ru11 full0 budget0 next-startNone rule 
+trace 2 106,5 j0 sp0 f10 L93350 [Tor Em, "The...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 106 [Тор Эм, ...] en15 ru11 full0 budget0 next-startNone rule 
+trace 2 126,4 j0 sp0 f8 L93350 [Cobimmonal, ...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 126 [Кобиммонал, ...] en15 ru15 full0 budget0 next-startNone rule 
+trace 2 126,5 j0 sp0 f10 L93350 [Cobimmonal, ...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 126 [Кобиммонал, ...] en15 ru15 full0 budget0 next-startNone rule 
+trace 0 59,2 j1 sp0 f10 L93350 [Explore the history of The Cyclopean Universes.] <d57c18 af4f47 8ff535 9009e9>
+  -> short at 59 [История мира «Циклопические вселенные».] en47 ru39 full0 budget0 next-startNone rule d1 pattern #16435 [Explore the history of {1}.]
+trace 0 157,2 j112 sp0 f10 L93350 [Done] <d57cfb af4f47 8ff535 9009e9>
+  -> short at 157 [ОК] en4 ru2 full6 budget6 next-startNone rule d1 dict [Done]
+trace 0 4,2 j112 sp0 f10 L93350 [Export XML] <d57e9c af4f47 8ff535 9009e9>
+  -> full at 4 [Экспорт XML] en10 ru9 full11 budget12 next-startNone rule d1 dict [Export XML]
+trace 0 66,7 j4 sp0 f10 L93350 [Cobimmonal, "The Bejeweled Swamp"] <d58524 af4f47 8ff535 9009e9>
+  -> short at 66 [Кобиммонал, «Самоцветное болото»] en33 ru32 full0 budget0 next-startNone rule d1 pattern #16394 [{1}, "{2}"]
+trace 0 2,9 j240 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 6,9 j112 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 16,9 j240 sp0 f10 L93350 [Swamp] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,9 j240 sp0 f10 L93350 [could] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 28,9 j112 sp0 f10 L93350 [be] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 31,9 j48 sp0 f10 L93350 [found] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 37,9 j176 sp0 f10 L93350 [within] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 44,9 j176 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 48,9 j240 sp0 f10 L93350 [Cyclopean] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 58,9 j176 sp0 f10 L93350 [Universes.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,11 j48 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 10 pieces at 2,9 [The Bejeweled Swamp could be found within The Cyclopean Universes.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,11 j48 sp0 f10 L93350 [1,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 8,11 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 12,11 j176 sp0 f10 L93350 [minotaur] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 21,11 j48 sp0 f10 L93350 [Siz] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 25,11 j112 sp0 f10 L93350 [Routmurk] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 34,11 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 38,11 j240 sp0 f10 L93350 [Violent] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 46,11 j48 sp0 f10 L93350 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 54,11 j112 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 57,11 j48 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 61,11 j240 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 71,11 j48 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,13 j240 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 13 pieces at 2,11 [In 1, the minotaur Siz Routmurk the Violent settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,13 j48 sp0 f10 L93350 [1,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 8,13 j112 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 12,13 j240 sp0 f10 L93350 [giantess] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 21,13 j240 sp0 f10 L93350 [?tthat] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 28,13 j48 sp0 f10 L93350 [Questedcontrols] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 44,13 j48 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 48,13 j112 sp0 f10 L93350 [Mighty] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 55,13 j240 sp0 f10 L93350 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 63,13 j240 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 66,13 j176 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 70,13 j112 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 80,13 j240 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,15 j112 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 13 pieces at 2,13 [In 1, the giantess ?tthat Questedcontrols the Mighty settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,15 j112 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,15 j112 sp0 f10 L93350 [midwinter] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,15 j240 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,15 j112 sp0 f10 L93350 [6,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 25,15 j240 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 29,15 j176 sp0 f10 L93350 [forgotten] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 39,15 j176 sp0 f10 L93350 [beast] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 45,15 j176 sp0 f10 L93350 [Meli] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 50,15 j240 sp0 f10 L93350 [Webguise] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 59,15 j176 sp0 f10 L93350 [was] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 63,15 j240 sp0 f10 L93350 [struck] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 70,15 j48 sp0 f10 L93350 [down] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 75,15 j176 sp0 f10 L93350 [by] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 78,15 j240 sp0 f10 L93350 [a] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 80,15 j176 sp0 f10 L93350 [goblin] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 87,15 j48 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,15 j240 sp0 f10 L93350 [Questedjackals.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,17 j112 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 18 pieces at 2,15 [In the midwinter of 6, the forgotten beast Meli Webguise was struck down by a goblin in Questedjackals.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,17 j48 sp0 f10 L93350 [11,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,17 j112 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,17 j176 sp0 f10 L93350 [dingo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,17 j240 sp0 f10 L93350 [?st] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 23,17 j48 sp0 f10 L93350 [Sprayeddeer] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 35,17 j48 sp0 f10 L93350 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 43,17 j176 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 46,17 j176 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 50,17 j240 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 60,17 j112 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,19 j48 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,17 [In 11, the dingo ?st Sprayeddeer settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,19 j112 sp0 f10 L93350 [12,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,19 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,19 j240 sp0 f10 L93350 [dingo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,19 j176 sp0 f10 L93350 [Alak] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 24,19 j112 sp0 f10 L93350 [Trottedtax] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 35,19 j240 sp0 f10 L93350 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 43,19 j240 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 46,19 j112 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 50,19 j176 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 60,19 j48 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,21 j240 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,19 [In 12, the dingo Alak Trottedtax settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,21 j240 sp0 f10 L93350 [12,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,21 j112 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,21 j48 sp0 f10 L93350 [dingo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,21 j176 sp0 f10 L93350 [Nimu] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 24,21 j176 sp0 f10 L93350 [Dousedchoked] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 37,21 j176 sp0 f10 L93350 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 45,21 j48 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 48,21 j240 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 52,21 j176 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 62,21 j112 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,23 j112 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,21 [In 12, the dingo Nimu Dousedchoked settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,23 j176 sp0 f10 L93350 [12,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,23 j48 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,23 j176 sp0 f10 L93350 [dingo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,23 j240 sp0 f10 L93350 [Uko] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 23,23 j112 sp0 f10 L93350 [Budkeepers] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 34,23 j48 sp0 f10 L93350 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 42,23 j48 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 45,23 j240 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 49,23 j48 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 59,23 j112 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,25 j176 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,23 [In 12, the dingo Uko Budkeepers settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,25 j48 sp0 f10 L93350 [14,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,25 j240 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,25 j112 sp0 f10 L93350 [dingo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,25 j112 sp0 f10 L93350 [Ngag?s] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 26,25 j48 sp0 f10 L93350 [Bowelsubmerges] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 41,25 j240 sp0 f10 L93350 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 49,25 j112 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 52,25 j240 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 56,25 j48 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 66,25 j112 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,27 j112 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,25 [In 14, the dingo Ngag?s Bowelsubmerges settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,27 j48 sp0 f10 L93350 [14,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,27 j48 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,27 j176 sp0 f10 L93350 [dingo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,27 j176 sp0 f10 L93350 [Ashok] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 25,27 j112 sp0 f10 L93350 [Moonblossom] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 37,27 j240 sp0 f10 L93350 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 45,27 j48 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 48,27 j48 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 52,27 j112 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 62,27 j176 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,29 j48 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,27 [In 14, the dingo Ashok Moonblossom settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,29 j240 sp0 f10 L93350 [14,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,29 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,29 j176 sp0 f10 L93350 [dingo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,29 j176 sp0 f10 L93350 [K?l?n] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 25,29 j112 sp0 f10 L93350 [Sprayhelp] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 35,29 j48 sp0 f10 L93350 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 43,29 j240 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 46,29 j240 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 50,29 j48 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 60,29 j176 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,31 j240 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,29 [In 14, the dingo K?l?n Sprayhelp settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,31 j112 sp0 f10 L93350 [17,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,31 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,31 j112 sp0 f10 L93350 [dingo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,31 j48 sp0 f10 L93350 [Ithbi] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 25,31 j48 sp0 f10 L93350 [Steamyfloor] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 37,31 j240 sp0 f10 L93350 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 45,31 j240 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 48,31 j48 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 52,31 j48 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 62,31 j112 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,33 j112 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,31 [In 17, the dingo Ithbi Steamyfloor settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,33 j112 sp0 f10 L93350 [21,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,33 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,33 j240 sp0 f10 L93350 [dingo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,33 j48 sp0 f10 L93350 [Aba] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 23,33 j48 sp0 f10 L93350 [Bewitchedmartyr] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 39,33 j48 sp0 f10 L93350 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 47,33 j176 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 50,33 j240 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 54,33 j112 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 64,33 j112 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,35 j112 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,33 [In 21, the dingo Aba Bewitchedmartyr settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,35 j240 sp0 f10 L93350 [23,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,35 j112 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,35 j240 sp0 f10 L93350 [dingo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,35 j176 sp0 f10 L93350 [Zozo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 24,35 j176 sp0 f10 L93350 [Meltedroofs] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 36,35 j112 sp0 f10 L93350 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 44,35 j240 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 47,35 j48 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 51,35 j112 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 61,35 j112 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,37 j176 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,35 [In 23, the dingo Zozo Meltedroofs settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,37 j112 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,37 j176 sp0 f10 L93350 [early] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 15,37 j48 sp0 f10 L93350 [spring] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,37 j176 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 25,37 j240 sp0 f10 L93350 [23,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 29,37 j240 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 33,37 j48 sp0 f10 L93350 [Special] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 41,37 j176 sp0 f10 L93350 [Immorality] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 52,37 j240 sp0 f10 L93350 [attacked] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 61,37 j48 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 65,37 j48 sp0 f10 L93350 [Mansion] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 73,37 j240 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 76,37 j240 sp0 f10 L93350 [Vaults] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 83,37 j48 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 86,37 j240 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,37 j112 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 100,37 j48 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 107,37 j48 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 111,37 j48 sp0 f10 L93350 [horse] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 117,37 j176 sp0 f10 L93350 [devil] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 123,37 j240 sp0 f10 L93350 [Xor] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 127,37 j112 sp0 f10 L93350 [Lacyhole] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 136,37 j112 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 140,37 j176 sp0 f10 L93350 [Obscure] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 148,37 j176 sp0 f10 L93350 [Saffron] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 156,37 j240 sp0 f10 L93350 [led] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,38 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 6,38 j112 sp0 f10 L93350 [attack,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 14,38 j112 sp0 f10 L93350 [and] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 18,38 j48 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,38 j112 sp0 f10 L93350 [defenders] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 32,38 j112 sp0 f10 L93350 [were] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 37,38 j240 sp0 f10 L93350 [led] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 41,38 j176 sp0 f10 L93350 [by] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 44,38 j48 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 48,38 j176 sp0 f10 L93350 [dwarf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 54,38 j176 sp0 f10 L93350 [dark] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 59,38 j48 sp0 f10 L93350 [slayer] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 66,38 j176 sp0 f10 L93350 [Rimtar] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 73,38 j176 sp0 f10 L93350 [Gangink.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,40 j176 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 41 pieces at 2,37 [In the early spring of 23, The Special Immorality attacked The Mansion of Vaults in The Bejeweled Swamp. The horse devil Xor Lacyhole the Obscure Saffron led the attack, and the defenders were led by the dwarf dark slayer Rimtar Gangink.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,40 j240 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,40 j240 sp0 f10 L93350 [early] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 15,40 j240 sp0 f10 L93350 [spring] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,40 j48 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 25,40 j112 sp0 f10 L93350 [23,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 29,40 j48 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 33,40 j176 sp0 f10 L93350 [dwarf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 39,40 j112 sp0 f10 L93350 [dark] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 44,40 j240 sp0 f10 L93350 [slayer] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 51,40 j112 sp0 f10 L93350 [Rimtar] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 58,40 j112 sp0 f10 L93350 [Gangink] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 66,40 j48 sp0 f10 L93350 [was] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 70,40 j112 sp0 f10 L93350 [struck] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 77,40 j112 sp0 f10 L93350 [down] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 82,40 j240 sp0 f10 L93350 [by] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 85,40 j48 sp0 f10 L93350 [a] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 87,40 j112 sp0 f10 L93350 [lizard] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,40 j48 sp0 f10 L93350 [monster] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 102,40 j112 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 105,40 j176 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 109,40 j48 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 119,40 j240 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,42 j240 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 23 pieces at 2,40 [In the early spring of 23, the dwarf dark slayer Rimtar Gangink was struck down by a lizard monster in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,42 j240 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,42 j112 sp0 f10 L93350 [midsummer] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,42 j176 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,42 j48 sp0 f10 L93350 [28,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 26,42 j176 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 30,42 j176 sp0 f10 L93350 [Immorality] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 41,42 j48 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 44,42 j112 sp0 f10 L93350 [Mud] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 48,42 j176 sp0 f10 L93350 [attacked] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 57,42 j240 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 61,42 j176 sp0 f10 L93350 [Oar] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 65,42 j240 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 68,42 j240 sp0 f10 L93350 [Carnality] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 78,42 j48 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 81,42 j48 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 85,42 j176 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 95,42 j176 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 102,42 j240 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 106,42 j240 sp0 f10 L93350 [goblin] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 113,42 j240 sp0 f10 L93350 [Asno] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 118,42 j112 sp0 f10 L93350 [Malignednatures] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 134,42 j112 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 138,42 j176 sp0 f10 L93350 [Stoked] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 145,42 j112 sp0 f10 L93350 [Shock] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 151,42 j112 sp0 f10 L93350 [led] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 155,42 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,43 j240 sp0 f10 L93350 [attack,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 10,43 j48 sp0 f10 L93350 [and] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 14,43 j48 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 18,43 j176 sp0 f10 L93350 [defenders] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 28,43 j48 sp0 f10 L93350 [were] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 33,43 j112 sp0 f10 L93350 [led] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 37,43 j112 sp0 f10 L93350 [by] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 40,43 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 44,43 j176 sp0 f10 L93350 [dwarf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 50,43 j240 sp0 f10 L93350 [As?n] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 55,43 j112 sp0 f10 L93350 [Spiralstandards.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,45 j176 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 38 pieces at 2,42 [In the midsummer of 28, The Immorality of Mud attacked The Oar of Carnality in The Bejeweled Swamp. The goblin Asno Malignednatures the Stoked Shock led the attack, and the defenders were led by the dwarf As?n Spiralstandards.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,45 j48 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,45 j112 sp0 f10 L93350 [midsummer] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,45 j240 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,45 j112 sp0 f10 L93350 [28,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 26,45 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 30,45 j48 sp0 f10 L93350 [dwarf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 36,45 j240 sp0 f10 L93350 [Etur] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 41,45 j240 sp0 f10 L93350 [Workedpool] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 52,45 j240 sp0 f10 L93350 [was] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 56,45 j48 sp0 f10 L93350 [shot] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 61,45 j112 sp0 f10 L93350 [and] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 65,45 j48 sp0 f10 L93350 [killed] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 72,45 j240 sp0 f10 L93350 [by] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 75,45 j48 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 79,45 j112 sp0 f10 L93350 [goblin] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 86,45 j112 sp0 f10 L93350 [Utes] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 91,45 j48 sp0 f10 L93350 [Hatredfence] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 103,45 j48 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 106,45 j176 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 110,45 j48 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 120,45 j48 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,47 j240 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 22 pieces at 2,45 [In the midsummer of 28, the dwarf Etur Workedpool was shot and killed by the goblin Utes Hatredfence in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,47 j48 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,47 j112 sp0 f10 L93350 [midsummer] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,47 j176 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,47 j112 sp0 f10 L93350 [28,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 26,47 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 30,47 j176 sp0 f10 L93350 [dwarf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 36,47 j112 sp0 f10 L93350 [Kol] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 40,47 j176 sp0 f10 L93350 [Channeledlulled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 56,47 j176 sp0 f10 L93350 [was] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 60,47 j240 sp0 f10 L93350 [struck] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 67,47 j240 sp0 f10 L93350 [down] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 72,47 j176 sp0 f10 L93350 [by] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 75,47 j48 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 79,47 j240 sp0 f10 L93350 [goblin] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 86,47 j112 sp0 f10 L93350 [Asno] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 91,47 j112 sp0 f10 L93350 [Malignednatures] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 107,47 j112 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 111,47 j176 sp0 f10 L93350 [Stoked] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 118,47 j48 sp0 f10 L93350 [Shock] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 124,47 j176 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 127,47 j112 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 131,47 j112 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 141,47 j176 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,49 j48 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 24 pieces at 2,47 [In the midsummer of 28, the dwarf Kol Channeledlulled was struck down by the goblin Asno Malignednatures the Stoked Shock in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,49 j48 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,49 j240 sp0 f10 L93350 [midsummer] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,49 j48 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,49 j48 sp0 f10 L93350 [28,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 26,49 j112 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 30,49 j240 sp0 f10 L93350 [dwarf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 36,49 j176 sp0 f10 L93350 [Udil] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 41,49 j48 sp0 f10 L93350 [Cradlewind] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 52,49 j48 sp0 f10 L93350 [was] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 56,49 j112 sp0 f10 L93350 [struck] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 63,49 j48 sp0 f10 L93350 [down] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 68,49 j112 sp0 f10 L93350 [by] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 71,49 j240 sp0 f10 L93350 [a] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 73,49 j48 sp0 f10 L93350 [cave] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 78,49 j240 sp0 f10 L93350 [dragon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 85,49 j176 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 88,49 j240 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 92,49 j112 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 102,49 j240 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,51 j240 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 20 pieces at 2,49 [In the midsummer of 28, the dwarf Udil Cradlewind was struck down by a cave dragon in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,51 j112 sp0 f10 L93350 [29,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,51 j240 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,51 j112 sp0 f10 L93350 [jaguar] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 20,51 j112 sp0 f10 L93350 [St?lmith] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 29,51 j240 sp0 f10 L93350 [Cleanband] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 39,51 j240 sp0 f10 L93350 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 47,51 j176 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 50,51 j112 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 54,51 j48 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 64,51 j112 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,53 j112 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,51 [In 29, the jaguar St?lmith Cleanband settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,53 j48 sp0 f10 L93350 [33,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,53 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,53 j48 sp0 f10 L93350 [dingo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,53 j240 sp0 f10 L93350 [Mulu] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 24,53 j48 sp0 f10 L93350 [Matchmaster] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 36,53 j48 sp0 f10 L93350 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 44,53 j176 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 47,53 j176 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 51,53 j240 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 61,53 j48 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,55 j240 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,53 [In 33, the dingo Mulu Matchmaster settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,55 j176 sp0 f10 L93350 [38,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,55 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,55 j48 sp0 f10 L93350 [dingo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,55 j176 sp0 f10 L93350 [Unzos] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 25,55 j112 sp0 f10 L93350 [Tattooluck] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 36,55 j240 sp0 f10 L93350 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 44,55 j240 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 47,55 j48 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 51,55 j48 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 61,55 j112 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,57 j176 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,55 [In 38, the dingo Unzos Tattooluck settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,57 j240 sp0 f10 L93350 [38,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,57 j112 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,57 j240 sp0 f10 L93350 [dingo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,57 j112 sp0 f10 L93350 [Sl?ngo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 26,57 j240 sp0 f10 L93350 [Yellneutral] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 38,57 j112 sp0 f10 L93350 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 46,57 j176 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 49,57 j48 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 53,57 j176 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 63,57 j240 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,59 j176 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,57 [In 38, the dingo Sl?ngo Yellneutral settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,59 j48 sp0 f10 L93350 [39,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,59 j112 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,59 j240 sp0 f10 L93350 [dingo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,59 j48 sp0 f10 L93350 [?ng] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 23,59 j176 sp0 f10 L93350 [Workedhushed] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 36,59 j240 sp0 f10 L93350 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 44,59 j240 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 47,59 j48 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 51,59 j48 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 61,59 j48 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,61 j48 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,59 [In 39, the dingo ?ng Workedhushed settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,61 j112 sp0 f10 L93350 [43,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,61 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,61 j112 sp0 f10 L93350 [dingo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,61 j176 sp0 f10 L93350 [Datan] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 25,61 j48 sp0 f10 L93350 [Mostreined] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 36,61 j112 sp0 f10 L93350 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 44,61 j176 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 47,61 j240 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 51,61 j48 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 61,61 j176 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,63 j112 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,61 [In 43, the dingo Datan Mostreined settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,63 j48 sp0 f10 L93350 [47,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,63 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,63 j176 sp0 f10 L93350 [dingo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,63 j112 sp0 f10 L93350 [Tuntust] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 27,63 j112 sp0 f10 L93350 [Topsmouldered] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 41,63 j176 sp0 f10 L93350 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 49,63 j48 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 52,63 j112 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 56,63 j176 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 66,63 j240 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+flush 11 pieces at 2,63 [In 47, the dingo Tuntust Topsmouldered settled in The Bejeweled Swamp.]
+==== end of frame 1
+trace 2 6,4 j0 sp0 f8 Lea9b0 [Sethalshash ...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 6 [Сеталшаш ...] en15 ru12 full0 budget0 next-startNone rule d2 pattern #51024 [{1}.], d3 pattern #51024 [{1}.], d2 pattern #51024 [{1}.], d1 pattern #51024 [{1}.]
+trace 2 6,5 j0 sp0 f10 Lea9b0 [Sethalshash ...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 6 [Сеталшаш ...] en15 ru12 full0 budget0 next-startNone rule d2 pattern #51024 [{1}.], d3 pattern #51024 [{1}.], d2 pattern #51024 [{1}.], d1 pattern #51024 [{1}.]
+trace 2 26,4 j0 sp0 f8 Lea9b0 [Cethanewo If...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 26 en15 ru55 next-startNone rule 
+trace 2 26,5 j0 sp0 f10 Lea9b0 [Cethanewo If...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 26 en15 ru55 next-startNone rule 
+trace 2 46,4 j0 sp0 f8 Lea9b0 [?la Snumud, ...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 46 [Ола Снумуд, ...] en15 ru15 full0 budget0 next-startNone rule 
+trace 2 46,5 j0 sp0 f10 Lea9b0 [?la Snumud, ...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 46 [Ола Снумуд, ...] en15 ru15 full0 budget0 next-startNone rule 
+trace 2 70,4 j112 sp0 f8 Lea9b0 [Regions] <d5797a af4f47 8ff535 9009e9>
+  -> short at 70 [Регионы] en7 ru7 full0 budget0 next-startNone rule d1 dict [Regions]
+trace 2 70,5 j0 sp0 f10 Lea9b0 [Regions] <d5797a af4f47 8ff535 9009e9>
+  -> short at 70 [Регионы] en7 ru7 full0 budget0 next-startNone rule d1 dict [Regions]
+trace 2 86,4 j0 sp0 f8 Lea9b0 [Zubxodu, "Th...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 86 [Зубксоду, ...] en15 ru13 full0 budget0 next-startNone rule 
+trace 2 86,5 j0 sp0 f10 Lea9b0 [Zubxodu, "Th...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 86 [Зубксоду, ...] en15 ru13 full0 budget0 next-startNone rule 
+trace 2 106,4 j0 sp0 f8 Lea9b0 [Tor Em, "The...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 106 [Тор Эм, ...] en15 ru11 full0 budget0 next-startNone rule 
+trace 2 106,5 j0 sp0 f10 Lea9b0 [Tor Em, "The...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 106 [Тор Эм, ...] en15 ru11 full0 budget0 next-startNone rule 
+trace 2 126,4 j0 sp0 f8 Lea9b0 [Cobimmonal, ...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 126 [Кобиммонал, ...] en15 ru15 full0 budget0 next-startNone rule 
+trace 2 126,5 j0 sp0 f10 Lea9b0 [Cobimmonal, ...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 126 [Кобиммонал, ...] en15 ru15 full0 budget0 next-startNone rule 
+trace 0 59,2 j1 sp0 f10 Lea9b0 [Explore the history of The Cyclopean Universes.] <d57c18 af4f47 8ff535 9009e9>
+  -> short at 59 [История мира «Циклопические вселенные».] en47 ru39 full0 budget0 next-startNone rule d1 pattern #16435 [Explore the history of {1}.]
+trace 0 157,2 j112 sp0 f10 Lea9b0 [Done] <d57cfb af4f47 8ff535 9009e9>
+  -> short at 157 [ОК] en4 ru2 full6 budget6 next-startNone rule d1 dict [Done]
+trace 0 4,2 j112 sp0 f10 Lea9b0 [Export XML] <d57e9c af4f47 8ff535 9009e9>
+  -> full at 4 [Экспорт XML] en10 ru9 full11 budget12 next-startNone rule d1 dict [Export XML]
+trace 0 66,7 j4 sp0 f10 Lea9b0 [Cobimmonal, "The Bejeweled Swamp"] <d58524 af4f47 8ff535 9009e9>
+  -> short at 66 [Кобиммонал, «Самоцветное болото»] en33 ru32 full0 budget0 next-startNone rule d1 pattern #16394 [{1}, "{2}"]
+trace 0 2,9 j240 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 6,9 j112 sp0 f10 Lea9b0 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 16,9 j240 sp0 f10 Lea9b0 [Swamp] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,9 j240 sp0 f10 Lea9b0 [could] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 28,9 j112 sp0 f10 Lea9b0 [be] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 31,9 j48 sp0 f10 Lea9b0 [found] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 37,9 j176 sp0 f10 Lea9b0 [within] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 44,9 j176 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 48,9 j240 sp0 f10 Lea9b0 [Cyclopean] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 58,9 j176 sp0 f10 Lea9b0 [Universes.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,11 j48 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 10 pieces at 2,9 [The Bejeweled Swamp could be found within The Cyclopean Universes.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,11 j48 sp0 f10 Lea9b0 [1,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 8,11 j176 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 12,11 j176 sp0 f10 Lea9b0 [minotaur] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 21,11 j48 sp0 f10 Lea9b0 [Siz] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 25,11 j112 sp0 f10 Lea9b0 [Routmurk] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 34,11 j176 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 38,11 j240 sp0 f10 Lea9b0 [Violent] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 46,11 j48 sp0 f10 Lea9b0 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 54,11 j112 sp0 f10 Lea9b0 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 57,11 j48 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 61,11 j240 sp0 f10 Lea9b0 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 71,11 j48 sp0 f10 Lea9b0 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,13 j240 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 13 pieces at 2,11 [In 1, the minotaur Siz Routmurk the Violent settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,13 j48 sp0 f10 Lea9b0 [1,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 8,13 j112 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 12,13 j240 sp0 f10 Lea9b0 [giantess] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 21,13 j240 sp0 f10 Lea9b0 [?tthat] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 28,13 j48 sp0 f10 Lea9b0 [Questedcontrols] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 44,13 j48 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 48,13 j112 sp0 f10 Lea9b0 [Mighty] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 55,13 j240 sp0 f10 Lea9b0 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 63,13 j240 sp0 f10 Lea9b0 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 66,13 j176 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 70,13 j112 sp0 f10 Lea9b0 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 80,13 j240 sp0 f10 Lea9b0 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,15 j112 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 13 pieces at 2,13 [In 1, the giantess ?tthat Questedcontrols the Mighty settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,15 j112 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,15 j112 sp0 f10 Lea9b0 [midwinter] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,15 j240 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,15 j112 sp0 f10 Lea9b0 [6,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 25,15 j240 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 29,15 j176 sp0 f10 Lea9b0 [forgotten] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 39,15 j176 sp0 f10 Lea9b0 [beast] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 45,15 j176 sp0 f10 Lea9b0 [Meli] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 50,15 j240 sp0 f10 Lea9b0 [Webguise] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 59,15 j176 sp0 f10 Lea9b0 [was] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 63,15 j240 sp0 f10 Lea9b0 [struck] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 70,15 j48 sp0 f10 Lea9b0 [down] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 75,15 j176 sp0 f10 Lea9b0 [by] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 78,15 j240 sp0 f10 Lea9b0 [a] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 80,15 j176 sp0 f10 Lea9b0 [goblin] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 87,15 j48 sp0 f10 Lea9b0 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,15 j240 sp0 f10 Lea9b0 [Questedjackals.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,17 j112 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 18 pieces at 2,15 [In the midwinter of 6, the forgotten beast Meli Webguise was struck down by a goblin in Questedjackals.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,17 j48 sp0 f10 Lea9b0 [11,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,17 j112 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,17 j176 sp0 f10 Lea9b0 [dingo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,17 j240 sp0 f10 Lea9b0 [?st] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 23,17 j48 sp0 f10 Lea9b0 [Sprayeddeer] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 35,17 j48 sp0 f10 Lea9b0 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 43,17 j176 sp0 f10 Lea9b0 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 46,17 j176 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 50,17 j240 sp0 f10 Lea9b0 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 60,17 j112 sp0 f10 Lea9b0 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,19 j48 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,17 [In 11, the dingo ?st Sprayeddeer settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,19 j112 sp0 f10 Lea9b0 [12,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,19 j176 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,19 j240 sp0 f10 Lea9b0 [dingo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,19 j176 sp0 f10 Lea9b0 [Alak] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 24,19 j112 sp0 f10 Lea9b0 [Trottedtax] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 35,19 j240 sp0 f10 Lea9b0 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 43,19 j240 sp0 f10 Lea9b0 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 46,19 j112 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 50,19 j176 sp0 f10 Lea9b0 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 60,19 j48 sp0 f10 Lea9b0 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,21 j240 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,19 [In 12, the dingo Alak Trottedtax settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,21 j240 sp0 f10 Lea9b0 [12,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,21 j112 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,21 j48 sp0 f10 Lea9b0 [dingo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,21 j176 sp0 f10 Lea9b0 [Nimu] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 24,21 j176 sp0 f10 Lea9b0 [Dousedchoked] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 37,21 j176 sp0 f10 Lea9b0 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 45,21 j48 sp0 f10 Lea9b0 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 48,21 j240 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 52,21 j176 sp0 f10 Lea9b0 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 62,21 j112 sp0 f10 Lea9b0 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,23 j112 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,21 [In 12, the dingo Nimu Dousedchoked settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,23 j176 sp0 f10 Lea9b0 [12,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,23 j48 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,23 j176 sp0 f10 Lea9b0 [dingo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,23 j240 sp0 f10 Lea9b0 [Uko] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 23,23 j112 sp0 f10 Lea9b0 [Budkeepers] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 34,23 j48 sp0 f10 Lea9b0 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 42,23 j48 sp0 f10 Lea9b0 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 45,23 j240 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 49,23 j48 sp0 f10 Lea9b0 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 59,23 j112 sp0 f10 Lea9b0 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,25 j176 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,23 [In 12, the dingo Uko Budkeepers settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,25 j48 sp0 f10 Lea9b0 [14,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,25 j240 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,25 j112 sp0 f10 Lea9b0 [dingo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,25 j112 sp0 f10 Lea9b0 [Ngag?s] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 26,25 j48 sp0 f10 Lea9b0 [Bowelsubmerges] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 41,25 j240 sp0 f10 Lea9b0 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 49,25 j112 sp0 f10 Lea9b0 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 52,25 j240 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 56,25 j48 sp0 f10 Lea9b0 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 66,25 j112 sp0 f10 Lea9b0 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,27 j112 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,25 [In 14, the dingo Ngag?s Bowelsubmerges settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,27 j48 sp0 f10 Lea9b0 [14,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,27 j48 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,27 j176 sp0 f10 Lea9b0 [dingo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,27 j176 sp0 f10 Lea9b0 [Ashok] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 25,27 j112 sp0 f10 Lea9b0 [Moonblossom] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 37,27 j240 sp0 f10 Lea9b0 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 45,27 j48 sp0 f10 Lea9b0 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 48,27 j48 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 52,27 j112 sp0 f10 Lea9b0 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 62,27 j176 sp0 f10 Lea9b0 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,29 j48 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,27 [In 14, the dingo Ashok Moonblossom settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,29 j240 sp0 f10 Lea9b0 [14,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,29 j176 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,29 j176 sp0 f10 Lea9b0 [dingo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,29 j176 sp0 f10 Lea9b0 [K?l?n] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 25,29 j112 sp0 f10 Lea9b0 [Sprayhelp] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 35,29 j48 sp0 f10 Lea9b0 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 43,29 j240 sp0 f10 Lea9b0 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 46,29 j240 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 50,29 j48 sp0 f10 Lea9b0 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 60,29 j176 sp0 f10 Lea9b0 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,31 j240 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,29 [In 14, the dingo K?l?n Sprayhelp settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,31 j112 sp0 f10 Lea9b0 [17,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,31 j176 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,31 j112 sp0 f10 Lea9b0 [dingo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,31 j48 sp0 f10 Lea9b0 [Ithbi] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 25,31 j48 sp0 f10 Lea9b0 [Steamyfloor] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 37,31 j240 sp0 f10 Lea9b0 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 45,31 j240 sp0 f10 Lea9b0 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 48,31 j48 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 52,31 j48 sp0 f10 Lea9b0 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 62,31 j112 sp0 f10 Lea9b0 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,33 j112 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,31 [In 17, the dingo Ithbi Steamyfloor settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,33 j112 sp0 f10 Lea9b0 [21,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,33 j176 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,33 j240 sp0 f10 Lea9b0 [dingo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,33 j48 sp0 f10 Lea9b0 [Aba] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 23,33 j48 sp0 f10 Lea9b0 [Bewitchedmartyr] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 39,33 j48 sp0 f10 Lea9b0 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 47,33 j176 sp0 f10 Lea9b0 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 50,33 j240 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 54,33 j112 sp0 f10 Lea9b0 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 64,33 j112 sp0 f10 Lea9b0 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,35 j112 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,33 [In 21, the dingo Aba Bewitchedmartyr settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,35 j240 sp0 f10 Lea9b0 [23,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,35 j112 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,35 j240 sp0 f10 Lea9b0 [dingo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,35 j176 sp0 f10 Lea9b0 [Zozo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 24,35 j176 sp0 f10 Lea9b0 [Meltedroofs] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 36,35 j112 sp0 f10 Lea9b0 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 44,35 j240 sp0 f10 Lea9b0 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 47,35 j48 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 51,35 j112 sp0 f10 Lea9b0 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 61,35 j112 sp0 f10 Lea9b0 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,37 j176 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,35 [In 23, the dingo Zozo Meltedroofs settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,37 j112 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,37 j176 sp0 f10 Lea9b0 [early] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 15,37 j48 sp0 f10 Lea9b0 [spring] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,37 j176 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 25,37 j240 sp0 f10 Lea9b0 [23,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 29,37 j240 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 33,37 j48 sp0 f10 Lea9b0 [Special] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 41,37 j176 sp0 f10 Lea9b0 [Immorality] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 52,37 j240 sp0 f10 Lea9b0 [attacked] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 61,37 j48 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 65,37 j48 sp0 f10 Lea9b0 [Mansion] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 73,37 j240 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 76,37 j240 sp0 f10 Lea9b0 [Vaults] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 83,37 j48 sp0 f10 Lea9b0 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 86,37 j240 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,37 j112 sp0 f10 Lea9b0 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 100,37 j48 sp0 f10 Lea9b0 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 107,37 j48 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 111,37 j48 sp0 f10 Lea9b0 [horse] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 117,37 j176 sp0 f10 Lea9b0 [devil] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 123,37 j240 sp0 f10 Lea9b0 [Xor] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 127,37 j112 sp0 f10 Lea9b0 [Lacyhole] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 136,37 j112 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 140,37 j176 sp0 f10 Lea9b0 [Obscure] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 148,37 j176 sp0 f10 Lea9b0 [Saffron] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 156,37 j240 sp0 f10 Lea9b0 [led] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,38 j176 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 6,38 j112 sp0 f10 Lea9b0 [attack,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 14,38 j112 sp0 f10 Lea9b0 [and] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 18,38 j48 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,38 j112 sp0 f10 Lea9b0 [defenders] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 32,38 j112 sp0 f10 Lea9b0 [were] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 37,38 j240 sp0 f10 Lea9b0 [led] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 41,38 j176 sp0 f10 Lea9b0 [by] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 44,38 j48 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 48,38 j176 sp0 f10 Lea9b0 [dwarf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 54,38 j176 sp0 f10 Lea9b0 [dark] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 59,38 j48 sp0 f10 Lea9b0 [slayer] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 66,38 j176 sp0 f10 Lea9b0 [Rimtar] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 73,38 j176 sp0 f10 Lea9b0 [Gangink.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,40 j176 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 41 pieces at 2,37 [In the early spring of 23, The Special Immorality attacked The Mansion of Vaults in The Bejeweled Swamp. The horse devil Xor Lacyhole the Obscure Saffron led the attack, and the defenders were led by the dwarf dark slayer Rimtar Gangink.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,40 j240 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,40 j240 sp0 f10 Lea9b0 [early] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 15,40 j240 sp0 f10 Lea9b0 [spring] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,40 j48 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 25,40 j112 sp0 f10 Lea9b0 [23,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 29,40 j48 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 33,40 j176 sp0 f10 Lea9b0 [dwarf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 39,40 j112 sp0 f10 Lea9b0 [dark] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 44,40 j240 sp0 f10 Lea9b0 [slayer] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 51,40 j112 sp0 f10 Lea9b0 [Rimtar] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 58,40 j112 sp0 f10 Lea9b0 [Gangink] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 66,40 j48 sp0 f10 Lea9b0 [was] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 70,40 j112 sp0 f10 Lea9b0 [struck] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 77,40 j112 sp0 f10 Lea9b0 [down] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 82,40 j240 sp0 f10 Lea9b0 [by] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 85,40 j48 sp0 f10 Lea9b0 [a] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 87,40 j112 sp0 f10 Lea9b0 [lizard] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,40 j48 sp0 f10 Lea9b0 [monster] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 102,40 j112 sp0 f10 Lea9b0 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 105,40 j176 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 109,40 j48 sp0 f10 Lea9b0 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 119,40 j240 sp0 f10 Lea9b0 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,42 j240 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 23 pieces at 2,40 [In the early spring of 23, the dwarf dark slayer Rimtar Gangink was struck down by a lizard monster in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,42 j240 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,42 j112 sp0 f10 Lea9b0 [midsummer] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,42 j176 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,42 j48 sp0 f10 Lea9b0 [28,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 26,42 j176 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 30,42 j176 sp0 f10 Lea9b0 [Immorality] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 41,42 j48 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 44,42 j112 sp0 f10 Lea9b0 [Mud] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 48,42 j176 sp0 f10 Lea9b0 [attacked] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 57,42 j240 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 61,42 j176 sp0 f10 Lea9b0 [Oar] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 65,42 j240 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 68,42 j240 sp0 f10 Lea9b0 [Carnality] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 78,42 j48 sp0 f10 Lea9b0 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 81,42 j48 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 85,42 j176 sp0 f10 Lea9b0 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 95,42 j176 sp0 f10 Lea9b0 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 102,42 j240 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 106,42 j240 sp0 f10 Lea9b0 [goblin] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 113,42 j240 sp0 f10 Lea9b0 [Asno] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 118,42 j112 sp0 f10 Lea9b0 [Malignednatures] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 134,42 j112 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 138,42 j176 sp0 f10 Lea9b0 [Stoked] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 145,42 j112 sp0 f10 Lea9b0 [Shock] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 151,42 j112 sp0 f10 Lea9b0 [led] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 155,42 j176 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,43 j240 sp0 f10 Lea9b0 [attack,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 10,43 j48 sp0 f10 Lea9b0 [and] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 14,43 j48 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 18,43 j176 sp0 f10 Lea9b0 [defenders] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 28,43 j48 sp0 f10 Lea9b0 [were] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 33,43 j112 sp0 f10 Lea9b0 [led] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 37,43 j112 sp0 f10 Lea9b0 [by] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 40,43 j176 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 44,43 j176 sp0 f10 Lea9b0 [dwarf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 50,43 j240 sp0 f10 Lea9b0 [As?n] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 55,43 j112 sp0 f10 Lea9b0 [Spiralstandards.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,45 j176 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 38 pieces at 2,42 [In the midsummer of 28, The Immorality of Mud attacked The Oar of Carnality in The Bejeweled Swamp. The goblin Asno Malignednatures the Stoked Shock led the attack, and the defenders were led by the dwarf As?n Spiralstandards.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,45 j48 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,45 j112 sp0 f10 Lea9b0 [midsummer] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,45 j240 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,45 j112 sp0 f10 Lea9b0 [28,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 26,45 j176 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 30,45 j48 sp0 f10 Lea9b0 [dwarf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 36,45 j240 sp0 f10 Lea9b0 [Etur] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 41,45 j240 sp0 f10 Lea9b0 [Workedpool] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 52,45 j240 sp0 f10 Lea9b0 [was] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 56,45 j48 sp0 f10 Lea9b0 [shot] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 61,45 j112 sp0 f10 Lea9b0 [and] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 65,45 j48 sp0 f10 Lea9b0 [killed] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 72,45 j240 sp0 f10 Lea9b0 [by] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 75,45 j48 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 79,45 j112 sp0 f10 Lea9b0 [goblin] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 86,45 j112 sp0 f10 Lea9b0 [Utes] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 91,45 j48 sp0 f10 Lea9b0 [Hatredfence] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 103,45 j48 sp0 f10 Lea9b0 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 106,45 j176 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 110,45 j48 sp0 f10 Lea9b0 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 120,45 j48 sp0 f10 Lea9b0 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,47 j240 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 22 pieces at 2,45 [In the midsummer of 28, the dwarf Etur Workedpool was shot and killed by the goblin Utes Hatredfence in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,47 j48 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,47 j112 sp0 f10 Lea9b0 [midsummer] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,47 j176 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,47 j112 sp0 f10 Lea9b0 [28,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 26,47 j176 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 30,47 j176 sp0 f10 Lea9b0 [dwarf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 36,47 j112 sp0 f10 Lea9b0 [Kol] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 40,47 j176 sp0 f10 Lea9b0 [Channeledlulled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 56,47 j176 sp0 f10 Lea9b0 [was] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 60,47 j240 sp0 f10 Lea9b0 [struck] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 67,47 j240 sp0 f10 Lea9b0 [down] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 72,47 j176 sp0 f10 Lea9b0 [by] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 75,47 j48 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 79,47 j240 sp0 f10 Lea9b0 [goblin] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 86,47 j112 sp0 f10 Lea9b0 [Asno] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 91,47 j112 sp0 f10 Lea9b0 [Malignednatures] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 107,47 j112 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 111,47 j176 sp0 f10 Lea9b0 [Stoked] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 118,47 j48 sp0 f10 Lea9b0 [Shock] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 124,47 j176 sp0 f10 Lea9b0 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 127,47 j112 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 131,47 j112 sp0 f10 Lea9b0 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 141,47 j176 sp0 f10 Lea9b0 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,49 j48 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 24 pieces at 2,47 [In the midsummer of 28, the dwarf Kol Channeledlulled was struck down by the goblin Asno Malignednatures the Stoked Shock in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,49 j48 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,49 j240 sp0 f10 Lea9b0 [midsummer] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,49 j48 sp0 f10 Lea9b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,49 j48 sp0 f10 Lea9b0 [28,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 26,49 j112 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 30,49 j240 sp0 f10 Lea9b0 [dwarf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 36,49 j176 sp0 f10 Lea9b0 [Udil] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 41,49 j48 sp0 f10 Lea9b0 [Cradlewind] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 52,49 j48 sp0 f10 Lea9b0 [was] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 56,49 j112 sp0 f10 Lea9b0 [struck] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 63,49 j48 sp0 f10 Lea9b0 [down] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 68,49 j112 sp0 f10 Lea9b0 [by] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 71,49 j240 sp0 f10 Lea9b0 [a] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 73,49 j48 sp0 f10 Lea9b0 [cave] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 78,49 j240 sp0 f10 Lea9b0 [dragon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 85,49 j176 sp0 f10 Lea9b0 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 88,49 j240 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 92,49 j112 sp0 f10 Lea9b0 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 102,49 j240 sp0 f10 Lea9b0 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,51 j240 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 20 pieces at 2,49 [In the midsummer of 28, the dwarf Udil Cradlewind was struck down by a cave dragon in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,51 j112 sp0 f10 Lea9b0 [29,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,51 j240 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,51 j112 sp0 f10 Lea9b0 [jaguar] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 20,51 j112 sp0 f10 Lea9b0 [St?lmith] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 29,51 j240 sp0 f10 Lea9b0 [Cleanband] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 39,51 j240 sp0 f10 Lea9b0 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 47,51 j176 sp0 f10 Lea9b0 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 50,51 j112 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 54,51 j48 sp0 f10 Lea9b0 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 64,51 j112 sp0 f10 Lea9b0 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,53 j112 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,51 [In 29, the jaguar St?lmith Cleanband settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,53 j48 sp0 f10 Lea9b0 [33,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,53 j176 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,53 j48 sp0 f10 Lea9b0 [dingo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,53 j240 sp0 f10 Lea9b0 [Mulu] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 24,53 j48 sp0 f10 Lea9b0 [Matchmaster] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 36,53 j48 sp0 f10 Lea9b0 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 44,53 j176 sp0 f10 Lea9b0 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 47,53 j176 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 51,53 j240 sp0 f10 Lea9b0 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 61,53 j48 sp0 f10 Lea9b0 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,55 j240 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,53 [In 33, the dingo Mulu Matchmaster settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,55 j176 sp0 f10 Lea9b0 [38,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,55 j176 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,55 j48 sp0 f10 Lea9b0 [dingo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,55 j176 sp0 f10 Lea9b0 [Unzos] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 25,55 j112 sp0 f10 Lea9b0 [Tattooluck] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 36,55 j240 sp0 f10 Lea9b0 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 44,55 j240 sp0 f10 Lea9b0 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 47,55 j48 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 51,55 j48 sp0 f10 Lea9b0 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 61,55 j112 sp0 f10 Lea9b0 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,57 j176 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,55 [In 38, the dingo Unzos Tattooluck settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,57 j240 sp0 f10 Lea9b0 [38,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,57 j112 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,57 j240 sp0 f10 Lea9b0 [dingo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,57 j112 sp0 f10 Lea9b0 [Sl?ngo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 26,57 j240 sp0 f10 Lea9b0 [Yellneutral] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 38,57 j112 sp0 f10 Lea9b0 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 46,57 j176 sp0 f10 Lea9b0 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 49,57 j48 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 53,57 j176 sp0 f10 Lea9b0 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 63,57 j240 sp0 f10 Lea9b0 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,59 j176 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,57 [In 38, the dingo Sl?ngo Yellneutral settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,59 j48 sp0 f10 Lea9b0 [39,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,59 j112 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,59 j240 sp0 f10 Lea9b0 [dingo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,59 j48 sp0 f10 Lea9b0 [?ng] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 23,59 j176 sp0 f10 Lea9b0 [Workedhushed] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 36,59 j240 sp0 f10 Lea9b0 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 44,59 j240 sp0 f10 Lea9b0 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 47,59 j48 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 51,59 j48 sp0 f10 Lea9b0 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 61,59 j48 sp0 f10 Lea9b0 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,61 j48 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,59 [In 39, the dingo ?ng Workedhushed settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,61 j112 sp0 f10 Lea9b0 [43,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,61 j176 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,61 j112 sp0 f10 Lea9b0 [dingo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,61 j176 sp0 f10 Lea9b0 [Datan] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 25,61 j48 sp0 f10 Lea9b0 [Mostreined] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 36,61 j112 sp0 f10 Lea9b0 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 44,61 j176 sp0 f10 Lea9b0 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 47,61 j240 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 51,61 j48 sp0 f10 Lea9b0 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 61,61 j176 sp0 f10 Lea9b0 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,63 j112 sp0 f10 Lea9b0 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,61 [In 43, the dingo Datan Mostreined settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,63 j48 sp0 f10 Lea9b0 [47,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,63 j176 sp0 f10 Lea9b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,63 j176 sp0 f10 Lea9b0 [dingo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,63 j112 sp0 f10 Lea9b0 [Tuntust] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 27,63 j112 sp0 f10 Lea9b0 [Topsmouldered] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 41,63 j176 sp0 f10 Lea9b0 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 49,63 j48 sp0 f10 Lea9b0 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 52,63 j112 sp0 f10 Lea9b0 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 56,63 j176 sp0 f10 Lea9b0 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 66,63 j240 sp0 f10 Lea9b0 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+flush 11 pieces at 2,63 [In 47, the dingo Tuntust Topsmouldered settled in The Bejeweled Swamp.]
+==== end of frame 2
+trace 2 6,4 j0 sp0 f8 L93350 [Sethalshash ...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 6 [Сеталшаш ...] en15 ru12 full0 budget0 next-startNone rule d2 pattern #51024 [{1}.], d3 pattern #51024 [{1}.], d2 pattern #51024 [{1}.], d1 pattern #51024 [{1}.]
+trace 2 6,5 j0 sp0 f10 L93350 [Sethalshash ...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 6 [Сеталшаш ...] en15 ru12 full0 budget0 next-startNone rule d2 pattern #51024 [{1}.], d3 pattern #51024 [{1}.], d2 pattern #51024 [{1}.], d1 pattern #51024 [{1}.]
+trace 2 26,4 j0 sp0 f8 L93350 [Cethanewo If...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 26 en15 ru55 next-startNone rule 
+trace 2 26,5 j0 sp0 f10 L93350 [Cethanewo If...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 26 en15 ru55 next-startNone rule 
+trace 2 46,4 j0 sp0 f8 L93350 [?la Snumud, ...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 46 [Ола Снумуд, ...] en15 ru15 full0 budget0 next-startNone rule 
+trace 2 46,5 j0 sp0 f10 L93350 [?la Snumud, ...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 46 [Ола Снумуд, ...] en15 ru15 full0 budget0 next-startNone rule 
+trace 2 70,4 j112 sp0 f8 L93350 [Regions] <d5797a af4f47 8ff535 9009e9>
+  -> short at 70 [Регионы] en7 ru7 full0 budget0 next-startNone rule d1 dict [Regions]
+trace 2 70,5 j0 sp0 f10 L93350 [Regions] <d5797a af4f47 8ff535 9009e9>
+  -> short at 70 [Регионы] en7 ru7 full0 budget0 next-startNone rule d1 dict [Regions]
+trace 2 86,4 j0 sp0 f8 L93350 [Zubxodu, "Th...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 86 [Зубксоду, ...] en15 ru13 full0 budget0 next-startNone rule 
+trace 2 86,5 j0 sp0 f10 L93350 [Zubxodu, "Th...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 86 [Зубксоду, ...] en15 ru13 full0 budget0 next-startNone rule 
+trace 2 106,4 j0 sp0 f8 L93350 [Tor Em, "The...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 106 [Тор Эм, ...] en15 ru11 full0 budget0 next-startNone rule 
+trace 2 106,5 j0 sp0 f10 L93350 [Tor Em, "The...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 106 [Тор Эм, ...] en15 ru11 full0 budget0 next-startNone rule 
+trace 2 126,4 j0 sp0 f8 L93350 [Cobimmonal, ...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 126 [Кобиммонал, ...] en15 ru15 full0 budget0 next-startNone rule 
+trace 2 126,5 j0 sp0 f10 L93350 [Cobimmonal, ...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 126 [Кобиммонал, ...] en15 ru15 full0 budget0 next-startNone rule 
+trace 0 59,2 j1 sp0 f10 L93350 [Explore the history of The Cyclopean Universes.] <d57c18 af4f47 8ff535 9009e9>
+  -> short at 59 [История мира «Циклопические вселенные».] en47 ru39 full0 budget0 next-startNone rule d1 pattern #16435 [Explore the history of {1}.]
+trace 0 157,2 j112 sp0 f10 L93350 [Done] <d57cfb af4f47 8ff535 9009e9>
+  -> short at 157 [ОК] en4 ru2 full6 budget6 next-startNone rule d1 dict [Done]
+trace 0 4,2 j112 sp0 f10 L93350 [Export XML] <d57e9c af4f47 8ff535 9009e9>
+  -> full at 4 [Экспорт XML] en10 ru9 full11 budget12 next-startNone rule d1 dict [Export XML]
+trace 0 66,7 j4 sp0 f10 L93350 [Cobimmonal, "The Bejeweled Swamp"] <d58524 af4f47 8ff535 9009e9>
+  -> short at 66 [Кобиммонал, «Самоцветное болото»] en33 ru32 full0 budget0 next-startNone rule d1 pattern #16394 [{1}, "{2}"]
+trace 0 2,9 j240 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 6,9 j112 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 16,9 j240 sp0 f10 L93350 [Swamp] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,9 j240 sp0 f10 L93350 [could] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 28,9 j112 sp0 f10 L93350 [be] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 31,9 j48 sp0 f10 L93350 [found] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 37,9 j176 sp0 f10 L93350 [within] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 44,9 j176 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 48,9 j240 sp0 f10 L93350 [Cyclopean] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 58,9 j176 sp0 f10 L93350 [Universes.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,11 j48 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 10 pieces at 2,9 [The Bejeweled Swamp could be found within The Cyclopean Universes.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,11 j48 sp0 f10 L93350 [1,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 8,11 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 12,11 j176 sp0 f10 L93350 [minotaur] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 21,11 j48 sp0 f10 L93350 [Siz] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 25,11 j112 sp0 f10 L93350 [Routmurk] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 34,11 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 38,11 j240 sp0 f10 L93350 [Violent] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 46,11 j48 sp0 f10 L93350 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 54,11 j112 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 57,11 j48 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 61,11 j240 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 71,11 j48 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,13 j240 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 13 pieces at 2,11 [In 1, the minotaur Siz Routmurk the Violent settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,13 j48 sp0 f10 L93350 [1,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 8,13 j112 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 12,13 j240 sp0 f10 L93350 [giantess] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 21,13 j240 sp0 f10 L93350 [?tthat] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 28,13 j48 sp0 f10 L93350 [Questedcontrols] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 44,13 j48 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 48,13 j112 sp0 f10 L93350 [Mighty] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 55,13 j240 sp0 f10 L93350 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 63,13 j240 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 66,13 j176 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 70,13 j112 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 80,13 j240 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,15 j112 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 13 pieces at 2,13 [In 1, the giantess ?tthat Questedcontrols the Mighty settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,15 j112 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,15 j112 sp0 f10 L93350 [midwinter] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,15 j240 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,15 j112 sp0 f10 L93350 [6,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 25,15 j240 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 29,15 j176 sp0 f10 L93350 [forgotten] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 39,15 j176 sp0 f10 L93350 [beast] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 45,15 j176 sp0 f10 L93350 [Meli] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 50,15 j240 sp0 f10 L93350 [Webguise] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 59,15 j176 sp0 f10 L93350 [was] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 63,15 j240 sp0 f10 L93350 [struck] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 70,15 j48 sp0 f10 L93350 [down] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 75,15 j176 sp0 f10 L93350 [by] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 78,15 j240 sp0 f10 L93350 [a] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 80,15 j176 sp0 f10 L93350 [goblin] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 87,15 j48 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,15 j240 sp0 f10 L93350 [Questedjackals.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,17 j112 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 18 pieces at 2,15 [In the midwinter of 6, the forgotten beast Meli Webguise was struck down by a goblin in Questedjackals.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,17 j48 sp0 f10 L93350 [11,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,17 j112 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,17 j176 sp0 f10 L93350 [dingo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,17 j240 sp0 f10 L93350 [?st] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 23,17 j48 sp0 f10 L93350 [Sprayeddeer] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 35,17 j48 sp0 f10 L93350 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 43,17 j176 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 46,17 j176 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 50,17 j240 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 60,17 j112 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,19 j48 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,17 [In 11, the dingo ?st Sprayeddeer settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,19 j112 sp0 f10 L93350 [12,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,19 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,19 j240 sp0 f10 L93350 [dingo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,19 j176 sp0 f10 L93350 [Alak] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 24,19 j112 sp0 f10 L93350 [Trottedtax] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 35,19 j240 sp0 f10 L93350 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 43,19 j240 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 46,19 j112 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 50,19 j176 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 60,19 j48 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,21 j240 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,19 [In 12, the dingo Alak Trottedtax settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,21 j240 sp0 f10 L93350 [12,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,21 j112 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,21 j48 sp0 f10 L93350 [dingo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,21 j176 sp0 f10 L93350 [Nimu] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 24,21 j176 sp0 f10 L93350 [Dousedchoked] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 37,21 j176 sp0 f10 L93350 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 45,21 j48 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 48,21 j240 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 52,21 j176 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 62,21 j112 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,23 j112 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,21 [In 12, the dingo Nimu Dousedchoked settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,23 j176 sp0 f10 L93350 [12,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,23 j48 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,23 j176 sp0 f10 L93350 [dingo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,23 j240 sp0 f10 L93350 [Uko] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 23,23 j112 sp0 f10 L93350 [Budkeepers] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 34,23 j48 sp0 f10 L93350 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 42,23 j48 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 45,23 j240 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 49,23 j48 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 59,23 j112 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,25 j176 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,23 [In 12, the dingo Uko Budkeepers settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,25 j48 sp0 f10 L93350 [14,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,25 j240 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,25 j112 sp0 f10 L93350 [dingo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,25 j112 sp0 f10 L93350 [Ngag?s] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 26,25 j48 sp0 f10 L93350 [Bowelsubmerges] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 41,25 j240 sp0 f10 L93350 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 49,25 j112 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 52,25 j240 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 56,25 j48 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 66,25 j112 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,27 j112 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,25 [In 14, the dingo Ngag?s Bowelsubmerges settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,27 j48 sp0 f10 L93350 [14,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,27 j48 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,27 j176 sp0 f10 L93350 [dingo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,27 j176 sp0 f10 L93350 [Ashok] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 25,27 j112 sp0 f10 L93350 [Moonblossom] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 37,27 j240 sp0 f10 L93350 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 45,27 j48 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 48,27 j48 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 52,27 j112 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 62,27 j176 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,29 j48 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,27 [In 14, the dingo Ashok Moonblossom settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,29 j240 sp0 f10 L93350 [14,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,29 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,29 j176 sp0 f10 L93350 [dingo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,29 j176 sp0 f10 L93350 [K?l?n] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 25,29 j112 sp0 f10 L93350 [Sprayhelp] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 35,29 j48 sp0 f10 L93350 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 43,29 j240 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 46,29 j240 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 50,29 j48 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 60,29 j176 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,31 j240 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,29 [In 14, the dingo K?l?n Sprayhelp settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,31 j112 sp0 f10 L93350 [17,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,31 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,31 j112 sp0 f10 L93350 [dingo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,31 j48 sp0 f10 L93350 [Ithbi] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 25,31 j48 sp0 f10 L93350 [Steamyfloor] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 37,31 j240 sp0 f10 L93350 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 45,31 j240 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 48,31 j48 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 52,31 j48 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 62,31 j112 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,33 j112 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,31 [In 17, the dingo Ithbi Steamyfloor settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,33 j112 sp0 f10 L93350 [21,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,33 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,33 j240 sp0 f10 L93350 [dingo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,33 j48 sp0 f10 L93350 [Aba] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 23,33 j48 sp0 f10 L93350 [Bewitchedmartyr] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 39,33 j48 sp0 f10 L93350 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 47,33 j176 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 50,33 j240 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 54,33 j112 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 64,33 j112 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,35 j112 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,33 [In 21, the dingo Aba Bewitchedmartyr settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,35 j240 sp0 f10 L93350 [23,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,35 j112 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,35 j240 sp0 f10 L93350 [dingo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,35 j176 sp0 f10 L93350 [Zozo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 24,35 j176 sp0 f10 L93350 [Meltedroofs] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 36,35 j112 sp0 f10 L93350 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 44,35 j240 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 47,35 j48 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 51,35 j112 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 61,35 j112 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,37 j176 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,35 [In 23, the dingo Zozo Meltedroofs settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,37 j112 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,37 j176 sp0 f10 L93350 [early] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 15,37 j48 sp0 f10 L93350 [spring] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,37 j176 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 25,37 j240 sp0 f10 L93350 [23,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 29,37 j240 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 33,37 j48 sp0 f10 L93350 [Special] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 41,37 j176 sp0 f10 L93350 [Immorality] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 52,37 j240 sp0 f10 L93350 [attacked] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 61,37 j48 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 65,37 j48 sp0 f10 L93350 [Mansion] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 73,37 j240 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 76,37 j240 sp0 f10 L93350 [Vaults] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 83,37 j48 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 86,37 j240 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 90,37 j112 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 100,37 j48 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 107,37 j48 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 111,37 j48 sp0 f10 L93350 [horse] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 117,37 j176 sp0 f10 L93350 [devil] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 123,37 j240 sp0 f10 L93350 [Xor] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 127,37 j112 sp0 f10 L93350 [Lacyhole] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 136,37 j112 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 140,37 j176 sp0 f10 L93350 [Obscure] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 148,37 j176 sp0 f10 L93350 [Saffron] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 156,37 j240 sp0 f10 L93350 [led] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,38 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 6,38 j112 sp0 f10 L93350 [attack,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 14,38 j112 sp0 f10 L93350 [and] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 18,38 j48 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,38 j112 sp0 f10 L93350 [defenders] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 32,38 j112 sp0 f10 L93350 [were] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 37,38 j240 sp0 f10 L93350 [led] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 41,38 j176 sp0 f10 L93350 [by] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 44,38 j48 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 48,38 j176 sp0 f10 L93350 [dwarf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 54,38 j176 sp0 f10 L93350 [dark] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 59,38 j48 sp0 f10 L93350 [slayer] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 66,38 j176 sp0 f10 L93350 [Rimtar] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 73,38 j176 sp0 f10 L93350 [Gangink.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,40 j176 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 41 pieces at 2,37 [In the early spring of 23, The Special Immorality attacked The Mansion of Vaults in The Bejeweled Swamp. The horse devil Xor Lacyhole the Obscure Saffron led the attack, and the defenders were led by the dwarf dark slayer Rimtar Gangink.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,40 j240 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,40 j240 sp0 f10 L93350 [early] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 15,40 j240 sp0 f10 L93350 [spring] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,40 j48 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 25,40 j112 sp0 f10 L93350 [23,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 29,40 j48 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 33,40 j176 sp0 f10 L93350 [dwarf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 39,40 j112 sp0 f10 L93350 [dark] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 44,40 j240 sp0 f10 L93350 [slayer] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 51,40 j112 sp0 f10 L93350 [Rimtar] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 58,40 j112 sp0 f10 L93350 [Gangink] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 66,40 j48 sp0 f10 L93350 [was] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 70,40 j112 sp0 f10 L93350 [struck] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 77,40 j112 sp0 f10 L93350 [down] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 82,40 j240 sp0 f10 L93350 [by] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 85,40 j48 sp0 f10 L93350 [a] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 87,40 j112 sp0 f10 L93350 [lizard] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 94,40 j48 sp0 f10 L93350 [monster] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 102,40 j112 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 105,40 j176 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 109,40 j48 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 119,40 j240 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,42 j240 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 23 pieces at 2,40 [In the early spring of 23, the dwarf dark slayer Rimtar Gangink was struck down by a lizard monster in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,42 j240 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,42 j112 sp0 f10 L93350 [midsummer] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,42 j176 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,42 j48 sp0 f10 L93350 [28,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 26,42 j176 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 30,42 j176 sp0 f10 L93350 [Immorality] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 41,42 j48 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 44,42 j112 sp0 f10 L93350 [Mud] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 48,42 j176 sp0 f10 L93350 [attacked] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 57,42 j240 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 61,42 j176 sp0 f10 L93350 [Oar] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 65,42 j240 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 68,42 j240 sp0 f10 L93350 [Carnality] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 78,42 j48 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 81,42 j48 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 85,42 j176 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 95,42 j176 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 102,42 j240 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 106,42 j240 sp0 f10 L93350 [goblin] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 113,42 j240 sp0 f10 L93350 [Asno] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 118,42 j112 sp0 f10 L93350 [Malignednatures] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 134,42 j112 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 138,42 j176 sp0 f10 L93350 [Stoked] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 145,42 j112 sp0 f10 L93350 [Shock] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 151,42 j112 sp0 f10 L93350 [led] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 155,42 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,43 j240 sp0 f10 L93350 [attack,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 10,43 j48 sp0 f10 L93350 [and] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 14,43 j48 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 18,43 j176 sp0 f10 L93350 [defenders] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 28,43 j48 sp0 f10 L93350 [were] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 33,43 j112 sp0 f10 L93350 [led] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 37,43 j112 sp0 f10 L93350 [by] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 40,43 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 44,43 j176 sp0 f10 L93350 [dwarf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 50,43 j240 sp0 f10 L93350 [As?n] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 55,43 j112 sp0 f10 L93350 [Spiralstandards.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,45 j176 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 38 pieces at 2,42 [In the midsummer of 28, The Immorality of Mud attacked The Oar of Carnality in The Bejeweled Swamp. The goblin Asno Malignednatures the Stoked Shock led the attack, and the defenders were led by the dwarf As?n Spiralstandards.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,45 j48 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,45 j112 sp0 f10 L93350 [midsummer] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,45 j240 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,45 j112 sp0 f10 L93350 [28,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 26,45 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 30,45 j48 sp0 f10 L93350 [dwarf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 36,45 j240 sp0 f10 L93350 [Etur] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 41,45 j240 sp0 f10 L93350 [Workedpool] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 52,45 j240 sp0 f10 L93350 [was] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 56,45 j48 sp0 f10 L93350 [shot] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 61,45 j112 sp0 f10 L93350 [and] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 65,45 j48 sp0 f10 L93350 [killed] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 72,45 j240 sp0 f10 L93350 [by] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 75,45 j48 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 79,45 j112 sp0 f10 L93350 [goblin] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 86,45 j112 sp0 f10 L93350 [Utes] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 91,45 j48 sp0 f10 L93350 [Hatredfence] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 103,45 j48 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 106,45 j176 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 110,45 j48 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 120,45 j48 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,47 j240 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 22 pieces at 2,45 [In the midsummer of 28, the dwarf Etur Workedpool was shot and killed by the goblin Utes Hatredfence in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,47 j48 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,47 j112 sp0 f10 L93350 [midsummer] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,47 j176 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,47 j112 sp0 f10 L93350 [28,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 26,47 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 30,47 j176 sp0 f10 L93350 [dwarf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 36,47 j112 sp0 f10 L93350 [Kol] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 40,47 j176 sp0 f10 L93350 [Channeledlulled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 56,47 j176 sp0 f10 L93350 [was] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 60,47 j240 sp0 f10 L93350 [struck] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 67,47 j240 sp0 f10 L93350 [down] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 72,47 j176 sp0 f10 L93350 [by] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 75,47 j48 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 79,47 j240 sp0 f10 L93350 [goblin] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 86,47 j112 sp0 f10 L93350 [Asno] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 91,47 j112 sp0 f10 L93350 [Malignednatures] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 107,47 j112 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 111,47 j176 sp0 f10 L93350 [Stoked] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 118,47 j48 sp0 f10 L93350 [Shock] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 124,47 j176 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 127,47 j112 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 131,47 j112 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 141,47 j176 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,49 j48 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 24 pieces at 2,47 [In the midsummer of 28, the dwarf Kol Channeledlulled was struck down by the goblin Asno Malignednatures the Stoked Shock in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,49 j48 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,49 j240 sp0 f10 L93350 [midsummer] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,49 j48 sp0 f10 L93350 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 22,49 j48 sp0 f10 L93350 [28,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 26,49 j112 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 30,49 j240 sp0 f10 L93350 [dwarf] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 36,49 j176 sp0 f10 L93350 [Udil] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 41,49 j48 sp0 f10 L93350 [Cradlewind] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 52,49 j48 sp0 f10 L93350 [was] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 56,49 j112 sp0 f10 L93350 [struck] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 63,49 j48 sp0 f10 L93350 [down] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 68,49 j112 sp0 f10 L93350 [by] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 71,49 j240 sp0 f10 L93350 [a] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 73,49 j48 sp0 f10 L93350 [cave] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 78,49 j240 sp0 f10 L93350 [dragon] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 85,49 j176 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 88,49 j240 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 92,49 j112 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 102,49 j240 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,51 j240 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 20 pieces at 2,49 [In the midsummer of 28, the dwarf Udil Cradlewind was struck down by a cave dragon in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,51 j112 sp0 f10 L93350 [29,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,51 j240 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,51 j112 sp0 f10 L93350 [jaguar] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 20,51 j112 sp0 f10 L93350 [St?lmith] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 29,51 j240 sp0 f10 L93350 [Cleanband] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 39,51 j240 sp0 f10 L93350 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 47,51 j176 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 50,51 j112 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 54,51 j48 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 64,51 j112 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,53 j112 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,51 [In 29, the jaguar St?lmith Cleanband settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,53 j48 sp0 f10 L93350 [33,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,53 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,53 j48 sp0 f10 L93350 [dingo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,53 j240 sp0 f10 L93350 [Mulu] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 24,53 j48 sp0 f10 L93350 [Matchmaster] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 36,53 j48 sp0 f10 L93350 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 44,53 j176 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 47,53 j176 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 51,53 j240 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 61,53 j48 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,55 j240 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,53 [In 33, the dingo Mulu Matchmaster settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,55 j176 sp0 f10 L93350 [38,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,55 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,55 j48 sp0 f10 L93350 [dingo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,55 j176 sp0 f10 L93350 [Unzos] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 25,55 j112 sp0 f10 L93350 [Tattooluck] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 36,55 j240 sp0 f10 L93350 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 44,55 j240 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 47,55 j48 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 51,55 j48 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 61,55 j112 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,57 j176 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,55 [In 38, the dingo Unzos Tattooluck settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,57 j240 sp0 f10 L93350 [38,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,57 j112 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,57 j240 sp0 f10 L93350 [dingo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,57 j112 sp0 f10 L93350 [Sl?ngo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 26,57 j240 sp0 f10 L93350 [Yellneutral] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 38,57 j112 sp0 f10 L93350 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 46,57 j176 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 49,57 j48 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 53,57 j176 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 63,57 j240 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,59 j176 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,57 [In 38, the dingo Sl?ngo Yellneutral settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,59 j48 sp0 f10 L93350 [39,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,59 j112 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,59 j240 sp0 f10 L93350 [dingo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,59 j48 sp0 f10 L93350 [?ng] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 23,59 j176 sp0 f10 L93350 [Workedhushed] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 36,59 j240 sp0 f10 L93350 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 44,59 j240 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 47,59 j48 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 51,59 j48 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 61,59 j48 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,61 j48 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,59 [In 39, the dingo ?ng Workedhushed settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,61 j112 sp0 f10 L93350 [43,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,61 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,61 j112 sp0 f10 L93350 [dingo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,61 j176 sp0 f10 L93350 [Datan] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 25,61 j48 sp0 f10 L93350 [Mostreined] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 36,61 j112 sp0 f10 L93350 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 44,61 j176 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 47,61 j240 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 51,61 j48 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 61,61 j176 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,63 j112 sp0 f10 L93350 [In] <d5b2d9 af4f47 8ff535 9009e9>
+flush 11 pieces at 2,61 [In 43, the dingo Datan Mostreined settled in The Bejeweled Swamp.]
+  -> short at 2 [Ин] en2 ru2 full0 budget0 next-startNone rule 
+trace 0 5,63 j48 sp0 f10 L93350 [47,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 9,63 j176 sp0 f10 L93350 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 13,63 j176 sp0 f10 L93350 [dingo] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 19,63 j112 sp0 f10 L93350 [Tuntust] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 27,63 j112 sp0 f10 L93350 [Topsmouldered] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 41,63 j176 sp0 f10 L93350 [settled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 49,63 j48 sp0 f10 L93350 [in] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 52,63 j112 sp0 f10 L93350 [The] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 56,63 j176 sp0 f10 L93350 [Bejeweled] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 66,63 j240 sp0 f10 L93350 [Swamp.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+flush 11 pieces at 2,63 [In 47, the dingo Tuntust Topsmouldered settled in The Bejeweled Swamp.]
+==== end of frame 3

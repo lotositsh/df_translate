@@ -1,0 +1,124 @@
+Abure Camabaafatha, Axedwarf
+Abure Camabaafatha, Druid
+Abure Camabaafatha, Hammerdwarf
+Abure Camabaafatha, Papermaker
+Abure Camabaafatha, Stone Carver
+Abure Camabaafatha, Woodcutter
+Asdos Rodernel, Armor User
+Asdos Rodernel, Crossbowman
+Asdos Rodernel, Geographer
+Asdos Rodernel, Miller
+Asdos Rodernel, Speardwarf
+Asdos Rodernel, Wind Instrumentalist
+Daze Lakamintut, Clothier
+Daze Lakamintut, Furnace Operator
+Daze Lakamintut, Mechanic
+Daze Lakamintut, Singer
+Daze Lakamintut, Trader
+Eli Mifavananotha, Astronomer
+Eli Mifavananotha, Dancer
+Eli Mifavananotha, Glazer
+Eli Mifavananotha, Observer
+Eli Mifavananotha, Spinner
+Eli Mifavananotha, Woodcrafter
+Fecaci Niriwamedo, Axeman
+Fecaci Niriwamedo, Drunk
+Fecaci Niriwamedo, Hammerman
+Fecaci Niriwamedo, Percussionist
+Fecaci Niriwamedo, Stone Crafter
+Fecaci Niriwamedo, Wordsmith
+Hoth Omsuthbirta, Chemist
+Hoth Omsuthbirta, Fisherman
+Hoth Omsuthbirta, Mason
+Hoth Omsuthbirta, Siege Engineer
+Hoth Omsuthbirta, Thresher
+Ifi Sasifithaba, Beekeeper
+Ifi Sasifithaba, Dwarven Baby
+Ifi Sasifithaba, Herbalist
+Ifi Sasifithaba, Pikedwarf
+Ifi Sasifithaba, Stonecrafter
+Ifi Sasifithaba, Wound Dresser
+Kulet Alakbidok, Archer
+Kulet Alakbidok, Critical Thinker
+Kulet Alakbidok, Gem Setter
+Kulet Alakbidok, Milker
+Kulet Alakbidok, Speaker
+Kulet Alakbidok, Weaver
+Musda Uzuonaf, Carpenter
+Musda Uzuonaf, Fish Dissector
+Musda Uzuonaf, Maceman
+Musda Uzuonaf, Shearer
+Musda Uzuonaf, Tanner
+Nithros Ilpiuse, Bowyer
+Nithros Ilpiuse, Fighter
+Nithros Ilpiuse, Lye Maker
+Nithros Ilpiuse, Reader
+Nithros Ilpiuse, Swordsman
+Obtux Bogzutnonu, Bowman
+Obtux Bogzutnonu, Farmer
+Obtux Bogzutnonu, Logician
+Obtux Bogzutnonu, Pump Operator
+Obtux Bogzutnonu, Swordsdwarf
+Onu Nguzoasttu, Bone Carver
+Onu Nguzoasttu, Elite Marksdwarf
+Onu Nguzoasttu, Lasher
+Onu Nguzoasttu, Potash Maker
+Onu Nguzoasttu, Stringed Instrumentalist
+Ostsi Ecrohlam, Climber
+Ostsi Ecrohlam, Fishery Worker
+Ostsi Ecrohlam, Mathematician
+Ostsi Ecrohlam, Siege Operator
+Ostsi Ecrohlam, Thrower
+Otoga Dinadecenopu, Armorsmith
+Otoga Dinadecenopu, Crutch-walker
+Otoga Dinadecenopu, Glassmaker
+Otoga Dinadecenopu, Musician
+Otoga Dinadecenopu, Spearman
+Otoga Dinadecenopu, Wood Burner
+Ramet Icmonozi, Brewer
+Ramet Icmonozi, Fish Cleaner
+Ramet Icmonozi, Macedwarf
+Ramet Icmonozi, Schemer
+Ramet Icmonozi, Tactician
+Rimtil Thruramosmik, Cook
+Rimtil Thruramosmik, Gelder
+Rimtil Thruramosmik, Merchant
+Rimtil Thruramosmik, Soap Maker
+Rimtil Thruramosmik, Wax Worker
+Roz Uxzoostad, Blowgunner
+Roz Uxzoostad, Elite Bowdwarf
+Roz Uxzoostad, Knife User
+Roz Uxzoostad, Poet
+Roz Uxzoostad, Striker
+Slusna Sasneodu, Biter
+Slusna Sasneodu, Dwarven Child
+Slusna Sasneodu, Keyboardist
+Slusna Sasneodu, Pikeman
+Slusna Sasneodu, Stoneworker
+Slusna Sasneodu, Wrestler
+Snuko Nguxurkusmke, Bookbinder
+Snuko Nguxurkusmke, Engineer
+Snuko Nguxurkusmke, Leader
+Snuko Nguxurkusmke, Potter
+Snuko Nguxurkusmke, Student
+Stotho Borosm, Blacksmith
+Stotho Borosm, Dyer
+Stotho Borosm, Knapper
+Stotho Borosm, Planter
+Stotho Borosm, Strand Extractor
+Stotho Borosm, Writer
+Tin Mispiuce, Craftsdwarf
+Tin Mispiuce, Gem Cutter
+Tin Mispiuce, Metal Crafter
+Tin Mispiuce, Soaper
+Tin Mispiuce, Weaponsmith
+Ugstol Dusnustar, Bowdwarf
+Ugstol Dusnustar, Engraver
+Ugstol Dusnustar, Leatherworker
+Ugstol Dusnustar, Presser
+Ugstol Dusnustar, Suturer
+Ushav Asriodu, Cheesemaker
+Ushav Asriodu, Fisherdwarf
+Ushav Asriodu, Marksdwarf
+Ushav Asriodu, Shield User
+Ushav Asriodu, Teacher

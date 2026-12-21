@@ -1,0 +1,226 @@
+acolyte
+acolytes
+administrator
+administrators
+alderperson
+baron
+baron consort
+baroness
+baronesses
+barons
+barons consort
+bookkeeper
+bookkeepers
+boss
+bosses
+broker
+brokers
+building commissioner
+building commissioners
+captain
+captain of the guard
+captains
+captains of the guard
+chamberlain
+chamberlains
+champion
+champions
+chancellor
+chancellors
+chief
+chief chef
+chief chefs
+chief counselor
+chief counselors
+chief doctor
+chief doctors
+chief executioner
+chief executioners
+chief housekeeper
+chief housekeepers
+chief justiciar
+chief justiciars
+chief keeper of the seal
+chief keepers of the seal
+chief medical dwarf
+chief medical dwarves
+chief treasurer
+chief treasurers
+chiefs
+chieftain
+chieftains
+chieftess
+chieftesses
+clerk
+clerks
+commander
+commanders
+constable
+constables
+count
+count consort
+countess
+countesses
+counts
+counts consort
+dean
+deans
+diplomat
+diplomats
+doyen
+doyenne
+doyennes
+doyens
+druid
+druids
+duchess
+duchesses
+duke
+duke consort
+dukes
+dukes consort
+dungeon master
+dungeon masters
+expedition leader
+expedition leaders
+field marshal
+field marshals
+fire commissioner
+fire commissioners
+general
+generals
+grain administrator
+grain administrators
+hammerer
+hammerers
+head advisor
+head advisors
+head butler
+head butlers
+head chamberlain
+head chamberlains
+head chef
+head chefs
+head counselor
+head counselors
+head cup-bearer
+head cup-bearers
+head executioner
+head executioners
+head housekeeper
+head housekeepers
+head keeper of the seal
+head keepers of the seal
+head treasurer
+head treasurers
+high callus
+high calluses
+high counselor
+high counselors
+high cup-bearer
+high cup-bearers
+high doctor
+high doctors
+high executioner
+high executioners
+high treasurer
+high treasurers
+holy 
+holy consideration
+holy ghost
+holy ghosts
+holy mastery
+holy oar
+holy oars
+holy shore
+holy shores
+holy skies
+holy sky
+holy snot
+holy snots
+holy spittle
+holy spittles
+holy yearling
+holy yearlings
+keeper of the seal
+keepers of the seal
+king
+king consort
+kings
+kings consort
+ladies
+lady
+law-giver
+law-givers
+leader
+leaders
+lieutenant
+lieutenants
+lord
+lord consort
+lords
+lords consort
+manager
+managers
+master
+master of beasts
+masters
+masters of beasts
+mayor
+mayors
+messenger
+messengers
+militia captain
+militia captains
+militia commander
+militia commanders
+monarch
+monarchs
+most exalted waste
+most exalted wastes
+outpost liaison
+outpost liaisons
+overlord
+overlords
+princess
+princesses
+queen
+queens
+ranger captain
+ranger captains
+recordkeeper
+recordkeepers
+ringleader
+ringleaders
+road official
+road officials
+royal chancellor
+royal chancellors
+royal chef
+royal chefs
+royal executioner
+royal executioners
+royal treasurer
+royal treasurers
+sacred 
+sacred breakfast
+sacred breakfasts
+sacred control
+sacred controls
+sacred drool
+sacred drools
+sacred future
+sacred hare
+sacred hares
+sacred shore
+sacred shores
+sacred teeth
+sacred tomb
+sacred tombs
+sacred tooth
+sheriff
+sheriffs
+steward
+stewards
+treasurer
+treasurers

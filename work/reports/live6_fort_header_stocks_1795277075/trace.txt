@@ -1,0 +1,751 @@
+trace: <hook> x,y j<just> sp<space> f<flag> L<layer> [source] <callers>; -> what was drawn and why
+trace 0 18,0 j0 sp0 f5 Ld2020 [Mengamas] <3fc6c1 8d66ab af4f47 8ff535 9009e9>
+  -> short at 18 [Менгамас] en8 ru8 full0 budget0 next-startNone rule 
+trace 0 18,1 j0 sp0 f5 Ld2020 [Lashdepth] <3fc7a9 8d66ab af4f47 8ff535 9009e9>
+  -> short at 18 [«Глубина плети»] en9 ru15 full0 budget0 next-startNone rule 
+trace 0 18,2 j0 sp0 f5 Ld2020 [Outpost] <3fc872 8d66ab af4f47 8ff535 9009e9>
+  -> short at 18 [Форпост] en7 ru7 full0 budget0 next-startNone rule d1 dict [Outpost]
+trace 0 38,0 j0 sp0 f5 Ld2020 [Pop] <3fcc03 8d66ab af4f47 8ff535 9009e9>
+trace 0 40,2 j0 sp0 f5 Ld2020 [7] <3fcc6e 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 43,2 j0 sp0 f5 Ld2020 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 46,2 j0 sp0 f5 Ld2020 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 49,2 j0 sp0 f5 Ld2020 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 52,2 j0 sp0 f5 Ld2020 [7] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 55,2 j0 sp0 f5 Ld2020 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 58,2 j0 sp0 f5 Ld2020 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 61,2 j0 sp0 f5 Ld2020 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 75,0 j0 sp0 f5 Ld2020 [Food] <3fd07b 8d66ab af4f47 8ff535 9009e9>
+  -> short at 75 [Еда] en4 ru3 full0 budget0 next-startNone rule d1 dict [Food]
+trace 0 76,2 j0 sp0 f5 Ld2020 [~50] <3fd752 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 81,0 j0 sp0 f5 Ld2020 [Drink] <3fd173 8d66ab af4f47 8ff535 9009e9>
+flush 1 pieces at 76,2 [~50]
+  -> short at 81 [Питьё] en5 ru5 full0 budget0 next-startNone rule d1 dict [Drink]
+trace 0 83,2 j0 sp0 f5 Ld2020 [~60] <3fd752 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 88,0 j0 sp0 f5 Ld2020 [Seeds] <3fd26b 8d66ab af4f47 8ff535 9009e9>
+flush 1 pieces at 83,2 [~60]
+  -> short at 88 [Семена] en5 ru6 full0 budget0 next-startNone rule d1 dict [Seeds]
+trace 0 90,2 j0 sp0 f5 Ld2020 [~30] <3fd752 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 96,0 j0 sp0 f5 Ld2020 [Meat] <3fd362 8d66ab af4f47 8ff535 9009e9>
+flush 1 pieces at 90,2 [~30]
+  -> short at 96 [Мясо] en4 ru4 full0 budget0 next-startNone rule d1 dict [Meat]
+trace 0 97,2 j0 sp0 f5 Ld2020 [~20] <3fd752 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 103,0 j0 sp0 f5 Ld2020 [Fish] <3fd459 8d66ab af4f47 8ff535 9009e9>
+flush 1 pieces at 97,2 [~20]
+  -> short at 103 [Рыба] en4 ru4 full0 budget0 next-startNone rule d1 dict [Fish]
+trace 0 104,2 j0 sp0 f5 Ld2020 [~20] <3fd752 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 109,0 j0 sp0 f5 Ld2020 [Plant] <3fd551 8d66ab af4f47 8ff535 9009e9>
+flush 1 pieces at 104,2 [~20]
+  -> short at 108 [Растения] en5 ru8 full0 budget0 next-startNone rule d1 dict [Plant]
+trace 0 111,2 j0 sp0 f5 Ld2020 [~20] <3fd752 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 116,0 j0 sp0 f5 Ld2020 [Other] <3fd649 8d66ab af4f47 8ff535 9009e9>
+flush 1 pieces at 111,2 [~20]
+  -> short at 116 [Иное] en5 ru4 full0 budget0 next-startNone rule d1 dict [Other]
+trace 0 117,2 j0 sp0 f5 Ld2020 [None] <3fd6a9 8d66ab af4f47 8ff535 9009e9>
+  -> short at 117 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 66,1 j0 sp0 f5 Ld2020 [Stocks] <3fd7cd 8d66ab af4f47 8ff535 9009e9>
+  -> short at 66 [Запасы] en6 ru6 full0 budget0 next-startNone rule d1 dict [Stocks]
+trace 0 129,0 j0 sp0 f5 Ld2020 [15th Granite] <3fd964 8d66ab af4f47 8ff535 9009e9>
+  -> short at 129 [15 гранита] en12 ru10 full0 budget0 next-startNone rule d1 pattern #19328 [{1}th Granite]
+trace 0 129,1 j0 sp0 f5 Ld2020 [Early Spring] <3fda4b 8d66ab af4f47 8ff535 9009e9>
+  -> short at 129 [Начало весны] en12 ru12 full0 budget0 next-startNone rule d1 pattern #20093 [Early Spring]
+trace 0 129,2 j0 sp0 f5 Ld2020 [Year 100] <3fdaa0 8d66ab af4f47 8ff535 9009e9>
+  -> short at 129 [Год 100] en8 ru7 full0 budget0 next-startNone rule d1 pattern #20105 [Year {1}]
+trace 0 164,16 j0 sp0 f5 Ld2020 [Elevation 1] <3fedc1 8d66ab af4f47 8ff535 9009e9>
+  -> short at 164 [Высота 1] en11 ru8 full0 budget0 next-startNone rule d1 pattern #16301 [Elevation {1}]
+trace 0 86,5 j0 sp0 f5 Ld2020 [Dense Dry needle grass] <402dea 8d66ab af4f47 8ff535 9009e9>
+  -> short at 86 [Густой сухой ковыль] en22 ru19 full0 budget0 next-startNone rule 
+trace 0 66,25 j176 sp0 f71bfbcb0 Ld2020 [Форпост] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 74,25 j176 sp0 f71bfbcb0 Ld2020 [дварфов.] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 83,25 j176 sp0 f71bfbcb0 Ld2020 [Вы] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 86,25 j176 sp0 f71bfbcb0 Ld2020 [прибыли.] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 95,25 j176 sp0 f71bfbcb0 Ld2020 [Путь] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 100,25 j176 sp0 f71bfbcb0 Ld2020 [из] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 103,25 j176 sp0 f71bfbcb0 Ld2020 [горных] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,26 j176 sp0 f71bfbcb0 Ld2020 [чертогов] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 75,26 j176 sp0 f71bfbcb0 Ld2020 [в] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 77,26 j176 sp0 f71bfbcb0 Ld2020 [суровую] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 85,26 j176 sp0 f71bfbcb0 Ld2020 [глушь] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 91,26 j176 sp0 f71bfbcb0 Ld2020 [позади,] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 99,26 j176 sp0 f71bfbcb0 Ld2020 [и] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 101,26 j176 sp0 f71bfbcb0 Ld2020 [ваш] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 105,26 j176 sp0 f71bfbcb0 Ld2020 [тяжёлый] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,27 j176 sp0 f71bfbcb0 Ld2020 [поход] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 72,27 j176 sp0 f71bfbcb0 Ld2020 [наконец] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 80,27 j176 sp0 f71bfbcb0 Ld2020 [окончен.] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 89,27 j176 sp0 f71bfbcb0 Ld2020 [Вашему] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 96,27 j176 sp0 f71bfbcb0 Ld2020 [отряду] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 103,27 j176 sp0 f71bfbcb0 Ld2020 [из] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 106,27 j176 sp0 f71bfbcb0 Ld2020 [семи] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,28 j176 sp0 f71bfbcb0 Ld2020 [дварфов] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 74,28 j176 sp0 f71bfbcb0 Ld2020 [предстоит] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 84,28 j176 sp0 f71bfbcb0 Ld2020 [основать] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,28 j176 sp0 f71bfbcb0 Ld2020 [форпост] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 101,28 j176 sp0 f71bfbcb0 Ld2020 [во] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 104,28 j176 sp0 f71bfbcb0 Ld2020 [славу] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 110,28 j176 sp0 f71bfbcb0 Ld2020 [всего] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,29 j176 sp0 f71bfbcb0 Ld2020 [народа] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 73,29 j176 sp0 f71bfbcb0 Ld2020 [Муткат] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 80,29 j176 sp0 f71bfbcb0 Ld2020 [Уббул.] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 65,24 j176 sp0 f71bfbcb0 Ld2020 [] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,31 j176 sp0 f71bfbcb0 Ld2020 [Припасов] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 75,31 j176 sp0 f71bfbcb0 Ld2020 [почти] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 81,31 j176 sp0 f71bfbcb0 Ld2020 [не] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 84,31 j176 sp0 f71bfbcb0 Ld2020 [осталось,] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 94,31 j176 sp0 f71bfbcb0 Ld2020 [но] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 97,31 j176 sp0 f71bfbcb0 Ld2020 [стойкий] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 105,31 j176 sp0 f71bfbcb0 Ld2020 [труд] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,32 j176 sp0 f71bfbcb0 Ld2020 [принесёт] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 75,32 j176 sp0 f71bfbcb0 Ld2020 [пропитание.] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 87,32 j176 sp0 f71bfbcb0 Ld2020 [Стрелой,] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 96,32 j176 sp0 f71bfbcb0 Ld2020 [плугом] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 103,32 j176 sp0 f71bfbcb0 Ld2020 [или] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 107,32 j176 sp0 f71bfbcb0 Ld2020 [крюком] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,33 j176 sp0 f71bfbcb0 Ld2020 [обеспечьте] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 77,33 j176 sp0 f71bfbcb0 Ld2020 [всем] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 82,33 j176 sp0 f71bfbcb0 Ld2020 [необходимым] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 94,33 j176 sp0 f71bfbcb0 Ld2020 [своих] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 100,33 j176 sp0 f71bfbcb0 Ld2020 [дварфов.] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 109,33 j176 sp0 f71bfbcb0 Ld2020 [Вы] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,34 j176 sp0 f71bfbcb0 Ld2020 [ждёте] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 72,34 j176 sp0 f71bfbcb0 Ld2020 [караван] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 80,34 j176 sp0 f71bfbcb0 Ld2020 [с] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 82,34 j176 sp0 f71bfbcb0 Ld2020 [припасами] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 92,34 j176 sp0 f71bfbcb0 Ld2020 [перед] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 98,34 j176 sp0 f71bfbcb0 Ld2020 [тем,] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 103,34 j176 sp0 f71bfbcb0 Ld2020 [как] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 107,34 j176 sp0 f71bfbcb0 Ld2020 [зима] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 112,34 j176 sp0 f71bfbcb0 Ld2020 [вас] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,35 j176 sp0 f71bfbcb0 Ld2020 [погребёт,] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 76,35 j176 sp0 f71bfbcb0 Ld2020 [но] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 79,35 j176 sp0 f71bfbcb0 Ld2020 [пока] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 84,35 j176 sp0 f71bfbcb0 Ld2020 [весна.] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 91,35 j176 sp0 f71bfbcb0 Ld2020 [Времени] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 99,35 j176 sp0 f71bfbcb0 Ld2020 [хватит,] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 107,35 j176 sp0 f71bfbcb0 Ld2020 [чтобы] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,36 j176 sp0 f71bfbcb0 Ld2020 [вырыть] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 73,36 j176 sp0 f71bfbcb0 Ld2020 [надёжное] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 82,36 j176 sp0 f71bfbcb0 Ld2020 [жильё,] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 89,36 j176 sp0 f71bfbcb0 Ld2020 [пока] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 94,36 j176 sp0 f71bfbcb0 Ld2020 [леопарды] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 103,36 j176 sp0 f71bfbcb0 Ld2020 [не] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,37 j176 sp0 f71bfbcb0 Ld2020 [проголодались.] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 65,24 j176 sp0 f71bfbcb0 Ld2020 [] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,39 j176 sp0 f71bfbcb0 Ld2020 [Здесь,] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 73,39 j176 sp0 f71bfbcb0 Ld2020 [в] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 75,39 j176 sp0 f71bfbcb0 Ld2020 [Менгамасе] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 85,39 j176 sp0 f71bfbcb0 Ld2020 [(«Глубина] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 95,39 j176 sp0 f71bfbcb0 Ld2020 [плети»),] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 104,39 j176 sp0 f71bfbcb0 Ld2020 [начинается] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,40 j176 sp0 f71bfbcb0 Ld2020 [новая] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 72,40 j176 sp0 f71bfbcb0 Ld2020 [глава] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 78,40 j176 sp0 f71bfbcb0 Ld2020 [истории] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 86,40 j176 sp0 f71bfbcb0 Ld2020 [дварфов.] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 95,40 j176 sp0 f71bfbcb0 Ld2020 [Вгрызайтесь] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 107,40 j176 sp0 f71bfbcb0 Ld2020 [в] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 109,40 j176 sp0 f71bfbcb0 Ld2020 [землю!] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 89,43 j112 sp0 f71bfbcb0 Ld2020 [Okay] <eba7c 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> short at 89 [Ок] en4 ru2 full0 budget0 next-startNone rule d1 dict [Okay]
+==== end of frame 1
+trace 0 18,0 j0 sp0 f5 Lf3490 [Mengamas] <3fc6c1 8d66ab af4f47 8ff535 9009e9>
+  -> short at 18 [Менгамас] en8 ru8 full0 budget0 next-startNone rule 
+trace 0 18,1 j0 sp0 f5 Lf3490 [Lashdepth] <3fc7a9 8d66ab af4f47 8ff535 9009e9>
+  -> short at 18 [«Глубина плети»] en9 ru15 full0 budget0 next-startNone rule 
+trace 0 18,2 j0 sp0 f5 Lf3490 [Outpost] <3fc872 8d66ab af4f47 8ff535 9009e9>
+  -> short at 18 [Форпост] en7 ru7 full0 budget0 next-startNone rule d1 dict [Outpost]
+trace 0 38,0 j0 sp0 f5 Lf3490 [Pop] <3fcc03 8d66ab af4f47 8ff535 9009e9>
+trace 0 40,2 j0 sp0 f5 Lf3490 [7] <3fcc6e 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 43,2 j0 sp0 f5 Lf3490 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 46,2 j0 sp0 f5 Lf3490 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 49,2 j0 sp0 f5 Lf3490 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 52,2 j0 sp0 f5 Lf3490 [7] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 55,2 j0 sp0 f5 Lf3490 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 58,2 j0 sp0 f5 Lf3490 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 61,2 j0 sp0 f5 Lf3490 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 75,0 j0 sp0 f5 Lf3490 [Food] <3fd07b 8d66ab af4f47 8ff535 9009e9>
+  -> short at 75 [Еда] en4 ru3 full0 budget0 next-startNone rule d1 dict [Food]
+trace 0 76,2 j0 sp0 f5 Lf3490 [~50] <3fd752 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 81,0 j0 sp0 f5 Lf3490 [Drink] <3fd173 8d66ab af4f47 8ff535 9009e9>
+flush 1 pieces at 76,2 [~50]
+  -> short at 81 [Питьё] en5 ru5 full0 budget0 next-startNone rule d1 dict [Drink]
+trace 0 83,2 j0 sp0 f5 Lf3490 [~60] <3fd752 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 88,0 j0 sp0 f5 Lf3490 [Seeds] <3fd26b 8d66ab af4f47 8ff535 9009e9>
+flush 1 pieces at 83,2 [~60]
+  -> short at 88 [Семена] en5 ru6 full0 budget0 next-startNone rule d1 dict [Seeds]
+trace 0 90,2 j0 sp0 f5 Lf3490 [~30] <3fd752 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 96,0 j0 sp0 f5 Lf3490 [Meat] <3fd362 8d66ab af4f47 8ff535 9009e9>
+flush 1 pieces at 90,2 [~30]
+  -> short at 96 [Мясо] en4 ru4 full0 budget0 next-startNone rule d1 dict [Meat]
+trace 0 97,2 j0 sp0 f5 Lf3490 [~20] <3fd752 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 103,0 j0 sp0 f5 Lf3490 [Fish] <3fd459 8d66ab af4f47 8ff535 9009e9>
+flush 1 pieces at 97,2 [~20]
+  -> short at 103 [Рыба] en4 ru4 full0 budget0 next-startNone rule d1 dict [Fish]
+trace 0 104,2 j0 sp0 f5 Lf3490 [~20] <3fd752 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 109,0 j0 sp0 f5 Lf3490 [Plant] <3fd551 8d66ab af4f47 8ff535 9009e9>
+flush 1 pieces at 104,2 [~20]
+  -> short at 108 [Растения] en5 ru8 full0 budget0 next-startNone rule d1 dict [Plant]
+trace 0 111,2 j0 sp0 f5 Lf3490 [~20] <3fd752 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 116,0 j0 sp0 f5 Lf3490 [Other] <3fd649 8d66ab af4f47 8ff535 9009e9>
+flush 1 pieces at 111,2 [~20]
+  -> short at 116 [Иное] en5 ru4 full0 budget0 next-startNone rule d1 dict [Other]
+trace 0 117,2 j0 sp0 f5 Lf3490 [None] <3fd6a9 8d66ab af4f47 8ff535 9009e9>
+  -> short at 117 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 66,1 j0 sp0 f5 Lf3490 [Stocks] <3fd7cd 8d66ab af4f47 8ff535 9009e9>
+  -> short at 66 [Запасы] en6 ru6 full0 budget0 next-startNone rule d1 dict [Stocks]
+trace 0 129,0 j0 sp0 f5 Lf3490 [15th Granite] <3fd964 8d66ab af4f47 8ff535 9009e9>
+  -> short at 129 [15 гранита] en12 ru10 full0 budget0 next-startNone rule d1 pattern #19328 [{1}th Granite]
+trace 0 129,1 j0 sp0 f5 Lf3490 [Early Spring] <3fda4b 8d66ab af4f47 8ff535 9009e9>
+  -> short at 129 [Начало весны] en12 ru12 full0 budget0 next-startNone rule d1 pattern #20093 [Early Spring]
+trace 0 129,2 j0 sp0 f5 Lf3490 [Year 100] <3fdaa0 8d66ab af4f47 8ff535 9009e9>
+  -> short at 129 [Год 100] en8 ru7 full0 budget0 next-startNone rule d1 pattern #20105 [Year {1}]
+trace 0 164,16 j0 sp0 f5 Lf3490 [Elevation 1] <3fedc1 8d66ab af4f47 8ff535 9009e9>
+  -> short at 164 [Высота 1] en11 ru8 full0 budget0 next-startNone rule d1 pattern #16301 [Elevation {1}]
+trace 0 86,5 j0 sp0 f5 Lf3490 [Dense Dry needle grass] <402dea 8d66ab af4f47 8ff535 9009e9>
+  -> short at 86 [Густой сухой ковыль] en22 ru19 full0 budget0 next-startNone rule 
+trace 0 66,25 j176 sp0 f71bfbcb0 Lf3490 [Форпост] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 74,25 j176 sp0 f71bfbcb0 Lf3490 [дварфов.] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 83,25 j176 sp0 f71bfbcb0 Lf3490 [Вы] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 86,25 j176 sp0 f71bfbcb0 Lf3490 [прибыли.] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 95,25 j176 sp0 f71bfbcb0 Lf3490 [Путь] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 100,25 j176 sp0 f71bfbcb0 Lf3490 [из] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 103,25 j176 sp0 f71bfbcb0 Lf3490 [горных] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,26 j176 sp0 f71bfbcb0 Lf3490 [чертогов] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 75,26 j176 sp0 f71bfbcb0 Lf3490 [в] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 77,26 j176 sp0 f71bfbcb0 Lf3490 [суровую] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 85,26 j176 sp0 f71bfbcb0 Lf3490 [глушь] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 91,26 j176 sp0 f71bfbcb0 Lf3490 [позади,] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 99,26 j176 sp0 f71bfbcb0 Lf3490 [и] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 101,26 j176 sp0 f71bfbcb0 Lf3490 [ваш] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 105,26 j176 sp0 f71bfbcb0 Lf3490 [тяжёлый] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,27 j176 sp0 f71bfbcb0 Lf3490 [поход] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 72,27 j176 sp0 f71bfbcb0 Lf3490 [наконец] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 80,27 j176 sp0 f71bfbcb0 Lf3490 [окончен.] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 89,27 j176 sp0 f71bfbcb0 Lf3490 [Вашему] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 96,27 j176 sp0 f71bfbcb0 Lf3490 [отряду] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 103,27 j176 sp0 f71bfbcb0 Lf3490 [из] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 106,27 j176 sp0 f71bfbcb0 Lf3490 [семи] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,28 j176 sp0 f71bfbcb0 Lf3490 [дварфов] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 74,28 j176 sp0 f71bfbcb0 Lf3490 [предстоит] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 84,28 j176 sp0 f71bfbcb0 Lf3490 [основать] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,28 j176 sp0 f71bfbcb0 Lf3490 [форпост] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 101,28 j176 sp0 f71bfbcb0 Lf3490 [во] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 104,28 j176 sp0 f71bfbcb0 Lf3490 [славу] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 110,28 j176 sp0 f71bfbcb0 Lf3490 [всего] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,29 j176 sp0 f71bfbcb0 Lf3490 [народа] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 73,29 j176 sp0 f71bfbcb0 Lf3490 [Муткат] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 80,29 j176 sp0 f71bfbcb0 Lf3490 [Уббул.] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 65,24 j176 sp0 f71bfbcb0 Lf3490 [] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,31 j176 sp0 f71bfbcb0 Lf3490 [Припасов] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 75,31 j176 sp0 f71bfbcb0 Lf3490 [почти] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 81,31 j176 sp0 f71bfbcb0 Lf3490 [не] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 84,31 j176 sp0 f71bfbcb0 Lf3490 [осталось,] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 94,31 j176 sp0 f71bfbcb0 Lf3490 [но] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 97,31 j176 sp0 f71bfbcb0 Lf3490 [стойкий] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 105,31 j176 sp0 f71bfbcb0 Lf3490 [труд] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,32 j176 sp0 f71bfbcb0 Lf3490 [принесёт] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 75,32 j176 sp0 f71bfbcb0 Lf3490 [пропитание.] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 87,32 j176 sp0 f71bfbcb0 Lf3490 [Стрелой,] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 96,32 j176 sp0 f71bfbcb0 Lf3490 [плугом] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 103,32 j176 sp0 f71bfbcb0 Lf3490 [или] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 107,32 j176 sp0 f71bfbcb0 Lf3490 [крюком] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,33 j176 sp0 f71bfbcb0 Lf3490 [обеспечьте] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 77,33 j176 sp0 f71bfbcb0 Lf3490 [всем] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 82,33 j176 sp0 f71bfbcb0 Lf3490 [необходимым] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 94,33 j176 sp0 f71bfbcb0 Lf3490 [своих] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 100,33 j176 sp0 f71bfbcb0 Lf3490 [дварфов.] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 109,33 j176 sp0 f71bfbcb0 Lf3490 [Вы] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,34 j176 sp0 f71bfbcb0 Lf3490 [ждёте] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 72,34 j176 sp0 f71bfbcb0 Lf3490 [караван] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 80,34 j176 sp0 f71bfbcb0 Lf3490 [с] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 82,34 j176 sp0 f71bfbcb0 Lf3490 [припасами] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 92,34 j176 sp0 f71bfbcb0 Lf3490 [перед] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 98,34 j176 sp0 f71bfbcb0 Lf3490 [тем,] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 103,34 j176 sp0 f71bfbcb0 Lf3490 [как] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 107,34 j176 sp0 f71bfbcb0 Lf3490 [зима] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 112,34 j176 sp0 f71bfbcb0 Lf3490 [вас] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,35 j176 sp0 f71bfbcb0 Lf3490 [погребёт,] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 76,35 j176 sp0 f71bfbcb0 Lf3490 [но] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 79,35 j176 sp0 f71bfbcb0 Lf3490 [пока] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 84,35 j176 sp0 f71bfbcb0 Lf3490 [весна.] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 91,35 j176 sp0 f71bfbcb0 Lf3490 [Времени] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 99,35 j176 sp0 f71bfbcb0 Lf3490 [хватит,] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 107,35 j176 sp0 f71bfbcb0 Lf3490 [чтобы] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,36 j176 sp0 f71bfbcb0 Lf3490 [вырыть] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 73,36 j176 sp0 f71bfbcb0 Lf3490 [надёжное] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 82,36 j176 sp0 f71bfbcb0 Lf3490 [жильё,] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 89,36 j176 sp0 f71bfbcb0 Lf3490 [пока] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 94,36 j176 sp0 f71bfbcb0 Lf3490 [леопарды] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 103,36 j176 sp0 f71bfbcb0 Lf3490 [не] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,37 j176 sp0 f71bfbcb0 Lf3490 [проголодались.] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 65,24 j176 sp0 f71bfbcb0 Lf3490 [] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,39 j176 sp0 f71bfbcb0 Lf3490 [Здесь,] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 73,39 j176 sp0 f71bfbcb0 Lf3490 [в] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 75,39 j176 sp0 f71bfbcb0 Lf3490 [Менгамасе] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 85,39 j176 sp0 f71bfbcb0 Lf3490 [(«Глубина] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 95,39 j176 sp0 f71bfbcb0 Lf3490 [плети»),] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 104,39 j176 sp0 f71bfbcb0 Lf3490 [начинается] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,40 j176 sp0 f71bfbcb0 Lf3490 [новая] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 72,40 j176 sp0 f71bfbcb0 Lf3490 [глава] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 78,40 j176 sp0 f71bfbcb0 Lf3490 [истории] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 86,40 j176 sp0 f71bfbcb0 Lf3490 [дварфов.] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 95,40 j176 sp0 f71bfbcb0 Lf3490 [Вгрызайтесь] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 107,40 j176 sp0 f71bfbcb0 Lf3490 [в] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 109,40 j176 sp0 f71bfbcb0 Lf3490 [землю!] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 89,43 j112 sp0 f71bfbcb0 Lf3490 [Okay] <eba7c 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> short at 89 [Ок] en4 ru2 full0 budget0 next-startNone rule d1 dict [Okay]
+==== end of frame 2
+trace 0 18,0 j0 sp0 f5 Ld2020 [Mengamas] <3fc6c1 8d66ab af4f47 8ff535 9009e9>
+  -> short at 18 [Менгамас] en8 ru8 full0 budget0 next-startNone rule 
+trace 0 18,1 j0 sp0 f5 Ld2020 [Lashdepth] <3fc7a9 8d66ab af4f47 8ff535 9009e9>
+  -> short at 18 [«Глубина плети»] en9 ru15 full0 budget0 next-startNone rule 
+trace 0 18,2 j0 sp0 f5 Ld2020 [Outpost] <3fc872 8d66ab af4f47 8ff535 9009e9>
+  -> short at 18 [Форпост] en7 ru7 full0 budget0 next-startNone rule d1 dict [Outpost]
+trace 0 38,0 j0 sp0 f5 Ld2020 [Pop] <3fcc03 8d66ab af4f47 8ff535 9009e9>
+trace 0 40,2 j0 sp0 f5 Ld2020 [7] <3fcc6e 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 43,2 j0 sp0 f5 Ld2020 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 46,2 j0 sp0 f5 Ld2020 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 49,2 j0 sp0 f5 Ld2020 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 52,2 j0 sp0 f5 Ld2020 [7] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 55,2 j0 sp0 f5 Ld2020 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 58,2 j0 sp0 f5 Ld2020 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 61,2 j0 sp0 f5 Ld2020 [0] <3fcfa5 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 75,0 j0 sp0 f5 Ld2020 [Food] <3fd07b 8d66ab af4f47 8ff535 9009e9>
+  -> short at 75 [Еда] en4 ru3 full0 budget0 next-startNone rule d1 dict [Food]
+trace 0 76,2 j0 sp0 f5 Ld2020 [~50] <3fd752 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 81,0 j0 sp0 f5 Ld2020 [Drink] <3fd173 8d66ab af4f47 8ff535 9009e9>
+flush 1 pieces at 76,2 [~50]
+  -> short at 81 [Питьё] en5 ru5 full0 budget0 next-startNone rule d1 dict [Drink]
+trace 0 83,2 j0 sp0 f5 Ld2020 [~60] <3fd752 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 88,0 j0 sp0 f5 Ld2020 [Seeds] <3fd26b 8d66ab af4f47 8ff535 9009e9>
+flush 1 pieces at 83,2 [~60]
+  -> short at 88 [Семена] en5 ru6 full0 budget0 next-startNone rule d1 dict [Seeds]
+trace 0 90,2 j0 sp0 f5 Ld2020 [~30] <3fd752 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 96,0 j0 sp0 f5 Ld2020 [Meat] <3fd362 8d66ab af4f47 8ff535 9009e9>
+flush 1 pieces at 90,2 [~30]
+  -> short at 96 [Мясо] en4 ru4 full0 budget0 next-startNone rule d1 dict [Meat]
+trace 0 97,2 j0 sp0 f5 Ld2020 [~20] <3fd752 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 103,0 j0 sp0 f5 Ld2020 [Fish] <3fd459 8d66ab af4f47 8ff535 9009e9>
+flush 1 pieces at 97,2 [~20]
+  -> short at 103 [Рыба] en4 ru4 full0 budget0 next-startNone rule d1 dict [Fish]
+trace 0 104,2 j0 sp0 f5 Ld2020 [~20] <3fd752 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 109,0 j0 sp0 f5 Ld2020 [Plant] <3fd551 8d66ab af4f47 8ff535 9009e9>
+flush 1 pieces at 104,2 [~20]
+  -> short at 108 [Растения] en5 ru8 full0 budget0 next-startNone rule d1 dict [Plant]
+trace 0 111,2 j0 sp0 f5 Ld2020 [~20] <3fd752 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 116,0 j0 sp0 f5 Ld2020 [Other] <3fd649 8d66ab af4f47 8ff535 9009e9>
+flush 1 pieces at 111,2 [~20]
+  -> short at 116 [Иное] en5 ru4 full0 budget0 next-startNone rule d1 dict [Other]
+trace 0 117,2 j0 sp0 f5 Ld2020 [None] <3fd6a9 8d66ab af4f47 8ff535 9009e9>
+  -> short at 117 [Нет] en4 ru3 full0 budget0 next-startNone rule d1 dict [None]
+trace 0 66,1 j0 sp0 f5 Ld2020 [Stocks] <3fd7cd 8d66ab af4f47 8ff535 9009e9>
+  -> short at 66 [Запасы] en6 ru6 full0 budget0 next-startNone rule d1 dict [Stocks]
+trace 0 129,0 j0 sp0 f5 Ld2020 [15th Granite] <3fd964 8d66ab af4f47 8ff535 9009e9>
+  -> short at 129 [15 гранита] en12 ru10 full0 budget0 next-startNone rule d1 pattern #19328 [{1}th Granite]
+trace 0 129,1 j0 sp0 f5 Ld2020 [Early Spring] <3fda4b 8d66ab af4f47 8ff535 9009e9>
+  -> short at 129 [Начало весны] en12 ru12 full0 budget0 next-startNone rule d1 pattern #20093 [Early Spring]
+trace 0 129,2 j0 sp0 f5 Ld2020 [Year 100] <3fdaa0 8d66ab af4f47 8ff535 9009e9>
+  -> short at 129 [Год 100] en8 ru7 full0 budget0 next-startNone rule d1 pattern #20105 [Year {1}]
+trace 0 164,16 j0 sp0 f5 Ld2020 [Elevation 1] <3fedc1 8d66ab af4f47 8ff535 9009e9>
+  -> short at 164 [Высота 1] en11 ru8 full0 budget0 next-startNone rule d1 pattern #16301 [Elevation {1}]
+trace 0 86,5 j0 sp0 f5 Ld2020 [Dense Dry needle grass] <402dea 8d66ab af4f47 8ff535 9009e9>
+  -> short at 86 [Густой сухой ковыль] en22 ru19 full0 budget0 next-startNone rule 
+trace 0 66,25 j176 sp0 f71bfbcb0 Ld2020 [Форпост] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 74,25 j176 sp0 f71bfbcb0 Ld2020 [дварфов.] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 83,25 j176 sp0 f71bfbcb0 Ld2020 [Вы] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 86,25 j176 sp0 f71bfbcb0 Ld2020 [прибыли.] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 95,25 j176 sp0 f71bfbcb0 Ld2020 [Путь] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 100,25 j176 sp0 f71bfbcb0 Ld2020 [из] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 103,25 j176 sp0 f71bfbcb0 Ld2020 [горных] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,26 j176 sp0 f71bfbcb0 Ld2020 [чертогов] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 75,26 j176 sp0 f71bfbcb0 Ld2020 [в] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 77,26 j176 sp0 f71bfbcb0 Ld2020 [суровую] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 85,26 j176 sp0 f71bfbcb0 Ld2020 [глушь] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 91,26 j176 sp0 f71bfbcb0 Ld2020 [позади,] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 99,26 j176 sp0 f71bfbcb0 Ld2020 [и] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 101,26 j176 sp0 f71bfbcb0 Ld2020 [ваш] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 105,26 j176 sp0 f71bfbcb0 Ld2020 [тяжёлый] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,27 j176 sp0 f71bfbcb0 Ld2020 [поход] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 72,27 j176 sp0 f71bfbcb0 Ld2020 [наконец] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 80,27 j176 sp0 f71bfbcb0 Ld2020 [окончен.] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 89,27 j176 sp0 f71bfbcb0 Ld2020 [Вашему] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 96,27 j176 sp0 f71bfbcb0 Ld2020 [отряду] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 103,27 j176 sp0 f71bfbcb0 Ld2020 [из] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 106,27 j176 sp0 f71bfbcb0 Ld2020 [семи] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,28 j176 sp0 f71bfbcb0 Ld2020 [дварфов] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 74,28 j176 sp0 f71bfbcb0 Ld2020 [предстоит] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 84,28 j176 sp0 f71bfbcb0 Ld2020 [основать] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 93,28 j176 sp0 f71bfbcb0 Ld2020 [форпост] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 101,28 j176 sp0 f71bfbcb0 Ld2020 [во] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 104,28 j176 sp0 f71bfbcb0 Ld2020 [славу] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 110,28 j176 sp0 f71bfbcb0 Ld2020 [всего] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,29 j176 sp0 f71bfbcb0 Ld2020 [народа] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 73,29 j176 sp0 f71bfbcb0 Ld2020 [Муткат] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 80,29 j176 sp0 f71bfbcb0 Ld2020 [Уббул.] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 65,24 j176 sp0 f71bfbcb0 Ld2020 [] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,31 j176 sp0 f71bfbcb0 Ld2020 [Припасов] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 75,31 j176 sp0 f71bfbcb0 Ld2020 [почти] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 81,31 j176 sp0 f71bfbcb0 Ld2020 [не] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 84,31 j176 sp0 f71bfbcb0 Ld2020 [осталось,] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 94,31 j176 sp0 f71bfbcb0 Ld2020 [но] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 97,31 j176 sp0 f71bfbcb0 Ld2020 [стойкий] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 105,31 j176 sp0 f71bfbcb0 Ld2020 [труд] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,32 j176 sp0 f71bfbcb0 Ld2020 [принесёт] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 75,32 j176 sp0 f71bfbcb0 Ld2020 [пропитание.] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 87,32 j176 sp0 f71bfbcb0 Ld2020 [Стрелой,] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 96,32 j176 sp0 f71bfbcb0 Ld2020 [плугом] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 103,32 j176 sp0 f71bfbcb0 Ld2020 [или] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 107,32 j176 sp0 f71bfbcb0 Ld2020 [крюком] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,33 j176 sp0 f71bfbcb0 Ld2020 [обеспечьте] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 77,33 j176 sp0 f71bfbcb0 Ld2020 [всем] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 82,33 j176 sp0 f71bfbcb0 Ld2020 [необходимым] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 94,33 j176 sp0 f71bfbcb0 Ld2020 [своих] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 100,33 j176 sp0 f71bfbcb0 Ld2020 [дварфов.] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 109,33 j176 sp0 f71bfbcb0 Ld2020 [Вы] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,34 j176 sp0 f71bfbcb0 Ld2020 [ждёте] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 72,34 j176 sp0 f71bfbcb0 Ld2020 [караван] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 80,34 j176 sp0 f71bfbcb0 Ld2020 [с] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 82,34 j176 sp0 f71bfbcb0 Ld2020 [припасами] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 92,34 j176 sp0 f71bfbcb0 Ld2020 [перед] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 98,34 j176 sp0 f71bfbcb0 Ld2020 [тем,] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 103,34 j176 sp0 f71bfbcb0 Ld2020 [как] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 107,34 j176 sp0 f71bfbcb0 Ld2020 [зима] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 112,34 j176 sp0 f71bfbcb0 Ld2020 [вас] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,35 j176 sp0 f71bfbcb0 Ld2020 [погребёт,] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 76,35 j176 sp0 f71bfbcb0 Ld2020 [но] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 79,35 j176 sp0 f71bfbcb0 Ld2020 [пока] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 84,35 j176 sp0 f71bfbcb0 Ld2020 [весна.] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 91,35 j176 sp0 f71bfbcb0 Ld2020 [Времени] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 99,35 j176 sp0 f71bfbcb0 Ld2020 [хватит,] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 107,35 j176 sp0 f71bfbcb0 Ld2020 [чтобы] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,36 j176 sp0 f71bfbcb0 Ld2020 [вырыть] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 73,36 j176 sp0 f71bfbcb0 Ld2020 [надёжное] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 82,36 j176 sp0 f71bfbcb0 Ld2020 [жильё,] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 89,36 j176 sp0 f71bfbcb0 Ld2020 [пока] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 94,36 j176 sp0 f71bfbcb0 Ld2020 [леопарды] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 103,36 j176 sp0 f71bfbcb0 Ld2020 [не] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,37 j176 sp0 f71bfbcb0 Ld2020 [проголодались.] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 65,24 j176 sp0 f71bfbcb0 Ld2020 [] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,39 j176 sp0 f71bfbcb0 Ld2020 [Здесь,] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 73,39 j176 sp0 f71bfbcb0 Ld2020 [в] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 75,39 j176 sp0 f71bfbcb0 Ld2020 [Менгамасе] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 85,39 j176 sp0 f71bfbcb0 Ld2020 [(«Глубина] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 95,39 j176 sp0 f71bfbcb0 Ld2020 [плети»),] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 104,39 j176 sp0 f71bfbcb0 Ld2020 [начинается] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 66,40 j176 sp0 f71bfbcb0 Ld2020 [новая] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 72,40 j176 sp0 f71bfbcb0 Ld2020 [глава] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 78,40 j176 sp0 f71bfbcb0 Ld2020 [истории] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 86,40 j176 sp0 f71bfbcb0 Ld2020 [дварфов.] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 95,40 j176 sp0 f71bfbcb0 Ld2020 [Вгрызайтесь] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 107,40 j176 sp0 f71bfbcb0 Ld2020 [в] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 109,40 j176 sp0 f71bfbcb0 Ld2020 [землю!] <eb7a1 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 89,43 j112 sp0 f71bfbcb0 Ld2020 [Okay] <eba7c 404b62 8d66ab af4f47 8ff535 9009e9>
+  -> short at 89 [Ок] en4 ru2 full0 budget0 next-startNone rule d1 dict [Okay]
+==== end of frame 3

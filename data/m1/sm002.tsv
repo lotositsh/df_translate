@@ -1,0 +1,120 @@
+You can right click to close [C:5:0:1]Woodcutting[C:7:0:0] mode.  Right clicking closes most menus.	Правый щелчок закрывает режим [C:5:0:1]Рубка[C:7:0:0]. Он закрывает и большинство меню.				
+[C:6:0:1]Drowsy	[C:6:0:1]Сонно				[C:6:0:1]Сонливость
+room with a [C:6:0:0]Door[C:7:0:0] and use the [C:5:0:1]Zones[C:7:0:0] menu to assign an official [C:3:0:0]Bedroom[C:7:0:0] for each resident.			frag	starts lowercase, mid-sentence	
+Note that you can obtain aboveground [C:6:0:1]Seeds[C:7:0:0] from trade or by eating gathered [C:6:0:1]Plants[C:7:0:0], but aboveground farming exposes your [C:2:0:0]Planters[C:7:0:0] to dangers and the elements.	[C:6:0:1]Семена[C:7:0:0] с поверхности можно получить торговлей или съев собранные [C:6:0:1]растения[C:7:0:0], но наземное земледелие подвергает [C:2:0:0]посадчиков[C:7:0:0] опасностям и стихиям.				
+[C:7:0:0]No health problems	[C:7:0:0]Здоровье в норме				[C:7:0:0]Нет проблем со здоровьем
+[C:1:0:1]Related Entities[C:7:0:0][B]	[C:1:0:1]Связанные группы[C:7:0:0][B]				
+With a subterranean soil floor exposed, you can place an underground [C:6:0:0]Farmplot[C:7:0:0]. 	Открыв подземную почву, можно разместить подземную [C:6:0:0]грядку[C:7:0:0]. 				
+[C:4:0:1].Cut apart	[C:4:0:1].Разрез				[C:4:0:1].Рассечение
+Tasks are restricted by setting their work detail to [C:5:0:1]"Only selected do this"[C:7:0:0].	Задания ограничиваются настройкой наряда [C:5:0:1]«Только выбранные»[C:7:0:0].				
+[C:6:0:0].Minor freezing	[C:6:0:0].Лёгкий холод				[C:6:0:0].Лёгкое обморожение
+[C:VAR:MEETING:ACTOR][VAR:NATIVENAME:MEETING:ACTOR]: There is much to share...  (Information added to Civilizations/World Info)	[C:VAR:MEETING:ACTOR][VAR:NATIVENAME:MEETING:ACTOR]: Нам есть чем поделиться... (Сведения добавлены в Цивилизации/Мир)				
+[C:5:0:1]Beds[C:7:0:0] are found in the [C:5:0:1]Furniture[C:7:0:0] category.  Unlike [C:6:0:0]Workshops[C:7:0:0], [C:6:0:0]Beds[C:7:0:0] must be placed underground.	[C:5:0:1]Кровати[C:7:0:0] находятся в категории [C:5:0:1]Мебель[C:7:0:0]. В отличие от [C:6:0:0]мастерских[C:7:0:0], [C:6:0:0]кровати[C:7:0:0] ставятся под землёй.				
+[C:4:0:1].Smashed apart	[C:4:0:1].Раздробление				
+[C:7:0:1]Labor[C:7:0:0]	[C:7:0:1]Труд[C:7:0:0]			glossary: width, Работа is 1 cell too long	[C:7:0:1]Работа[C:7:0:0]
+Your industrious citizens will perform any task added to the [C:6:0:0]Workshop[C:7:0:0].  	Усердные жители выполнят любое задание, добавленное в [C:6:0:0]мастерскую[C:7:0:0].  				
+[C:2:0:1]Nauseous	[C:2:0:1]Тошнота				
+[C:5:0:1]Pale	[C:5:0:1]Бледность				
+found at [C:5:0:1]Workshops[C:7:0:0] -> [C:5:0:1]Furnaces[C:7:0:0] -> [C:5:0:1]Wood Furnace[C:7:0:0]. 			frag	starts lowercase, mid-sentence	
+[C:7:0:1:]Received 	[C:7:0:1:]Получено 				
+[C:3:0:1]Dizzy	[C:3:0:1]Головокружение				
+the [C:6:0:0]Stoneworker's Shop[C:7:0:0] and the [C:6:0:0]Metalsmith's Forge[C:7:0:0].  [C:6:0:1]Bags[C:7:0:0] are created at the [C:6:0:0]Clothier's Shop[C:7:0:0] or the [C:6:0:0]Leatherworks[C:7:0:0].			frag	starts lowercase, mid-sentence	
+% respectively.  [C:4:0:1]This export agreement only applies to trades next year, not with any merchants currently present.			frag	starts with % placeholder, mid-sentence	
+[C:7:0:1]Hospitals[C:7:0:0]	[C:7:0:1]Больницы[C:7:0:0]				
+[C:7:0:1].Partially impaired function	[C:7:0:1].Функция частично нарушена				
+There's some food on the embark [C:6:0:0]Wagon[C:7:0:0], and you can trade for food, but you can also grow your own. 	На [C:6:0:0]повозке[C:7:0:0] высадки есть еда, её можно выменять или вырастить. 				
+[C:VAR:MEETING:ACTOR][VAR:NATIVENAME:MEETING:ACTOR]: Let's discuss what we are willing to offer for your 			frag	ends mid-sentence	
+[C:VAR:MEETING:ACTOR][VAR:NATIVENAME:MEETING:ACTOR]: It's such a pleasant place you've carved out for yourselves...	[C:VAR:MEETING:ACTOR][VAR:NATIVENAME:MEETING:ACTOR]: Какое приятное место вы устроили себе...				
+[C:6:0:1]Buckets[C:7:0:0] (with a source of water), [C:6:0:1]Thread[C:7:0:0] for sutures, and [C:6:0:1]Cloth[C:7:0:0] for bandages. 	[C:6:0:1]Вёдра[C:7:0:0] (с источником воды), [C:6:0:1]нити[C:7:0:0] для швов и [C:6:0:1]ткань[C:7:0:0] для повязок. 				
+[C:1:0:0]Drowsy	[C:1:0:0]Сонно				[C:1:0:0]Сонливость
+If you have found magma you can build a [C:6:0:0]Magma Smelter[C:7:0:0] directly over it, otherwise you need [C:6:0:1]Fuel[C:7:0:0]. 	Найдя магму, можно построить [C:6:0:0]магмовую плавильню[C:7:0:0] прямо над ней, иначе нужно [C:6:0:1]топливо[C:7:0:0]. 				
+[C:3:0:0]Zones[C:7:0:0] are areas you designate where your citizens will work, socialize, rest, or perform specific duties. 	[C:3:0:0]Зоны[C:7:0:0] - области, где жители будут работать, общаться, отдыхать или нести службу. 				
+[C:5:0:1].Butchered	[C:5:0:1].Разделка				
+[C:3:0:1]Cleaned	[C:3:0:1]Чисто				
+[C:7:0:0]Vision somewhat impaired	[C:7:0:0]Зрение слегка ослаблено				
+[C:3:0:1].Slight numbness	[C:3:0:1].Лёгкое онемение				
+Your unfortunate citizens are taken to the [C:1:0:1]Hospital[C:7:0:0] when injured.  There they will rest and given water until 			frag	ends mid-sentence	
+[C:4:0:1]Autumn	[C:4:0:1]Осень				
+There are several kinds of [C:3:0:0]Zones[C:7:0:0], which you can see in the panel on the left.	Есть несколько видов [C:3:0:0]зон[C:7:0:0], они видны в панели слева.				
+[C:7:0:1].Moderate pain	[C:7:0:1].Средняя боль				[C:7:0:1].Умеренная боль
+you want to dump using the [C:5:0:1]Dump Designation[C:7:0:0] tool.			frag	starts lowercase, mid-sentence	
+[C:VAR:MEETING:ACTOR][VAR:NATIVENAME:MEETING:ACTOR]:  On behalf of the Merchants' Guild, let me extend greetings to your people.  There is much to discuss.	[C:VAR:MEETING:ACTOR][VAR:NATIVENAME:MEETING:ACTOR]: От имени Гильдии купцов приветствую ваш народ. Нам многое нужно обсудить.				
+From the [C:5:0:1]Library Info Menu[C:7:0:0] you can assign [C:5:0:0]Scholars[C:7:0:0] who discuss their interests with the inhabitants, 			frag	starts lowercase, ends mid-sentence	
+ (militant worshippers)[R]	 (боевые верующие)[R]				 (воинствующие верующие)[R]
+If your [C:6:0:0]Refuse Stockpile[C:7:0:0] starts to fill up you can create a [C:3:0:0]Dump Zone[C:7:0:0]. 	Когда [C:6:0:0]склад мусора[C:7:0:0] заполняется, создайте [C:3:0:0]зону свалки[C:7:0:0]. 				
+Here you can see every [C:6:0:1]Item[C:7:0:0] in the fortress. 	Здесь виден каждый [C:6:0:1]предмет[C:7:0:0] в крепости. 				
+When unpaused, a worker should now build the [C:6:0:0]Workshop[C:7:0:0].	Если снять паузу, рабочий построит [C:6:0:0]мастерскую[C:7:0:0].				
+[C:VAR:MEETING:ACTOR][VAR:NATIVENAME:MEETING:ACTOR]: You continue to impress!  I have come empowered to elevate this land in the eyes of our realm.	[C:VAR:MEETING:ACTOR][VAR:NATIVENAME:MEETING:ACTOR]: Вы продолжаете впечатлять! Мне поручено возвысить эту землю в глазах нашего государства.				
+[C:7:0:1]Motor nerve damage	[C:7:0:1]Травма мотонерва				[C:7:0:1]Повреждение двигательного нерва
+Do this by selecting the building in [C:5:0:1]Workshops[C:7:0:0] -> [C:5:0:1]Farming[C:7:0:0] -> [C:5:0:1]Butcher[C:7:0:0]. 	Для этого выберите здание: [C:5:0:1]Мастерские[C:7:0:0] -> [C:5:0:1]Земледелие[C:7:0:0] -> [C:5:0:1]Разделочная[C:7:0:0]. 				
+[C:6:0:1]Slight pain	[C:6:0:1]Лёгкая боль				
+You can make a [C:3:0:1]Station[C:7:0:0] order to have your squad stand in that position.  You can create a [C:3:0:1]Patrol Route[C:7:0:0] 			frag	ends mid-sentence	
+[C:7:0:1]Diagnosis required	[C:7:0:1]Нужна диагностика				
+[C:7:0:0]Winded	[C:7:0:0]Одышка				
+The [C:3:0:0]Zone[C:7:0:0] you select must contain a [C:6:0:0]Chair[C:7:0:0], or you can paint a [C:3:0:0]Zone[C:7:0:0] and place a [C:6:0:0]Chair[C:7:0:0] later. 	Выбранная [C:3:0:0]зона[C:7:0:0] должна содержать [C:6:0:0]стул[C:7:0:0], или разметьте [C:3:0:0]зону[C:7:0:0] и поставьте [C:6:0:0]стул[C:7:0:0] позже. 				
+from the [C:5:0:1]Nobles and administrators[C:7:0:0] menu. 			frag	starts lowercase, mid-sentence	
+The inhabitants also like to drink from [C:6:0:1]Goblets[C:7:0:0], [C:6:0:1]Cups[C:7:0:0], or [C:6:0:1]Mugs[C:7:0:0].  These must be stored in [C:6:0:0]Chests[C:7:0:0] or 			frag	ends mid-sentence	
+You will need to appoint a [C:5:0:0]			frag	ends mid-sentence, tag open	
+Some essential tasks must be assigned from the [C:5:0:1]Labor[C:7:0:0] menu. 	Важные задания назначаются в меню [C:5:0:1]Работа[C:7:0:0]. 				
+[C:7:0:0]No wounds	[C:7:0:0]Нет ран				
+Remember to assign the [C:5:0:0]Administrator[C:7:0:0] to the [C:3:0:0]Office[C:7:0:0].	Не забудьте назначить [C:5:0:0]администратора[C:7:0:0] в [C:3:0:0]кабинет[C:7:0:0].				
+[B]where 			frag	mid-sentence fragment	
+from the [C:5:0:1]Zones[C:7:0:0] menu. Otherwise your citizens will continue to gather by the [C:6:0:0]Wagon[C:7:0:0] outside.			frag	starts lowercase, mid-sentence	
+[C:6:0:1].Needs setting	[C:6:0:1].Нужна вправка				
+Consider that most [C:6:0:0]Workshops[C:7:0:0] are 3x3 squares.  Mining through the stone layers further down may take longer, 			frag	ends mid-sentence	
+until your [C:5:0:0]Broker[C:7:0:0] or another resident arrives at the depot.			frag	starts lowercase, mid-sentence	
+There are also predesigned traps, such as [C:6:0:0]Weapon[C:7:0:0], [C:6:0:0]Cage[C:7:0:0], and [C:6:0:0]Stone-Fall Traps[C:7:0:0]. 	Есть и готовые ловушки: [C:6:0:0]с оружием[C:7:0:0], [C:6:0:0]с клеткой[C:7:0:0] и [C:6:0:0]обвальные[C:7:0:0]. 				
+[C:6:0:1]Furniture[C:7:0:0] created at the [C:6:0:0]Carpenter's Workshop[C:7:0:0] usually takes one [C:6:0:1]Wood[C:7:0:0] to build.  Add a task and make a [C:6:0:1]Bed[C:7:0:0].  	[C:6:0:1]Мебель[C:7:0:0] из [C:6:0:0]столярной мастерской[C:7:0:0] обычно требует одно [C:6:0:1]бревно[C:7:0:0]. Добавьте задание и сделайте [C:6:0:1]кровать[C:7:0:0].  				
+You can also create work orders at specific [C:6:0:0]Workshops[C:7:0:0] from their building sheet. 	Заказы можно создавать и в конкретных [C:6:0:0]мастерских[C:7:0:0], в окне здания. 				
+The [C:3:0:1]Judge of Intent[C:7:0:0] skill can help you keep tabs on the other speaker's mood.  The people you are conversing with 			frag	ends mid-sentence	
+[C:2:0:1].Spilled	[C:2:0:1].Утечка				
+[C:3:0:1].Partial paralysis	[C:3:0:1].Частичный паралич				
+There are five types of [C:1:0:1]Locations[C:7:0:0], which we'll go over in turn.	Есть пять видов [C:1:0:1]мест[C:7:0:0], рассмотрим их по порядку.				
+[C:4:0:1]Very drowsy	[C:4:0:1]Очень сонно				[C:4:0:1]Сильная сонливость
+[C:5:0:1]Dehydrated	[C:5:0:1]Жажда				[C:5:0:1]Обезвоживание
+[C:7:0:0]No medical history	[C:7:0:0]Нет анамнеза				
+[C:6:0:0].Serious melting	[C:6:0:0].Тяжёлый оплав				[C:6:0:0].Тяжёлое плавление
+You may switch to other forms of [C:6:0:1]Fuel[C:7:0:0] later, such as [C:6:0:1]Coal[C:7:0:0], but you will usually 			frag	ends mid-sentence	
+Click on a [C:2:0:0]Resident[C:7:0:0] to see their needs, inventory, thoughts, relations, and more. 	Щёлкните по [C:2:0:0]жильцу[C:7:0:0], чтобы увидеть потребности, вещи, мысли, связи и не только. 				
+[C:6:0:1].Torn ligament	[C:6:0:1].Разрыв связки				
+[C:4:0:1]Slight fever	[C:4:0:1]Слабый жар				[C:4:0:1]Лёгкая лихорадка
+[C:4:0:1].Smashed open	[C:4:0:1].Пролом				
+From the [C:5:0:1]Tavern Info Menu[C:7:0:0] you can choose to assign [C:5:0:0]Performers[C:7:0:0] or a [C:5:0:0]Tavern Keeper[C:7:0:0] who will serve the 			frag	ends mid-sentence	
+Later you can assign [C:5:0:0]Doctors[C:7:0:0] to specific roles such as the [C:5:0:0]Diagnostician[C:7:0:0]. 	Позже можно назначить [C:5:0:0]врачей[C:7:0:0] на роли, например [C:5:0:0]диагноста[C:7:0:0]. 				
+[C:6:0:1]Ability to stand somewhat impaired	[C:6:0:1]Способность стоять слегка нарушена				
+When the caravan arrives at the [C:6:0:0]Trade Depot[C:7:0:0], you must click on the depot and select [C:5:0:1]"Bring Goods to Depot"[C:7:0:0]. 	Когда караван прибудет к [C:6:0:0]торговому посту[C:7:0:0], щёлкните по нему и выберите [C:5:0:1]«Привезти товары»[C:7:0:0]. 				
+[C:6:0:0].Moderate burn	[C:6:0:0].Средний ожог				[C:6:0:0].Умеренный ожог
+[C:6:0:1]Skins[C:7:0:0] can be obtained by butchering [C:2:0:0]Livestock[C:7:0:0] at the [C:6:0:0]Butcher's Shop[C:7:0:0]. 	[C:6:0:1]Шкуры[C:7:0:0] можно получить, разделывая [C:2:0:0]скот[C:7:0:0] в [C:6:0:0]разделочной[C:7:0:0]. 				
+Some injuries require [C:6:0:1]Splints[C:7:0:0], or [C:6:0:1]Gypsum Plaster Powder[C:7:0:0] for [C:6:0:1]Orthopedic Casts[C:7:0:0].  [C:6:0:1]Soap[C:7:0:0] is necessary to prevent infection. 	Для некоторых травм нужны [C:6:0:1]шины[C:7:0:0] или [C:6:0:1]гипсовый порошок[C:7:0:0] для [C:6:0:1]гипсовых повязок[C:7:0:0]. [C:6:0:1]Мыло[C:7:0:0] нужно против инфекций. 				
+Let's make a safe place to work.  Select [C:5:0:1]Regular Mining[C:7:0:0] mode, to the left of [C:5:0:1]Stair Mining[C:7:0:0] mode.	Сделаем безопасное место. Выберите режим [C:5:0:1]Обычная добыча[C:7:0:0], слева от режима [C:5:0:1]Добыча лестниц[C:7:0:0].				
+To trade with the autumn caravan, you must build a [C:6:0:0]Trade Depot[C:7:0:0] from the [C:5:0:1]Build[C:7:0:0] menu.	Для торговли с осенним караваном постройте [C:6:0:0]торговый пост[C:7:0:0] в меню [C:5:0:1]Построить[C:7:0:0].				
+ [C:VAR:MEETING:ACTOR]is expected, and if you are able to provide some, the caravan will offer 			frag	starts mid-sentence, VAR in the middle	
+[C:7:0:1].Sensory nerve severed	[C:7:0:1].Перерезан нерв чувств				
+[C:6:0:0].Moderate freezing	[C:6:0:0].Средний холод				[C:6:0:0].Умеренное обморожение
+[C:7:0:0] from the [C:5:0:1]Nobles and administrators[C:7:0:0] menu. 			frag	starts lowercase, mid-sentence	
+Remember, your workers do not eat raw fish!  You must build a [C:6:0:0]Fishery[C:7:0:0] to prepare them. 	Помните: рабочие не едят сырую рыбу! Чтобы готовить её, постройте [C:6:0:0]рыбную мастерскую[C:7:0:0]. 				
+to place your pile.  [C:6:0:0]Stockpiles[C:7:0:0] can be placed both on the surface and underground.  			frag	starts lowercase, mid-sentence	
+[B]The rhythm system is fundamentally polymetric.  There are always multiple rhythm lines, and the beats are always played together, even if one rhythm line completes (and then repeats) before the other is finished.  The rhythm lines are thought of as one, without a primary-subordinate relationship, though individual lines can be named.  	[B]Ритмическая система по сути полиметрична. Ритмических линий всегда несколько, и доли всегда звучат вместе, даже если одна линия кончается (и повторяется) раньше другой. Линии считаются единым целым, без главной и подчинённых, хотя отдельным линиям можно давать имена.  			glossary: thought of is an idiom, not the noun	
+Unknown creature[R]	Некое существо[R]				
+[C:6:0:1].Bruised ligament	[C:6:0:1].Ушиб связки				
+[C:6:0:0].Minor boiling	[C:6:0:0].Лёгкая варка				[C:6:0:0].Лёгкое ошпаривание
+Later you can consider making a [C:3:0:0]Meeting Area[C:7:0:0] 			frag	ends mid-sentence	
+[C:6:0:0]Stockpiles[C:7:0:0] are placed with the [C:5:0:1]Stockpile[C:7:0:0] button (highlighted.)  Click it now.	[C:6:0:0]Склады[C:7:0:0] ставятся кнопкой [C:5:0:1]Склад[C:7:0:0] (выделена). Нажмите её сейчас.				
+[C:VAR:MEETING:ACTOR][VAR:NATIVENAME:MEETING:ACTOR]: Peace is calling out to us.  How do you respond?	[C:VAR:MEETING:ACTOR][VAR:NATIVENAME:MEETING:ACTOR]: Нас зовёт мирная жизнь. Каков ваш ответ?				
+Most [C:6:0:0]Workshops[C:7:0:0] require building material, such as [C:6:0:1]Wood[C:7:0:0] or [C:6:0:1]Boulders[C:7:0:0].  	Большинству [C:6:0:0]мастерских[C:7:0:0] нужны [C:6:0:1]дерево[C:7:0:0] или [C:6:0:1]валуны[C:7:0:0].  			glossary: building material is not a building	
+[C:5:0:1].Advanced rot	[C:5:0:1].Гниль				[C:5:0:1].Глубокое гниение
+You can then build [C:6:0:0]Walls[C:7:0:0] around the stairs until the leaking water is blocked off. 	Затем вокруг лестницы можно построить [C:6:0:0]стены[C:7:0:0], пока вода не будет перекрыта. 				
+based on the [C:3:0:1]Leadership[C:7:0:0] skill and the [C:2:0:1]Social Awareness[C:7:0:0] attribute.			frag	starts lowercase, mid-sentence	
+This is done by building a [C:6:0:0]Still[C:7:0:0] from the [C:5:0:1]Build[C:7:0:0] menu using [C:5:0:1]Workshops[C:7:0:0] -> [C:5:0:1]Farming[C:7:0:0] -> [C:5:0:1]Still[C:7:0:0]. 	Постройте [C:6:0:0]винокурню[C:7:0:0] в меню [C:5:0:1]Построить[C:7:0:0]: [C:5:0:1]Мастерские[C:7:0:0] -> [C:5:0:1]Земледелие[C:7:0:0] -> [C:5:0:1]Винокурня[C:7:0:0]. 			glossary: to build a still, not a building	
+In order to hold [C:6:0:1]Scrolls[C:7:0:0] and [C:6:0:1]Codices[C:7:0:0] you will need [C:6:0:0]Bookcases[C:7:0:0].  You will also need 			frag	ends mid-sentence	
+Now your [C:2:0:0]Planters[C:7:0:0], those that can access both the [C:6:0:0]Farmplot[C:7:0:0] and the [C:6:0:1]Spawn[C:7:0:0], will plant the field, and after a period of growth, they'll be harvested. 	Теперь ваши [C:2:0:0]посадчики[C:7:0:0], имеющие доступ и к [C:6:0:0]грядке[C:7:0:0], и к [C:6:0:1]семенам[C:7:0:0], засеют поле и соберут урожай после роста. 				
+When you are ready, open the [C:5:0:1]Woodcutting[C:7:0:0] menu and designate the trunk of a tree on the surface.  	Когда будете готовы, откройте меню [C:5:0:1]Рубка[C:7:0:0] и разметьте ствол дерева на поверхности.  				
+Work orders are used to automate [C:3:0:1]Tasks[C:7:0:0] in [C:6:0:0]Workshops[C:7:0:0]. 	Заказы автоматизируют [C:3:0:1]задания[C:7:0:0] в [C:6:0:0]мастерских[C:7:0:0]. 				
+ (religious worshippers)[R]	 (религиозные верующие)[R]				
+You may also leave a cleared space your tavern-goers will use as a dance floor.  If you have any [C:6:0:1]Musical 			frag	ends mid-sentence	
+Most objects that are placed, like [C:6:0:1]Doors[C:7:0:0] and [C:6:0:1]Furniture[C:7:0:0], must first be built in a [C:6:0:0]Workshop[C:7:0:0].  	Большинство размещаемых предметов, например [C:6:0:1]двери[C:7:0:0] и [C:6:0:1]мебель[C:7:0:0], сначала строят в [C:6:0:0]мастерской[C:7:0:0].  				
+Mining tasks are designated on the play area.  Begin by clicking the highlighted [C:5:0:1]Mining[C:7:0:0] button.	Добыча размечается на игровой области. Начните с выделенной кнопки [C:5:0:1]Добыча[C:7:0:0].				
+[B]The rhythm system is fundamentally polyrhythmic.  There are always multiple rhythm lines, and each of their bars is played over the same period of time, regardless of the number of beats.  The rhythm lines are thought of as one, without a primary-subordinate relationship, though individual lines can be named.  	[B]Ритмическая система по сути полиритмична. Ритмических линий всегда несколько, и такт каждой играется за одно и то же время, сколько бы в нём ни было долей. Линии считаются единым целым, без главной и подчинённых, хотя отдельным линиям можно давать имена.  			glossary: thought of is an idiom, not the noun	
+trade from the list on the right.  Then hit [C:5:0:1]"Trade"[C:7:0:0].  The trader will accept if the deal is fair and 			frag	starts lowercase, mid-sentence	
+[C:4:0:1].Heavy bleeding	[C:4:0:1].Кровотечение				[C:4:0:1].Сильное кровотечение
+To stop some enemies from entering your fortress use [C:5:0:1]Build[C:7:0:0] -> [C:5:0:1]Machines/fluids[C:7:0:0] -> [C:5:0:1]Lever[C:7:0:0] to build a [C:6:0:0]Lever[C:7:0:0]. 	Чтобы не пускать врагов в крепость, постройте [C:6:0:0]рычаг[C:7:0:0]: [C:5:0:1]Построить[C:7:0:0] -> [C:5:0:1]Механизмы/жидкости[C:7:0:0] -> [C:5:0:1]Рычаг[C:7:0:0]. 				

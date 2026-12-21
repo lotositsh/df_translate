@@ -1,0 +1,12 @@
+# event and title words that are not in language_words.txt; read by tools/gen_names.py
+# h  en  places  g  nom  gen   |   m  en  places  lemma
+h	theft	T	f	кража	кражи
+m	second	T	второй
+m	third	T	третий
+m	fourth	T	четвёртый
+m	fifth	T	пятый
+m	sixth	T	шестой
+m	seventh	T	седьмой
+m	eighth	T	восьмой
+m	ninth	T	девятый
+m	tenth	T	десятый

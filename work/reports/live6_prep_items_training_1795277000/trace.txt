@@ -1,0 +1,745 @@
+trace: <hook> x,y j<just> sp<space> f<flag> L<layer> [source] <callers>; -> what was drawn and why
+trace 0 71,0 j39 sp77 f58b2850 Ld2020 [  Prepare for the Journey to Mengamas  ] <8d87a7 1071601 af4f47 8ff535 9009e9>
+  -> short at 71 [  Подготовка к походу: Менгамас  ] en39 ru33 full0 budget0 next-startNone rule d3 pattern #16538 [Prepare for the Journey to {1}]
+trace 0 17,63 j0 sp0 f10 Ld2020 [Fortress Name] <10741dc af4f47 8ff535 9009e9>
+  -> full at 17 [Название крепости] en13 ru12 full17 budget20 next-startNone rule d1 dict [Fortress Name]
+trace 0 46,63 j0 sp0 f10 Ld2020 [Group Name] <10741dc af4f47 8ff535 9009e9>
+  -> short at 46 [Имя группы] en10 ru10 full0 budget0 next-startNone rule d1 dict [Group Name]
+trace 0 72,63 j0 sp0 f10 Ld2020 [Group Symbol] <10741dc af4f47 8ff535 9009e9>
+  -> short at 72 [Знак группы] en12 ru11 full0 budget0 next-startNone rule d1 dict [Group Symbol]
+trace 0 101,63 j0 sp0 f10 Ld2020 [Problems] <10741dc af4f47 8ff535 9009e9>
+  -> short at 101 [Проблемы] en8 ru8 full0 budget0 next-startNone rule d1 dict [Problems]
+trace 0 126,63 j0 sp0 f10 Ld2020 [Save Profile] <10741dc af4f47 8ff535 9009e9>
+  -> short at 126 [Сохранить профиль] en12 ru17 full0 budget0 next-startNone rule d1 dict [Save Profile]
+trace 0 155,63 j0 sp0 f10 Ld2020 [Embark!] <10741dc af4f47 8ff535 9009e9>
+  -> short at 155 [В путь!] en7 ru7 full0 budget0 next-startNone rule d1 dict [Embark!]
+trace 0 9,5 j0 sp0 f1 Ld2020 [Your Items] <10767b4 af4f47 8ff535 9009e9>
+  -> short at 9 [Ваши вещи] en10 ru9 full0 budget0 next-startNone rule d1 dict [Your Items]
+trace 0 53,5 j3 sp0 f1 Ld2020 [Points Left: ] <1076849 af4f47 8ff535 9009e9>
+  -> wrapped over 2 rows at 53 room 13 [Осталось / очков:] rule d2 dict [Points Left:]
+trace 0 61,5 j0 sp0 f1 Ld2020 [384] <107686f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 91,5 j0 sp0 f1 Ld2020 [Available Items] <10768cd af4f47 8ff535 9009e9>
+flush 1 pieces at 61,5 [384]
+  -> short at 91 [Доступные предметы] en15 ru18 full0 budget0 next-startNone rule d1 dict [Available Items]
+trace 2 9,8 j0 sp0 f8 Ld2020 [Cloth (Plant)] <1076cd0 af4f47 8ff535 9009e9>
+  -> short at 9 [Ткань (растение)] en13 ru16 full0 budget0 next-startNone rule d1 dict [Cloth (Plant)]
+trace 2 9,9 j0 sp0 f10 Ld2020 [Cloth (Plant)] <1076d0b af4f47 8ff535 9009e9>
+  -> short at 9 [Ткань (растение)] en13 ru16 full0 budget0 next-startNone rule d1 dict [Cloth (Plant)]
+trace 0 14,11 j0 sp0 fae Ld2020 [5 pig tail cloth] <10771bc af4f47 8ff535 9009e9>
+  -> short at 14 [Ткань из свинохвоста: 5] en16 ru23 full0 budget0 next-startNone rule d1 pattern #16456 [{1} {2}]
+trace 0 56,11 j0 sp0 fae Ld2020 [14 pts] <1077270 af4f47 8ff535 9009e9>
+  -> short at 56 [14 очков] en6 ru8 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
+trace 2 9,13 j0 sp0 f8 Ld2020 [Seeds] <1076cd0 af4f47 8ff535 9009e9>
+  -> short at 9 [Семена] en5 ru6 full0 budget0 next-startNone rule d1 dict [Seeds]
+trace 2 9,14 j0 sp0 f10 Ld2020 [Seeds] <1076d0b af4f47 8ff535 9009e9>
+  -> short at 9 [Семена] en5 ru6 full0 budget0 next-startNone rule d1 dict [Seeds]
+trace 0 14,16 j0 sp0 fad Ld2020 [5 plump helmet spawn] <10771bc af4f47 8ff535 9009e9>
+  -> short at 14 [Грибница из толстошлемника: 5] en20 ru29 full0 budget0 next-startNone rule d1 pattern #16456 [{1} {2}]
+trace 0 56,16 j0 sp0 fad Ld2020 [1 pts] <1077270 af4f47 8ff535 9009e9>
+  -> short at 56 [1 очко] en5 ru6 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
+trace 0 14,19 j0 sp0 fae Ld2020 [5 pig tail seeds] <10771bc af4f47 8ff535 9009e9>
+  -> short at 14 [Семена свинохвоста: 5] en16 ru21 full0 budget0 next-startNone rule d1 pattern #16456 [{1} {2}]
+trace 0 56,19 j0 sp0 fae Ld2020 [1 pts] <1077270 af4f47 8ff535 9009e9>
+  -> short at 56 [1 очко] en5 ru6 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
+trace 0 14,22 j0 sp0 faf Ld2020 [5 cave wheat seeds] <10771bc af4f47 8ff535 9009e9>
+  -> short at 14 [Семена пещерной пшеницы: 5] en18 ru26 full0 budget0 next-startNone rule d1 pattern #16456 [{1} {2}]
+trace 0 56,22 j0 sp0 faf Ld2020 [1 pts] <1077270 af4f47 8ff535 9009e9>
+  -> short at 56 [1 очко] en5 ru6 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
+trace 0 14,25 j0 sp0 fb0 Ld2020 [5 sweet pod seeds] <10771bc af4f47 8ff535 9009e9>
+  -> short at 14 [Семена сладкого стручка: 5] en17 ru26 full0 budget0 next-startNone rule d1 pattern #16456 [{1} {2}]
+trace 0 56,25 j0 sp0 fb0 Ld2020 [1 pts] <1077270 af4f47 8ff535 9009e9>
+  -> short at 56 [1 очко] en5 ru6 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
+trace 0 14,28 j0 sp0 fb1 Ld2020 [5 rock nuts] <10771bc af4f47 8ff535 9009e9>
+  -> short at 14 [Каменные орехи: 5] en11 ru17 full0 budget0 next-startNone rule d1 pattern #16456 [{1} {2}]
+trace 0 56,28 j0 sp0 fb1 Ld2020 [1 pts] <1077270 af4f47 8ff535 9009e9>
+  -> short at 56 [1 очко] en5 ru6 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
+trace 0 14,31 j0 sp0 fbc Ld2020 [5 dimple cup spawn] <10771bc af4f47 8ff535 9009e9>
+  -> short at 14 [Грибница из ямных чашечек: 5] en18 ru28 full0 budget0 next-startNone rule d1 pattern #16456 [{1} {2}]
+trace 0 56,31 j0 sp0 fbc Ld2020 [1 pts] <1077270 af4f47 8ff535 9009e9>
+  -> short at 56 [1 очко] en5 ru6 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
+trace 2 9,33 j0 sp0 f8 Ld2020 [Anvils] <1076cd0 af4f47 8ff535 9009e9>
+  -> short at 9 [Наковальни] en6 ru10 full0 budget0 next-startNone rule d1 dict [Anvils]
+trace 2 9,34 j0 sp0 f10 Ld2020 [Anvils] <1076d0b af4f47 8ff535 9009e9>
+  -> short at 9 [Наковальни] en6 ru10 full0 budget0 next-startNone rule d1 dict [Anvils]
+trace 0 14,36 j0 sp0 f0 Ld2020 [iron anvil] <10771bc af4f47 8ff535 9009e9>
+  -> short at 14 [железная наковальня] en10 ru19 full0 budget0 next-startNone rule 
+trace 0 56,36 j0 sp0 f0 Ld2020 [100 pts] <1077270 af4f47 8ff535 9009e9>
+  -> short at 56 [100 очков] en7 ru9 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
+trace 2 9,38 j0 sp0 f8 Ld2020 [Weapons] <1076cd0 af4f47 8ff535 9009e9>
+  -> short at 9 [Оружие] en7 ru6 full0 budget0 next-startNone rule d1 dict [Weapons]
+trace 2 9,39 j0 sp0 f10 Ld2020 [Weapons] <1076d0b af4f47 8ff535 9009e9>
+  -> short at 9 [Оружие] en7 ru6 full0 budget0 next-startNone rule d1 dict [Weapons]
+trace 0 14,41 j0 sp0 f3 Ld2020 [2 copper battle axes] <10771bc af4f47 8ff535 9009e9>
+  -> short at 14 [Медные боевые топоры: 2] en20 ru23 full0 budget0 next-startNone rule d1 pattern #16456 [{1} {2}]
+trace 0 56,41 j0 sp0 f3 Ld2020 [20 pts] <1077270 af4f47 8ff535 9009e9>
+  -> short at 56 [20 очков] en6 ru8 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
+trace 2 9,43 j0 sp0 f8 Ld2020 [Digging Implements] <1076cd0 af4f47 8ff535 9009e9>
+  -> short at 9 [Орудия копания] en18 ru14 full0 budget0 next-startNone rule d1 dict [Digging Implements]
+trace 2 9,44 j0 sp0 f10 Ld2020 [Digging Implements] <1076d0b af4f47 8ff535 9009e9>
+  -> short at 9 [Орудия копания] en18 ru14 full0 budget0 next-startNone rule d1 dict [Digging Implements]
+trace 0 14,46 j0 sp0 f0 Ld2020 [2 iron picks] <10771bc af4f47 8ff535 9009e9>
+  -> short at 14 [Железные кирки: 2] en12 ru17 full0 budget0 next-startNone rule d1 pattern #16456 [{1} {2}]
+trace 0 56,46 j0 sp0 f0 Ld2020 [100 pts] <1077270 af4f47 8ff535 9009e9>
+  -> short at 56 [100 очков] en7 ru9 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
+trace 2 9,48 j0 sp0 f8 Ld2020 [Drinks] <1076cd0 af4f47 8ff535 9009e9>
+  -> full at 9 [Напитки] en6 ru5 full7 budget63 next-startNone rule d1 dict [Drinks]
+trace 2 9,49 j0 sp0 f10 Ld2020 [Drinks] <1076d0b af4f47 8ff535 9009e9>
+  -> full at 9 [Напитки] en6 ru5 full7 budget63 next-startNone rule d1 dict [Drinks]
+trace 0 14,51 j0 sp0 faf Ld2020 [40 dwarven beer] <10771bc af4f47 8ff535 9009e9>
+  -> short at 14 [Дварфийское пиво: 40] en15 ru20 full0 budget0 next-startNone rule d1 pattern #16456 [{1} {2}]
+trace 0 56,51 j0 sp0 faf Ld2020 [2 pts] <1077270 af4f47 8ff535 9009e9>
+  -> short at 56 [2 очка] en5 ru6 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
+trace 0 14,54 j0 sp0 fae Ld2020 [20 dwarven ale] <10771bc af4f47 8ff535 9009e9>
+  -> short at 14 [Дварфийский эль: 20] en14 ru19 full0 budget0 next-startNone rule d1 pattern #16456 [{1} {2}]
+trace 0 56,54 j0 sp0 fae Ld2020 [2 pts] <1077270 af4f47 8ff535 9009e9>
+  -> short at 56 [2 очка] en5 ru6 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
+trace 2 9,56 j0 sp0 f8 Ld2020 [Meat] <1076cd0 af4f47 8ff535 9009e9>
+  -> short at 9 [Мясо] en4 ru4 full0 budget0 next-startNone rule d1 dict [Meat]
+trace 2 9,57 j0 sp0 f10 Ld2020 [Meat] <1076d0b af4f47 8ff535 9009e9>
+  -> short at 9 [Мясо] en4 ru4 full0 budget0 next-startNone rule d1 dict [Meat]
+trace 0 84,9 j0 sp0 f0 Ld2020 [Leather] <1077944 af4f47 8ff535 9009e9>
+  -> short at 84 [Кожа] en7 ru4 full0 budget0 next-startNone rule d1 dict [Leather]
+trace 0 84,12 j0 sp0 f0 Ld2020 [Cloth (Plant)] <1077944 af4f47 8ff535 9009e9>
+  -> short at 84 [Ткань (растение)] en13 ru16 full0 budget0 next-startNone rule d1 dict [Cloth (Plant)]
+trace 0 84,15 j0 sp0 f0 Ld2020 [Cloth (Silk)] <1077944 af4f47 8ff535 9009e9>
+  -> short at 84 [Ткань (шёлк)] en12 ru12 full0 budget0 next-startNone rule d1 dict [Cloth (Silk)]
+trace 0 84,18 j0 sp0 f0 Ld2020 [Crafts] <1077944 af4f47 8ff535 9009e9>
+  -> short at 84 [Ремёсла] en6 ru7 full0 budget0 next-startNone rule d1 dict [Crafts]
+trace 0 84,21 j0 sp0 f0 Ld2020 [Wood] <1077944 af4f47 8ff535 9009e9>
+  -> short at 84 [Дерево] en4 ru6 full0 budget0 next-startNone rule d1 dict [Wood]
+trace 0 84,24 j0 sp0 f0 Ld2020 [Metal Bars] <1077944 af4f47 8ff535 9009e9>
+  -> short at 84 [Слитки металла] en10 ru14 full0 budget0 next-startNone rule d1 dict [Metal Bars]
+trace 0 84,27 j0 sp0 f0 Ld2020 [Small Cut Gems] <1077944 af4f47 8ff535 9009e9>
+  -> full at 84 [Мелкие огранённые самоцветы] en14 ru16 full27 budget31 next-startNone rule d1 dict [Small Cut Gems]
+trace 0 84,30 j0 sp0 f0 Ld2020 [Large Cut Gems] <1077944 af4f47 8ff535 9009e9>
+  -> full at 84 [Крупные огранённые самоцветы] en14 ru17 full28 budget31 next-startNone rule d1 dict [Large Cut Gems]
+trace 0 84,33 j0 sp0 f0 Ld2020 [Stone Blocks] <1077944 af4f47 8ff535 9009e9>
+  -> full at 84 [Каменные блоки] en12 ru11 full14 budget31 next-startNone rule d1 dict [Stone Blocks]
+trace 0 84,36 j0 sp0 f0 Ld2020 [Seeds] <1077944 af4f47 8ff535 9009e9>
+  -> short at 84 [Семена] en5 ru6 full0 budget0 next-startNone rule d1 dict [Seeds]
+trace 0 84,39 j0 sp0 f0 Ld2020 [Anvils] <1077944 af4f47 8ff535 9009e9>
+  -> short at 84 [Наковальни] en6 ru10 full0 budget0 next-startNone rule d1 dict [Anvils]
+trace 0 84,42 j0 sp0 f0 Ld2020 [Weapons] <1077944 af4f47 8ff535 9009e9>
+  -> short at 84 [Оружие] en7 ru6 full0 budget0 next-startNone rule d1 dict [Weapons]
+trace 0 84,45 j0 sp0 f0 Ld2020 [Training Weapons] <1077944 af4f47 8ff535 9009e9>
+  -> short at 84 [Учебное оружие] en16 ru14 full0 budget0 next-startNone rule d1 dict [Training Weapons]
+trace 0 84,48 j0 sp0 f0 Ld2020 [Ammo] <1077944 af4f47 8ff535 9009e9>
+  -> full at 84 [Боеприпасы] en4 ru7 full10 budget31 next-startNone rule d1 dict [Ammo]
+trace 0 84,51 j0 sp0 f0 Ld2020 [Trap Components] <1077944 af4f47 8ff535 9009e9>
+  -> short at 84 [Детали ловушек] en15 ru14 full0 budget0 next-startNone rule d1 dict [Trap Components]
+trace 0 84,54 j0 sp0 f0 Ld2020 [Digging Implements] <1077944 af4f47 8ff535 9009e9>
+  -> short at 84 [Орудия копания] en18 ru14 full0 budget0 next-startNone rule d1 dict [Digging Implements]
+trace 0 84,57 j0 sp0 f0 Ld2020 [Bodywear] <1077944 af4f47 8ff535 9009e9>
+  -> short at 84 [Одежда] en8 ru6 full0 budget0 next-startNone rule d1 dict [Bodywear]
+trace 0 123,9 j0 sp0 f0 Ld2020 [...] <1077baf af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 128,12 j0 sp0 f5 Ld2020 [mango wood training axes] <1077ef8 af4f47 8ff535 9009e9>
+  -> compact at 128 [тренировочные топоры] en24 ru29 full0 budget0 next-startSome((157, 1)) rule 
+trace 0 157,12 j0 sp0 fdd Ld2020 [10] <1077f5f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 159,12 j0 sp0 fdd Ld2020 [ pts] <1077f88 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 128,15 j0 sp0 f5 Ld2020 [mango wood training swords] <1077ef8 af4f47 8ff535 9009e9>
+flush 2 pieces at 157,12 [10 pts]
+  -> short at 128 [манговые тренировочные мечи] en26 ru27 full0 budget0 next-startNone rule 
+trace 0 157,15 j0 sp0 fdd Ld2020 [10] <1077f5f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 159,15 j0 sp0 fdd Ld2020 [ pts] <1077f88 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 128,18 j0 sp0 f5 Ld2020 [mango wood training spears] <1077ef8 af4f47 8ff535 9009e9>
+flush 2 pieces at 157,15 [10 pts]
+  -> short at 128 [манговые тренировочные копья] en26 ru28 full0 budget0 next-startNone rule 
+trace 0 157,18 j0 sp0 fdd Ld2020 [10] <1077f5f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 159,18 j0 sp0 fdd Ld2020 [ pts] <1077f88 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 128,21 j0 sp0 f5 Ld2020 [candlenut training axes] <1077ef8 af4f47 8ff535 9009e9>
+flush 2 pieces at 157,18 [10 pts]
+  -> wrapped over 2 rows at 128 room 28 [тренировочные топоры из / лумбанга] rule 
+trace 0 157,21 j0 sp0 fdc Ld2020 [10] <1077f5f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 159,21 j0 sp0 fdc Ld2020 [ pts] <1077f88 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 128,24 j0 sp0 f5 Ld2020 [candlenut training swords] <1077ef8 af4f47 8ff535 9009e9>
+flush 2 pieces at 157,21 [10 pts]
+  -> compact at 128 [тренировочные мечи лумбанга] en25 ru30 full0 budget0 next-startSome((157, 1)) rule 
+trace 0 157,24 j0 sp0 fdc Ld2020 [10] <1077f5f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 159,24 j0 sp0 fdc Ld2020 [ pts] <1077f88 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 128,27 j0 sp0 f5 Ld2020 [candlenut training spears] <1077ef8 af4f47 8ff535 9009e9>
+flush 2 pieces at 157,24 [10 pts]
+  -> compact at 128 [тренировочные копья лумбанга] en25 ru31 full0 budget0 next-startSome((157, 1)) rule 
+trace 0 157,27 j0 sp0 fdc Ld2020 [10] <1077f5f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 159,27 j0 sp0 fdc Ld2020 [ pts] <1077f88 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 128,30 j0 sp0 f5 Ld2020 [kapok training axes] <1077ef8 af4f47 8ff535 9009e9>
+flush 2 pieces at 157,27 [10 pts]
+  -> compact at 128 [тренировочные топоры капока] en19 ru30 full0 budget0 next-startSome((157, 1)) rule 
+trace 0 157,30 j0 sp0 fc9 Ld2020 [10] <1077f5f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 159,30 j0 sp0 fc9 Ld2020 [ pts] <1077f88 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 128,33 j0 sp0 f5 Ld2020 [kapok training swords] <1077ef8 af4f47 8ff535 9009e9>
+flush 2 pieces at 157,30 [10 pts]
+  -> short at 128 [тренировочные мечи из капока] en21 ru28 full0 budget0 next-startNone rule 
+trace 0 157,33 j0 sp0 fc9 Ld2020 [10] <1077f5f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 159,33 j0 sp0 fc9 Ld2020 [ pts] <1077f88 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 128,36 j0 sp0 f5 Ld2020 [kapok training spears] <1077ef8 af4f47 8ff535 9009e9>
+flush 2 pieces at 157,33 [10 pts]
+  -> compact at 128 [тренировочные копья капока] en21 ru29 full0 budget0 next-startSome((157, 1)) rule 
+trace 0 157,36 j0 sp0 fc9 Ld2020 [10] <1077f5f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 159,36 j0 sp0 fc9 Ld2020 [ pts] <1077f88 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 128,39 j0 sp0 f5 Ld2020 [mahogany training axes] <1077ef8 af4f47 8ff535 9009e9>
+flush 2 pieces at 157,36 [10 pts]
+  -> compact at 128 [тренировочные топоры] en22 ru32 full0 budget0 next-startSome((157, 1)) rule 
+trace 0 157,39 j0 sp0 fc7 Ld2020 [10] <1077f5f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 159,39 j0 sp0 fc7 Ld2020 [ pts] <1077f88 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 128,42 j0 sp0 f5 Ld2020 [mahogany training swords] <1077ef8 af4f47 8ff535 9009e9>
+flush 2 pieces at 157,39 [10 pts]
+  -> compact at 128 [тренировочные мечи] en24 ru30 full0 budget0 next-startSome((157, 1)) rule 
+trace 0 157,42 j0 sp0 fc7 Ld2020 [10] <1077f5f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 159,42 j0 sp0 fc7 Ld2020 [ pts] <1077f88 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 128,45 j0 sp0 f5 Ld2020 [mahogany training spears] <1077ef8 af4f47 8ff535 9009e9>
+flush 2 pieces at 157,42 [10 pts]
+  -> compact at 128 [тренировочные копья] en24 ru31 full0 budget0 next-startSome((157, 1)) rule 
+trace 0 157,45 j0 sp0 fc7 Ld2020 [10] <1077f5f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 159,45 j0 sp0 fc7 Ld2020 [ pts] <1077f88 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 128,48 j0 sp0 f5 Ld2020 [round lime wood training ...] <1077ef8 af4f47 8ff535 9009e9>
+flush 2 pieces at 157,45 [10 pts]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 157,48 j0 sp0 f96 Ld2020 [10] <1077f5f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 159,48 j0 sp0 f96 Ld2020 [ pts] <1077f88 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 128,51 j0 sp0 f5 Ld2020 [round lime wood training ...] <1077ef8 af4f47 8ff535 9009e9>
+flush 2 pieces at 157,48 [10 pts]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 157,51 j0 sp0 f96 Ld2020 [10] <1077f5f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 159,51 j0 sp0 f96 Ld2020 [ pts] <1077f88 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 128,54 j0 sp0 f5 Ld2020 [round lime wood training ...] <1077ef8 af4f47 8ff535 9009e9>
+flush 2 pieces at 157,51 [10 pts]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 157,54 j0 sp0 f96 Ld2020 [10] <1077f5f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 159,54 j0 sp0 f96 Ld2020 [ pts] <1077f88 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 128,57 j0 sp0 f5 Ld2020 [pomelo wood training axes] <1077ef8 af4f47 8ff535 9009e9>
+flush 2 pieces at 157,54 [10 pts]
+  -> compact at 128 [тренировочные топоры помело] en25 ru40 full0 budget0 next-startSome((157, 1)) rule 
+trace 0 157,57 j0 sp0 f91 Ld2020 [10] <1077f5f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 159,57 j0 sp0 f91 Ld2020 [ pts] <1077f88 af4f47 8ff535 9009e9>
+  -> running text
+flush 2 pieces at 157,57 [10 pts]
+==== end of frame 1
+trace 0 71,0 j39 sp77 f110ce608 Lf3490 [  Prepare for the Journey to Mengamas  ] <8d87a7 1071601 af4f47 8ff535 9009e9>
+  -> short at 71 [  Подготовка к походу: Менгамас  ] en39 ru33 full0 budget0 next-startNone rule d3 pattern #16538 [Prepare for the Journey to {1}]
+trace 0 17,63 j0 sp0 f0 Lf3490 [Fortress Name] <10741dc af4f47 8ff535 9009e9>
+  -> full at 17 [Название крепости] en13 ru12 full17 budget20 next-startNone rule d1 dict [Fortress Name]
+trace 0 46,63 j0 sp0 f0 Lf3490 [Group Name] <10741dc af4f47 8ff535 9009e9>
+  -> short at 46 [Имя группы] en10 ru10 full0 budget0 next-startNone rule d1 dict [Group Name]
+trace 0 72,63 j0 sp0 f0 Lf3490 [Group Symbol] <10741dc af4f47 8ff535 9009e9>
+  -> short at 72 [Знак группы] en12 ru11 full0 budget0 next-startNone rule d1 dict [Group Symbol]
+trace 0 101,63 j0 sp0 f0 Lf3490 [Problems] <10741dc af4f47 8ff535 9009e9>
+  -> short at 101 [Проблемы] en8 ru8 full0 budget0 next-startNone rule d1 dict [Problems]
+trace 0 126,63 j0 sp0 f0 Lf3490 [Save Profile] <10741dc af4f47 8ff535 9009e9>
+  -> short at 126 [Сохранить профиль] en12 ru17 full0 budget0 next-startNone rule d1 dict [Save Profile]
+trace 0 155,63 j0 sp0 f0 Lf3490 [Embark!] <10741dc af4f47 8ff535 9009e9>
+  -> short at 155 [В путь!] en7 ru7 full0 budget0 next-startNone rule d1 dict [Embark!]
+trace 0 9,5 j0 sp0 f1 Lf3490 [Your Items] <10767b4 af4f47 8ff535 9009e9>
+  -> short at 9 [Ваши вещи] en10 ru9 full0 budget0 next-startNone rule d1 dict [Your Items]
+trace 0 53,5 j3 sp0 f1 Lf3490 [Points Left: ] <1076849 af4f47 8ff535 9009e9>
+  -> short at 53 [Осталось очков: ] en13 ru16 full0 budget0 next-startNone rule d2 dict [Points Left:]
+trace 0 69,5 j0 sp0 f1 Lf3490 [384] <107686f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 91,5 j0 sp0 f1 Lf3490 [Available Items] <10768cd af4f47 8ff535 9009e9>
+flush 1 pieces at 69,5 [384]
+  -> short at 91 [Доступные предметы] en15 ru18 full0 budget0 next-startNone rule d1 dict [Available Items]
+trace 2 9,8 j0 sp0 f8 Lf3490 [Cloth (Plant)] <1076cd0 af4f47 8ff535 9009e9>
+  -> short at 9 [Ткань (растение)] en13 ru16 full0 budget0 next-startNone rule d1 dict [Cloth (Plant)]
+trace 2 9,9 j0 sp0 f10 Lf3490 [Cloth (Plant)] <1076d0b af4f47 8ff535 9009e9>
+  -> short at 9 [Ткань (растение)] en13 ru16 full0 budget0 next-startNone rule d1 dict [Cloth (Plant)]
+trace 0 14,11 j0 sp0 fae Lf3490 [5 pig tail cloth] <10771bc af4f47 8ff535 9009e9>
+  -> short at 14 [Ткань из свинохвоста: 5] en16 ru23 full0 budget0 next-startNone rule d1 pattern #16456 [{1} {2}]
+trace 0 56,11 j0 sp0 fae Lf3490 [14 pts] <1077270 af4f47 8ff535 9009e9>
+  -> short at 56 [14 очков] en6 ru8 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
+trace 2 9,13 j0 sp0 f8 Lf3490 [Seeds] <1076cd0 af4f47 8ff535 9009e9>
+  -> short at 9 [Семена] en5 ru6 full0 budget0 next-startNone rule d1 dict [Seeds]
+trace 2 9,14 j0 sp0 f10 Lf3490 [Seeds] <1076d0b af4f47 8ff535 9009e9>
+  -> short at 9 [Семена] en5 ru6 full0 budget0 next-startNone rule d1 dict [Seeds]
+trace 0 14,16 j0 sp0 fad Lf3490 [5 plump helmet spawn] <10771bc af4f47 8ff535 9009e9>
+  -> short at 14 [Грибница из толстошлемника: 5] en20 ru29 full0 budget0 next-startNone rule d1 pattern #16456 [{1} {2}]
+trace 0 56,16 j0 sp0 fad Lf3490 [1 pts] <1077270 af4f47 8ff535 9009e9>
+  -> short at 56 [1 очко] en5 ru6 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
+trace 0 14,19 j0 sp0 fae Lf3490 [5 pig tail seeds] <10771bc af4f47 8ff535 9009e9>
+  -> short at 14 [Семена свинохвоста: 5] en16 ru21 full0 budget0 next-startNone rule d1 pattern #16456 [{1} {2}]
+trace 0 56,19 j0 sp0 fae Lf3490 [1 pts] <1077270 af4f47 8ff535 9009e9>
+  -> short at 56 [1 очко] en5 ru6 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
+trace 0 14,22 j0 sp0 faf Lf3490 [5 cave wheat seeds] <10771bc af4f47 8ff535 9009e9>
+  -> short at 14 [Семена пещерной пшеницы: 5] en18 ru26 full0 budget0 next-startNone rule d1 pattern #16456 [{1} {2}]
+trace 0 56,22 j0 sp0 faf Lf3490 [1 pts] <1077270 af4f47 8ff535 9009e9>
+  -> short at 56 [1 очко] en5 ru6 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
+trace 0 14,25 j0 sp0 fb0 Lf3490 [5 sweet pod seeds] <10771bc af4f47 8ff535 9009e9>
+  -> short at 14 [Семена сладкого стручка: 5] en17 ru26 full0 budget0 next-startNone rule d1 pattern #16456 [{1} {2}]
+trace 0 56,25 j0 sp0 fb0 Lf3490 [1 pts] <1077270 af4f47 8ff535 9009e9>
+  -> short at 56 [1 очко] en5 ru6 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
+trace 0 14,28 j0 sp0 fb1 Lf3490 [5 rock nuts] <10771bc af4f47 8ff535 9009e9>
+  -> short at 14 [Каменные орехи: 5] en11 ru17 full0 budget0 next-startNone rule d1 pattern #16456 [{1} {2}]
+trace 0 56,28 j0 sp0 fb1 Lf3490 [1 pts] <1077270 af4f47 8ff535 9009e9>
+  -> short at 56 [1 очко] en5 ru6 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
+trace 0 14,31 j0 sp0 fbc Lf3490 [5 dimple cup spawn] <10771bc af4f47 8ff535 9009e9>
+  -> short at 14 [Грибница из ямных чашечек: 5] en18 ru28 full0 budget0 next-startNone rule d1 pattern #16456 [{1} {2}]
+trace 0 56,31 j0 sp0 fbc Lf3490 [1 pts] <1077270 af4f47 8ff535 9009e9>
+  -> short at 56 [1 очко] en5 ru6 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
+trace 2 9,33 j0 sp0 f8 Lf3490 [Anvils] <1076cd0 af4f47 8ff535 9009e9>
+  -> short at 9 [Наковальни] en6 ru10 full0 budget0 next-startNone rule d1 dict [Anvils]
+trace 2 9,34 j0 sp0 f10 Lf3490 [Anvils] <1076d0b af4f47 8ff535 9009e9>
+  -> short at 9 [Наковальни] en6 ru10 full0 budget0 next-startNone rule d1 dict [Anvils]
+trace 0 14,36 j0 sp0 f0 Lf3490 [iron anvil] <10771bc af4f47 8ff535 9009e9>
+  -> short at 14 [железная наковальня] en10 ru19 full0 budget0 next-startNone rule 
+trace 0 56,36 j0 sp0 f0 Lf3490 [100 pts] <1077270 af4f47 8ff535 9009e9>
+  -> short at 56 [100 очков] en7 ru9 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
+trace 2 9,38 j0 sp0 f8 Lf3490 [Weapons] <1076cd0 af4f47 8ff535 9009e9>
+  -> short at 9 [Оружие] en7 ru6 full0 budget0 next-startNone rule d1 dict [Weapons]
+trace 2 9,39 j0 sp0 f10 Lf3490 [Weapons] <1076d0b af4f47 8ff535 9009e9>
+  -> short at 9 [Оружие] en7 ru6 full0 budget0 next-startNone rule d1 dict [Weapons]
+trace 0 14,41 j0 sp0 f3 Lf3490 [2 copper battle axes] <10771bc af4f47 8ff535 9009e9>
+  -> short at 14 [Медные боевые топоры: 2] en20 ru23 full0 budget0 next-startNone rule d1 pattern #16456 [{1} {2}]
+trace 0 56,41 j0 sp0 f3 Lf3490 [20 pts] <1077270 af4f47 8ff535 9009e9>
+  -> short at 56 [20 очков] en6 ru8 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
+trace 2 9,43 j0 sp0 f8 Lf3490 [Digging Implements] <1076cd0 af4f47 8ff535 9009e9>
+  -> short at 9 [Орудия копания] en18 ru14 full0 budget0 next-startNone rule d1 dict [Digging Implements]
+trace 2 9,44 j0 sp0 f10 Lf3490 [Digging Implements] <1076d0b af4f47 8ff535 9009e9>
+  -> short at 9 [Орудия копания] en18 ru14 full0 budget0 next-startNone rule d1 dict [Digging Implements]
+trace 0 14,46 j0 sp0 f0 Lf3490 [2 iron picks] <10771bc af4f47 8ff535 9009e9>
+  -> short at 14 [Железные кирки: 2] en12 ru17 full0 budget0 next-startNone rule d1 pattern #16456 [{1} {2}]
+trace 0 56,46 j0 sp0 f0 Lf3490 [100 pts] <1077270 af4f47 8ff535 9009e9>
+  -> short at 56 [100 очков] en7 ru9 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
+trace 2 9,48 j0 sp0 f8 Lf3490 [Drinks] <1076cd0 af4f47 8ff535 9009e9>
+  -> full at 9 [Напитки] en6 ru5 full7 budget63 next-startNone rule d1 dict [Drinks]
+trace 2 9,49 j0 sp0 f10 Lf3490 [Drinks] <1076d0b af4f47 8ff535 9009e9>
+  -> full at 9 [Напитки] en6 ru5 full7 budget63 next-startNone rule d1 dict [Drinks]
+trace 0 14,51 j0 sp0 faf Lf3490 [40 dwarven beer] <10771bc af4f47 8ff535 9009e9>
+  -> short at 14 [Дварфийское пиво: 40] en15 ru20 full0 budget0 next-startNone rule d1 pattern #16456 [{1} {2}]
+trace 0 56,51 j0 sp0 faf Lf3490 [2 pts] <1077270 af4f47 8ff535 9009e9>
+  -> short at 56 [2 очка] en5 ru6 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
+trace 0 14,54 j0 sp0 fae Lf3490 [20 dwarven ale] <10771bc af4f47 8ff535 9009e9>
+  -> short at 14 [Дварфийский эль: 20] en14 ru19 full0 budget0 next-startNone rule d1 pattern #16456 [{1} {2}]
+trace 0 56,54 j0 sp0 fae Lf3490 [2 pts] <1077270 af4f47 8ff535 9009e9>
+  -> short at 56 [2 очка] en5 ru6 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
+trace 2 9,56 j0 sp0 f8 Lf3490 [Meat] <1076cd0 af4f47 8ff535 9009e9>
+  -> short at 9 [Мясо] en4 ru4 full0 budget0 next-startNone rule d1 dict [Meat]
+trace 2 9,57 j0 sp0 f10 Lf3490 [Meat] <1076d0b af4f47 8ff535 9009e9>
+  -> short at 9 [Мясо] en4 ru4 full0 budget0 next-startNone rule d1 dict [Meat]
+trace 0 84,9 j0 sp0 f0 Lf3490 [Leather] <1077944 af4f47 8ff535 9009e9>
+  -> short at 84 [Кожа] en7 ru4 full0 budget0 next-startNone rule d1 dict [Leather]
+trace 0 84,12 j0 sp0 f0 Lf3490 [Cloth (Plant)] <1077944 af4f47 8ff535 9009e9>
+  -> short at 84 [Ткань (растение)] en13 ru16 full0 budget0 next-startNone rule d1 dict [Cloth (Plant)]
+trace 0 84,15 j0 sp0 f0 Lf3490 [Cloth (Silk)] <1077944 af4f47 8ff535 9009e9>
+  -> short at 84 [Ткань (шёлк)] en12 ru12 full0 budget0 next-startNone rule d1 dict [Cloth (Silk)]
+trace 0 84,18 j0 sp0 f0 Lf3490 [Crafts] <1077944 af4f47 8ff535 9009e9>
+  -> short at 84 [Ремёсла] en6 ru7 full0 budget0 next-startNone rule d1 dict [Crafts]
+trace 0 84,21 j0 sp0 f0 Lf3490 [Wood] <1077944 af4f47 8ff535 9009e9>
+  -> short at 84 [Дерево] en4 ru6 full0 budget0 next-startNone rule d1 dict [Wood]
+trace 0 84,24 j0 sp0 f0 Lf3490 [Metal Bars] <1077944 af4f47 8ff535 9009e9>
+  -> short at 84 [Слитки металла] en10 ru14 full0 budget0 next-startNone rule d1 dict [Metal Bars]
+trace 0 84,27 j0 sp0 f0 Lf3490 [Small Cut Gems] <1077944 af4f47 8ff535 9009e9>
+  -> full at 84 [Мелкие огранённые самоцветы] en14 ru16 full27 budget31 next-startNone rule d1 dict [Small Cut Gems]
+trace 0 84,30 j0 sp0 f0 Lf3490 [Large Cut Gems] <1077944 af4f47 8ff535 9009e9>
+  -> full at 84 [Крупные огранённые самоцветы] en14 ru17 full28 budget31 next-startNone rule d1 dict [Large Cut Gems]
+trace 0 84,33 j0 sp0 f0 Lf3490 [Stone Blocks] <1077944 af4f47 8ff535 9009e9>
+  -> full at 84 [Каменные блоки] en12 ru11 full14 budget31 next-startNone rule d1 dict [Stone Blocks]
+trace 0 84,36 j0 sp0 f0 Lf3490 [Seeds] <1077944 af4f47 8ff535 9009e9>
+  -> short at 84 [Семена] en5 ru6 full0 budget0 next-startNone rule d1 dict [Seeds]
+trace 0 84,39 j0 sp0 f0 Lf3490 [Anvils] <1077944 af4f47 8ff535 9009e9>
+  -> short at 84 [Наковальни] en6 ru10 full0 budget0 next-startNone rule d1 dict [Anvils]
+trace 0 84,42 j0 sp0 f0 Lf3490 [Weapons] <1077944 af4f47 8ff535 9009e9>
+  -> short at 84 [Оружие] en7 ru6 full0 budget0 next-startNone rule d1 dict [Weapons]
+trace 0 84,45 j0 sp0 f0 Lf3490 [Training Weapons] <1077944 af4f47 8ff535 9009e9>
+  -> short at 84 [Учебное оружие] en16 ru14 full0 budget0 next-startNone rule d1 dict [Training Weapons]
+trace 0 84,48 j0 sp0 f0 Lf3490 [Ammo] <1077944 af4f47 8ff535 9009e9>
+  -> full at 84 [Боеприпасы] en4 ru7 full10 budget31 next-startNone rule d1 dict [Ammo]
+trace 0 84,51 j0 sp0 f0 Lf3490 [Trap Components] <1077944 af4f47 8ff535 9009e9>
+  -> short at 84 [Детали ловушек] en15 ru14 full0 budget0 next-startNone rule d1 dict [Trap Components]
+trace 0 84,54 j0 sp0 f0 Lf3490 [Digging Implements] <1077944 af4f47 8ff535 9009e9>
+  -> short at 84 [Орудия копания] en18 ru14 full0 budget0 next-startNone rule d1 dict [Digging Implements]
+trace 0 84,57 j0 sp0 f0 Lf3490 [Bodywear] <1077944 af4f47 8ff535 9009e9>
+  -> short at 84 [Одежда] en8 ru6 full0 budget0 next-startNone rule d1 dict [Bodywear]
+trace 0 123,9 j0 sp0 f0 Lf3490 [...] <1077baf af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 128,12 j0 sp0 f5 Lf3490 [mango wood training axes] <1077ef8 af4f47 8ff535 9009e9>
+  -> compact at 128 [тренировочные топоры] en24 ru29 full0 budget0 next-startSome((157, 1)) rule 
+trace 0 157,12 j0 sp0 fdd Lf3490 [10] <1077f5f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 159,12 j0 sp0 fdd Lf3490 [ pts] <1077f88 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 128,15 j0 sp0 f5 Lf3490 [mango wood training swords] <1077ef8 af4f47 8ff535 9009e9>
+flush 2 pieces at 157,12 [10 pts]
+  -> short at 128 [манговые тренировочные мечи] en26 ru27 full0 budget0 next-startNone rule 
+trace 0 157,15 j0 sp0 fdd Lf3490 [10] <1077f5f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 159,15 j0 sp0 fdd Lf3490 [ pts] <1077f88 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 128,18 j0 sp0 f5 Lf3490 [mango wood training spears] <1077ef8 af4f47 8ff535 9009e9>
+flush 2 pieces at 157,15 [10 pts]
+  -> short at 128 [манговые тренировочные копья] en26 ru28 full0 budget0 next-startNone rule 
+trace 0 157,18 j0 sp0 fdd Lf3490 [10] <1077f5f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 159,18 j0 sp0 fdd Lf3490 [ pts] <1077f88 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 128,21 j0 sp0 f5 Lf3490 [candlenut training axes] <1077ef8 af4f47 8ff535 9009e9>
+flush 2 pieces at 157,18 [10 pts]
+  -> wrapped over 2 rows at 128 room 28 [тренировочные топоры из / лумбанга] rule 
+trace 0 157,21 j0 sp0 fdc Lf3490 [10] <1077f5f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 159,21 j0 sp0 fdc Lf3490 [ pts] <1077f88 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 128,24 j0 sp0 f5 Lf3490 [candlenut training swords] <1077ef8 af4f47 8ff535 9009e9>
+flush 2 pieces at 157,21 [10 pts]
+  -> compact at 128 [тренировочные мечи лумбанга] en25 ru30 full0 budget0 next-startSome((157, 1)) rule 
+trace 0 157,24 j0 sp0 fdc Lf3490 [10] <1077f5f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 159,24 j0 sp0 fdc Lf3490 [ pts] <1077f88 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 128,27 j0 sp0 f5 Lf3490 [candlenut training spears] <1077ef8 af4f47 8ff535 9009e9>
+flush 2 pieces at 157,24 [10 pts]
+  -> compact at 128 [тренировочные копья лумбанга] en25 ru31 full0 budget0 next-startSome((157, 1)) rule 
+trace 0 157,27 j0 sp0 fdc Lf3490 [10] <1077f5f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 159,27 j0 sp0 fdc Lf3490 [ pts] <1077f88 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 128,30 j0 sp0 f5 Lf3490 [kapok training axes] <1077ef8 af4f47 8ff535 9009e9>
+flush 2 pieces at 157,27 [10 pts]
+  -> compact at 128 [тренировочные топоры капока] en19 ru30 full0 budget0 next-startSome((157, 1)) rule 
+trace 0 157,30 j0 sp0 fc9 Lf3490 [10] <1077f5f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 159,30 j0 sp0 fc9 Lf3490 [ pts] <1077f88 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 128,33 j0 sp0 f5 Lf3490 [kapok training swords] <1077ef8 af4f47 8ff535 9009e9>
+flush 2 pieces at 157,30 [10 pts]
+  -> short at 128 [тренировочные мечи из капока] en21 ru28 full0 budget0 next-startNone rule 
+trace 0 157,33 j0 sp0 fc9 Lf3490 [10] <1077f5f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 159,33 j0 sp0 fc9 Lf3490 [ pts] <1077f88 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 128,36 j0 sp0 f5 Lf3490 [kapok training spears] <1077ef8 af4f47 8ff535 9009e9>
+flush 2 pieces at 157,33 [10 pts]
+  -> compact at 128 [тренировочные копья капока] en21 ru29 full0 budget0 next-startSome((157, 1)) rule 
+trace 0 157,36 j0 sp0 fc9 Lf3490 [10] <1077f5f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 159,36 j0 sp0 fc9 Lf3490 [ pts] <1077f88 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 128,39 j0 sp0 f5 Lf3490 [mahogany training axes] <1077ef8 af4f47 8ff535 9009e9>
+flush 2 pieces at 157,36 [10 pts]
+  -> compact at 128 [тренировочные топоры] en22 ru32 full0 budget0 next-startSome((157, 1)) rule 
+trace 0 157,39 j0 sp0 fc7 Lf3490 [10] <1077f5f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 159,39 j0 sp0 fc7 Lf3490 [ pts] <1077f88 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 128,42 j0 sp0 f5 Lf3490 [mahogany training swords] <1077ef8 af4f47 8ff535 9009e9>
+flush 2 pieces at 157,39 [10 pts]
+  -> compact at 128 [тренировочные мечи] en24 ru30 full0 budget0 next-startSome((157, 1)) rule 
+trace 0 157,42 j0 sp0 fc7 Lf3490 [10] <1077f5f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 159,42 j0 sp0 fc7 Lf3490 [ pts] <1077f88 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 128,45 j0 sp0 f5 Lf3490 [mahogany training spears] <1077ef8 af4f47 8ff535 9009e9>
+flush 2 pieces at 157,42 [10 pts]
+  -> compact at 128 [тренировочные копья] en24 ru31 full0 budget0 next-startSome((157, 1)) rule 
+trace 0 157,45 j0 sp0 fc7 Lf3490 [10] <1077f5f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 159,45 j0 sp0 fc7 Lf3490 [ pts] <1077f88 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 128,48 j0 sp0 f5 Lf3490 [round lime wood training ...] <1077ef8 af4f47 8ff535 9009e9>
+flush 2 pieces at 157,45 [10 pts]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 157,48 j0 sp0 f96 Lf3490 [10] <1077f5f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 159,48 j0 sp0 f96 Lf3490 [ pts] <1077f88 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 128,51 j0 sp0 f5 Lf3490 [round lime wood training ...] <1077ef8 af4f47 8ff535 9009e9>
+flush 2 pieces at 157,48 [10 pts]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 157,51 j0 sp0 f96 Lf3490 [10] <1077f5f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 159,51 j0 sp0 f96 Lf3490 [ pts] <1077f88 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 128,54 j0 sp0 f5 Lf3490 [round lime wood training ...] <1077ef8 af4f47 8ff535 9009e9>
+flush 2 pieces at 157,51 [10 pts]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 157,54 j0 sp0 f96 Lf3490 [10] <1077f5f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 159,54 j0 sp0 f96 Lf3490 [ pts] <1077f88 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 128,57 j0 sp0 f5 Lf3490 [pomelo wood training axes] <1077ef8 af4f47 8ff535 9009e9>
+flush 2 pieces at 157,54 [10 pts]
+  -> compact at 128 [тренировочные топоры помело] en25 ru40 full0 budget0 next-startSome((157, 1)) rule 
+trace 0 157,57 j0 sp0 f91 Lf3490 [10] <1077f5f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 159,57 j0 sp0 f91 Lf3490 [ pts] <1077f88 af4f47 8ff535 9009e9>
+  -> running text
+flush 2 pieces at 157,57 [10 pts]
+==== end of frame 2
+trace 0 71,0 j39 sp77 f110ce608 Ld2020 [  Prepare for the Journey to Mengamas  ] <8d87a7 1071601 af4f47 8ff535 9009e9>
+  -> short at 71 [  Подготовка к походу: Менгамас  ] en39 ru33 full0 budget0 next-startNone rule d3 pattern #16538 [Prepare for the Journey to {1}]
+trace 0 17,63 j0 sp0 f0 Ld2020 [Fortress Name] <10741dc af4f47 8ff535 9009e9>
+  -> full at 17 [Название крепости] en13 ru12 full17 budget20 next-startNone rule d1 dict [Fortress Name]
+trace 0 46,63 j0 sp0 f0 Ld2020 [Group Name] <10741dc af4f47 8ff535 9009e9>
+  -> short at 46 [Имя группы] en10 ru10 full0 budget0 next-startNone rule d1 dict [Group Name]
+trace 0 72,63 j0 sp0 f0 Ld2020 [Group Symbol] <10741dc af4f47 8ff535 9009e9>
+  -> short at 72 [Знак группы] en12 ru11 full0 budget0 next-startNone rule d1 dict [Group Symbol]
+trace 0 101,63 j0 sp0 f0 Ld2020 [Problems] <10741dc af4f47 8ff535 9009e9>
+  -> short at 101 [Проблемы] en8 ru8 full0 budget0 next-startNone rule d1 dict [Problems]
+trace 0 126,63 j0 sp0 f0 Ld2020 [Save Profile] <10741dc af4f47 8ff535 9009e9>
+  -> short at 126 [Сохранить профиль] en12 ru17 full0 budget0 next-startNone rule d1 dict [Save Profile]
+trace 0 155,63 j0 sp0 f0 Ld2020 [Embark!] <10741dc af4f47 8ff535 9009e9>
+  -> short at 155 [В путь!] en7 ru7 full0 budget0 next-startNone rule d1 dict [Embark!]
+trace 0 9,5 j0 sp0 f1 Ld2020 [Your Items] <10767b4 af4f47 8ff535 9009e9>
+  -> short at 9 [Ваши вещи] en10 ru9 full0 budget0 next-startNone rule d1 dict [Your Items]
+trace 0 53,5 j3 sp0 f1 Ld2020 [Points Left: ] <1076849 af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 53 en13 ru16 next-startSome((69, 1)) rule d2 dict [Points Left:]
+trace 0 66,5 j0 sp0 f1 Ld2020 [384] <107686f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 91,5 j0 sp0 f1 Ld2020 [Available Items] <10768cd af4f47 8ff535 9009e9>
+flush 1 pieces at 66,5 [384]
+  -> short at 91 [Доступные предметы] en15 ru18 full0 budget0 next-startNone rule d1 dict [Available Items]
+trace 2 9,8 j0 sp0 f8 Ld2020 [Cloth (Plant)] <1076cd0 af4f47 8ff535 9009e9>
+  -> short at 9 [Ткань (растение)] en13 ru16 full0 budget0 next-startNone rule d1 dict [Cloth (Plant)]
+trace 2 9,9 j0 sp0 f10 Ld2020 [Cloth (Plant)] <1076d0b af4f47 8ff535 9009e9>
+  -> short at 9 [Ткань (растение)] en13 ru16 full0 budget0 next-startNone rule d1 dict [Cloth (Plant)]
+trace 0 14,11 j0 sp0 fae Ld2020 [5 pig tail cloth] <10771bc af4f47 8ff535 9009e9>
+  -> short at 14 [Ткань из свинохвоста: 5] en16 ru23 full0 budget0 next-startNone rule d1 pattern #16456 [{1} {2}]
+trace 0 56,11 j0 sp0 fae Ld2020 [14 pts] <1077270 af4f47 8ff535 9009e9>
+  -> short at 56 [14 очков] en6 ru8 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
+trace 2 9,13 j0 sp0 f8 Ld2020 [Seeds] <1076cd0 af4f47 8ff535 9009e9>
+  -> short at 9 [Семена] en5 ru6 full0 budget0 next-startNone rule d1 dict [Seeds]
+trace 2 9,14 j0 sp0 f10 Ld2020 [Seeds] <1076d0b af4f47 8ff535 9009e9>
+  -> short at 9 [Семена] en5 ru6 full0 budget0 next-startNone rule d1 dict [Seeds]
+trace 0 14,16 j0 sp0 fad Ld2020 [5 plump helmet spawn] <10771bc af4f47 8ff535 9009e9>
+  -> short at 14 [Грибница из толстошлемника: 5] en20 ru29 full0 budget0 next-startNone rule d1 pattern #16456 [{1} {2}]
+trace 0 56,16 j0 sp0 fad Ld2020 [1 pts] <1077270 af4f47 8ff535 9009e9>
+  -> short at 56 [1 очко] en5 ru6 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
+trace 0 14,19 j0 sp0 fae Ld2020 [5 pig tail seeds] <10771bc af4f47 8ff535 9009e9>
+  -> short at 14 [Семена свинохвоста: 5] en16 ru21 full0 budget0 next-startNone rule d1 pattern #16456 [{1} {2}]
+trace 0 56,19 j0 sp0 fae Ld2020 [1 pts] <1077270 af4f47 8ff535 9009e9>
+  -> short at 56 [1 очко] en5 ru6 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
+trace 0 14,22 j0 sp0 faf Ld2020 [5 cave wheat seeds] <10771bc af4f47 8ff535 9009e9>
+  -> short at 14 [Семена пещерной пшеницы: 5] en18 ru26 full0 budget0 next-startNone rule d1 pattern #16456 [{1} {2}]
+trace 0 56,22 j0 sp0 faf Ld2020 [1 pts] <1077270 af4f47 8ff535 9009e9>
+  -> short at 56 [1 очко] en5 ru6 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
+trace 0 14,25 j0 sp0 fb0 Ld2020 [5 sweet pod seeds] <10771bc af4f47 8ff535 9009e9>
+  -> short at 14 [Семена сладкого стручка: 5] en17 ru26 full0 budget0 next-startNone rule d1 pattern #16456 [{1} {2}]
+trace 0 56,25 j0 sp0 fb0 Ld2020 [1 pts] <1077270 af4f47 8ff535 9009e9>
+  -> short at 56 [1 очко] en5 ru6 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
+trace 0 14,28 j0 sp0 fb1 Ld2020 [5 rock nuts] <10771bc af4f47 8ff535 9009e9>
+  -> short at 14 [Каменные орехи: 5] en11 ru17 full0 budget0 next-startNone rule d1 pattern #16456 [{1} {2}]
+trace 0 56,28 j0 sp0 fb1 Ld2020 [1 pts] <1077270 af4f47 8ff535 9009e9>
+  -> short at 56 [1 очко] en5 ru6 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
+trace 0 14,31 j0 sp0 fbc Ld2020 [5 dimple cup spawn] <10771bc af4f47 8ff535 9009e9>
+  -> short at 14 [Грибница из ямных чашечек: 5] en18 ru28 full0 budget0 next-startNone rule d1 pattern #16456 [{1} {2}]
+trace 0 56,31 j0 sp0 fbc Ld2020 [1 pts] <1077270 af4f47 8ff535 9009e9>
+  -> short at 56 [1 очко] en5 ru6 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
+trace 2 9,33 j0 sp0 f8 Ld2020 [Anvils] <1076cd0 af4f47 8ff535 9009e9>
+  -> short at 9 [Наковальни] en6 ru10 full0 budget0 next-startNone rule d1 dict [Anvils]
+trace 2 9,34 j0 sp0 f10 Ld2020 [Anvils] <1076d0b af4f47 8ff535 9009e9>
+  -> short at 9 [Наковальни] en6 ru10 full0 budget0 next-startNone rule d1 dict [Anvils]
+trace 0 14,36 j0 sp0 f0 Ld2020 [iron anvil] <10771bc af4f47 8ff535 9009e9>
+  -> short at 14 [железная наковальня] en10 ru19 full0 budget0 next-startNone rule 
+trace 0 56,36 j0 sp0 f0 Ld2020 [100 pts] <1077270 af4f47 8ff535 9009e9>
+  -> short at 56 [100 очков] en7 ru9 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
+trace 2 9,38 j0 sp0 f8 Ld2020 [Weapons] <1076cd0 af4f47 8ff535 9009e9>
+  -> short at 9 [Оружие] en7 ru6 full0 budget0 next-startNone rule d1 dict [Weapons]
+trace 2 9,39 j0 sp0 f10 Ld2020 [Weapons] <1076d0b af4f47 8ff535 9009e9>
+  -> short at 9 [Оружие] en7 ru6 full0 budget0 next-startNone rule d1 dict [Weapons]
+trace 0 14,41 j0 sp0 f3 Ld2020 [2 copper battle axes] <10771bc af4f47 8ff535 9009e9>
+  -> short at 14 [Медные боевые топоры: 2] en20 ru23 full0 budget0 next-startNone rule d1 pattern #16456 [{1} {2}]
+trace 0 56,41 j0 sp0 f3 Ld2020 [20 pts] <1077270 af4f47 8ff535 9009e9>
+  -> short at 56 [20 очков] en6 ru8 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
+trace 2 9,43 j0 sp0 f8 Ld2020 [Digging Implements] <1076cd0 af4f47 8ff535 9009e9>
+  -> short at 9 [Орудия копания] en18 ru14 full0 budget0 next-startNone rule d1 dict [Digging Implements]
+trace 2 9,44 j0 sp0 f10 Ld2020 [Digging Implements] <1076d0b af4f47 8ff535 9009e9>
+  -> short at 9 [Орудия копания] en18 ru14 full0 budget0 next-startNone rule d1 dict [Digging Implements]
+trace 0 14,46 j0 sp0 f0 Ld2020 [2 iron picks] <10771bc af4f47 8ff535 9009e9>
+  -> short at 14 [Железные кирки: 2] en12 ru17 full0 budget0 next-startNone rule d1 pattern #16456 [{1} {2}]
+trace 0 56,46 j0 sp0 f0 Ld2020 [100 pts] <1077270 af4f47 8ff535 9009e9>
+  -> short at 56 [100 очков] en7 ru9 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
+trace 2 9,48 j0 sp0 f8 Ld2020 [Drinks] <1076cd0 af4f47 8ff535 9009e9>
+  -> full at 9 [Напитки] en6 ru5 full7 budget63 next-startNone rule d1 dict [Drinks]
+trace 2 9,49 j0 sp0 f10 Ld2020 [Drinks] <1076d0b af4f47 8ff535 9009e9>
+  -> full at 9 [Напитки] en6 ru5 full7 budget63 next-startNone rule d1 dict [Drinks]
+trace 0 14,51 j0 sp0 faf Ld2020 [40 dwarven beer] <10771bc af4f47 8ff535 9009e9>
+  -> short at 14 [Дварфийское пиво: 40] en15 ru20 full0 budget0 next-startNone rule d1 pattern #16456 [{1} {2}]
+trace 0 56,51 j0 sp0 faf Ld2020 [2 pts] <1077270 af4f47 8ff535 9009e9>
+  -> short at 56 [2 очка] en5 ru6 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
+trace 0 14,54 j0 sp0 fae Ld2020 [20 dwarven ale] <10771bc af4f47 8ff535 9009e9>
+  -> short at 14 [Дварфийский эль: 20] en14 ru19 full0 budget0 next-startNone rule d1 pattern #16456 [{1} {2}]
+trace 0 56,54 j0 sp0 fae Ld2020 [2 pts] <1077270 af4f47 8ff535 9009e9>
+  -> short at 56 [2 очка] en5 ru6 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
+trace 2 9,56 j0 sp0 f8 Ld2020 [Meat] <1076cd0 af4f47 8ff535 9009e9>
+  -> short at 9 [Мясо] en4 ru4 full0 budget0 next-startNone rule d1 dict [Meat]
+trace 2 9,57 j0 sp0 f10 Ld2020 [Meat] <1076d0b af4f47 8ff535 9009e9>
+  -> short at 9 [Мясо] en4 ru4 full0 budget0 next-startNone rule d1 dict [Meat]
+trace 0 84,9 j0 sp0 f0 Ld2020 [Leather] <1077944 af4f47 8ff535 9009e9>
+  -> short at 84 [Кожа] en7 ru4 full0 budget0 next-startNone rule d1 dict [Leather]
+trace 0 84,12 j0 sp0 f0 Ld2020 [Cloth (Plant)] <1077944 af4f47 8ff535 9009e9>
+  -> short at 84 [Ткань (растение)] en13 ru16 full0 budget0 next-startNone rule d1 dict [Cloth (Plant)]
+trace 0 84,15 j0 sp0 f0 Ld2020 [Cloth (Silk)] <1077944 af4f47 8ff535 9009e9>
+  -> short at 84 [Ткань (шёлк)] en12 ru12 full0 budget0 next-startNone rule d1 dict [Cloth (Silk)]
+trace 0 84,18 j0 sp0 f0 Ld2020 [Crafts] <1077944 af4f47 8ff535 9009e9>
+  -> short at 84 [Ремёсла] en6 ru7 full0 budget0 next-startNone rule d1 dict [Crafts]
+trace 0 84,21 j0 sp0 f0 Ld2020 [Wood] <1077944 af4f47 8ff535 9009e9>
+  -> short at 84 [Дерево] en4 ru6 full0 budget0 next-startNone rule d1 dict [Wood]
+trace 0 84,24 j0 sp0 f0 Ld2020 [Metal Bars] <1077944 af4f47 8ff535 9009e9>
+  -> short at 84 [Слитки металла] en10 ru14 full0 budget0 next-startNone rule d1 dict [Metal Bars]
+trace 0 84,27 j0 sp0 f0 Ld2020 [Small Cut Gems] <1077944 af4f47 8ff535 9009e9>
+  -> full at 84 [Мелкие огранённые самоцветы] en14 ru16 full27 budget31 next-startNone rule d1 dict [Small Cut Gems]
+trace 0 84,30 j0 sp0 f0 Ld2020 [Large Cut Gems] <1077944 af4f47 8ff535 9009e9>
+  -> full at 84 [Крупные огранённые самоцветы] en14 ru17 full28 budget31 next-startNone rule d1 dict [Large Cut Gems]
+trace 0 84,33 j0 sp0 f0 Ld2020 [Stone Blocks] <1077944 af4f47 8ff535 9009e9>
+  -> full at 84 [Каменные блоки] en12 ru11 full14 budget31 next-startNone rule d1 dict [Stone Blocks]
+trace 0 84,36 j0 sp0 f0 Ld2020 [Seeds] <1077944 af4f47 8ff535 9009e9>
+  -> short at 84 [Семена] en5 ru6 full0 budget0 next-startNone rule d1 dict [Seeds]
+trace 0 84,39 j0 sp0 f0 Ld2020 [Anvils] <1077944 af4f47 8ff535 9009e9>
+  -> short at 84 [Наковальни] en6 ru10 full0 budget0 next-startNone rule d1 dict [Anvils]
+trace 0 84,42 j0 sp0 f0 Ld2020 [Weapons] <1077944 af4f47 8ff535 9009e9>
+  -> short at 84 [Оружие] en7 ru6 full0 budget0 next-startNone rule d1 dict [Weapons]
+trace 0 84,45 j0 sp0 f0 Ld2020 [Training Weapons] <1077944 af4f47 8ff535 9009e9>
+  -> short at 84 [Учебное оружие] en16 ru14 full0 budget0 next-startNone rule d1 dict [Training Weapons]
+trace 0 84,48 j0 sp0 f0 Ld2020 [Ammo] <1077944 af4f47 8ff535 9009e9>
+  -> full at 84 [Боеприпасы] en4 ru7 full10 budget31 next-startNone rule d1 dict [Ammo]
+trace 0 84,51 j0 sp0 f0 Ld2020 [Trap Components] <1077944 af4f47 8ff535 9009e9>
+  -> short at 84 [Детали ловушек] en15 ru14 full0 budget0 next-startNone rule d1 dict [Trap Components]
+trace 0 84,54 j0 sp0 f0 Ld2020 [Digging Implements] <1077944 af4f47 8ff535 9009e9>
+  -> short at 84 [Орудия копания] en18 ru14 full0 budget0 next-startNone rule d1 dict [Digging Implements]
+trace 0 84,57 j0 sp0 f0 Ld2020 [Bodywear] <1077944 af4f47 8ff535 9009e9>
+  -> short at 84 [Одежда] en8 ru6 full0 budget0 next-startNone rule d1 dict [Bodywear]
+trace 0 123,9 j0 sp0 f0 Ld2020 [...] <1077baf af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 128,12 j0 sp0 f5 Ld2020 [mango wood training axes] <1077ef8 af4f47 8ff535 9009e9>
+  -> compact at 128 [тренировочные топоры] en24 ru29 full0 budget0 next-startSome((157, 1)) rule 
+trace 0 157,12 j0 sp0 fdd Ld2020 [10] <1077f5f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 159,12 j0 sp0 fdd Ld2020 [ pts] <1077f88 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 128,15 j0 sp0 f5 Ld2020 [mango wood training swords] <1077ef8 af4f47 8ff535 9009e9>
+flush 2 pieces at 157,12 [10 pts]
+  -> short at 128 [манговые тренировочные мечи] en26 ru27 full0 budget0 next-startNone rule 
+trace 0 157,15 j0 sp0 fdd Ld2020 [10] <1077f5f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 159,15 j0 sp0 fdd Ld2020 [ pts] <1077f88 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 128,18 j0 sp0 f5 Ld2020 [mango wood training spears] <1077ef8 af4f47 8ff535 9009e9>
+flush 2 pieces at 157,15 [10 pts]
+  -> short at 128 [манговые тренировочные копья] en26 ru28 full0 budget0 next-startNone rule 
+trace 0 157,18 j0 sp0 fdd Ld2020 [10] <1077f5f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 159,18 j0 sp0 fdd Ld2020 [ pts] <1077f88 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 128,21 j0 sp0 f5 Ld2020 [candlenut training axes] <1077ef8 af4f47 8ff535 9009e9>
+flush 2 pieces at 157,18 [10 pts]
+  -> wrapped over 2 rows at 128 room 28 [тренировочные топоры из / лумбанга] rule 
+trace 0 157,21 j0 sp0 fdc Ld2020 [10] <1077f5f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 159,21 j0 sp0 fdc Ld2020 [ pts] <1077f88 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 128,24 j0 sp0 f5 Ld2020 [candlenut training swords] <1077ef8 af4f47 8ff535 9009e9>
+flush 2 pieces at 157,21 [10 pts]
+  -> compact at 128 [тренировочные мечи лумбанга] en25 ru30 full0 budget0 next-startSome((157, 1)) rule 
+trace 0 157,24 j0 sp0 fdc Ld2020 [10] <1077f5f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 159,24 j0 sp0 fdc Ld2020 [ pts] <1077f88 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 128,27 j0 sp0 f5 Ld2020 [candlenut training spears] <1077ef8 af4f47 8ff535 9009e9>
+flush 2 pieces at 157,24 [10 pts]
+  -> compact at 128 [тренировочные копья лумбанга] en25 ru31 full0 budget0 next-startSome((157, 1)) rule 
+trace 0 157,27 j0 sp0 fdc Ld2020 [10] <1077f5f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 159,27 j0 sp0 fdc Ld2020 [ pts] <1077f88 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 128,30 j0 sp0 f5 Ld2020 [kapok training axes] <1077ef8 af4f47 8ff535 9009e9>
+flush 2 pieces at 157,27 [10 pts]
+  -> compact at 128 [тренировочные топоры капока] en19 ru30 full0 budget0 next-startSome((157, 1)) rule 
+trace 0 157,30 j0 sp0 fc9 Ld2020 [10] <1077f5f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 159,30 j0 sp0 fc9 Ld2020 [ pts] <1077f88 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 128,33 j0 sp0 f5 Ld2020 [kapok training swords] <1077ef8 af4f47 8ff535 9009e9>
+flush 2 pieces at 157,30 [10 pts]
+  -> short at 128 [тренировочные мечи из капока] en21 ru28 full0 budget0 next-startNone rule 
+trace 0 157,33 j0 sp0 fc9 Ld2020 [10] <1077f5f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 159,33 j0 sp0 fc9 Ld2020 [ pts] <1077f88 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 128,36 j0 sp0 f5 Ld2020 [kapok training spears] <1077ef8 af4f47 8ff535 9009e9>
+flush 2 pieces at 157,33 [10 pts]
+  -> compact at 128 [тренировочные копья капока] en21 ru29 full0 budget0 next-startSome((157, 1)) rule 
+trace 0 157,36 j0 sp0 fc9 Ld2020 [10] <1077f5f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 159,36 j0 sp0 fc9 Ld2020 [ pts] <1077f88 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 128,39 j0 sp0 f5 Ld2020 [mahogany training axes] <1077ef8 af4f47 8ff535 9009e9>
+flush 2 pieces at 157,36 [10 pts]
+  -> compact at 128 [тренировочные топоры] en22 ru32 full0 budget0 next-startSome((157, 1)) rule 
+trace 0 157,39 j0 sp0 fc7 Ld2020 [10] <1077f5f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 159,39 j0 sp0 fc7 Ld2020 [ pts] <1077f88 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 128,42 j0 sp0 f5 Ld2020 [mahogany training swords] <1077ef8 af4f47 8ff535 9009e9>
+flush 2 pieces at 157,39 [10 pts]
+  -> compact at 128 [тренировочные мечи] en24 ru30 full0 budget0 next-startSome((157, 1)) rule 
+trace 0 157,42 j0 sp0 fc7 Ld2020 [10] <1077f5f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 159,42 j0 sp0 fc7 Ld2020 [ pts] <1077f88 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 128,45 j0 sp0 f5 Ld2020 [mahogany training spears] <1077ef8 af4f47 8ff535 9009e9>
+flush 2 pieces at 157,42 [10 pts]
+  -> compact at 128 [тренировочные копья] en24 ru31 full0 budget0 next-startSome((157, 1)) rule 
+trace 0 157,45 j0 sp0 fc7 Ld2020 [10] <1077f5f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 159,45 j0 sp0 fc7 Ld2020 [ pts] <1077f88 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 128,48 j0 sp0 f5 Ld2020 [round lime wood training ...] <1077ef8 af4f47 8ff535 9009e9>
+flush 2 pieces at 157,45 [10 pts]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 157,48 j0 sp0 f96 Ld2020 [10] <1077f5f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 159,48 j0 sp0 f96 Ld2020 [ pts] <1077f88 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 128,51 j0 sp0 f5 Ld2020 [round lime wood training ...] <1077ef8 af4f47 8ff535 9009e9>
+flush 2 pieces at 157,48 [10 pts]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 157,51 j0 sp0 f96 Ld2020 [10] <1077f5f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 159,51 j0 sp0 f96 Ld2020 [ pts] <1077f88 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 128,54 j0 sp0 f5 Ld2020 [round lime wood training ...] <1077ef8 af4f47 8ff535 9009e9>
+flush 2 pieces at 157,51 [10 pts]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 157,54 j0 sp0 f96 Ld2020 [10] <1077f5f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 159,54 j0 sp0 f96 Ld2020 [ pts] <1077f88 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 128,57 j0 sp0 f5 Ld2020 [pomelo wood training axes] <1077ef8 af4f47 8ff535 9009e9>
+flush 2 pieces at 157,54 [10 pts]
+  -> compact at 128 [тренировочные топоры помело] en25 ru40 full0 budget0 next-startSome((157, 1)) rule 
+trace 0 157,57 j0 sp0 f91 Ld2020 [10] <1077f5f af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 159,57 j0 sp0 f91 Ld2020 [ pts] <1077f88 af4f47 8ff535 9009e9>
+  -> running text
+flush 2 pieces at 157,57 [10 pts]
+==== end of frame 3

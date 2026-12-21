@@ -1,0 +1,21 @@
+# world map panel labels (exe function 0xe10770, tools/func_strings.py); values and names are drawn apart
+Temperature:	Температура:
+Hot	Жарко			V12: panel value after a label, predicative (no agreement)
+Trees:	Деревья:
+Surroundings:	Окрестности:
+River:	Река:
+Minor River:	Малая река:
+Stream:	Поток:
+Brook:	Ручей:
+Volcano:	Вулкан:
+Mountain:	Гора:
+Historical figures:	Исторические лица:
+Author:	Автор:
+Version:	Версия:
+Must be after	Должен быть после
+Must be before	Должен быть до
+Requires	Требует
+To recenter, press	Чтобы вернуть центр, нажмите
+or hold+drag the middle mouse button.	или зажмите среднюю кнопку мыши и тяните.
+Forming lakes and minerals...	Создание озёр и минералов...
+Events:	События:

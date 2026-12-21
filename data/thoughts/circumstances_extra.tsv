@@ -1,0 +1,167 @@
+# circumstances the game composes itself ([multiple] in the DFHack captions), seen in the exe strings
+visiting with a pet	, проводя время с питомцем	, проводя время с питомцем
+talking with the spouse	, беседуя с супругой	, беседуя с супругом
+talking with a lover	, беседуя с возлюбленной	, беседуя с возлюбленным
+talking with a sibling	, беседуя с братом или сестрой	, беседуя с братом или сестрой
+discussing a child's problems	, обсуждая проблемы ребёнка	, обсуждая проблемы ребёнка
+discussing a friend's problems	, обсуждая проблемы друга	, обсуждая проблемы друга
+discussing an acquaintance's problems	, обсуждая проблемы знакомого	, обсуждая проблемы знакомого
+discussing somebody's problems	, обсуждая чьи-то проблемы	, обсуждая чьи-то проблемы
+talking with a friend	, беседуя с другом	, беседуя с другом
+talking with an acquaintance	, беседуя со знакомым	, беседуя со знакомым
+forced to talk to somebody annoying	, будучи вынужденным говорить с кем-то раздражающим	, будучи вынужденной говорить с кем-то раздражающим
+talking with somebody	, беседуя с кем-то	, беседуя с кем-то
+talking with mother	, беседуя с матерью	, беседуя с матерью
+talking with father	, беседуя с отцом	, беседуя с отцом
+talking with a child	, беседуя с ребёнком	, беседуя с ребёнком
+visiting with an animal training partner	, проводя время с подопечным животным	, проводя время с подопечным животным
+eating at a crowded table	, обедая за переполненным столом	, обедая за переполненным столом
+due to inebriation	из-за опьянения	из-за опьянения
+while being yelled at by an unhappy citizen	, когда на него накричал недовольный житель	, когда на неё накричал недовольный житель
+while being cried on by an unhappy citizen	, когда ему поплакался недовольный житель	, когда ей поплакался недовольный житель
+while being yelled at by an unhappy worshipper	, когда на него накричал недовольный прихожанин	, когда на неё накричал недовольный прихожанин
+while being cried on by an unhappy worshipper	, когда ему поплакался недовольный прихожанин	, когда ей поплакался недовольный прихожанин
+while yelling at somebody in charge	, крича на начальство	, крича на начальство
+while crying on somebody in charge	, плачась начальству	, плачась начальству
+while yelling at a priest	, крича на жреца	, крича на жреца
+while crying on a priest	, плачась жрецу	, плачась жрецу
+after being kept from alcohol for too long	из-за того, что ему слишком долго не давали выпить	из-за того, что ей слишком долго не давали выпить
+# a dead body seen (exe 0xe44340: "seeing " + "a "|"the " + creature [+ name] + "'s" + " dead body"; user report 2026-12-01)
+after seeing a [creature]'s dead body	после того, как увидел труп {1:gen}	после того, как увидела труп {1:gen}
+after seeing an [creature]'s dead body	после того, как увидел труп {1:gen}	после того, как увидела труп {1:gen}
+after seeing the [creature] [somebody]'s dead body	после того, как увидел труп {1:gen} {2}	после того, как увидела труп {1:gen} {2}
+after seeing [somebody]'s dead body	после того, как увидел труп {1}	после того, как увидела труп {1}
+after seeing a [creature] die	после того, как увидел гибель {1:gen}	после того, как увидела гибель {1:gen}
+after seeing an [creature] die	после того, как увидел гибель {1:gen}	после того, как увидела гибель {1:gen}
+after seeing the [creature] [somebody] die	после того, как увидел гибель {1:gen} {2}	после того, как увидела гибель {1:gen} {2}
+after seeing [somebody] die	после того, как увидел гибель {1}	после того, как увидела гибель {1}
+# needs (exe 0x165bca0..0x165c660, the game adds " for too long"); other circumstances seen live 2026-12-01
+after not learning anything	после того, как ничему не научился	после того, как ничему не научилась
+after being with family	после времени, проведённого с семьёй	после времени, проведённого с семьёй
+after being away from family	из-за разлуки с семьёй	из-за разлуки с семьёй
+after being away from family for too long	из-за долгой разлуки с семьёй	из-за долгой разлуки с семьёй
+after being away from family for so long	из-за долгой разлуки с семьёй	из-за долгой разлуки с семьёй
+after being with friends	после времени, проведённого с друзьями	после времени, проведённого с друзьями
+after doing nothing creative	из-за отсутствия творческих занятий	из-за отсутствия творческих занятий
+after doing nothing creative for too long	из-за долгого отсутствия творческих занятий	из-за долгого отсутствия творческих занятий
+after doing nothing creative for so long	из-за долгого отсутствия творческих занятий	из-за долгого отсутствия творческих занятий
+after doing something exciting	после захватывающего занятия	после захватывающего занятия
+after leading an unexciting life	из-за скучной жизни	из-за скучной жизни
+after leading an unexciting life for too long	из-за долгой скучной жизни	из-за долгой скучной жизни
+after leading an unexciting life for so long	из-за долгой скучной жизни	из-за долгой скучной жизни
+after learning something	после того, как узнал что-то новое	после того, как узнала что-то новое
+after being unoccupied	из-за безделья	из-за безделья
+after being unoccupied for too long	из-за долгого безделья	из-за долгого безделья
+after being unoccupied for so long	из-за долгого безделья	из-за долгого безделья
+after admiring art	после любования искусством	после любования искусством
+after being unable to admire art	из-за невозможности любоваться искусством	из-за невозможности любоваться искусством
+after being unable to admire art for too long	из-за долгой невозможности любоваться искусством	из-за долгой невозможности любоваться искусством
+after being unable to admire art for so long	из-за долгой невозможности любоваться искусством	из-за долгой невозможности любоваться искусством
+after doing something creative	после творческого занятия	после творческого занятия
+after communing with [deity]	после общения с божеством {1}	после общения с божеством {1}
+after meditation	после медитации	после медитации
+after being unable to pray	из-за невозможности молиться	из-за невозможности молиться
+after being unable to pray for too long	из-за долгой невозможности молиться	из-за долгой невозможности молиться
+after being unable to pray for so long	из-за долгой невозможности молиться	из-за долгой невозможности молиться
+after being unable to pray to [deity]	из-за невозможности помолиться божеству {1}	из-за невозможности помолиться божеству {1}
+after being unable to pray to [deity] for too long	из-за долгой невозможности помолиться божеству {1}	из-за долгой невозможности помолиться божеству {1}
+after being unable to pray to [deity] for so long	из-за долгой невозможности помолиться божеству {1}	из-за долгой невозможности помолиться божеству {1}
+after staying occupied	после того, как был занят делом	после того, как была занята делом
+after spending time with people	после времени, проведённого с людьми	после времени, проведённого с людьми
+after being away from people	из-за разлуки с людьми	из-за разлуки с людьми
+after being away from people for too long	из-за долгой разлуки с людьми	из-за долгой разлуки с людьми
+after being away from people for so long	из-за долгой разлуки с людьми	из-за долгой разлуки с людьми
+after drinking	после выпивки	после выпивки
+after being kept from alcohol	из-за того, что ему не давали выпить	из-за того, что ей не давали выпить
+after being kept from alcohol for too long	из-за того, что ему слишком долго не давали выпить	из-за того, что ей слишком долго не давали выпить
+after being kept from alcohol for so long	из-за того, что ему слишком долго не давали выпить	из-за того, что ей слишком долго не давали выпить
+after being unable to fight	из-за невозможности подраться	из-за невозможности подраться
+after being unable to fight for too long	из-за долгой невозможности подраться	из-за долгой невозможности подраться
+after being unable to fight for so long	из-за долгой невозможности подраться	из-за долгой невозможности подраться
+after causing trouble	после того, как устроил переполох	после того, как устроила переполох
+after a lack of trouble-making	из-за нехватки проказ	из-за нехватки проказ
+after a lack of trouble-making for too long	из-за долгой нехватки проказ	из-за долгой нехватки проказ
+after a lack of trouble-making for so long	из-за долгой нехватки проказ	из-за долгой нехватки проказ
+after arguing	после спора	после спора
+after being unable to acquire something	из-за невозможности чем-нибудь обзавестись	из-за невозможности чем-нибудь обзавестись
+after being unable to acquire something for too long	из-за долгой невозможности чем-нибудь обзавестись	из-за долгой невозможности чем-нибудь обзавестись
+after being unable to acquire something for so long	из-за долгой невозможности чем-нибудь обзавестись	из-за долгой невозможности чем-нибудь обзавестись
+after eating a good meal	после хорошей еды	после хорошей еды
+after a lack of decent meals	из-за нехватки достойной еды	из-за нехватки достойной еды
+after a lack of decent meals for too long	из-за долгой нехватки достойной еды	из-за долгой нехватки достойной еды
+after a lack of decent meals for so long	из-за долгой нехватки достойной еды	из-за долгой нехватки достойной еды
+after fighting	после драки	после драки
+after being away from animals	из-за разлуки с животными	из-за разлуки с животными
+after being away from animals for too long	из-за долгой разлуки с животными	из-за долгой разлуки с животными
+after being away from animals for so long	из-за долгой разлуки с животными	из-за долгой разлуки с животными
+after seeing a great beast	после встречи с великим зверем	после встречи с великим зверем
+after being away from great beasts	из-за разлуки с великими зверями	из-за разлуки с великими зверями
+after being away from great beasts for too long	из-за долгой разлуки с великими зверями	из-за долгой разлуки с великими зверями
+after being away from great beasts for so long	из-за долгой разлуки с великими зверями	из-за долгой разлуки с великими зверями
+after acquiring something	после того, как чем-то обзавёлся	после того, как чем-то обзавелась
+after being unable to take it easy	из-за невозможности отдохнуть	из-за невозможности отдохнуть
+after being unable to take it easy for too long	из-за долгой невозможности отдохнуть	из-за долгой невозможности отдохнуть
+after being unable to take it easy for so long	из-за долгой невозможности отдохнуть	из-за долгой невозможности отдохнуть
+after making romance	после романтического свидания	после романтического свидания
+after being unable to make romance	из-за невозможности завести роман	из-за невозможности завести роман
+after being unable to make romance for too long	из-за долгой невозможности завести роман	из-за долгой невозможности завести роман
+after being unable to make romance for so long	из-за долгой невозможности завести роман	из-за долгой невозможности завести роман
+after seeing animals	после встречи с животными	после встречи с животными
+after being unable to practice a martial art	из-за невозможности упражняться в боевом искусстве	из-за невозможности упражняться в боевом искусстве
+after being unable to practice a martial art for too long	из-за долгой невозможности упражняться в боевом искусстве	из-за долгой невозможности упражняться в боевом искусстве
+after being unable to practice a martial art for so long	из-за долгой невозможности упражняться в боевом искусстве	из-за долгой невозможности упражняться в боевом искусстве
+after practicing a skill	после упражнений в умении	после упражнений в умении
+after being unable to practice a skill	из-за невозможности упражняться в умении	из-за невозможности упражняться в умении
+after being unable to practice a skill for too long	из-за долгой невозможности упражняться в умении	из-за долгой невозможности упражняться в умении
+after being unable to practice a skill for so long	из-за долгой невозможности упражняться в умении	из-за долгой невозможности упражняться в умении
+after taking it easy	после отдыха	после отдыха
+after being unable to make merry	из-за невозможности повеселиться	из-за невозможности повеселиться
+after being unable to make merry for too long	из-за долгой невозможности повеселиться	из-за долгой невозможности повеселиться
+after being unable to make merry for so long	из-за долгой невозможности повеселиться	из-за долгой невозможности повеселиться
+after practicing a craft	после занятия ремеслом	после занятия ремеслом
+after being unable to practice a craft	из-за невозможности заниматься ремеслом	из-за невозможности заниматься ремеслом
+after being unable to practice a craft for too long	из-за долгой невозможности заниматься ремеслом	из-за долгой невозможности заниматься ремеслом
+after being unable to practice a craft for so long	из-за долгой невозможности заниматься ремеслом	из-за долгой невозможности заниматься ремеслом
+after practicing a martial art	после упражнений в боевом искусстве	после упражнений в боевом искусстве
+after being away from traditions	из-за разлуки с традициями	из-за разлуки с традициями
+after being away from traditions for too long	из-за долгой разлуки с традициями	из-за долгой разлуки с традициями
+after being away from traditions for so long	из-за долгой разлуки с традициями	из-за долгой разлуки с традициями
+after self-examination	после самоанализа	после самоанализа
+after a lack of introspection	из-за нехватки самоанализа	из-за нехватки самоанализа
+after a lack of introspection for too long	из-за долгой нехватки самоанализа	из-за долгой нехватки самоанализа
+after a lack of introspection for so long	из-за долгой нехватки самоанализа	из-за долгой нехватки самоанализа
+after making merry	после веселья	после веселья
+after being away from friends	из-за разлуки с друзьями	из-за разлуки с друзьями
+after being away from friends for too long	из-за долгой разлуки с друзьями	из-за долгой разлуки с друзьями
+after being away from friends for so long	из-за долгой разлуки с друзьями	из-за долгой разлуки с друзьями
+after hearing eloquent speech	после того, как услышал красноречивую речь	после того, как услышала красноречивую речь
+after being unable to hear eloquent speech	из-за невозможности услышать красноречивую речь	из-за невозможности услышать красноречивую речь
+after being unable to hear eloquent speech for too long	из-за долгой невозможности услышать красноречивую речь	из-за долгой невозможности услышать красноречивую речь
+after being unable to hear eloquent speech for so long	из-за долгой невозможности услышать красноречивую речь	из-за долгой невозможности услышать красноречивую речь
+after upholding tradition	после соблюдения традиций	после соблюдения традиций
+after a lack of abstract thinking	из-за нехватки отвлечённых размышлений	из-за нехватки отвлечённых размышлений
+after a lack of abstract thinking for too long	из-за долгой нехватки отвлечённых размышлений	из-за долгой нехватки отвлечённых размышлений
+after a lack of abstract thinking for so long	из-за долгой нехватки отвлечённых размышлений	из-за долгой нехватки отвлечённых размышлений
+after being unable to wander	из-за невозможности странствовать	из-за невозможности странствовать
+after being unable to wander for too long	из-за долгой невозможности странствовать	из-за долгой невозможности странствовать
+after being unable to wander for so long	из-за долгой невозможности странствовать	из-за долгой невозможности странствовать
+after helping somebody	после того, как помог кому-то	после того, как помогла кому-то
+after being unable to help anybody	из-за невозможности кому-нибудь помочь	из-за невозможности кому-нибудь помочь
+after being unable to help anybody for too long	из-за долгой невозможности кому-нибудь помочь	из-за долгой невозможности кому-нибудь помочь
+after being unable to help anybody for so long	из-за долгой невозможности кому-нибудь помочь	из-за долгой невозможности кому-нибудь помочь
+after thinking abstractly	после отвлечённых размышлений	после отвлечённых размышлений
+after being unable to argue	из-за невозможности поспорить	из-за невозможности поспорить
+after being unable to argue for too long	из-за долгой невозможности поспорить	из-за долгой невозможности поспорить
+after being unable to argue for so long	из-за долгой невозможности поспорить	из-за долгой невозможности поспорить
+after being extravagant	после того, как позволил себе роскошь	после того, как позволила себе роскошь
+after being unable to be extravagant	из-за невозможности позволить себе роскошь	из-за невозможности позволить себе роскошь
+after being unable to be extravagant for too long	из-за долгой невозможности позволить себе роскошь	из-за долгой невозможности позволить себе роскошь
+after being unable to be extravagant for so long	из-за долгой невозможности позволить себе роскошь	из-за долгой невозможности позволить себе роскошь
+after wandering	после странствий	после странствий
+after being nauseated by the sun	после того, как его тошнило от солнца	после того, как её тошнило от солнца
+after gaining a sibling	после появления брата или сестры	после появления брата или сестры
+at [somebody]'s death	из-за смерти {1}	из-за смерти {1}
+after incompletely performing the rites of [entity] in an undedicated temple	после неполного обряда {1} в неосвящённом храме	после неполного обряда {1} в неосвящённом храме
+after performing the rites of [entity] in a dedicated temple	после обряда {1} в освящённом храме	после обряда {1} в освящённом храме
+after incompletely performing the rites of [entity] in a dedicated temple	после неполного обряда {1} в освящённом храме	после неполного обряда {1} в освящённом храме
+after performing the rites of [entity] in an undedicated temple	после обряда {1} в неосвящённом храме	после обряда {1} в неосвящённом храме

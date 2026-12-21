@@ -1,0 +1,287 @@
+[C:7:0:1]Time before time
+[C:3:0:1]Winter
+[C:4:0:1]Autumn
+[C:6:0:1]Summer
+[C:2:0:1]Spring
+[C:6:0:0]
+[C:2:0:1]
+[C:3:0:1]
+[C:5:0:1]
+[C:4:0:1]
+[C:6:0:1]
+[C:7:0:0]
+[C:1:0:1]
+annoyed
+satisfied
+ [C:5:0:1]
+remembering 
+ [C:7:0:1]
+  [C:5:0:1]
+Became 
+grouchy
+grumpy
+fondness
+suspicious
+alarmed
+shocked
+horrified
+grim satisfaction
+grieves
+triumph
+rages
+excited
+gaiety
+sad
+joy
+blissful
+love
+vengeful
+accepting
+admiration
+adoration
+affection
+agitated
+aggravated
+agony
+alienated
+amazed
+ambivalent
+amused
+angry
+anguish
+anxious
+apathetic
+aroused
+astonished
+aversion
+awe
+bitter
+bored
+caring
+confused
+contemptuous
+content
+dejected
+delighted
+despair
+disappointed
+disgusted
+disillusioned
+dislike
+dismayed
+displeasure
+distressed
+eager
+elated
+embarrassed
+empathy
+empty
+enjoyment
+exasperated
+exhilarated
+afraid
+ferocity
+free
+frightened
+frustrated
+gleeful
+gloomy
+glum
+gratitude
+guilty
+happy
+hateful
+hope
+hopeless
+humiliated
+insulted
+interested
+irritated
+isolated
+jolly
+jovial
+jubilant
+loathing
+lonely
+lustful
+miserable
+mortified
+nervous
+nostalgic
+optimistic
+outraged
+panics
+patient
+passionate
+pleasure
+proud
+enraptured
+rejected
+relieved
+regretful
+remorseful
+repentant
+resentful
+restless
+indignant
+self-pity
+servile
+shaken
+ashamed
+sympathy
+tenderness
+terrified
+thrilled
+uneasy
+unhappy
+wonder
+worried
+wrathful
+reliving 
+zealous
+existential crisis
+defeated
+expectant
+doubt
+enthusiastic
+pessimistic
+dwelling upon 
+euphoric
+anything
+quicker to love
+slower to love
+more hateful
+slower to hate
+more envious
+less envious
+more cheerful
+less cheerful
+more depressed
+less depressed
+more angry
+less angry
+more anxious
+less anxious
+more lustful
+less lustful
+more prone to stress
+more resilient
+greedier
+less greedy
+less temperate
+more temperate
+more likely to brawl
+less likely to fight
+more stubborn
+less stubborn
+more industrious
+less wasteful
+more prone to discord
+less prone to discord
+less quarrelsome
+more quarrelsome
+more polite
+more rude
+less reliant on advice
+less disdainful of advice
+more fearless
+more fearful
+more confident
+less confident
+more vain
+less vain
+more ambitious
+less ambitious
+more gracious
+less gracious
+more extravagant
+more austere
+more zany
+more humorless
+more vengeful
+less vengeful
+more proud
+less proud
+more cruel
+more merciful
+more single-minded
+more scatterbrained
+more hopeful
+less hopeful
+more curious
+less curious
+more bashful
+more shameless
+more private
+less private
+more of a perfectionist
+less attentive to details
+more obstinate
+more acquiescing
+more tolerant
+less tolerant
+more emotionally obsessive
+more emotionally distant
+more swayed by others' emotions
+less swayed by others' emotions
+more altruistic
+less altruistic
+more dutiful
+less dutiful
+less cautious
+more cautious
+more orderly
+less orderly
+more trusting
+less trusting
+more gregarious
+more of a loner
+more overbearing
+less assertive
+more frenetic
+more leisurely
+more of a thrill-seeker
+inclined to avoid excitement
+more prone to flights of fancy
+more fact-oriented
+more inclined to the abstract
+less inclined to the abstract
+more artistically inclined
+less artistically inclined
+ and learned to 
+value 
+Learned to 
+disdain 
+law
+loyalty
+family
+friendship
+power
+truth
+cunning
+eloquence
+fairness
+decorum
+tradition
+artwork
+cooperation
+independence
+stoicism
+introspection
+self-control
+tranquility
+harmony
+merriment
+craftsmanship
+martial prowess
+skill
+hard work
+sacrifice
+competition
+perseverance
+leisure time
+commerce
+romance
+nature
+peace
+knowledge

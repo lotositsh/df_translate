@@ -1,0 +1,597 @@
+A holy period dedicated to Vesh centered around the divine aspect of animals occurred in The Hollow of Artifacts.
+A holy period dedicated to Vesh occurred in Riddlednight the Present Gaze.
+A holy period dedicated to Alron the Granite centered around the divine aspect of art occurred in Riddlednight the Present Gaze.
+A holy period dedicated to Alron the Granite occurred in Crackwork.
+A holy period dedicated to Bomrek centered around the divine aspect of balance occurred in Crackwork.
+A holy period dedicated to Bomrek occurred in Shadepit.
+A holy period dedicated to Itur Styleincenses the Lens of Crystal centered around the divine aspect of birth occurred in Shadepit.
+A holy period dedicated to Itur Styleincenses the Lens of Crystal occurred in Hollowprinces.
+A holy period dedicated to Idrath Jewelsilver the Fortune of Pearls centered around the divine aspect of blight occurred in Hollowprinces.
+A holy period dedicated to Idrath Jewelsilver the Fortune of Pearls occurred in Lashchained.
+A holy period dedicated to Kerlig the Castle of Covering centered around the divine aspect of caverns occurred in Lashchained.
+A holy period dedicated to Kerlig the Castle of Covering occurred in Routsparkles.
+A holy period dedicated to Tetthush the Lavender Blossom centered around the divine aspect of chaos occurred in Routsparkles.
+A holy period dedicated to Tetthush the Lavender Blossom occurred in Stolenwind.
+A holy period dedicated to Inod Savedhelm the Bud of Judging centered around the divine aspect of children occurred in Stolenwind.
+A holy period dedicated to Inod Savedhelm the Bud of Judging occurred in Temptedstands.
+A holy period dedicated to Nifih centered around the divine aspect of courage occurred in Temptedstands.
+A holy period dedicated to Nifih occurred in Fightmint.
+A holy period dedicated to Gel the Night of Breaching centered around the divine aspect of creation occurred in Fightmint.
+A holy period dedicated to Gel the Night of Breaching occurred in Hatedrages.
+A holy period dedicated to Sor centered around the divine aspect of darkness occurred in Hatedrages.
+A holy period dedicated to Sor occurred in Carmineesteemed.
+A holy period dedicated to Naquuv Seedrains the Wisp of Blossoms centered around the divine aspect of death occurred in Carmineesteemed.
+A holy period dedicated to Naquuv Seedrains the Wisp of Blossoms occurred in Searcheddriven.
+A holy period dedicated to Mup Fancyyouth centered around the divine aspect of depravity occurred in Searcheddriven.
+A holy period dedicated to Mup Fancyyouth occurred in Helpsaviors.
+A holy period dedicated to Thina Embracetresses centered around the divine aspect of disease occurred in Helpsaviors.
+A holy period dedicated to Thina Embracetresses occurred in Braidedmalice.
+A holy period dedicated to The Large centered around the divine aspect of earth occurred in Braidedmalice.
+A holy period dedicated to The Large occurred in Hailrub.
+A holy period dedicated to The Incineration of Conflagrations centered around the divine aspect of food occurred in Hailrub.
+A holy period dedicated to The Incineration of Conflagrations occurred in Chainram.
+A holy period dedicated to Stathra centered around the divine aspect of fortresses occurred in Chainram.
+A holy period dedicated to Stathra occurred in Violentmenaced.
+A holy period dedicated to The Fruit of Lemons centered around the divine aspect of games occurred in Violentmenaced.
+A holy period dedicated to The Fruit of Lemons occurred in Bellrasps.
+A holy period dedicated to Thab centered around the divine aspect of happiness occurred in Bellrasps.
+A holy period dedicated to Thab occurred in Bannermarks.
+A holy period dedicated to Bekat the Gristly Belch centered around the divine aspect of jewels occurred in Bannermarks.
+A holy period dedicated to Bekat the Gristly Belch occurred in Strifebolted.
+A holy period dedicated to Mukca the White centered around the divine aspect of lakes occurred in Strifebolted.
+A holy period dedicated to Mukca the White occurred in Wirefiend.
+A holy period dedicated to Pestrat the Last centered around the divine aspect of laws occurred in Wirefiend.
+A holy period dedicated to Pestrat the Last occurred in Spiderydune.
+A holy period dedicated to Ala Fairbalance the Symmetric Matches centered around the divine aspect of lies occurred in Spiderydune.
+A holy period dedicated to Ala Fairbalance the Symmetric Matches occurred in Ghouldung.
+A holy period dedicated to Onbir centered around the divine aspect of light occurred in Ghouldung.
+A holy period dedicated to Onbir occurred in Slothdungeon.
+A holy period dedicated to Ura centered around the divine aspect of lightning occurred in Slothdungeon.
+A holy period dedicated to Ura occurred in Hatredvines.
+A holy period dedicated to Iguk centered around the divine aspect of longevity occurred in Hatredvines.
+A holy period dedicated to Iguk occurred in Laborwisp.
+A holy period dedicated to Ofo centered around the divine aspect of luck occurred in Laborwisp.
+A holy period dedicated to Ofo occurred in Malignedtrooper.
+A holy period dedicated to Amsir Seamoistened the Coastal Drinks centered around the divine aspect of lust occurred in Malignedtrooper.
+A holy period dedicated to Amsir Seamoistened the Coastal Drinks occurred in Carriedmerchant.
+A holy period dedicated to Iskak Keymaw the Burn of Courage centered around the divine aspect of mercy occurred in Carriedmerchant.
+A holy period dedicated to Iskak Keymaw the Burn of Courage occurred in Ruthlessworld.
+A holy period dedicated to Mata centered around the divine aspect of metals occurred in Ruthlessworld.
+A holy period dedicated to Mata occurred in Glacialdragon.
+A holy period dedicated to Ishas the Accidental Chances centered around the divine aspect of minerals occurred in Glacialdragon.
+A holy period dedicated to Ishas the Accidental Chances occurred in Malicefreezes.
+A holy period dedicated to Kusut centered around the divine aspect of misery occurred in Malicefreezes.
+A holy period dedicated to Kusut occurred in Wraithblind.
+A holy period dedicated to Vesh centered around the divine aspect of moon occurred in Wraithblind.
+A holy period dedicated to Vesh occurred in Blockademen.
+A holy period dedicated to Alron the Granite centered around the divine aspect of mountains occurred in Blockademen.
+A holy period dedicated to Alron the Granite occurred in Knifefocused.
+A holy period dedicated to Bomrek centered around the divine aspect of muck occurred in Knifefocused.
+A holy period dedicated to Bomrek occurred in Washedlashed.
+A holy period dedicated to Itur Styleincenses the Lens of Crystal centered around the divine aspect of murder occurred in Washedlashed.
+A holy period dedicated to Itur Styleincenses the Lens of Crystal occurred in Glidedink.
+A holy period dedicated to Idrath Jewelsilver the Fortune of Pearls centered around the divine aspect of nature occurred in Glidedink.
+A holy period dedicated to Idrath Jewelsilver the Fortune of Pearls occurred in Drumgranite.
+A holy period dedicated to Kerlig the Castle of Covering centered around the divine aspect of oaths occurred in Drumgranite.
+A holy period dedicated to Kerlig the Castle of Covering occurred in Flukeboat.
+A holy period dedicated to Tetthush the Lavender Blossom centered around the divine aspect of plants occurred in Flukeboat.
+A holy period dedicated to Tetthush the Lavender Blossom occurred in Problemhate.
+A holy period dedicated to Inod Savedhelm the Bud of Judging centered around the divine aspect of rebirth occurred in Problemhate.
+A holy period dedicated to Inod Savedhelm the Bud of Judging occurred in Plungedequaled.
+A holy period dedicated to Nifih centered around the divine aspect of revelry occurred in Plungedequaled.
+A holy period dedicated to Nifih occurred in Dropletcontained.
+A holy period dedicated to Gel the Night of Breaching centered around the divine aspect of rivers occurred in Dropletcontained.
+A holy period dedicated to Gel the Night of Breaching occurred in Mintfondle.
+A holy period dedicated to Sor centered around the divine aspect of song occurred in Mintfondle.
+A holy period dedicated to Sor occurred in Dreadfulknight.
+A holy period dedicated to Naquuv Seedrains the Wisp of Blossoms centered around the divine aspect of speech occurred in Dreadfulknight.
+A holy period dedicated to Naquuv Seedrains the Wisp of Blossoms occurred in Throwermauve.
+A holy period dedicated to Mup Fancyyouth centered around the divine aspect of stars occurred in Throwermauve.
+A holy period dedicated to Mup Fancyyouth occurred in Sensebolts.
+A holy period dedicated to Thina Embracetresses centered around the divine aspect of storms occurred in Sensebolts.
+A holy period dedicated to Thina Embracetresses occurred in Inchmine.
+A holy period dedicated to The Large centered around the divine aspect of strength occurred in Inchmine.
+A holy period dedicated to The Large occurred in Sickcruelty.
+A holy period dedicated to The Incineration of Conflagrations centered around the divine aspect of suicide occurred in Sickcruelty.
+A holy period dedicated to The Incineration of Conflagrations occurred in Typhoonmaw.
+A holy period dedicated to Stathra centered around the divine aspect of theft occurred in Typhoonmaw.
+A holy period dedicated to Stathra occurred in Vicespirit.
+A holy period dedicated to The Fruit of Lemons centered around the divine aspect of thralldom occurred in Vicespirit.
+A holy period dedicated to The Fruit of Lemons occurred in Malignedflashed.
+A holy period dedicated to Thab centered around the divine aspect of thunder occurred in Malignedflashed.
+A holy period dedicated to Thab occurred in Beanpaddle.
+A holy period dedicated to Bekat the Gristly Belch centered around the divine aspect of torture occurred in Beanpaddle.
+A holy period dedicated to Bekat the Gristly Belch occurred in Necrotwilight.
+A holy period dedicated to Mukca the White centered around the divine aspect of treachery occurred in Necrotwilight.
+A holy period dedicated to Mukca the White occurred in Tombscrypts the Shadow of Murk.
+A holy period dedicated to Pestrat the Last centered around the divine aspect of trickery occurred in Tombscrypts the Shadow of Murk.
+A holy period dedicated to Pestrat the Last occurred in Duskshadows the Urn-death of Ghosts.
+A holy period dedicated to Ala Fairbalance the Symmetric Matches centered around the divine aspect of valor occurred in Duskshadows the Urn-death of Ghosts.
+A holy period dedicated to Ala Fairbalance the Symmetric Matches occurred in Phrasedeeps.
+A holy period dedicated to Onbir centered around the divine aspect of victory occurred in Phrasedeeps.
+A holy period dedicated to Onbir occurred in Pagedscar.
+A holy period dedicated to Ura centered around the divine aspect of war occurred in Pagedscar.
+A holy period dedicated to Ura occurred in Silencedsewers.
+A holy period dedicated to Iguk centered around the divine aspect of water occurred in Silencedsewers.
+A holy period dedicated to Iguk occurred in Packedcrack the Shadows of Grasping.
+A holy period dedicated to Ofo centered around the divine aspect of wealth occurred in Packedcrack the Shadows of Grasping.
+A holy period dedicated to Ofo occurred in Pleatedgutter the Crazed Growths.
+A holy period dedicated to Amsir Seamoistened the Coastal Drinks centered around the divine aspect of youth occurred in Pleatedgutter the Crazed Growths.
+A holy period dedicated to Amsir Seamoistened the Coastal Drinks occurred in The Hollow of Artifacts.
+A recital of A Humble Offering to Poisons occurred in The Hollow of Artifacts.
+A performance of A Humble Offering to Poisons occurred in Shadepit.
+A recital of Alchemies Ever Onward occurred in Riddlednight the Present Gaze.
+A performance of Alchemies Ever Onward occurred in Hollowprinces.
+A recital of And He Sang 'Cleft!' occurred in Crackwork.
+A performance of And He Sang 'Cleft!' occurred in Lashchained.
+A recital of And He Sang 'Magics!' occurred in Shadepit.
+A performance of And He Sang 'Magics!' occurred in Routsparkles.
+A recital of And It Sang 'Competitions!' occurred in Hollowprinces.
+A performance of And It Sang 'Competitions!' occurred in Stolenwind.
+A recital of And It Sang 'Polish!' occurred in Lashchained.
+A performance of And It Sang 'Polish!' occurred in Temptedstands.
+A recital of And She Sang 'Ages!' occurred in Routsparkles.
+A performance of And She Sang 'Ages!' occurred in Fightmint.
+A recital of And They Sang 'Sprays!' occurred in Stolenwind.
+A performance of And They Sang 'Sprays!' occurred in Hatedrages.
+A recital of And We Sang 'Baby!' occurred in Temptedstands.
+A performance of And We Sang 'Baby!' occurred in Carmineesteemed.
+A recital of And We Sang 'Creeps!' occurred in Fightmint.
+A performance of And We Sang 'Creeps!' occurred in Searcheddriven.
+A recital of And We Sang 'Siege!' occurred in Hatedrages.
+A performance of And We Sang 'Siege!' occurred in Helpsaviors.
+A recital of And You Sang 'Twig!' occurred in Carmineesteemed.
+A performance of And You Sang 'Twig!' occurred in Braidedmalice.
+A recital of Angry Brilliances occurred in Searcheddriven.
+A performance of Angry Brilliances occurred in Hailrub.
+A recital of Artifacts and the Attics occurred in Helpsaviors.
+A performance of Artifacts and the Attics occurred in Chainram.
+A recital of Baby: The Sands Will Tell occurred in Braidedmalice.
+A performance of Baby: The Sands Will Tell occurred in Violentmenaced.
+A recital of Balls and the Silvery Fragrances occurred in Hailrub.
+A performance of Balls and the Silvery Fragrances occurred in Bellrasps.
+A recital of Barricade Ever Onward occurred in Chainram.
+A performance of Barricade Ever Onward occurred in Bannermarks.
+A recital of Battle occurred in Violentmenaced.
+A performance of Battle occurred in Strifebolted.
+A recital of Boars and the Shriveled Hops occurred in Bellrasps.
+A performance of Boars and the Shriveled Hops occurred in Wirefiend.
+A recital of Bones: The Future Knows occurred in Bannermarks.
+A performance of Bones: The Future Knows occurred in Spiderydune.
+A recital of Can the Denial Save The World? occurred in Strifebolted.
+A performance of Can the Denial Save The World? occurred in Ghouldung.
+A recital of Chastity and the Dip occurred in Wirefiend.
+A performance of Chastity and the Dip occurred in Slothdungeon.
+A recital of Column: Slowly Nothing Knows occurred in Spiderydune.
+A performance of Column: Slowly Nothing Knows occurred in Hatredvines.
+A recital of Conflict: Slowly The Past Mourns There occurred in Ghouldung.
+A performance of Conflict: Slowly The Past Mourns There occurred in Laborwisp.
+A recital of Coven and the Creation occurred in Slothdungeon.
+A performance of Coven and the Creation occurred in Malignedtrooper.
+A recital of Crafts: Only The Sands Weep occurred in Hatredvines.
+A performance of Crafts: Only The Sands Weep occurred in Carriedmerchant.
+A recital of Crater Ever Onward occurred in Laborwisp.
+A performance of Crater Ever Onward occurred in Ruthlessworld.
+A recital of Dagger and the Saturninity occurred in Malignedtrooper.
+A performance of Dagger and the Saturninity occurred in Glacialdragon.
+A recital of Date Hungry occurred in Carriedmerchant.
+A performance of Date Hungry occurred in Malicefreezes.
+A recital of Dawn: It Mourns In The End occurred in Ruthlessworld.
+A performance of Dawn: It Mourns In The End occurred in Wraithblind.
+A recital of Doom and the Branded Spurns occurred in Glacialdragon.
+A performance of Doom and the Branded Spurns occurred in Blockademen.
+A recital of Empires occurred in Malicefreezes.
+A performance of Empires occurred in Knifefocused.
+A recital of Errors In Ignorance occurred in Wraithblind.
+A performance of Errors In Ignorance occurred in Washedlashed.
+A recital of Explorations of the Mountainhome occurred in Blockademen.
+A performance of Explorations of the Mountainhome occurred in Glidedink.
+A recital of Floors Fortuitous occurred in Knifefocused.
+A performance of Floors Fortuitous occurred in Drumgranite.
+A recital of Flutes: The Night Knows occurred in Washedlashed.
+A performance of Flutes: The Night Knows occurred in Flukeboat.
+A recital of Glutton: Nobody Knows In The End occurred in Glidedink.
+A performance of Glutton: Nobody Knows In The End occurred in Problemhate.
+A recital of Groups: The Night Will Tell occurred in Drumgranite.
+A performance of Groups: The Night Will Tell occurred in Plungedequaled.
+A recital of Grove Ever Onward occurred in Flukeboat.
+A performance of Grove Ever Onward occurred in Dropletcontained.
+A recital of Gulf and the Dive occurred in Problemhate.
+A performance of Gulf and the Dive occurred in Mintfondle.
+A recital of Heat and the Factional Breed occurred in Plungedequaled.
+A performance of Heat and the Factional Breed occurred in Dreadfulknight.
+A recital of Hells: Surely The Wise Mourn occurred in Dropletcontained.
+A performance of Hells: Surely The Wise Mourn occurred in Throwermauve.
+A recital of Honesties: Only Time Can Say occurred in Mintfondle.
+A performance of Honesties: Only Time Can Say occurred in Sensebolts.
+A recital of Ink and Nothing More occurred in Dreadfulknight.
+A performance of Ink and Nothing More occurred in Inchmine.
+A recital of It Must Have Been Bowl occurred in Throwermauve.
+A performance of It Must Have Been Bowl occurred in Sickcruelty.
+A recital of It Must Have Been Brightness occurred in Sensebolts.
+A performance of It Must Have Been Brightness occurred in Typhoonmaw.
+A recital of It Must Have Been Bronze occurred in Inchmine.
+A performance of It Must Have Been Bronze occurred in Vicespirit.
+A recital of It Must Have Been Catch occurred in Sickcruelty.
+A performance of It Must Have Been Catch occurred in Malignedflashed.
+A recital of It Must Have Been Dirts occurred in Typhoonmaw.
+A performance of It Must Have Been Dirts occurred in Beanpaddle.
+A recital of It Must Have Been Failures occurred in Vicespirit.
+A performance of It Must Have Been Failures occurred in Necrotwilight.
+A recital of It Must Have Been Snot occurred in Malignedflashed.
+A performance of It Must Have Been Snot occurred in Tombscrypts the Shadow of Murk.
+A recital of It Must Have Been Stability occurred in Beanpaddle.
+A performance of It Must Have Been Stability occurred in Duskshadows the Urn-death of Ghosts.
+A recital of It Must Have Been Touch occurred in Necrotwilight.
+A performance of It Must Have Been Touch occurred in Phrasedeeps.
+A recital of Lepers Admired occurred in Tombscrypts the Shadow of Murk.
+A performance of Lepers Admired occurred in Pagedscar.
+A recital of Lesion and Nothing More occurred in Duskshadows the Urn-death of Ghosts.
+A performance of Lesion and Nothing More occurred in Silencedsewers.
+A recital of Livid Clout occurred in Phrasedeeps.
+A performance of Livid Clout occurred in Packedcrack the Shadows of Grasping.
+A recital of Lyrical Stops occurred in Pagedscar.
+A performance of Lyrical Stops occurred in Pleatedgutter the Crazed Growths.
+A recital of Marks: Suddenly The Sea Mourns There occurred in Silencedsewers.
+A performance of Marks: Suddenly The Sea Mourns There occurred in The Hollow of Artifacts.
+A recital of Master of the Stars occurred in Packedcrack the Shadows of Grasping.
+A performance of Master of the Stars occurred in Riddlednight the Present Gaze.
+A recital of Merchants and the Bridge occurred in Pleatedgutter the Crazed Growths.
+A performance of Merchants and the Bridge occurred in Crackwork.
+A recital of Mops occurred in The Hollow of Artifacts.
+A performance of Mops occurred in Shadepit.
+A recital of Mosses occurred in Riddlednight the Present Gaze.
+A performance of Mosses occurred in Hollowprinces.
+A recital of Mucus and Nothing More occurred in Crackwork.
+A performance of Mucus and Nothing More occurred in Lashchained.
+A recital of My Friend Bands occurred in Shadepit.
+A performance of My Friend Bands occurred in Routsparkles.
+A recital of My Friend Cloister occurred in Hollowprinces.
+A performance of My Friend Cloister occurred in Stolenwind.
+A recital of My Friend Deterioration occurred in Lashchained.
+A performance of My Friend Deterioration occurred in Temptedstands.
+A recital of My Friend Growls occurred in Routsparkles.
+A performance of My Friend Growls occurred in Fightmint.
+A recital of My Friend Independence occurred in Stolenwind.
+A performance of My Friend Independence occurred in Hatedrages.
+A recital of My Friend Jungle occurred in Temptedstands.
+A performance of My Friend Jungle occurred in Carmineesteemed.
+A recital of My Friend Monasteries occurred in Fightmint.
+A performance of My Friend Monasteries occurred in Searcheddriven.
+A recital of My Friend Pelts occurred in Hatedrages.
+A performance of My Friend Pelts occurred in Helpsaviors.
+A recital of My Friend Rims occurred in Carmineesteemed.
+A performance of My Friend Rims occurred in Braidedmalice.
+A recital of My Friend Youth occurred in Searcheddriven.
+A performance of My Friend Youth occurred in Hailrub.
+A recital of Night For The Beginning Practitioner occurred in Helpsaviors.
+A performance of Night For The Beginning Practitioner occurred in Chainram.
+A recital of Nobody Foretells occurred in Braidedmalice.
+A performance of Nobody Foretells occurred in Violentmenaced.
+A recital of Obeisance and the Portentous Shreds occurred in Hailrub.
+A performance of Obeisance and the Portentous Shreds occurred in Bellrasps.
+A recital of Odor and Nothing More occurred in Chainram.
+A performance of Odor and Nothing More occurred in Bannermarks.
+A recital of On Ruthlessworld occurred in Violentmenaced.
+A performance of On Ruthlessworld occurred in Strifebolted.
+A recital of Order and Nothing More occurred in Bellrasps.
+A performance of Order and Nothing More occurred in Wirefiend.
+A recital of Organs Ever Onward occurred in Bannermarks.
+A performance of Organs Ever Onward occurred in Spiderydune.
+A recital of Palace: It Laughs occurred in Strifebolted.
+A performance of Palace: It Laughs occurred in Ghouldung.
+A recital of Passions and the Help occurred in Wirefiend.
+A performance of Passions and the Help occurred in Slothdungeon.
+A recital of Plain and Nothing More occurred in Spiderydune.
+A performance of Plain and Nothing More occurred in Hatredvines.
+A recital of Practice and the Wreaths occurred in Ghouldung.
+A performance of Practice and the Wreaths occurred in Laborwisp.
+A recital of Prince and the Quietness occurred in Slothdungeon.
+A performance of Prince and the Quietness occurred in Malignedtrooper.
+A recital of Prophecies Ever Onward occurred in Hatredvines.
+A performance of Prophecies Ever Onward occurred in Carriedmerchant.
+A recital of Question Carriedmerchant occurred in Laborwisp.
+A performance of Question Carriedmerchant occurred in Ruthlessworld.
+A recital of Russet Convenience occurred in Malignedtrooper.
+A performance of Russet Convenience occurred in Glacialdragon.
+A recital of Salts and the Shame occurred in Carriedmerchant.
+A performance of Salts and the Shame occurred in Malicefreezes.
+A recital of Severity and the Steel occurred in Ruthlessworld.
+A performance of Severity and the Steel occurred in Wraithblind.
+A recital of Shadows Ever Onward occurred in Glacialdragon.
+A performance of Shadows Ever Onward occurred in Blockademen.
+A recital of Shank and the Dipped Goats occurred in Malicefreezes.
+A performance of Shank and the Dipped Goats occurred in Knifefocused.
+A recital of Silty Depths occurred in Wraithblind.
+A performance of Silty Depths occurred in Washedlashed.
+A recital of Steppes and the Planter occurred in Blockademen.
+A performance of Steppes and the Planter occurred in Glidedink.
+A recital of Stubborness occurred in Knifefocused.
+A performance of Stubborness occurred in Drumgranite.
+A recital of Subordinate Friends occurred in Washedlashed.
+A performance of Subordinate Friends occurred in Flukeboat.
+A recital of Surely The Day Foretells In The Beginning occurred in Glidedink.
+A performance of Surely The Day Foretells In The Beginning occurred in Problemhate.
+A recital of Surely The Dirt Laughs occurred in Drumgranite.
+A performance of Surely The Dirt Laughs occurred in Plungedequaled.
+A recital of The Bile and Crater occurred in Flukeboat.
+A performance of The Bile and Crater occurred in Dropletcontained.
+A recital of The Birth of Flight occurred in Problemhate.
+A performance of The Birth of Flight occurred in Mintfondle.
+A recital of The Birth of Gift occurred in Plungedequaled.
+A performance of The Birth of Gift occurred in Dreadfulknight.
+A recital of The Birth of Ramparts occurred in Dropletcontained.
+A performance of The Birth of Ramparts occurred in Throwermauve.
+A recital of The Birth of Rocks occurred in Mintfondle.
+A performance of The Birth of Rocks occurred in Sensebolts.
+A recital of The Birth of Rooters occurred in Dreadfulknight.
+A performance of The Birth of Rooters occurred in Inchmine.
+A recital of The Birth of Swine occurred in Throwermauve.
+A performance of The Birth of Swine occurred in Sickcruelty.
+A recital of The Bronze Lucidity occurred in Sensebolts.
+A performance of The Bronze Lucidity occurred in Typhoonmaw.
+A recital of The Climate and Suitors occurred in Inchmine.
+A performance of The Climate and Suitors occurred in Vicespirit.
+A recital of The Crimson Hate and Gaiety occurred in Sickcruelty.
+A performance of The Crimson Hate and Gaiety occurred in Malignedflashed.
+A recital of The Deteriorated Steam and Eloquence occurred in Typhoonmaw.
+A performance of The Deteriorated Steam and Eloquence occurred in Beanpaddle.
+A recital of The Distracting Storms and Flimsiness occurred in Vicespirit.
+A performance of The Distracting Storms and Flimsiness occurred in Necrotwilight.
+A recital of The Dwindling Seer and Trade occurred in Malignedflashed.
+A performance of The Dwindling Seer and Trade occurred in Tombscrypts the Shadow of Murk.
+A recital of The Fire and Dunes occurred in Beanpaddle.
+A performance of The Fire and Dunes occurred in Duskshadows the Urn-death of Ghosts.
+A recital of The Goblin: The Definitive Guide occurred in Necrotwilight.
+A performance of The Goblin: The Definitive Guide occurred in Phrasedeeps.
+A recital of The Great Prophet occurred in Tombscrypts the Shadow of Murk.
+A performance of The Great Prophet occurred in Pagedscar.
+A recital of The Grotto and Devourers occurred in Duskshadows the Urn-death of Ghosts.
+A performance of The Grotto and Devourers occurred in Silencedsewers.
+A recital of The Gullies and Rip occurred in Phrasedeeps.
+A performance of The Gullies and Rip occurred in Packedcrack the Shadows of Grasping.
+A recital of The Hand and Miles occurred in Pagedscar.
+A performance of The Hand and Miles occurred in Pleatedgutter the Crazed Growths.
+A recital of The Inferior Secret occurred in Silencedsewers.
+A performance of The Inferior Secret occurred in The Hollow of Artifacts.
+A recital of The Mischief and Plunges occurred in Packedcrack the Shadows of Grasping.
+A performance of The Mischief and Plunges occurred in Riddlednight the Present Gaze.
+A recital of The Mosses and Grapes occurred in Pleatedgutter the Crazed Growths.
+A performance of The Mosses and Grapes occurred in Crackwork.
+A recital of The Mountainhome: Principles and Practice occurred in The Hollow of Artifacts.
+A performance of The Mountainhome: Principles and Practice occurred in Shadepit.
+A recital of The Remarkable Domain occurred in Riddlednight the Present Gaze.
+A performance of The Remarkable Domain occurred in Hollowprinces.
+A recital of The Rough Natures occurred in Crackwork.
+A performance of The Rough Natures occurred in Lashchained.
+A recital of The Seer and Crafts occurred in Shadepit.
+A performance of The Seer and Crafts occurred in Routsparkles.
+A recital of The Skewered Tiredness occurred in Hollowprinces.
+A performance of The Skewered Tiredness occurred in Stolenwind.
+A recital of The Snarling Cosmos and Flayers occurred in Lashchained.
+A performance of The Snarling Cosmos and Flayers occurred in Temptedstands.
+A recital of The Soul Interpreted occurred in Routsparkles.
+A performance of The Soul Interpreted occurred in Fightmint.
+A recital of The Spidery Chaos and Tufts occurred in Stolenwind.
+A performance of The Spidery Chaos and Tufts occurred in Hatedrages.
+A recital of The Sun Sets on Boldness occurred in Temptedstands.
+A performance of The Sun Sets on Boldness occurred in Carmineesteemed.
+A recital of The Sun Sets on Bunch occurred in Fightmint.
+A performance of The Sun Sets on Bunch occurred in Searcheddriven.
+A recital of The Sun Sets on Caverns occurred in Hatedrages.
+A performance of The Sun Sets on Caverns occurred in Helpsaviors.
+A recital of The Sun Sets on Granite occurred in Carmineesteemed.
+A performance of The Sun Sets on Granite occurred in Braidedmalice.
+A recital of The Sun Sets on Habit occurred in Searcheddriven.
+A performance of The Sun Sets on Habit occurred in Hailrub.
+A recital of The Sun Sets on Muck occurred in Helpsaviors.
+A performance of The Sun Sets on Muck occurred in Chainram.
+A recital of The Sun Sets on Muscle occurred in Braidedmalice.
+A performance of The Sun Sets on Muscle occurred in Violentmenaced.
+A recital of The Sun Sets on Triangles occurred in Hailrub.
+A performance of The Sun Sets on Triangles occurred in Bellrasps.
+A recital of The Sun Sets on Troughs occurred in Chainram.
+A performance of The Sun Sets on Troughs occurred in Bannermarks.
+A recital of The Sun Sets on Watch occurred in Violentmenaced.
+A performance of The Sun Sets on Watch occurred in Strifebolted.
+A recital of The Sun Sets on Wax occurred in Bellrasps.
+A performance of The Sun Sets on Wax occurred in Wirefiend.
+A recital of The Taupe Gallows and Elders occurred in Bannermarks.
+A performance of The Taupe Gallows and Elders occurred in Spiderydune.
+A recital of The Tear and Winnowers occurred in Strifebolted.
+A performance of The Tear and Winnowers occurred in Ghouldung.
+A recital of The Tongs and Hawks occurred in Wirefiend.
+A performance of The Tongs and Hawks occurred in Slothdungeon.
+A recital of The Wooden Torment and Barbarity occurred in Spiderydune.
+A performance of The Wooden Torment and Barbarity occurred in Hatredvines.
+A recital of The Worthy Spots occurred in Ghouldung.
+A performance of The Worthy Spots occurred in Laborwisp.
+A recital of Thunders and the Breeches occurred in Slothdungeon.
+A performance of Thunders and the Breeches occurred in Malignedtrooper.
+A recital of Tiled Plans occurred in Hatredvines.
+A performance of Tiled Plans occurred in Carriedmerchant.
+A recital of Toxic Substances In The Time of My Ancestors occurred in Laborwisp.
+A performance of Toxic Substances In The Time of My Ancestors occurred in Ruthlessworld.
+A recital of Tranquility occurred in Malignedtrooper.
+A performance of Tranquility occurred in Glacialdragon.
+A recital of True Trenches occurred in Carriedmerchant.
+A performance of True Trenches occurred in Malicefreezes.
+A recital of Truths occurred in Ruthlessworld.
+A performance of Truths occurred in Wraithblind.
+A recital of Twines and the Cobalt Starvations occurred in Glacialdragon.
+A performance of Twines and the Cobalt Starvations occurred in Blockademen.
+A recital of Union Ever Onward occurred in Malicefreezes.
+A performance of Union Ever Onward occurred in Knifefocused.
+A recital of Veils occurred in Wraithblind.
+A performance of Veils occurred in Washedlashed.
+A recital of Vulgarities occurred in Blockademen.
+A performance of Vulgarities occurred in Glidedink.
+A recital of We See Frenzy occurred in Knifefocused.
+A performance of We See Frenzy occurred in Drumgranite.
+A recital of We See Girls occurred in Washedlashed.
+A performance of We See Girls occurred in Flukeboat.
+A recital of We See Marks occurred in Glidedink.
+A performance of We See Marks occurred in Problemhate.
+A recital of We See Net occurred in Drumgranite.
+A performance of We See Net occurred in Plungedequaled.
+A recital of Worker Ever Onward occurred in Flukeboat.
+A performance of Worker Ever Onward occurred in Dropletcontained.
+A recital of Year and the Flags occurred in Problemhate.
+A performance of Year and the Flags occurred in Mintfondle.
+A fair occurred in The Hollow of Artifacts.
+A story recital occurred in Riddlednight the Present Gaze.
+A poetry recital occurred in Crackwork.
+A concert occurred in Shadepit.
+A dance occurred in Hollowprinces.
+A performance occurred in Lashchained.
+A procession occurred in Routsparkles.
+A ceremony occurred in Stolenwind.
+A competition occurred in Temptedstands.
+A dance competition occurred in Fightmint.
+A music competition occurred in Hatedrages.
+A poetry competition occurred in Carmineesteemed.
+A foot race occurred in Searcheddriven.
+A flying race occurred in Helpsaviors.
+A wrestling competition occurred in Braidedmalice.
+A gladiatory competition occurred in Hailrub.
+A spear throwing competition occurred in Chainram.
+A horse race occurred in Violentmenaced.
+A procession occurred in The Hollow of Artifacts.  It started at Lashchained and returned there after following its route.
+A procession occurred in The Hollow of Artifacts.  It started at Lashchained and ended at Stolenwind.
+A procession occurred in Riddlednight the Present Gaze.  It started at Routsparkles and returned there after following its route.
+A procession occurred in Riddlednight the Present Gaze.  It started at Routsparkles and ended at Temptedstands.
+A procession occurred in Crackwork.  It started at Stolenwind and returned there after following its route.
+A procession occurred in Crackwork.  It started at Stolenwind and ended at Fightmint.
+A procession occurred in Shadepit.  It started at Temptedstands and returned there after following its route.
+A procession occurred in Shadepit.  It started at Temptedstands and ended at Hatedrages.
+A procession occurred in Hollowprinces.  It started at Fightmint and returned there after following its route.
+A procession occurred in Hollowprinces.  It started at Fightmint and ended at Carmineesteemed.
+A procession occurred in Lashchained.  It started at Hatedrages and returned there after following its route.
+A procession occurred in Lashchained.  It started at Hatedrages and ended at Searcheddriven.
+A procession occurred in Routsparkles.  It started at Carmineesteemed and returned there after following its route.
+A procession occurred in Routsparkles.  It started at Carmineesteemed and ended at Helpsaviors.
+A procession occurred in Stolenwind.  It started at Searcheddriven and returned there after following its route.
+A procession occurred in Stolenwind.  It started at Searcheddriven and ended at Braidedmalice.
+A procession occurred in Temptedstands.  It started at Helpsaviors and returned there after following its route.
+A procession occurred in Temptedstands.  It started at Helpsaviors and ended at Hailrub.
+A procession occurred in Fightmint.  It started at Braidedmalice and returned there after following its route.
+A procession occurred in Fightmint.  It started at Braidedmalice and ended at Chainram.
+In the early summer of 1, the dwarf Urist Tunom visited Crackwork after incompletely performing the rites of The Hollow of Artifacts in an improperly dedicated temple.
+In the early summer of 2, the dwarf Urist Tunom visited Shadepit after incompletely performing the rites of Riddlednight the Present Gaze in an undedicated temple.
+In the early summer of 3, the dwarf Urist Tunom visited Hollowprinces as an heirloom of the Crackwork family after the death of Crackwork.
+In the early summer of 4, the dwarf Urist Tunom visited Lashchained after performing the rites of Shadepit in a dedicated temple.
+In the early summer of 5, the dwarf Urist Tunom visited Routsparkles to provide opportunities for acts of valor to be performed.
+In the early summer of 6, the dwarf Urist Tunom visited Stolenwind having ambitions for which death was only a small obstacle.
+In the early summer of 7, the dwarf Urist Tunom visited Temptedstands that great fortresses might be raised and tested in siege.
+In the early summer of 8, the dwarf Urist Tunom visited Fightmint to create a monument to the boundaries between realities.
+In the early summer of 9, the dwarf Urist Tunom visited Hatedrages after pondering the ineffable subtleties of courage.
+In the early summer of 10, the dwarf Urist Tunom visited Carmineesteemed unable to face any possible judgment and the afterlife.
+In the early summer of 11, the dwarf Urist Tunom visited Searcheddriven as the relevant government was no longer in control.
+In the early summer of 12, the dwarf Urist Tunom visited Helpsaviors after being exiled following a criminal conviction.
+In the early summer of 13, the dwarf Urist Tunom visited Braidedmalice that all should gaze upon a truly gruesome visage.
+In the early summer of 14, the dwarf Urist Tunom visited Hailrub as insufficient progress was made toward the goal.
+In the early summer of 15, the dwarf Urist Tunom visited Chainram after preying on the blood of civilized creatures.
+In the early summer of 16, the dwarf Urist Tunom visited Violentmenaced after receiving a cut of corruptly-obtained funds.
+In the early summer of 17, the dwarf Urist Tunom visited Bellrasps after accepting bribes in exchange for leniency.
+In the early summer of 18, the dwarf Urist Tunom visited Bannermarks after praying to Violentmenaced in a dedicated temple.
+In the early summer of 19, the dwarf Urist Tunom visited Strifebolted in order to maintain balance in the universe.
+In the early summer of 20, the dwarf Urist Tunom visited Wirefiend to provide opportunities for courage to rise.
+In the early summer of 21, the dwarf Urist Tunom visited Spiderydune in order that acts of torture be perpetrated.
+In the early summer of 22, the dwarf Urist Tunom visited Ghouldung due to panic about what happens after death.
+In the early summer of 23, the dwarf Urist Tunom visited Slothdungeon in order to cement the bonds of friendship.
+In the early summer of 24, the dwarf Urist Tunom visited Hatredvines as a symbol of authority within Ghouldung.
+In the early summer of 25, the dwarf Urist Tunom visited Laborwisp in order to make a living as a warrior.
+In the early summer of 26, the dwarf Urist Tunom visited Malignedtrooper after being unable to find an artifact.
+In the early summer of 27, the dwarf Urist Tunom visited Carriedmerchant after being unable to leave a location.
+In the early summer of 28, the dwarf Urist Tunom visited Ruthlessworld that it might bathe in misery forever.
+In the early summer of 29, the dwarf Urist Tunom visited Glacialdragon after being reunited with a loved one.
+In the early summer of 30, the dwarf Urist Tunom visited Malicefreezes as the item was a favorite possession.
+In the early summer of 31, the dwarf Urist Tunom visited Wraithblind in order to make thralls of everyone.
+In the early summer of 32, the dwarf Urist Tunom visited Blockademen as an heirloom of the Malicefreezes family.
+In the early summer of 33, the dwarf Urist Tunom visited Knifefocused after a scholarly lecture in Wraithblind.
+In the early summer of 34, the dwarf Urist Tunom visited Washedlashed in order to make nightmares reality.
+In the early summer of 35, the dwarf Urist Tunom visited Glidedink after failing to create an artifact.
+In the early summer of 36, the dwarf Urist Tunom visited Drumgranite being too proud to give in to death.
+In the early summer of 37, the dwarf Urist Tunom visited Flukeboat after taking heavy losses in battle.
+In the early summer of 38, the dwarf Urist Tunom visited Problemhate in order to continue working alone.
+In the early summer of 39, the dwarf Urist Tunom visited Plungedequaled after being prevented from leaving.
+In the early summer of 40, the dwarf Urist Tunom visited Dropletcontained being too vain to give in to death.
+In the early summer of 41, the dwarf Urist Tunom visited Mintfondle to smooth the operation of Plungedequaled.
+In the early summer of 42, the dwarf Urist Tunom visited Dreadfulknight due to a shared interest in music.
+In the early summer of 43, the dwarf Urist Tunom visited Throwermauve to sow the seeds of chaos therein.
+In the early summer of 44, the dwarf Urist Tunom visited Sensebolts after invocation of the true name.
+In the early summer of 45, the dwarf Urist Tunom visited Inchmine due to envy of those that live on.
+In the early summer of 46, the dwarf Urist Tunom visited Sickcruelty in order to be brought to safety.
+In the early summer of 47, the dwarf Urist Tunom visited Typhoonmaw as a symbol of everlasting peace.
+In the early summer of 48, the dwarf Urist Tunom visited Vicespirit by preserving a part of the body.
+In the early summer of 49, the dwarf Urist Tunom visited Malignedflashed after going the wrong direction.
+In the early summer of 50, the dwarf Urist Tunom visited Beanpaddle in order to admire architecture.
+In the early summer of 51, the dwarf Urist Tunom visited Necrotwilight due to their cosmic similarity.
+In the early summer of 52, the dwarf Urist Tunom visited Tombscrypts the Shadow of Murk after arriving at the location.
+In the early summer of 53, the dwarf Urist Tunom visited Duskshadows the Urn-death of Ghosts in order to pursue scholarship.
+In the early summer of 54, the dwarf Urist Tunom visited Phrasedeeps in order to be with the master.
+In the early summer of 55, the dwarf Urist Tunom visited Pagedscar as part of a trade negotiation.
+In the early summer of 56, the dwarf Urist Tunom visited Silencedsewers during an infiltration mission.
+In the early summer of 57, the dwarf Urist Tunom visited Packedcrack the Shadows of Grasping due to a belief in romance.
+In the early summer of 58, the dwarf Urist Tunom visited Pleatedgutter the Crazed Growths after a performance in Silencedsewers.
+In the early summer of 59, the dwarf Urist Tunom visited The Hollow of Artifacts to vent at somebody in charge.
+In the early summer of 60, the dwarf Urist Tunom visited Riddlednight the Present Gaze due to a lack of performances.
+In the early summer of 61, the dwarf Urist Tunom visited Crackwork to fill a role as a mercenary.
+In the early summer of 62, the dwarf Urist Tunom visited Shadepit to fill a role as a performer.
+In the early summer of 63, the dwarf Urist Tunom visited Hollowprinces after being trapped in a cage.
+In the early summer of 64, the dwarf Urist Tunom visited Lashchained to cry on somebody in charge.
+In the early summer of 65, the dwarf Urist Tunom visited Routsparkles after a violent disagreement.
+In the early summer of 66, the dwarf Urist Tunom visited Stolenwind in order to eradicate beasts.
+In the early summer of 67, the dwarf Urist Tunom visited Temptedstands in order to entertain people.
+In the early summer of 68, the dwarf Urist Tunom visited Fightmint in order to become a citizen.
+In the early summer of 69, the dwarf Urist Tunom visited Hatedrages after a great deal of stress.
+In the early summer of 70, the dwarf Urist Tunom visited Carmineesteemed in order to sanctify Fightmint.
+In the early summer of 71, the dwarf Urist Tunom visited Searcheddriven that more might be murdered.
+In the early summer of 72, the dwarf Urist Tunom visited Helpsaviors that war might rage forever.
+In the early summer of 73, the dwarf Urist Tunom visited Braidedmalice in order to find a relative.
+In the early summer of 74, the dwarf Urist Tunom visited Hailrub as the goal was not reached.
+In the early summer of 75, the dwarf Urist Tunom visited Chainram to fill a role as a scholar.
+In the early summer of 76, the dwarf Urist Tunom visited Violentmenaced in order to glorify Hailrub.
+In the early summer of 77, the dwarf Urist Tunom visited Bellrasps due to fear of persecution.
+In the early summer of 78, the dwarf Urist Tunom visited Bannermarks in order to find sanctuary.
+In the early summer of 79, the dwarf Urist Tunom visited Strifebolted after the death of Bellrasps.
+In the early summer of 80, the dwarf Urist Tunom visited Wirefiend being unnaturally ageless.
+In the early summer of 81, the dwarf Urist Tunom visited Spiderydune after dreaming of Strifebolted.
+In the early summer of 82, the dwarf Urist Tunom visited Ghouldung due to insufficient work.
+In the early summer of 83, the dwarf Urist Tunom visited Slothdungeon after praying to Spiderydune.
+In the early summer of 84, the dwarf Urist Tunom visited Hatredvines because it was destined.
+In the early summer of 85, the dwarf Urist Tunom visited Laborwisp after abducting Slothdungeon.
+In the early summer of 86, the dwarf Urist Tunom visited Malignedtrooper after murdering Hatredvines.
+In the early summer of 87, the dwarf Urist Tunom visited Carriedmerchant after acquiring Laborwisp.
+In the early summer of 88, the dwarf Urist Tunom visited Ruthlessworld in order to be rescued.
+In the early summer of 89, the dwarf Urist Tunom visited Glacialdragon after leaving the site.
+In the early summer of 90, the dwarf Urist Tunom visited Malicefreezes due to a lack of funds.
+In the early summer of 1, the dwarf Urist Tunom visited Wraithblind after embezzling funds.
+In the early summer of 2, the dwarf Urist Tunom visited Blockademen to help with a rescue.
+In the early summer of 3, the dwarf Urist Tunom visited Knifefocused to gather information.
+In the early summer of 4, the dwarf Urist Tunom visited Washedlashed after finding Blockademen.
+In the early summer of 5, the dwarf Urist Tunom visited Glidedink to offer condolences.
+In the early summer of 6, the dwarf Urist Tunom visited Drumgranite that weapons be made.
+In the early summer of 7, the dwarf Urist Tunom visited Flukeboat to experience danger.
+In the early summer of 8, the dwarf Urist Tunom visited Problemhate due to lack of sleep.
+In the early summer of 9, the dwarf Urist Tunom visited Plungedequaled due to fear of death.
+In the early summer of 10, the dwarf Urist Tunom visited Dropletcontained for an insurrection.
+In the early summer of 11, the dwarf Urist Tunom visited Mintfondle that more might die.
+In the early summer of 12, the dwarf Urist Tunom visited Dreadfulknight to vent at a priest.
+In the early summer of 13, the dwarf Urist Tunom visited Throwermauve to cry on a priest.
+In the early summer of 14, the dwarf Urist Tunom visited Sensebolts in order to study.
+In the early summer of 15, the dwarf Urist Tunom visited Inchmine in order to drink.
+In the early summer of 16, the dwarf Urist Tunom visited Sickcruelty in order to relax.
+In the early summer of 17, the dwarf Urist Tunom visited Typhoonmaw after a nightmare.
+In the early summer of 18, the dwarf Urist Tunom visited Vicespirit in order to flee.
+In the early summer of 19, the dwarf Urist Tunom visited Malignedflashed out of curiosity.
+In the early summer of 20, the dwarf Urist Tunom visited Beanpaddle in order to pray.
+In the early summer of 21, the dwarf Urist Tunom visited Necrotwilight to request work.
+In the early summer of 22, the dwarf Urist Tunom visited Tombscrypts the Shadow of Murk due to jealousy.
+In the early summer of 23, the dwarf Urist Tunom visited Duskshadows the Urn-death of Ghosts on a pilgrimage.
+In the early summer of 24, the dwarf Urist Tunom visited Phrasedeeps after adoption.
+In the early summer of 25, the dwarf Urist Tunom visited Pagedscar after a dream.
+In the early summer of 26, the dwarf Urist Tunom visited Silencedsewers to adventure.
+In the early summer of 27, the dwarf Urist Tunom visited Packedcrack the Shadows of Grasping as a guide.
+In the early summer of 28, the dwarf Urist Tunom visited Pleatedgutter the Crazed Growths on a whim.
+In the early summer of 29, the dwarf Urist Tunom visited The Hollow of Artifacts from afar.

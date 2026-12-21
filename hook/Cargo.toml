@@ -1,0 +1,17 @@
+[package]
+name = "dfrus"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+
+[profile.release]
+opt-level = 2
+strip = true
+
+[features]
+mismatch_test = []

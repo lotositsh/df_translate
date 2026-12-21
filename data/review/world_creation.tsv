@@ -1,0 +1,11 @@
+# World creation screen, seen in game 2026-11-13. Option levels are shared by headers of different gender
+# (число, длина, дикость), so they are words that need no agreement.
+Very low	Минимум			review: world creation	
+Low			wide	review: world creation	Мало
+Medium	Средне			review: world creation	
+High			wide	review: world creation	Много
+Very high	Максимум			review: world creation	
+Very rare			wide	review: world creation	Очень редко
+Rare			wide	review: world creation	Редко
+Sparse	Скудно			review: world creation	
+Mineral occurrence	Частота минералов			review: world creation	

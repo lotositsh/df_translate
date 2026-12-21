@@ -1,0 +1,1528 @@
+adamantine Ice Floor
+adamantine Track (SW)
+adamantine Sapling
+adamantine Upward Track (NE)
+adamantine Downward Slope
+adamantine Downward Track (EW)
+alabaster Floor
+alabaster Track (EW)
+alabaster Upward Stairway
+alabaster Upward Track (NW)
+alabaster Downward Track (N)
+alabaster Downward Track (NSE)
+aluminum Track (N)
+aluminum Track (NSE)
+aluminum Up/Down Stairway
+aluminum Upward Track (SE)
+aluminum Downward Track (S)
+aluminum Downward Track (NSW)
+alunite Track (S)
+alunite Track (NSW)
+alunite Downward Stairway
+alunite Upward Track (SW)
+alunite Downward Track (E)
+alunite Downward Track (NEW)
+andesite Track (E)
+andesite Track (NEW)
+andesite Upward Slope
+andesite Upward Track (EW)
+andesite Downward Track (W)
+andesite Downward Track (SEW)
+anhydrite Track (W)
+anhydrite Track (SEW)
+anhydrite Upward Track (N)
+anhydrite Upward Track (NSE)
+anhydrite Downward Track (NS)
+anhydrite Downward Track (NSEW)
+basalt Track (NS)
+basalt Track (NSEW)
+basalt Upward Track (S)
+basalt Upward Track (NSW)
+basalt Downward Track (NE)
+basalt Wall
+bauxite Track (NE)
+bauxite Boulder
+bauxite Upward Track (E)
+bauxite Upward Track (NEW)
+bauxite Downward Track (NW)
+bauxite Fortification
+billon Track (NW)
+billon Pebbles
+billon Upward Track (W)
+billon Upward Track (SEW)
+billon Downward Track (SE)
+billon Pillar
+bismuth Track (SE)
+bismuth Cavern Floor
+bismuth Upward Track (NS)
+bismuth Upward Track (NSEW)
+bismuth Downward Track (SW)
+bismuth Cluster
+bismuth bronze Track (SW)
+bismuth bronze Sapling
+bismuth bronze Upward Track (NE)
+bismuth bronze Downward Slope
+bismuth bronze Downward Track (EW)
+bismuth bronze Ice Floor
+bismuthinite Track (EW)
+bismuthinite Upward Stairway
+bismuthinite Upward Track (NW)
+bismuthinite Downward Track (N)
+bismuthinite Downward Track (NSE)
+bismuthinite Floor
+bituminous coal Track (NSE)
+bituminous coal Up/Down Stairway
+bituminous coal Upward Track (SE)
+bituminous coal Downward Track (S)
+bituminous coal Downward Track (NSW)
+bituminous coal Track (N)
+black bronze Track (NSW)
+black bronze Downward Stairway
+black bronze Upward Track (SW)
+black bronze Downward Track (E)
+black bronze Downward Track (NEW)
+black bronze Track (S)
+black sand Track (NEW)
+black sand Upward Slope
+black sand Upward Track (EW)
+black sand Downward Track (W)
+black sand Downward Track (SEW)
+black sand Track (E)
+borax Track (SEW)
+borax Upward Track (N)
+borax Upward Track (NSE)
+borax Downward Track (NS)
+borax Downward Track (NSEW)
+borax Track (W)
+brass Track (NSEW)
+brass Upward Track (S)
+brass Upward Track (NSW)
+brass Downward Track (NE)
+brass Wall
+brass Track (NS)
+brimstone Boulder
+brimstone Upward Track (E)
+brimstone Upward Track (NEW)
+brimstone Downward Track (NW)
+brimstone Fortification
+brimstone Track (NE)
+bronze Pebbles
+bronze Upward Track (W)
+bronze Upward Track (SEW)
+bronze Downward Track (SE)
+bronze Pillar
+bronze Track (NW)
+calcareous ooze Cavern Floor
+calcareous ooze Upward Track (NS)
+calcareous ooze Upward Track (NSEW)
+calcareous ooze Downward Track (SW)
+calcareous ooze Cluster
+calcareous ooze Track (SE)
+calcite Sapling
+calcite Upward Track (NE)
+calcite Downward Slope
+calcite Downward Track (EW)
+calcite Ice Floor
+calcite Track (SW)
+cassiterite Upward Stairway
+cassiterite Upward Track (NW)
+cassiterite Downward Track (N)
+cassiterite Downward Track (NSE)
+cassiterite Floor
+cassiterite Track (EW)
+chalk Up/Down Stairway
+chalk Upward Track (SE)
+chalk Downward Track (S)
+chalk Downward Track (NSW)
+chalk Track (N)
+chalk Track (NSE)
+chert Downward Stairway
+chert Upward Track (SW)
+chert Downward Track (E)
+chert Downward Track (NEW)
+chert Track (S)
+chert Track (NSW)
+chromite Upward Slope
+chromite Upward Track (EW)
+chromite Downward Track (W)
+chromite Downward Track (SEW)
+chromite Track (E)
+chromite Track (NEW)
+cinnabar Upward Track (N)
+cinnabar Upward Track (NSE)
+cinnabar Downward Track (NS)
+cinnabar Downward Track (NSEW)
+cinnabar Track (W)
+cinnabar Track (SEW)
+clay Upward Track (S)
+clay Upward Track (NSW)
+clay Downward Track (NE)
+clay Wall
+clay Track (NS)
+clay Track (NSEW)
+clay loam Upward Track (E)
+clay loam Upward Track (NEW)
+clay loam Downward Track (NW)
+clay loam Fortification
+clay loam Track (NE)
+clay loam Boulder
+claystone Upward Track (W)
+claystone Upward Track (SEW)
+claystone Downward Track (SE)
+claystone Pillar
+claystone Track (NW)
+claystone Pebbles
+cobaltite Upward Track (NS)
+cobaltite Upward Track (NSEW)
+cobaltite Downward Track (SW)
+cobaltite Cluster
+cobaltite Track (SE)
+cobaltite Cavern Floor
+conglomerate Upward Track (NE)
+conglomerate Downward Slope
+conglomerate Downward Track (EW)
+conglomerate Ice Floor
+conglomerate Track (SW)
+conglomerate Sapling
+copper Upward Track (NW)
+copper Downward Track (N)
+copper Downward Track (NSE)
+copper Floor
+copper Track (EW)
+copper Upward Stairway
+cryolite Upward Track (SE)
+cryolite Downward Track (S)
+cryolite Downward Track (NSW)
+cryolite Track (N)
+cryolite Track (NSE)
+cryolite Up/Down Stairway
+dacite Upward Track (SW)
+dacite Downward Track (E)
+dacite Downward Track (NEW)
+dacite Track (S)
+dacite Track (NSW)
+dacite Downward Stairway
+diorite Upward Track (EW)
+diorite Downward Track (W)
+diorite Downward Track (SEW)
+diorite Track (E)
+diorite Track (NEW)
+diorite Upward Slope
+dolomite Upward Track (NSE)
+dolomite Downward Track (NS)
+dolomite Downward Track (NSEW)
+dolomite Track (W)
+dolomite Track (SEW)
+dolomite Upward Track (N)
+electrum Upward Track (NSW)
+electrum Downward Track (NE)
+electrum Wall
+electrum Track (NS)
+electrum Track (NSEW)
+electrum Upward Track (S)
+fine pewter Upward Track (NEW)
+fine pewter Downward Track (NW)
+fine pewter Fortification
+fine pewter Track (NE)
+fine pewter Boulder
+fine pewter Upward Track (E)
+fire clay Upward Track (SEW)
+fire clay Downward Track (SE)
+fire clay Pillar
+fire clay Track (NW)
+fire clay Pebbles
+fire clay Upward Track (W)
+gabbro Upward Track (NSEW)
+gabbro Downward Track (SW)
+gabbro Cluster
+gabbro Track (SE)
+gabbro Cavern Floor
+gabbro Upward Track (NS)
+galena Downward Slope
+galena Downward Track (EW)
+galena Ice Floor
+galena Track (SW)
+galena Sapling
+galena Upward Track (NE)
+garnierite Downward Track (N)
+garnierite Downward Track (NSE)
+garnierite Floor
+garnierite Track (EW)
+garnierite Upward Stairway
+garnierite Upward Track (NW)
+gneiss Downward Track (S)
+gneiss Downward Track (NSW)
+gneiss Track (N)
+gneiss Track (NSE)
+gneiss Up/Down Stairway
+gneiss Upward Track (SE)
+granite Downward Track (E)
+granite Downward Track (NEW)
+granite Track (S)
+granite Track (NSW)
+granite Downward Stairway
+granite Upward Track (SW)
+graphite Downward Track (W)
+graphite Downward Track (SEW)
+graphite Track (E)
+graphite Track (NEW)
+graphite Upward Slope
+graphite Upward Track (EW)
+gypsum Downward Track (NS)
+gypsum Downward Track (NSEW)
+gypsum Track (W)
+gypsum Track (SEW)
+gypsum Upward Track (N)
+gypsum Upward Track (NSE)
+hematite Downward Track (NE)
+hematite Wall
+hematite Track (NS)
+hematite Track (NSEW)
+hematite Upward Track (S)
+hematite Upward Track (NSW)
+horn silver Downward Track (NW)
+horn silver Fortification
+horn silver Track (NE)
+horn silver Boulder
+horn silver Upward Track (E)
+horn silver Upward Track (NEW)
+hornblende Downward Track (SE)
+hornblende Pillar
+hornblende Track (NW)
+hornblende Pebbles
+hornblende Upward Track (W)
+hornblende Upward Track (SEW)
+ilmenite Downward Track (SW)
+ilmenite Cluster
+ilmenite Track (SE)
+ilmenite Cavern Floor
+ilmenite Upward Track (NS)
+ilmenite Upward Track (NSEW)
+iron Downward Track (EW)
+iron Ice Floor
+iron Track (SW)
+iron Sapling
+iron Upward Track (NE)
+iron Downward Slope
+jet Downward Track (NSE)
+jet Floor
+jet Track (EW)
+jet Upward Stairway
+jet Upward Track (NW)
+jet Downward Track (N)
+kaolinite Downward Track (NSW)
+kaolinite Track (N)
+kaolinite Track (NSE)
+kaolinite Up/Down Stairway
+kaolinite Upward Track (SE)
+kaolinite Downward Track (S)
+kimberlite Downward Track (NEW)
+kimberlite Track (S)
+kimberlite Track (NSW)
+kimberlite Downward Stairway
+kimberlite Upward Track (SW)
+kimberlite Downward Track (E)
+lay pewter Downward Track (SEW)
+lay pewter Track (E)
+lay pewter Track (NEW)
+lay pewter Upward Slope
+lay pewter Upward Track (EW)
+lay pewter Downward Track (W)
+lead Downward Track (NSEW)
+lead Track (W)
+lead Track (SEW)
+lead Upward Track (N)
+lead Upward Track (NSE)
+lead Downward Track (NS)
+lignite Wall
+lignite Track (NS)
+lignite Track (NSEW)
+lignite Upward Track (S)
+lignite Upward Track (NSW)
+lignite Downward Track (NE)
+limestone Fortification
+limestone Track (NE)
+limestone Boulder
+limestone Upward Track (E)
+limestone Upward Track (NEW)
+limestone Downward Track (NW)
+limonite Pillar
+limonite Track (NW)
+limonite Pebbles
+limonite Upward Track (W)
+limonite Upward Track (SEW)
+limonite Downward Track (SE)
+loam Cluster
+loam Track (SE)
+loam Cavern Floor
+loam Upward Track (NS)
+loam Upward Track (NSEW)
+loam Downward Track (SW)
+loamy sand Ice Floor
+loamy sand Track (SW)
+loamy sand Sapling
+loamy sand Upward Track (NE)
+loamy sand Downward Slope
+loamy sand Downward Track (EW)
+magnetite Floor
+magnetite Track (EW)
+magnetite Upward Stairway
+magnetite Upward Track (NW)
+magnetite Downward Track (N)
+magnetite Downward Track (NSE)
+malachite Track (N)
+malachite Track (NSE)
+malachite Up/Down Stairway
+malachite Upward Track (SE)
+malachite Downward Track (S)
+malachite Downward Track (NSW)
+marble Track (S)
+marble Track (NSW)
+marble Downward Stairway
+marble Upward Track (SW)
+marble Downward Track (E)
+marble Downward Track (NEW)
+marcasite Track (E)
+marcasite Track (NEW)
+marcasite Upward Slope
+marcasite Upward Track (EW)
+marcasite Downward Track (W)
+marcasite Downward Track (SEW)
+mica Track (W)
+mica Track (SEW)
+mica Upward Track (N)
+mica Upward Track (NSE)
+mica Downward Track (NS)
+mica Downward Track (NSEW)
+microcline Track (NS)
+microcline Track (NSEW)
+microcline Upward Track (S)
+microcline Upward Track (NSW)
+microcline Downward Track (NE)
+microcline Wall
+mudstone Track (NE)
+mudstone Boulder
+mudstone Upward Track (E)
+mudstone Upward Track (NEW)
+mudstone Downward Track (NW)
+mudstone Fortification
+native aluminum Track (NW)
+native aluminum Pebbles
+native aluminum Upward Track (W)
+native aluminum Upward Track (SEW)
+native aluminum Downward Track (SE)
+native aluminum Pillar
+native copper Track (SE)
+native copper Cavern Floor
+native copper Upward Track (NS)
+native copper Upward Track (NSEW)
+native copper Downward Track (SW)
+native copper Cluster
+native platinum Track (SW)
+native platinum Sapling
+native platinum Upward Track (NE)
+native platinum Downward Slope
+native platinum Downward Track (EW)
+native platinum Ice Floor
+native silver Track (EW)
+native silver Upward Stairway
+native silver Upward Track (NW)
+native silver Downward Track (N)
+native silver Downward Track (NSE)
+native silver Floor
+nickel Track (NSE)
+nickel Up/Down Stairway
+nickel Upward Track (SE)
+nickel Downward Track (S)
+nickel Downward Track (NSW)
+nickel Track (N)
+nickel silver Track (NSW)
+nickel silver Downward Stairway
+nickel silver Upward Track (SW)
+nickel silver Downward Track (E)
+nickel silver Downward Track (NEW)
+nickel silver Track (S)
+obsidian Track (NEW)
+obsidian Upward Slope
+obsidian Upward Track (EW)
+obsidian Downward Track (W)
+obsidian Downward Track (SEW)
+obsidian Track (E)
+olivine Track (SEW)
+olivine Upward Track (N)
+olivine Upward Track (NSE)
+olivine Downward Track (NS)
+olivine Downward Track (NSEW)
+olivine Track (W)
+orpiment Track (NSEW)
+orpiment Upward Track (S)
+orpiment Upward Track (NSW)
+orpiment Downward Track (NE)
+orpiment Wall
+orpiment Track (NS)
+orthoclase Boulder
+orthoclase Upward Track (E)
+orthoclase Upward Track (NEW)
+orthoclase Downward Track (NW)
+orthoclase Fortification
+orthoclase Track (NE)
+peat Pebbles
+peat Upward Track (W)
+peat Upward Track (SEW)
+peat Downward Track (SE)
+peat Pillar
+peat Track (NW)
+pelagic clay Cavern Floor
+pelagic clay Upward Track (NS)
+pelagic clay Upward Track (NSEW)
+pelagic clay Downward Track (SW)
+pelagic clay Cluster
+pelagic clay Track (SE)
+periclase Sapling
+periclase Upward Track (NE)
+periclase Downward Slope
+periclase Downward Track (EW)
+periclase Ice Floor
+periclase Track (SW)
+petrified wood Upward Stairway
+petrified wood Upward Track (NW)
+petrified wood Downward Track (N)
+petrified wood Downward Track (NSE)
+petrified wood Floor
+petrified wood Track (EW)
+phyllite Up/Down Stairway
+phyllite Upward Track (SE)
+phyllite Downward Track (S)
+phyllite Downward Track (NSW)
+phyllite Track (N)
+phyllite Track (NSE)
+pig iron Downward Stairway
+pig iron Upward Track (SW)
+pig iron Downward Track (E)
+pig iron Downward Track (NEW)
+pig iron Track (S)
+pig iron Track (NSW)
+pitchblende Upward Slope
+pitchblende Upward Track (EW)
+pitchblende Downward Track (W)
+pitchblende Downward Track (SEW)
+pitchblende Track (E)
+pitchblende Track (NEW)
+platinum Upward Track (N)
+platinum Upward Track (NSE)
+platinum Downward Track (NS)
+platinum Downward Track (NSEW)
+platinum Track (W)
+platinum Track (SEW)
+puddingstone Upward Track (S)
+puddingstone Upward Track (NSW)
+puddingstone Downward Track (NE)
+puddingstone Wall
+puddingstone Track (NS)
+puddingstone Track (NSEW)
+pyrolusite Upward Track (E)
+pyrolusite Upward Track (NEW)
+pyrolusite Downward Track (NW)
+pyrolusite Fortification
+pyrolusite Track (NE)
+pyrolusite Boulder
+quartzite Upward Track (W)
+quartzite Upward Track (SEW)
+quartzite Downward Track (SE)
+quartzite Pillar
+quartzite Track (NW)
+quartzite Pebbles
+raw adamantine Upward Track (NS)
+raw adamantine Upward Track (NSEW)
+raw adamantine Downward Track (SW)
+raw adamantine Cluster
+raw adamantine Track (SE)
+raw adamantine Cavern Floor
+realgar Upward Track (NE)
+realgar Downward Slope
+realgar Downward Track (EW)
+realgar Ice Floor
+realgar Track (SW)
+realgar Sapling
+red sand Upward Track (NW)
+red sand Downward Track (N)
+red sand Downward Track (NSE)
+red sand Floor
+red sand Track (EW)
+red sand Upward Stairway
+rhyolite Upward Track (SE)
+rhyolite Downward Track (S)
+rhyolite Downward Track (NSW)
+rhyolite Track (N)
+rhyolite Track (NSE)
+rhyolite Up/Down Stairway
+rock salt Upward Track (SW)
+rock salt Downward Track (E)
+rock salt Downward Track (NEW)
+rock salt Track (S)
+rock salt Track (NSW)
+rock salt Downward Stairway
+rose gold Upward Track (EW)
+rose gold Downward Track (W)
+rose gold Downward Track (SEW)
+rose gold Track (E)
+rose gold Track (NEW)
+rose gold Upward Slope
+rutile Upward Track (NSE)
+rutile Downward Track (NS)
+rutile Downward Track (NSEW)
+rutile Track (W)
+rutile Track (SEW)
+rutile Upward Track (N)
+saltpeter Upward Track (NSW)
+saltpeter Downward Track (NE)
+saltpeter Wall
+saltpeter Track (NS)
+saltpeter Track (NSEW)
+saltpeter Upward Track (S)
+sand Upward Track (NEW)
+sand Downward Track (NW)
+sand Fortification
+sand Track (NE)
+sand Boulder
+sand Upward Track (E)
+sandstone Upward Track (SEW)
+sandstone Downward Track (SE)
+sandstone Pillar
+sandstone Track (NW)
+sandstone Pebbles
+sandstone Upward Track (W)
+sandy clay Upward Track (NSEW)
+sandy clay Downward Track (SW)
+sandy clay Cluster
+sandy clay Track (SE)
+sandy clay Cavern Floor
+sandy clay Upward Track (NS)
+sandy clay loam Downward Slope
+sandy clay loam Downward Track (EW)
+sandy clay loam Ice Floor
+sandy clay loam Track (SW)
+sandy clay loam Sapling
+sandy clay loam Upward Track (NE)
+sandy loam Downward Track (N)
+sandy loam Downward Track (NSE)
+sandy loam Floor
+sandy loam Track (EW)
+sandy loam Upward Stairway
+sandy loam Upward Track (NW)
+satinspar Downward Track (S)
+satinspar Downward Track (NSW)
+satinspar Track (N)
+satinspar Track (NSE)
+satinspar Up/Down Stairway
+satinspar Upward Track (SE)
+schist Downward Track (E)
+schist Downward Track (NEW)
+schist Track (S)
+schist Track (NSW)
+schist Downward Stairway
+schist Upward Track (SW)
+selenite Downward Track (W)
+selenite Downward Track (SEW)
+selenite Track (E)
+selenite Track (NEW)
+selenite Upward Slope
+selenite Upward Track (EW)
+serpentine Downward Track (NS)
+serpentine Downward Track (NSEW)
+serpentine Track (W)
+serpentine Track (SEW)
+serpentine Upward Track (N)
+serpentine Upward Track (NSE)
+shale Downward Track (NE)
+shale Wall
+shale Track (NS)
+shale Track (NSEW)
+shale Upward Track (S)
+shale Upward Track (NSW)
+siliceous ooze Downward Track (NW)
+siliceous ooze Fortification
+siliceous ooze Track (NE)
+siliceous ooze Boulder
+siliceous ooze Upward Track (E)
+siliceous ooze Upward Track (NEW)
+silt Downward Track (SE)
+silt Pillar
+silt Track (NW)
+silt Pebbles
+silt Upward Track (W)
+silt Upward Track (SEW)
+silt loam Downward Track (SW)
+silt loam Cluster
+silt loam Track (SE)
+silt loam Cavern Floor
+silt loam Upward Track (NS)
+silt loam Upward Track (NSEW)
+siltstone Downward Track (EW)
+siltstone Ice Floor
+siltstone Track (SW)
+siltstone Sapling
+siltstone Upward Track (NE)
+siltstone Downward Slope
+silty clay Downward Track (NSE)
+silty clay Floor
+silty clay Track (EW)
+silty clay Upward Stairway
+silty clay Upward Track (NW)
+silty clay Downward Track (N)
+silty clay loam Downward Track (NSW)
+silty clay loam Track (N)
+silty clay loam Track (NSE)
+silty clay loam Up/Down Stairway
+silty clay loam Upward Track (SE)
+silty clay loam Downward Track (S)
+silver Downward Track (NEW)
+silver Track (S)
+silver Track (NSW)
+silver Downward Stairway
+silver Upward Track (SW)
+silver Downward Track (E)
+slade Downward Track (SEW)
+slade Track (E)
+slade Track (NEW)
+slade Upward Slope
+slade Upward Track (EW)
+slade Downward Track (W)
+slate Downward Track (NSEW)
+slate Track (W)
+slate Track (SEW)
+slate Upward Track (N)
+slate Upward Track (NSE)
+slate Downward Track (NS)
+sphalerite Wall
+sphalerite Track (NS)
+sphalerite Track (NSEW)
+sphalerite Upward Track (S)
+sphalerite Upward Track (NSW)
+sphalerite Downward Track (NE)
+steel Fortification
+steel Track (NE)
+steel Boulder
+steel Upward Track (E)
+steel Upward Track (NEW)
+steel Downward Track (NW)
+sterling silver Pillar
+sterling silver Track (NW)
+sterling silver Pebbles
+sterling silver Upward Track (W)
+sterling silver Upward Track (SEW)
+sterling silver Downward Track (SE)
+stibnite Cluster
+stibnite Track (SE)
+stibnite Cavern Floor
+stibnite Upward Track (NS)
+stibnite Upward Track (NSEW)
+stibnite Downward Track (SW)
+sylvite Ice Floor
+sylvite Track (SW)
+sylvite Sapling
+sylvite Upward Track (NE)
+sylvite Downward Slope
+sylvite Downward Track (EW)
+talc Floor
+talc Track (EW)
+talc Upward Stairway
+talc Upward Track (NW)
+talc Downward Track (N)
+talc Downward Track (NSE)
+tetrahedrite Track (N)
+tetrahedrite Track (NSE)
+tetrahedrite Up/Down Stairway
+tetrahedrite Upward Track (SE)
+tetrahedrite Downward Track (S)
+tetrahedrite Downward Track (NSW)
+tin Track (S)
+tin Track (NSW)
+tin Downward Stairway
+tin Upward Track (SW)
+tin Downward Track (E)
+tin Downward Track (NEW)
+trifle pewter Track (E)
+trifle pewter Track (NEW)
+trifle pewter Upward Slope
+trifle pewter Upward Track (EW)
+trifle pewter Downward Track (W)
+trifle pewter Downward Track (SEW)
+white sand Track (W)
+white sand Track (SEW)
+white sand Upward Track (N)
+white sand Upward Track (NSE)
+white sand Downward Track (NS)
+white sand Downward Track (NSEW)
+yellow sand Track (NS)
+yellow sand Track (NSEW)
+yellow sand Upward Track (S)
+yellow sand Upward Track (NSW)
+yellow sand Downward Track (NE)
+yellow sand Wall
+zinc Track (NE)
+zinc Boulder
+zinc Upward Track (E)
+zinc Upward Track (NEW)
+zinc Downward Track (NW)
+zinc Fortification
+alabaster Ice Floor
+aluminum Ice Floor
+alunite Ice Floor
+bauxite Floor
+billon Floor
+bismuth Floor
+bismuth bronze Floor
+black sand Track (N)
+borax Track (N)
+brass Track (N)
+brimstone Track (N)
+cassiterite Track (S)
+chalk Track (S)
+chromite Track (S)
+claystone Track (E)
+cobaltite Track (E)
+conglomerate Track (E)
+copper Track (E)
+electrum Track (W)
+fine pewter Track (W)
+fire clay Track (W)
+gneiss Track (NS)
+granite Track (NS)
+graphite Track (NS)
+gypsum Track (NS)
+ilmenite Track (NE)
+iron Track (NE)
+jet Track (NE)
+kaolinite Track (NE)
+lignite Track (NW)
+limestone Track (NW)
+loam Track (NW)
+marble Track (SE)
+marcasite Track (SE)
+mica Track (SE)
+microcline Track (SE)
+native silver Track (SW)
+nickel Track (SW)
+nickel silver Track (SW)
+orthoclase Track (EW)
+peat Track (EW)
+pelagic clay Track (EW)
+periclase Track (EW)
+pitchblende Track (NSE)
+platinum Track (NSE)
+puddingstone Track (NSE)
+pyrolusite Track (NSE)
+red sand Track (NSW)
+rhyolite Track (NSW)
+rose gold Track (NSW)
+sandstone Track (NEW)
+sandy clay Track (NEW)
+sandy clay loam Track (NEW)
+sandy loam Track (NEW)
+shale Track (SEW)
+siliceous ooze Track (SEW)
+silt Track (SEW)
+silty clay loam Track (NSEW)
+silver Track (NSEW)
+slade Track (NSEW)
+slate Track (NSEW)
+stibnite Boulder
+sylvite Boulder
+talc Boulder
+tetrahedrite Boulder
+yellow sand Pebbles
+zinc Pebbles
+adamantine Pebbles
+alabaster Pebbles
+anhydrite Cavern Floor
+basalt Cavern Floor
+bauxite Cavern Floor
+billon Cavern Floor
+bituminous coal Sapling
+black bronze Sapling
+black sand Sapling
+borax Sapling
+calcareous ooze Upward Stairway
+calcite Upward Stairway
+chalk Upward Stairway
+clay Up/Down Stairway
+clay loam Up/Down Stairway
+claystone Up/Down Stairway
+cobaltite Up/Down Stairway
+diorite Downward Stairway
+dolomite Downward Stairway
+electrum Downward Stairway
+galena Upward Slope
+garnierite Upward Slope
+gneiss Upward Slope
+granite Upward Slope
+horn silver Upward Track (N)
+hornblende Upward Track (N)
+ilmenite Upward Track (N)
+iron Upward Track (N)
+lay pewter Upward Track (S)
+lead Upward Track (S)
+limestone Upward Track (S)
+magnetite Upward Track (E)
+malachite Upward Track (E)
+marble Upward Track (E)
+marcasite Upward Track (E)
+native copper Upward Track (W)
+native platinum Upward Track (W)
+native silver Upward Track (W)
+olivine Upward Track (NS)
+orpiment Upward Track (NS)
+orthoclase Upward Track (NS)
+peat Upward Track (NS)
+phyllite Upward Track (NE)
+pig iron Upward Track (NE)
+pitchblende Upward Track (NE)
+platinum Upward Track (NE)
+raw adamantine Upward Track (NW)
+realgar Upward Track (NW)
+rhyolite Upward Track (NW)
+saltpeter Upward Track (SE)
+sand Upward Track (SE)
+sandstone Upward Track (SE)
+sandy clay Upward Track (SE)
+selenite Upward Track (SW)
+serpentine Upward Track (SW)
+shale Upward Track (SW)
+siltstone Upward Track (EW)
+silty clay Upward Track (EW)
+silty clay loam Upward Track (EW)
+silver Upward Track (EW)
+steel Upward Track (NSE)
+sterling silver Upward Track (NSE)
+stibnite Upward Track (NSE)
+sylvite Upward Track (NSE)
+trifle pewter Upward Track (NSW)
+white sand Upward Track (NSW)
+zinc Upward Track (NSW)
+alunite Upward Track (NEW)
+andesite Upward Track (NEW)
+anhydrite Upward Track (NEW)
+basalt Upward Track (NEW)
+bismuth bronze Upward Track (SEW)
+bismuthinite Upward Track (SEW)
+bituminous coal Upward Track (SEW)
+black bronze Upward Track (SEW)
+brimstone Upward Track (NSEW)
+bronze Upward Track (NSEW)
+calcite Upward Track (NSEW)
+chromite Downward Slope
+cinnabar Downward Slope
+clay Downward Slope
+clay loam Downward Slope
+cryolite Downward Track (N)
+dacite Downward Track (N)
+diorite Downward Track (N)
+fire clay Downward Track (S)
+gabbro Downward Track (S)
+galena Downward Track (S)
+garnierite Downward Track (S)
+gypsum Downward Track (E)
+hematite Downward Track (E)
+horn silver Downward Track (E)
+hornblende Downward Track (E)
+kaolinite Downward Track (W)
+kimberlite Downward Track (W)
+lead Downward Track (W)
+loam Downward Track (NS)
+loamy sand Downward Track (NS)
+magnetite Downward Track (NS)
+malachite Downward Track (NS)
+mudstone Downward Track (NE)
+native aluminum Downward Track (NE)
+native copper Downward Track (NE)
+nickel silver Downward Track (NW)
+obsidian Downward Track (NW)
+olivine Downward Track (NW)
+orpiment Downward Track (NW)
+periclase Downward Track (SE)
+petrified wood Downward Track (SE)
+phyllite Downward Track (SE)
+pig iron Downward Track (SE)
+pyrolusite Downward Track (SW)
+quartzite Downward Track (SW)
+realgar Downward Track (SW)
+rose gold Downward Track (EW)
+rutile Downward Track (EW)
+saltpeter Downward Track (EW)
+sand Downward Track (EW)
+satinspar Downward Track (NSE)
+schist Downward Track (NSE)
+selenite Downward Track (NSE)
+silt Downward Track (NSW)
+silt loam Downward Track (NSW)
+siltstone Downward Track (NSW)
+silty clay Downward Track (NSW)
+slate Downward Track (NEW)
+sphalerite Downward Track (NEW)
+steel Downward Track (NEW)
+sterling silver Downward Track (NEW)
+tetrahedrite Downward Track (SEW)
+tin Downward Track (SEW)
+white sand Downward Track (SEW)
+alabaster Downward Track (NSEW)
+aluminum Downward Track (NSEW)
+alunite Downward Track (NSEW)
+andesite Downward Track (NSEW)
+billon Wall
+bismuth Wall
+bismuth bronze Wall
+bismuthinite Wall
+borax Fortification
+brass Fortification
+bronze Fortification
+chalk Pillar
+chert Pillar
+chromite Pillar
+cinnabar Pillar
+conglomerate Cluster
+copper Cluster
+cryolite Cluster
+Muddy adamantine Ice Floor
+Muddy alabaster Floor
+Muddy aluminum Track (N)
+Muddy alunite Track (S)
+Muddy andesite Track (E)
+Muddy anhydrite Track (W)
+Snow-covered bismuthinite Floor
+Snow-covered bituminous coal Track (N)
+Snow-covered black bronze Track (S)
+Snow-covered black sand Track (E)
+Snow-covered borax Track (W)
+Snow-covered brass Track (NS)
+Mossy chalk Track (N)
+Mossy chert Track (S)
+Mossy chromite Track (E)
+Mossy cinnabar Track (W)
+Mossy clay Track (NS)
+Mossy clay loam Track (NE)
+Dead dacite Track (S)
+Dead diorite Track (E)
+Dead dolomite Track (W)
+Dead electrum Track (NS)
+Dead fine pewter Track (NE)
+Dead fire clay Track (NW)
+Dry graphite Track (E)
+Dry gypsum Track (W)
+Dry hematite Track (NS)
+Dry horn silver Track (NE)
+Dry hornblende Track (NW)
+Dry ilmenite Track (SE)
+Wet lead Track (W)
+Wet lignite Track (NS)
+Wet limestone Track (NE)
+Wet limonite Track (NW)
+Wet loam Track (SE)
+Wet loamy sand Track (SW)
+Warm microcline Track (NS)
+Warm mudstone Track (NE)
+Warm native aluminum Track (NW)
+Warm native copper Track (SE)
+Warm native platinum Track (SW)
+Warm native silver Track (EW)
+Damp orthoclase Track (NE)
+Damp peat Track (NW)
+Damp pelagic clay Track (SE)
+Damp periclase Track (SW)
+Damp petrified wood Track (EW)
+Damp phyllite Track (NSE)
+Smooth quartzite Track (NW)
+Smooth raw adamantine Track (SE)
+Smooth realgar Track (SW)
+Smooth red sand Track (EW)
+Smooth rhyolite Track (NSE)
+Smooth rock salt Track (NSW)
+Shoddy sandy clay Track (SE)
+Shoddy sandy clay loam Track (SW)
+Shoddy sandy loam Track (EW)
+Shoddy satinspar Track (NSE)
+Shoddy schist Track (NSW)
+Shoddy selenite Track (NEW)
+Straight siltstone Track (SW)
+Straight silty clay Track (EW)
+Straight silty clay loam Track (NSE)
+Straight silver Track (NSW)
+Straight slade Track (NEW)
+Straight slate Track (SEW)
+Exposed talc Track (EW)
+Exposed tetrahedrite Track (NSE)
+Exposed tin Track (NSW)
+Exposed trifle pewter Track (NEW)
+Exposed white sand Track (SEW)
+Exposed yellow sand Track (NSEW)
+Rough-hewn andesite Track (NSE)
+Rough-hewn anhydrite Track (NSW)
+Rough-hewn basalt Track (NEW)
+Rough-hewn bauxite Track (SEW)
+Rough-hewn billon Track (NSEW)
+Rough-hewn bismuth Boulder
+Furrowed borax Track (NSW)
+Furrowed brass Track (NEW)
+Furrowed brimstone Track (SEW)
+Furrowed bronze Track (NSEW)
+Furrowed calcareous ooze Boulder
+Furrowed calcite Pebbles
+Detailed clay Track (NEW)
+Detailed clay loam Track (SEW)
+Detailed claystone Track (NSEW)
+Detailed cobaltite Boulder
+Detailed conglomerate Pebbles
+Detailed copper Cavern Floor
+Dense baby toes succulent
+Dense baby toes succulent Upward Slope
+Unusable Dense baby toes succulent Upward Slope
+Dense baby toes succulent Downward Slope
+Unusable Dense baby toes succulent Floor
+Sparse baby toes succulent
+Sparse baby toes succulent Upward Slope
+Unusable Sparse baby toes succulent Upward Slope
+Sparse baby toes succulent Downward Slope
+Unusable Sparse baby toes succulent Floor
+baby toes succulent
+baby toes succulent Upward Slope
+Unusable baby toes succulent Upward Slope
+baby toes succulent Downward Slope
+Unusable baby toes succulent Floor
+Dense pebble plant
+Dense pebble plant Upward Slope
+Unusable Dense pebble plant Upward Slope
+Dense pebble plant Downward Slope
+Unusable Dense pebble plant Floor
+Sparse pebble plant
+Sparse pebble plant Upward Slope
+Unusable Sparse pebble plant Upward Slope
+Sparse pebble plant Downward Slope
+Unusable Sparse pebble plant Floor
+pebble plant
+pebble plant Upward Slope
+Unusable pebble plant Upward Slope
+pebble plant Downward Slope
+Unusable pebble plant Floor
+Dense rush
+Dense rush Upward Slope
+Unusable Dense rush Upward Slope
+Dense rush Downward Slope
+Unusable Dense rush Floor
+Sparse rush
+Sparse rush Upward Slope
+Unusable Sparse rush Upward Slope
+Sparse rush Downward Slope
+Unusable Sparse rush Floor
+rush
+rush Upward Slope
+Unusable rush Upward Slope
+rush Downward Slope
+Unusable rush Floor
+Dense marsh thistle
+Dense marsh thistle Upward Slope
+Unusable Dense marsh thistle Upward Slope
+Dense marsh thistle Downward Slope
+Unusable Dense marsh thistle Floor
+Sparse marsh thistle
+Sparse marsh thistle Upward Slope
+Unusable Sparse marsh thistle Upward Slope
+Sparse marsh thistle Downward Slope
+Unusable Sparse marsh thistle Floor
+marsh thistle
+marsh thistle Upward Slope
+Unusable marsh thistle Upward Slope
+marsh thistle Downward Slope
+Unusable marsh thistle Floor
+Dense common reed
+Dense common reed Upward Slope
+Unusable Dense common reed Upward Slope
+Dense common reed Downward Slope
+Unusable Dense common reed Floor
+Sparse common reed
+Sparse common reed Upward Slope
+Unusable Sparse common reed Upward Slope
+Sparse common reed Downward Slope
+Unusable Sparse common reed Floor
+common reed
+common reed Upward Slope
+Unusable common reed Upward Slope
+common reed Downward Slope
+Unusable common reed Floor
+Dense cattail
+Dense cattail Upward Slope
+Unusable Dense cattail Upward Slope
+Dense cattail Downward Slope
+Unusable Dense cattail Floor
+Sparse cattail
+Sparse cattail Upward Slope
+Unusable Sparse cattail Upward Slope
+Sparse cattail Downward Slope
+Unusable Sparse cattail Floor
+cattail
+cattail Upward Slope
+Unusable cattail Upward Slope
+cattail Downward Slope
+Unusable cattail Floor
+Dense cloudberry
+Dense cloudberry Upward Slope
+Unusable Dense cloudberry Upward Slope
+Dense cloudberry Downward Slope
+Unusable Dense cloudberry Floor
+Sparse cloudberry
+Sparse cloudberry Upward Slope
+Unusable Sparse cloudberry Upward Slope
+Sparse cloudberry Downward Slope
+Unusable Sparse cloudberry Floor
+cloudberry
+cloudberry Upward Slope
+Unusable cloudberry Upward Slope
+cloudberry Downward Slope
+Unusable cloudberry Floor
+Dense wormy tendril
+Dense wormy tendril Upward Slope
+Unusable Dense wormy tendril Upward Slope
+Dense wormy tendril Downward Slope
+Unusable Dense wormy tendril Floor
+Sparse wormy tendril
+Sparse wormy tendril Upward Slope
+Unusable Sparse wormy tendril Upward Slope
+Sparse wormy tendril Downward Slope
+Unusable Sparse wormy tendril Floor
+wormy tendril
+wormy tendril Upward Slope
+Unusable wormy tendril Upward Slope
+wormy tendril Downward Slope
+Unusable wormy tendril Floor
+Dense staring eyeball
+Dense staring eyeball Upward Slope
+Unusable Dense staring eyeball Upward Slope
+Dense staring eyeball Downward Slope
+Unusable Dense staring eyeball Floor
+Sparse staring eyeball
+Sparse staring eyeball Upward Slope
+Unusable Sparse staring eyeball Upward Slope
+Sparse staring eyeball Downward Slope
+Unusable Sparse staring eyeball Floor
+staring eyeball
+staring eyeball Upward Slope
+Unusable staring eyeball Upward Slope
+staring eyeball Downward Slope
+Unusable staring eyeball Floor
+Dense bubble bulb
+Dense bubble bulb Upward Slope
+Unusable Dense bubble bulb Upward Slope
+Dense bubble bulb Downward Slope
+Unusable Dense bubble bulb Floor
+Sparse bubble bulb
+Sparse bubble bulb Upward Slope
+Unusable Sparse bubble bulb Upward Slope
+Sparse bubble bulb Downward Slope
+Unusable Sparse bubble bulb Floor
+bubble bulb
+bubble bulb Upward Slope
+Unusable bubble bulb Upward Slope
+bubble bulb Downward Slope
+Unusable bubble bulb Floor
+Dense floor fungus
+Dense floor fungus Upward Slope
+Unusable Dense floor fungus Upward Slope
+Dense floor fungus Downward Slope
+Unusable Dense floor fungus Floor
+Sparse floor fungus
+Sparse floor fungus Upward Slope
+Unusable Sparse floor fungus Upward Slope
+Sparse floor fungus Downward Slope
+Unusable Sparse floor fungus Floor
+floor fungus
+floor fungus Upward Slope
+Unusable floor fungus Upward Slope
+floor fungus Downward Slope
+Unusable floor fungus Floor
+abaca tree Sapling
+Dead abaca tree Sapling
+abaca tree wood Floor
+Unusable abaca tree wood Up/Down Stairway
+banana tree Sapling
+Dead banana tree Sapling
+banana tree wood Floor
+Unusable banana tree wood Up/Down Stairway
+carambola tree Sapling
+Dead carambola tree Sapling
+carambola tree wood Floor
+Unusable carambola tree wood Up/Down Stairway
+cashew tree Sapling
+Dead cashew tree Sapling
+cashew tree wood Floor
+Unusable cashew tree wood Up/Down Stairway
+coffee tree Sapling
+Dead coffee tree Sapling
+coffee tree wood Floor
+Unusable coffee tree wood Up/Down Stairway
+durian tree Sapling
+Dead durian tree Sapling
+durian tree wood Floor
+Unusable durian tree wood Up/Down Stairway
+guava tree Sapling
+Dead guava tree Sapling
+guava tree wood Floor
+Unusable guava tree wood Up/Down Stairway
+papaya tree Sapling
+Dead papaya tree Sapling
+papaya tree wood Floor
+Unusable papaya tree wood Up/Down Stairway
+paradise nut tree Sapling
+Dead paradise nut tree Sapling
+paradise nut tree wood Floor
+Unusable paradise nut tree wood Up/Down Stairway
+rambutan tree Sapling
+Dead rambutan tree Sapling
+rambutan tree wood Floor
+Unusable rambutan tree wood Up/Down Stairway
+tea tree Sapling
+Dead tea tree Sapling
+tea tree wood Floor
+Unusable tea tree wood Up/Down Stairway
+avocado tree Sapling
+Dead avocado tree Sapling
+avocado tree wood Floor
+Unusable avocado tree wood Up/Down Stairway
+lime tree Sapling
+Dead lime tree Sapling
+lime tree wood Floor
+Unusable lime tree wood Up/Down Stairway
+pomelo tree Sapling
+Dead pomelo tree Sapling
+pomelo tree wood Floor
+Unusable pomelo tree wood Up/Down Stairway
+citron tree Sapling
+Dead citron tree Sapling
+citron tree wood Floor
+Unusable citron tree wood Up/Down Stairway
+orange tree Sapling
+Dead orange tree Sapling
+orange tree wood Floor
+Unusable orange tree wood Up/Down Stairway
+bitter orange tree Sapling
+Dead bitter orange tree Sapling
+bitter orange tree wood Floor
+Unusable bitter orange tree wood Up/Down Stairway
+finger lime tree Sapling
+Dead finger lime tree Sapling
+finger lime tree wood Floor
+Unusable finger lime tree wood Up/Down Stairway
+round lime tree Sapling
+Dead round lime tree Sapling
+round lime tree wood Floor
+Unusable round lime tree wood Up/Down Stairway
+desert lime tree Sapling
+Dead desert lime tree Sapling
+desert lime tree wood Floor
+Unusable desert lime tree wood Up/Down Stairway
+kumquat tree Sapling
+Dead kumquat tree Sapling
+kumquat tree wood Floor
+Unusable kumquat tree wood Up/Down Stairway
+custard-apple tree Sapling
+Dead custard-apple tree Sapling
+custard-apple tree wood Floor
+Unusable custard-apple tree wood Up/Down Stairway
+date palm Sapling
+Dead date palm Sapling
+date palm wood Floor
+Unusable date palm wood Up/Down Stairway
+lychee tree Sapling
+Dead lychee tree Sapling
+lychee tree wood Floor
+Unusable lychee tree wood Up/Down Stairway
+macadamia tree Sapling
+Dead macadamia tree Sapling
+macadamia tree wood Floor
+Unusable macadamia tree wood Up/Down Stairway
+olive tree Sapling
+Dead olive tree Sapling
+olive tree wood Floor
+Unusable olive tree wood Up/Down Stairway
+pomegranate tree Sapling
+Dead pomegranate tree Sapling
+pomegranate tree wood Floor
+Unusable pomegranate tree wood Up/Down Stairway
+almond tree Sapling
+Dead almond tree Sapling
+almond tree wood Floor
+Unusable almond tree wood Up/Down Stairway
+apple tree Sapling
+Dead apple tree Sapling
+apple tree wood Floor
+Unusable apple tree wood Up/Down Stairway
+apricot tree Sapling
+Dead apricot tree Sapling
+apricot tree wood Floor
+Unusable apricot tree wood Up/Down Stairway
+bayberry tree Sapling
+Dead bayberry tree Sapling
+bayberry tree wood Floor
+Unusable bayberry tree wood Up/Down Stairway
+cherry tree Sapling
+Dead cherry tree Sapling
+cherry tree wood Floor
+Unusable cherry tree wood Up/Down Stairway
+ginkgo tree Sapling
+Dead ginkgo tree Sapling
+ginkgo tree wood Floor
+Unusable ginkgo tree wood Up/Down Stairway
+hazel tree Sapling
+Dead hazel tree Sapling
+hazel tree wood Floor
+Unusable hazel tree wood Up/Down Stairway
+peach tree Sapling
+Dead peach tree Sapling
+peach tree wood Floor
+Unusable peach tree wood Up/Down Stairway
+pear tree Sapling
+Dead pear tree Sapling
+pear tree wood Floor
+Unusable pear tree wood Up/Down Stairway
+pecan tree Sapling
+Dead pecan tree Sapling
+pecan tree wood Floor
+Unusable pecan tree wood Up/Down Stairway
+persimmon tree Sapling
+Dead persimmon tree Sapling
+persimmon tree wood Floor
+Unusable persimmon tree wood Up/Down Stairway
+plum tree Sapling
+Dead plum tree Sapling
+plum tree wood Floor
+Unusable plum tree wood Up/Down Stairway
+sand pear tree Sapling
+Dead sand pear tree Sapling
+sand pear tree wood Floor
+Unusable sand pear tree wood Up/Down Stairway
+walnut tree Sapling
+Dead walnut tree Sapling
+walnut tree wood Floor
+Unusable walnut tree wood Up/Down Stairway
+mangrove Sapling
+Dead mangrove Sapling
+mangrove wood Floor
+Unusable mangrove wood Up/Down Stairway
+saguaro Sapling
+Dead saguaro Sapling
+saguaro wood Floor
+Unusable saguaro wood Up/Down Stairway
+pine Sapling
+Dead pine Sapling
+pine wood Floor
+Unusable pine wood Up/Down Stairway
+cedar Sapling
+Dead cedar Sapling
+cedar wood Floor
+Unusable cedar wood Up/Down Stairway
+oak Sapling
+Dead oak Sapling
+oak wood Floor
+Unusable oak wood Up/Down Stairway
+mahogany Sapling
+Dead mahogany Sapling
+mahogany wood Floor
+Unusable mahogany wood Up/Down Stairway
+acacia Sapling
+Dead acacia Sapling
+acacia wood Floor
+Unusable acacia wood Up/Down Stairway
+kapok Sapling
+Dead kapok Sapling
+kapok wood Floor
+Unusable kapok wood Up/Down Stairway
+maple Sapling
+Dead maple Sapling
+maple wood Floor
+Unusable maple wood Up/Down Stairway
+willow Sapling
+Dead willow Sapling
+willow wood Floor
+Unusable willow wood Up/Down Stairway
+tower-cap Sapling
+Dead tower-cap Sapling
+tower-cap wood Floor
+Unusable tower-cap wood Up/Down Stairway
+black-cap Sapling
+Dead black-cap Sapling
+black-cap wood Floor
+Unusable black-cap wood Up/Down Stairway
+nether-cap Sapling
+Dead nether-cap Sapling
+nether-cap wood Floor
+Unusable nether-cap wood Up/Down Stairway
+goblin-cap Sapling
+Dead goblin-cap Sapling
+goblin-cap wood Floor
+Unusable goblin-cap wood Up/Down Stairway
+fungiwood Sapling
+Dead fungiwood Sapling
+fungiwood wood Floor
+Unusable fungiwood wood Up/Down Stairway
+tunnel tube Sapling
+Dead tunnel tube Sapling
+tunnel tube wood Floor
+Unusable tunnel tube wood Up/Down Stairway
+spore tree Sapling
+Dead spore tree Sapling
+spore tree wood Floor
+Unusable spore tree wood Up/Down Stairway
+blood thorn Sapling
+Dead blood thorn Sapling
+blood thorn wood Floor
+Unusable blood thorn wood Up/Down Stairway
+glumprong Sapling
+Dead glumprong Sapling
+glumprong wood Floor
+Unusable glumprong wood Up/Down Stairway
+feather tree Sapling
+Dead feather tree Sapling
+feather tree wood Floor
+Unusable feather tree wood Up/Down Stairway
+highwood Sapling
+Dead highwood Sapling
+highwood wood Floor
+Unusable highwood wood Up/Down Stairway
+larch Sapling
+Dead larch Sapling
+larch wood Floor
+Unusable larch wood Up/Down Stairway
+chestnut Sapling
+Dead chestnut Sapling
+chestnut wood Floor
+Unusable chestnut wood Up/Down Stairway
+alder Sapling
+Dead alder Sapling
+alder wood Floor
+Unusable alder wood Up/Down Stairway
+birch Sapling
+Dead birch Sapling
+birch wood Floor
+Unusable birch wood Up/Down Stairway
+ash Sapling
+Dead ash Sapling
+ash wood Floor
+Unusable ash wood Up/Down Stairway
+candlenut Sapling
+Dead candlenut Sapling
+candlenut wood Floor
+Unusable candlenut wood Up/Down Stairway
+mango tree Sapling
+Dead mango tree Sapling
+mango tree wood Floor
+Unusable mango tree wood Up/Down Stairway
+rubber tree Sapling
+Dead rubber tree Sapling
+rubber tree wood Floor
+Unusable rubber tree wood Up/Down Stairway
+cacao tree Sapling
+Dead cacao tree Sapling
+cacao tree wood Floor
+Unusable cacao tree wood Up/Down Stairway
+coconut palm Sapling
+Dead coconut palm Sapling
+coconut palm wood Floor
+Unusable coconut palm wood Up/Down Stairway

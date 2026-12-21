@@ -1,0 +1,129 @@
+ammo	ITEM_AMMO_BOLTS	bolt	bolts	
+ammo	ITEM_AMMO_ARROWS	arrow	arrows	
+ammo	ITEM_AMMO_BLOWDARTS	blowdart	blowdarts	
+armor	ITEM_ARMOR_BREASTPLATE	breastplate	breastplates	
+armor	ITEM_ARMOR_MAIL_SHIRT	mail shirt	mail shirts	
+armor	ITEM_ARMOR_LEATHER	armor	armor	
+armor	ITEM_ARMOR_COAT	coat	coats	
+armor	ITEM_ARMOR_SHIRT	shirt	shirts	
+armor	ITEM_ARMOR_CLOAK	cloak	cloaks	
+armor	ITEM_ARMOR_TUNIC	tunic	tunics	
+armor	ITEM_ARMOR_TOGA	toga	togas	
+armor	ITEM_ARMOR_CAPE	cape	capes	
+armor	ITEM_ARMOR_VEST	vest	vests	
+armor	ITEM_ARMOR_DRESS	dress	dresses	
+armor	ITEM_ARMOR_ROBE	robe	robes	
+food	ITEM_FOOD_BISCUITS	biscuits		
+food	ITEM_FOOD_STEW	stew		
+food	ITEM_FOOD_ROAST	roast		
+gloves	ITEM_GLOVES_GAUNTLETS	gauntlet	gauntlets	
+gloves	ITEM_GLOVES_GLOVES	glove	gloves	
+gloves	ITEM_GLOVES_MITTENS	mitten	mittens	
+helm	ITEM_HELM_HELM	helm	helms	
+helm	ITEM_HELM_CAP	cap	caps	
+helm	ITEM_HELM_HOOD	hood	hoods	
+helm	ITEM_HELM_TURBAN	turban	turbans	
+helm	ITEM_HELM_MASK	mask	masks	
+helm	ITEM_HELM_VEIL_HEAD	head veil	head veils	
+helm	ITEM_HELM_VEIL_FACE	face veil	face veils	
+helm	ITEM_HELM_SCARF_HEAD	headscarf	headscarves	
+pants	ITEM_PANTS_PANTS	trousers	trousers	
+pants	ITEM_PANTS_GREAVES	greaves	greaves	
+pants	ITEM_PANTS_LEGGINGS	leggings	leggings	
+pants	ITEM_PANTS_LOINCLOTH	loincloth	loincloths	
+pants	ITEM_PANTS_THONG	thong	thongs	
+pants	ITEM_PANTS_SKIRT	skirt	skirts	
+pants	ITEM_PANTS_SKIRT_SHORT	skirt	skirts	short
+pants	ITEM_PANTS_SKIRT_LONG	skirt	skirts	long
+pants	ITEM_PANTS_BRAIES	braies	braies	
+shield	ITEM_SHIELD_SHIELD	shield	shields	
+shield	ITEM_SHIELD_BUCKLER	buckler	bucklers	
+shoes	ITEM_SHOES_SHOES	shoe	shoes	
+shoes	ITEM_SHOES_BOOTS	high boot	high boots	
+shoes	ITEM_SHOES_BOOTS_LOW	low boot	low boots	
+shoes	ITEM_SHOES_SANDAL	sandal	sandals	
+shoes	ITEM_SHOES_CHAUSSE	chausse	chausses	
+shoes	ITEM_SHOES_SOCKS	sock	socks	
+siegeammo	ITEM_SIEGEAMMO_BALLISTA	ballista arrow	ballista arrows	
+tool	ITEM_TOOL_CAULDRON	cauldron	cauldrons	
+tool	ITEM_TOOL_LADLE	ladle	ladles	
+tool	ITEM_TOOL_BOWL	bowl	bowls	
+tool	ITEM_TOOL_MORTAR	mortar	mortars	
+tool	ITEM_TOOL_PESTLE	pestle	pestles	
+tool	ITEM_TOOL_KNIFE_CARVING	carving knife	carving knives	
+tool	ITEM_TOOL_KNIFE_BONING	boning knife	boning knives	
+tool	ITEM_TOOL_KNIFE_SLICING	slicing knife	slicing knives	
+tool	ITEM_TOOL_KNIFE_MEAT_CLEAVER	meat cleaver	meat cleavers	
+tool	ITEM_TOOL_FORK_CARVING	carving fork	carving forks	
+tool	ITEM_TOOL_NEST_BOX	nest box	nest boxes	
+tool	ITEM_TOOL_JUG	jug	jugs	
+tool	ITEM_TOOL_LARGE_POT	pot	pots	large
+tool	ITEM_TOOL_HIVE	hive	hives	
+tool	ITEM_TOOL_HONEYCOMB	honeycomb	honeycombs	
+tool	ITEM_TOOL_POUCH	pouch	pouches	
+tool	ITEM_TOOL_MINECART	minecart	minecarts	
+tool	ITEM_TOOL_WHEELBARROW	wheelbarrow	wheelbarrows	
+tool	ITEM_TOOL_STEPLADDER	stepladder	stepladders	
+tool	ITEM_TOOL_SCROLL_ROLLERS	scroll rollers	scroll rollers	
+tool	ITEM_TOOL_BOOK_BINDING	book binding	book bindings	
+tool	ITEM_TOOL_SCROLL	scroll	scrolls	
+tool	ITEM_TOOL_QUIRE	quire	quires	
+tool	ITEM_TOOL_BOOKCASE	bookcase	bookcases	
+tool	ITEM_TOOL_HELVE	helve	helves	
+tool	ITEM_TOOL_STONE_AXE	axe	axes	
+tool	ITEM_TOOL_PEDESTAL	pedestal	pedestals	
+tool	ITEM_TOOL_DISPLAY_CASE	display case	display cases	
+tool	ITEM_TOOL_ALTAR	altar	altars	
+tool	ITEM_TOOL_DIE	die	dice	
+toy	ITEM_TOY_PUZZLEBOX	puzzlebox	puzzleboxes	
+toy	ITEM_TOY_BOAT	toy boat	toy boats	
+toy	ITEM_TOY_HAMMER	toy hammer	toy hammers	
+toy	ITEM_TOY_AXE	toy axe	toy axes	
+toy	ITEM_TOY_MINIFORGE	mini-forge	mini-forges	
+trapcomp	ITEM_TRAPCOMP_GIANTAXEBLADE	axe blade	axe blades	giant
+trapcomp	ITEM_TRAPCOMP_ENORMOUSCORKSCREW	corkscrew	corkscrews	enormous
+trapcomp	ITEM_TRAPCOMP_SPIKEDBALL	ball	balls	spiked
+trapcomp	ITEM_TRAPCOMP_LARGESERRATEDDISC	disc	discs	large, serrated
+trapcomp	ITEM_TRAPCOMP_MENACINGSPIKE	spike	spikes	menacing
+weapon	ITEM_WEAPON_WHIP	whip	whips	
+weapon	ITEM_WEAPON_AXE_BATTLE	battle axe	battle axes	
+weapon	ITEM_WEAPON_HAMMER_WAR	war hammer	war hammers	
+weapon	ITEM_WEAPON_SWORD_SHORT	short sword	short swords	
+weapon	ITEM_WEAPON_SPEAR	spear	spears	
+weapon	ITEM_WEAPON_MACE	mace	maces	
+weapon	ITEM_WEAPON_CROSSBOW	crossbow	crossbows	
+weapon	ITEM_WEAPON_PICK	pick	picks	
+weapon	ITEM_WEAPON_BOW	bow	bows	
+weapon	ITEM_WEAPON_BLOWGUN	blowgun	blowguns	
+weapon	ITEM_WEAPON_PIKE	pike	pikes	
+weapon	ITEM_WEAPON_HALBERD	halberd	halberds	
+weapon	ITEM_WEAPON_SWORD_2H	two-handed sword	two-handed swords	
+weapon	ITEM_WEAPON_SWORD_LONG	long sword	long swords	
+weapon	ITEM_WEAPON_MAUL	maul	mauls	
+weapon	ITEM_WEAPON_AXE_GREAT	great axe	great axes	
+weapon	ITEM_WEAPON_DAGGER_LARGE	dagger	daggers	large
+weapon	ITEM_WEAPON_SCOURGE	scourge	scourges	
+weapon	ITEM_WEAPON_FLAIL	flail	flails	
+weapon	ITEM_WEAPON_MORNINGSTAR	morningstar	morningstars	
+weapon	ITEM_WEAPON_SCIMITAR	scimitar	scimitars	
+weapon	ITEM_WEAPON_AXE_TRAINING	training axe	training axes	
+weapon	ITEM_WEAPON_SWORD_SHORT_TRAINING	training sword	training swords	
+weapon	ITEM_WEAPON_SPEAR_TRAINING	training spear	training spears	
+weapon	ITEM_WEAPON_PICK_GREAT	great pick	great picks	
+pants	EI1APN1	greaves	greaves	blocky
+pants	EI1CPN1	skirt	skirts	frilly
+armor	EI1AAR1	breastplate	breastplates	square
+armor	EI1CAR1	shirt	shirts	bulky
+helm	EI1AHM1	cap	caps	rounded
+helm	EI1CHM1	mask	masks	sleek
+gloves	EI1AGL1	gauntlet	gauntlets	bulky
+gloves	EI1CGL1	glove	gloves	bulky
+shoes	EI1ASH1	high boot	high boots	intricate
+shoes	EI1CSH1	sandal	sandals	frilly
+weapon	EI1WP1	blade	blades	thin
+weapon	EI1WP2	pike	pikes	curved
+weapon	EI1WP3	halberd	halberds	jagged
+weapon	EI1WP4	blowgun	blowguns	thin
+ammo	EI1WP_A4	blowdart	blowdarts	narrow
+weapon	EI1WP5	lash	lashes	bulky
+shield	EI1SH1	shield	shields	curved

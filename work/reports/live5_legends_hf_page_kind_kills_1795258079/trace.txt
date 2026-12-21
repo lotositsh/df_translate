@@ -1,0 +1,892 @@
+trace: <hook> x,y j<just> sp<space> f<flag> L<layer> [source] <callers>; -> what was drawn and why
+trace 2 10,4 j112 sp0 f8 L29b0 [Legends] <d5797a af4f47 8ff535 9009e9>
+  -> short at 10 [Легенды] en7 ru7 full0 budget0 next-startNone rule d1 dict [Legends]
+trace 2 10,5 j0 sp0 f10 L29b0 [Legends] <d5797a af4f47 8ff535 9009e9>
+  -> short at 10 [Легенды] en7 ru7 full0 budget0 next-startNone rule d1 dict [Legends]
+trace 2 26,4 j0 sp0 f8 L29b0 [Historical f...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 26 en15 ru17 next-startNone rule 
+trace 2 26,5 j0 sp0 f10 L29b0 [Historical f...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 26 en15 ru17 next-startNone rule 
+trace 2 46,4 j0 sp0 f8 L29b0 [Ertal Zirilo...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 46 en15 ru53 next-startNone rule 
+trace 2 46,5 j0 sp0 f10 L29b0 [Ertal Zirilo...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 46 en15 ru53 next-startNone rule 
+trace 2 66,4 j0 sp0 f8 L29b0 [Eges Vetekal...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 66 [Эгес Ветекал...] en15 ru15 full0 budget0 next-startNone rule d2 pattern #51024 [{1}.], d3 pattern #51024 [{1}.], d2 pattern #51024 [{1}.], d1 pattern #51024 [{1}.]
+trace 2 66,5 j0 sp0 f10 L29b0 [Eges Vetekal...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 66 [Эгес Ветекал...] en15 ru15 full0 budget0 next-startNone rule d2 pattern #51024 [{1}.], d3 pattern #51024 [{1}.], d2 pattern #51024 [{1}.], d1 pattern #51024 [{1}.]
+trace 2 86,4 j0 sp0 f8 L29b0 [Oson Smaspes...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 86 en15 ru76 next-startNone rule 
+trace 2 86,5 j0 sp0 f10 L29b0 [Oson Smaspes...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 86 en15 ru76 next-startNone rule 
+trace 2 111,4 j112 sp0 f8 L29b0 [Sites] <d5797a af4f47 8ff535 9009e9>
+  -> short at 111 [Места] en5 ru5 full0 budget0 next-startNone rule d1 dict [Sites]
+trace 2 111,5 j0 sp0 f10 L29b0 [Sites] <d5797a af4f47 8ff535 9009e9>
+  -> short at 111 [Места] en5 ru5 full0 budget0 next-startNone rule d1 dict [Sites]
+trace 2 126,4 j0 sp0 f8 L29b0 [Ongumkol Lan...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 126 en15 ru59 next-startNone rule 
+trace 2 126,5 j0 sp0 f10 L29b0 [Ongumkol Lan...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 126 en15 ru59 next-startNone rule 
+trace 0 54,2 j1 sp0 f10 L29b0 [Explore the history of The Cyclopean Universes.] <d57c18 af4f47 8ff535 9009e9>
+  -> short at 54 [История мира «Циклопические вселенные».] en47 ru39 full0 budget0 next-startNone rule d1 pattern #16435 [Explore the history of {1}.]
+trace 0 147,2 j112 sp0 f10 L29b0 [Done] <d57cfb af4f47 8ff535 9009e9>
+  -> short at 147 [ОК] en4 ru2 full6 budget6 next-startNone rule d1 dict [Done]
+trace 0 4,2 j112 sp0 f10 L29b0 [Export XML] <d57e9c af4f47 8ff535 9009e9>
+  -> full at 4 [Экспорт XML] en10 ru9 full11 budget12 next-startNone rule d1 dict [Export XML]
+trace 0 52,7 j4 sp0 f10 L29b0 [Ertal Zirilosram, "Ertal Fieryfortunes", male dragon] <d58524 af4f47 8ff535 9009e9>
+  -> short at 52 [Эртал Зирилосрам, «Эртал Огненные Судьбы», дракон (м)] en52 ru53 full0 budget0 next-startNone rule d1 pattern #16391 [{1}, "{2}", male {3}]
+trace 0 2,9 j48 sp0 f10 L29b0 [Эртал] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 8,9 j48 sp0 f10 L29b0 [Огненные] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 17,9 j176 sp0 f10 L29b0 [Судьбы] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 24,9 j112 sp0 f10 L29b0 [-] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 26,9 j240 sp0 f10 L29b0 [дракон.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 34,9 j112 sp0 f10 L29b0 [He] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 37,9 j112 sp0 f10 L29b0 [was] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 41,9 j240 sp0 f10 L29b0 [one] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 45,9 j176 sp0 f10 L29b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 48,9 j48 sp0 f10 L29b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 52,9 j112 sp0 f10 L29b0 [only] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 57,9 j240 sp0 f10 L29b0 [ones] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 62,9 j176 sp0 f10 L29b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 65,9 j112 sp0 f10 L29b0 [his] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 69,9 j112 sp0 f10 L29b0 [kind.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 75,9 j48 sp0 f10 L29b0 [С] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 77,9 j240 sp0 f10 L29b0 [Эрталом] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 85,9 j112 sp0 f10 L29b0 [связаны] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 93,9 j240 sp0 f10 L29b0 [сферы:] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 100,9 j48 sp0 f10 L29b0 [богатство] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 110,9 j48 sp0 f10 L29b0 [и] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 112,9 j48 sp0 f10 L29b0 [огонь.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,11 j112 sp0 f10 L29b0 [В] <d5b2d9 af4f47 8ff535 9009e9>
+flush 17 pieces at 34,9 [He was one of the only ones of his kind. С Эрталом связаны сферы: богатство и огонь.]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 4,11 j240 sp0 f10 L29b0 [1] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 6,11 j240 sp0 f10 L29b0 [г.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 9,11 j48 sp0 f10 L29b0 [Эртал:] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 16,11 j240 sp0 f10 L29b0 [поселение] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 26,11 j112 sp0 f10 L29b0 [в] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 28,11 j240 sp0 f10 L29b0 [«Трещинах] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 38,11 j48 sp0 f10 L29b0 [флейты,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 46,11 j112 sp0 f10 L29b0 [лабиринтном] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 58,11 j176 sp0 f10 L29b0 [собрании».] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 2,13 j176 sp0 f10 L29b0 [В] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 4,13 j48 sp0 f10 L29b0 [конце] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 10,13 j112 sp0 f10 L29b0 [зимы] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 15,13 j240 sp0 f10 L29b0 [2] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 17,13 j176 sp0 f10 L29b0 [г.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 20,13 j240 sp0 f10 L29b0 [Эртал:] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 27,13 j112 sp0 f10 L29b0 [нападение] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 37,13 j48 sp0 f10 L29b0 [на] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 40,13 j48 sp0 f10 L29b0 [«Соблазны] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 50,13 j48 sp0 f10 L29b0 [кружения»] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 60,13 j240 sp0 f10 L29b0 [в] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 62,13 j176 sp0 f10 L29b0 [«Верховном] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 73,13 j240 sp0 f10 L29b0 [падении».] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 2,15 j48 sp0 f10 L29b0 [В] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 4,15 j112 sp0 f10 L29b0 [конце] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 10,15 j112 sp0 f10 L29b0 [зимы] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 15,15 j112 sp0 f10 L29b0 [2] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 17,15 j48 sp0 f10 L29b0 [г.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 20,15 j112 sp0 f10 L29b0 [Эртал:] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 27,15 j176 sp0 f10 L29b0 [убийство] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 36,15 j240 sp0 f10 L29b0 [гоблина] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 44,15 j112 sp0 f10 L29b0 [Олнго] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 50,15 j240 sp0 f10 L29b0 [Ненависти] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 60,15 j176 sp0 f10 L29b0 [Охвата] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 67,15 j176 sp0 f10 L29b0 [в] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 69,15 j48 sp0 f10 L29b0 [«Верховном] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 80,15 j112 sp0 f10 L29b0 [падении».] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 2,17 j240 sp0 f10 L29b0 [В] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 4,17 j176 sp0 f10 L29b0 [конце] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 10,17 j112 sp0 f10 L29b0 [зимы] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 15,17 j48 sp0 f10 L29b0 [2] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 17,17 j240 sp0 f10 L29b0 [г.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 20,17 j176 sp0 f10 L29b0 [лавандовый] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 31,17 j240 sp0 f10 L29b0 [изверг] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 38,17 j48 sp0 f10 L29b0 [Зикат] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 44,17 j48 sp0 f10 L29b0 [Хохлатая] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 53,17 j176 sp0 f10 L29b0 [Плоть,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 60,17 j240 sp0 f10 L29b0 [Обезьяна] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 69,17 j112 sp0 f10 L29b0 [Игры:] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 75,17 j48 sp0 f10 L29b0 [противостояние] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 90,17 j48 sp0 f10 L29b0 [с] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 92,17 j112 sp0 f10 L29b0 [Эрталом.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 2,19 j240 sp0 f10 L29b0 [В] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 4,19 j240 sp0 f10 L29b0 [конце] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 10,19 j48 sp0 f10 L29b0 [зимы] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 15,19 j112 sp0 f10 L29b0 [2] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 17,19 j176 sp0 f10 L29b0 [г.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 20,19 j176 sp0 f10 L29b0 [Эртал:] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 27,19 j48 sp0 f10 L29b0 [гибель] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 34,19 j112 sp0 f10 L29b0 [от] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 37,19 j176 sp0 f10 L29b0 [руки] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 42,19 j48 sp0 f10 L29b0 [лавандового] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 54,19 j112 sp0 f10 L29b0 [изверга] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 62,19 j48 sp0 f10 L29b0 [Зиката] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 69,19 j112 sp0 f10 L29b0 [Хохлатая] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 78,19 j240 sp0 f10 L29b0 [Плоть,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 85,19 j112 sp0 f10 L29b0 [Обезьяна] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 94,19 j176 sp0 f10 L29b0 [Игры] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 99,19 j240 sp0 f10 L29b0 [в] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 101,19 j112 sp0 f10 L29b0 [«Верховном] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 112,19 j176 sp0 f10 L29b0 [падении».] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 2,21 j176 sp0 f10 L29b0 [Значимые] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 11,21 j176 sp0 f10 L29b0 [убийства:] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 21,21 j240 sp0 f10 L29b0 [1] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 2,23 j176 sp0 f10 L29b0 [Олнго] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 8,23 j112 sp0 f10 L29b0 [Ненависти] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 18,23 j176 sp0 f10 L29b0 [Охвата,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 26,23 j176 sp0 f10 L29b0 [гоблин,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 34,23 j112 sp0 f10 L29b0 [ум.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 38,23 j48 sp0 f10 L29b0 [2] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 2,25 j240 sp0 f10 L29b0 [Прочие] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 9,25 j176 sp0 f10 L29b0 [убийства:] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 19,25 j240 sp0 f10 L29b0 [13] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 2,27 j176 sp0 f10 L29b0 [Гоблины] <d5b2d9 af4f47 8ff535 9009e9>
+flush 1 pieces at 19,25 [13]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 10,27 j48 sp0 f10 L29b0 [()] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 14,27 j176 sp0 f10 L29b0 [в] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 16,27 j48 sp0 f10 L29b0 [«Верховном] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 27,27 j240 sp0 f10 L29b0 [падении»:] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 37,27 j48 sp0 f10 L29b0 [5] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 2,28 j176 sp0 f10 L29b0 [Стрекотуны] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 13,28 j240 sp0 f10 L29b0 [()] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 17,28 j48 sp0 f10 L29b0 [в] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 19,28 j48 sp0 f10 L29b0 [«Верховном] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 30,28 j112 sp0 f10 L29b0 [падении»:] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 40,28 j48 sp0 f10 L29b0 [4] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 2,29 j48 sp0 f10 L29b0 [Тролли] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 9,29 j240 sp0 f10 L29b0 [()] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 13,29 j112 sp0 f10 L29b0 [в] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 15,29 j240 sp0 f10 L29b0 [«Верховном] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 26,29 j48 sp0 f10 L29b0 [падении»:] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 36,29 j176 sp0 f10 L29b0 [2] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 2,30 j48 sp0 f10 L29b0 [Манеры] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 9,30 j240 sp0 f10 L29b0 [()] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 13,30 j240 sp0 f10 L29b0 [в] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 15,30 j112 sp0 f10 L29b0 [«Верховном] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 26,30 j176 sp0 f10 L29b0 [падении»:] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 36,30 j112 sp0 f10 L29b0 [2] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+==== end of frame 1
+trace 2 10,4 j112 sp0 f8 Ld39b0 [Legends] <d5797a af4f47 8ff535 9009e9>
+  -> short at 10 [Легенды] en7 ru7 full0 budget0 next-startNone rule d1 dict [Legends]
+trace 2 10,5 j0 sp0 f10 Ld39b0 [Legends] <d5797a af4f47 8ff535 9009e9>
+  -> short at 10 [Легенды] en7 ru7 full0 budget0 next-startNone rule d1 dict [Legends]
+trace 2 26,4 j0 sp0 f8 Ld39b0 [Historical f...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 26 en15 ru17 next-startNone rule 
+trace 2 26,5 j0 sp0 f10 Ld39b0 [Historical f...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 26 en15 ru17 next-startNone rule 
+trace 2 46,4 j0 sp0 f8 Ld39b0 [Ertal Zirilo...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 46 en15 ru53 next-startNone rule 
+trace 2 46,5 j0 sp0 f10 Ld39b0 [Ertal Zirilo...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 46 en15 ru53 next-startNone rule 
+trace 2 66,4 j0 sp0 f8 Ld39b0 [Eges Vetekal...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 66 [Эгес Ветекал...] en15 ru15 full0 budget0 next-startNone rule d2 pattern #51024 [{1}.], d3 pattern #51024 [{1}.], d2 pattern #51024 [{1}.], d1 pattern #51024 [{1}.]
+trace 2 66,5 j0 sp0 f10 Ld39b0 [Eges Vetekal...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 66 [Эгес Ветекал...] en15 ru15 full0 budget0 next-startNone rule d2 pattern #51024 [{1}.], d3 pattern #51024 [{1}.], d2 pattern #51024 [{1}.], d1 pattern #51024 [{1}.]
+trace 2 86,4 j0 sp0 f8 Ld39b0 [Oson Smaspes...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 86 en15 ru76 next-startNone rule 
+trace 2 86,5 j0 sp0 f10 Ld39b0 [Oson Smaspes...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 86 en15 ru76 next-startNone rule 
+trace 2 111,4 j112 sp0 f8 Ld39b0 [Sites] <d5797a af4f47 8ff535 9009e9>
+  -> short at 111 [Места] en5 ru5 full0 budget0 next-startNone rule d1 dict [Sites]
+trace 2 111,5 j0 sp0 f10 Ld39b0 [Sites] <d5797a af4f47 8ff535 9009e9>
+  -> short at 111 [Места] en5 ru5 full0 budget0 next-startNone rule d1 dict [Sites]
+trace 2 126,4 j0 sp0 f8 Ld39b0 [Ongumkol Lan...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 126 en15 ru59 next-startNone rule 
+trace 2 126,5 j0 sp0 f10 Ld39b0 [Ongumkol Lan...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 126 en15 ru59 next-startNone rule 
+trace 0 54,2 j1 sp0 f10 Ld39b0 [Explore the history of The Cyclopean Universes.] <d57c18 af4f47 8ff535 9009e9>
+  -> short at 54 [История мира «Циклопические вселенные».] en47 ru39 full0 budget0 next-startNone rule d1 pattern #16435 [Explore the history of {1}.]
+trace 0 147,2 j112 sp0 f10 Ld39b0 [Done] <d57cfb af4f47 8ff535 9009e9>
+  -> short at 147 [ОК] en4 ru2 full6 budget6 next-startNone rule d1 dict [Done]
+trace 0 4,2 j112 sp0 f10 Ld39b0 [Export XML] <d57e9c af4f47 8ff535 9009e9>
+  -> full at 4 [Экспорт XML] en10 ru9 full11 budget12 next-startNone rule d1 dict [Export XML]
+trace 0 52,7 j4 sp0 f10 Ld39b0 [Ertal Zirilosram, "Ertal Fieryfortunes", male dragon] <d58524 af4f47 8ff535 9009e9>
+  -> short at 52 [Эртал Зирилосрам, «Эртал Огненные Судьбы», дракон (м)] en52 ru53 full0 budget0 next-startNone rule d1 pattern #16391 [{1}, "{2}", male {3}]
+trace 0 2,9 j48 sp0 f10 Ld39b0 [Эртал] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 8,9 j48 sp0 f10 Ld39b0 [Огненные] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 17,9 j176 sp0 f10 Ld39b0 [Судьбы] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 24,9 j112 sp0 f10 Ld39b0 [-] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 26,9 j240 sp0 f10 Ld39b0 [дракон.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 34,9 j112 sp0 f10 Ld39b0 [He] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 37,9 j112 sp0 f10 Ld39b0 [was] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 41,9 j240 sp0 f10 Ld39b0 [one] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 45,9 j176 sp0 f10 Ld39b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 48,9 j48 sp0 f10 Ld39b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 52,9 j112 sp0 f10 Ld39b0 [only] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 57,9 j240 sp0 f10 Ld39b0 [ones] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 62,9 j176 sp0 f10 Ld39b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 65,9 j112 sp0 f10 Ld39b0 [his] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 69,9 j112 sp0 f10 Ld39b0 [kind.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 75,9 j48 sp0 f10 Ld39b0 [С] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 77,9 j240 sp0 f10 Ld39b0 [Эрталом] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 85,9 j112 sp0 f10 Ld39b0 [связаны] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 93,9 j240 sp0 f10 Ld39b0 [сферы:] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 100,9 j48 sp0 f10 Ld39b0 [богатство] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 110,9 j48 sp0 f10 Ld39b0 [и] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 112,9 j48 sp0 f10 Ld39b0 [огонь.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,11 j112 sp0 f10 Ld39b0 [В] <d5b2d9 af4f47 8ff535 9009e9>
+flush 17 pieces at 34,9 [He was one of the only ones of his kind. С Эрталом связаны сферы: богатство и огонь.]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 4,11 j240 sp0 f10 Ld39b0 [1] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 6,11 j240 sp0 f10 Ld39b0 [г.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 9,11 j48 sp0 f10 Ld39b0 [Эртал:] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 16,11 j240 sp0 f10 Ld39b0 [поселение] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 26,11 j112 sp0 f10 Ld39b0 [в] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 28,11 j240 sp0 f10 Ld39b0 [«Трещинах] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 38,11 j48 sp0 f10 Ld39b0 [флейты,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 46,11 j112 sp0 f10 Ld39b0 [лабиринтном] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 58,11 j176 sp0 f10 Ld39b0 [собрании».] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 2,13 j176 sp0 f10 Ld39b0 [В] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 4,13 j48 sp0 f10 Ld39b0 [конце] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 10,13 j112 sp0 f10 Ld39b0 [зимы] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 15,13 j240 sp0 f10 Ld39b0 [2] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 17,13 j176 sp0 f10 Ld39b0 [г.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 20,13 j240 sp0 f10 Ld39b0 [Эртал:] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 27,13 j112 sp0 f10 Ld39b0 [нападение] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 37,13 j48 sp0 f10 Ld39b0 [на] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 40,13 j48 sp0 f10 Ld39b0 [«Соблазны] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 50,13 j48 sp0 f10 Ld39b0 [кружения»] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 60,13 j240 sp0 f10 Ld39b0 [в] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 62,13 j176 sp0 f10 Ld39b0 [«Верховном] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 73,13 j240 sp0 f10 Ld39b0 [падении».] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 2,15 j48 sp0 f10 Ld39b0 [В] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 4,15 j112 sp0 f10 Ld39b0 [конце] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 10,15 j112 sp0 f10 Ld39b0 [зимы] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 15,15 j112 sp0 f10 Ld39b0 [2] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 17,15 j48 sp0 f10 Ld39b0 [г.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 20,15 j112 sp0 f10 Ld39b0 [Эртал:] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 27,15 j176 sp0 f10 Ld39b0 [убийство] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 36,15 j240 sp0 f10 Ld39b0 [гоблина] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 44,15 j112 sp0 f10 Ld39b0 [Олнго] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 50,15 j240 sp0 f10 Ld39b0 [Ненависти] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 60,15 j176 sp0 f10 Ld39b0 [Охвата] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 67,15 j176 sp0 f10 Ld39b0 [в] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 69,15 j48 sp0 f10 Ld39b0 [«Верховном] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 80,15 j112 sp0 f10 Ld39b0 [падении».] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 2,17 j240 sp0 f10 Ld39b0 [В] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 4,17 j176 sp0 f10 Ld39b0 [конце] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 10,17 j112 sp0 f10 Ld39b0 [зимы] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 15,17 j48 sp0 f10 Ld39b0 [2] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 17,17 j240 sp0 f10 Ld39b0 [г.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 20,17 j176 sp0 f10 Ld39b0 [лавандовый] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 31,17 j240 sp0 f10 Ld39b0 [изверг] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 38,17 j48 sp0 f10 Ld39b0 [Зикат] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 44,17 j48 sp0 f10 Ld39b0 [Хохлатая] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 53,17 j176 sp0 f10 Ld39b0 [Плоть,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 60,17 j240 sp0 f10 Ld39b0 [Обезьяна] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 69,17 j112 sp0 f10 Ld39b0 [Игры:] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 75,17 j48 sp0 f10 Ld39b0 [противостояние] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 90,17 j48 sp0 f10 Ld39b0 [с] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 92,17 j112 sp0 f10 Ld39b0 [Эрталом.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 2,19 j240 sp0 f10 Ld39b0 [В] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 4,19 j240 sp0 f10 Ld39b0 [конце] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 10,19 j48 sp0 f10 Ld39b0 [зимы] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 15,19 j112 sp0 f10 Ld39b0 [2] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 17,19 j176 sp0 f10 Ld39b0 [г.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 20,19 j176 sp0 f10 Ld39b0 [Эртал:] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 27,19 j48 sp0 f10 Ld39b0 [гибель] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 34,19 j112 sp0 f10 Ld39b0 [от] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 37,19 j176 sp0 f10 Ld39b0 [руки] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 42,19 j48 sp0 f10 Ld39b0 [лавандового] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 54,19 j112 sp0 f10 Ld39b0 [изверга] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 62,19 j48 sp0 f10 Ld39b0 [Зиката] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 69,19 j112 sp0 f10 Ld39b0 [Хохлатая] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 78,19 j240 sp0 f10 Ld39b0 [Плоть,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 85,19 j112 sp0 f10 Ld39b0 [Обезьяна] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 94,19 j176 sp0 f10 Ld39b0 [Игры] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 99,19 j240 sp0 f10 Ld39b0 [в] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 101,19 j112 sp0 f10 Ld39b0 [«Верховном] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 112,19 j176 sp0 f10 Ld39b0 [падении».] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 2,21 j176 sp0 f10 Ld39b0 [Значимые] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 11,21 j176 sp0 f10 Ld39b0 [убийства:] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 21,21 j240 sp0 f10 Ld39b0 [1] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 2,23 j176 sp0 f10 Ld39b0 [Олнго] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 8,23 j112 sp0 f10 Ld39b0 [Ненависти] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 18,23 j176 sp0 f10 Ld39b0 [Охвата,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 26,23 j176 sp0 f10 Ld39b0 [гоблин,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 34,23 j112 sp0 f10 Ld39b0 [ум.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 38,23 j48 sp0 f10 Ld39b0 [2] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 2,25 j240 sp0 f10 Ld39b0 [Прочие] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 9,25 j176 sp0 f10 Ld39b0 [убийства:] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 19,25 j240 sp0 f10 Ld39b0 [13] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 2,27 j176 sp0 f10 Ld39b0 [Гоблины] <d5b2d9 af4f47 8ff535 9009e9>
+flush 1 pieces at 19,25 [13]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 10,27 j48 sp0 f10 Ld39b0 [()] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 14,27 j176 sp0 f10 Ld39b0 [в] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 16,27 j48 sp0 f10 Ld39b0 [«Верховном] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 27,27 j240 sp0 f10 Ld39b0 [падении»:] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 37,27 j48 sp0 f10 Ld39b0 [5] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 2,28 j176 sp0 f10 Ld39b0 [Стрекотуны] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 13,28 j240 sp0 f10 Ld39b0 [()] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 17,28 j48 sp0 f10 Ld39b0 [в] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 19,28 j48 sp0 f10 Ld39b0 [«Верховном] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 30,28 j112 sp0 f10 Ld39b0 [падении»:] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 40,28 j48 sp0 f10 Ld39b0 [4] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 2,29 j48 sp0 f10 Ld39b0 [Тролли] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 9,29 j240 sp0 f10 Ld39b0 [()] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 13,29 j112 sp0 f10 Ld39b0 [в] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 15,29 j240 sp0 f10 Ld39b0 [«Верховном] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 26,29 j48 sp0 f10 Ld39b0 [падении»:] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 36,29 j176 sp0 f10 Ld39b0 [2] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 2,30 j48 sp0 f10 Ld39b0 [Манеры] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 9,30 j240 sp0 f10 Ld39b0 [()] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 13,30 j240 sp0 f10 Ld39b0 [в] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 15,30 j112 sp0 f10 Ld39b0 [«Верховном] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 26,30 j176 sp0 f10 Ld39b0 [падении»:] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 36,30 j112 sp0 f10 Ld39b0 [2] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+==== end of frame 2
+trace 2 10,4 j112 sp0 f8 L29b0 [Legends] <d5797a af4f47 8ff535 9009e9>
+  -> short at 10 [Легенды] en7 ru7 full0 budget0 next-startNone rule d1 dict [Legends]
+trace 2 10,5 j0 sp0 f10 L29b0 [Legends] <d5797a af4f47 8ff535 9009e9>
+  -> short at 10 [Легенды] en7 ru7 full0 budget0 next-startNone rule d1 dict [Legends]
+trace 2 26,4 j0 sp0 f8 L29b0 [Historical f...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 26 en15 ru17 next-startNone rule 
+trace 2 26,5 j0 sp0 f10 L29b0 [Historical f...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 26 en15 ru17 next-startNone rule 
+trace 2 46,4 j0 sp0 f8 L29b0 [Ertal Zirilo...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 46 en15 ru53 next-startNone rule 
+trace 2 46,5 j0 sp0 f10 L29b0 [Ertal Zirilo...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 46 en15 ru53 next-startNone rule 
+trace 2 66,4 j0 sp0 f8 L29b0 [Eges Vetekal...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 66 [Эгес Ветекал...] en15 ru15 full0 budget0 next-startNone rule d2 pattern #51024 [{1}.], d3 pattern #51024 [{1}.], d2 pattern #51024 [{1}.], d1 pattern #51024 [{1}.]
+trace 2 66,5 j0 sp0 f10 L29b0 [Eges Vetekal...] <d5797a af4f47 8ff535 9009e9>
+  -> short at 66 [Эгес Ветекал...] en15 ru15 full0 budget0 next-startNone rule d2 pattern #51024 [{1}.], d3 pattern #51024 [{1}.], d2 pattern #51024 [{1}.], d1 pattern #51024 [{1}.]
+trace 2 86,4 j0 sp0 f8 L29b0 [Oson Smaspes...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 86 en15 ru76 next-startNone rule 
+trace 2 86,5 j0 sp0 f10 L29b0 [Oson Smaspes...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 86 en15 ru76 next-startNone rule 
+trace 2 111,4 j112 sp0 f8 L29b0 [Sites] <d5797a af4f47 8ff535 9009e9>
+  -> short at 111 [Места] en5 ru5 full0 budget0 next-startNone rule d1 dict [Sites]
+trace 2 111,5 j0 sp0 f10 L29b0 [Sites] <d5797a af4f47 8ff535 9009e9>
+  -> short at 111 [Места] en5 ru5 full0 budget0 next-startNone rule d1 dict [Sites]
+trace 2 126,4 j0 sp0 f8 L29b0 [Ongumkol Lan...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 126 en15 ru59 next-startNone rule 
+trace 2 126,5 j0 sp0 f10 L29b0 [Ongumkol Lan...] <d5797a af4f47 8ff535 9009e9>
+  -> english (P11 miss: room 15) at 126 en15 ru59 next-startNone rule 
+trace 0 54,2 j1 sp0 f10 L29b0 [Explore the history of The Cyclopean Universes.] <d57c18 af4f47 8ff535 9009e9>
+  -> short at 54 [История мира «Циклопические вселенные».] en47 ru39 full0 budget0 next-startNone rule d1 pattern #16435 [Explore the history of {1}.]
+trace 0 147,2 j112 sp0 f10 L29b0 [Done] <d57cfb af4f47 8ff535 9009e9>
+  -> short at 147 [ОК] en4 ru2 full6 budget6 next-startNone rule d1 dict [Done]
+trace 0 4,2 j112 sp0 f10 L29b0 [Export XML] <d57e9c af4f47 8ff535 9009e9>
+  -> full at 4 [Экспорт XML] en10 ru9 full11 budget12 next-startNone rule d1 dict [Export XML]
+trace 0 52,7 j4 sp0 f10 L29b0 [Ertal Zirilosram, "Ertal Fieryfortunes", male dragon] <d58524 af4f47 8ff535 9009e9>
+  -> short at 52 [Эртал Зирилосрам, «Эртал Огненные Судьбы», дракон (м)] en52 ru53 full0 budget0 next-startNone rule d1 pattern #16391 [{1}, "{2}", male {3}]
+trace 0 2,9 j48 sp0 f10 L29b0 [Эртал] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 8,9 j48 sp0 f10 L29b0 [Огненные] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 17,9 j176 sp0 f10 L29b0 [Судьбы] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 24,9 j112 sp0 f10 L29b0 [-] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 26,9 j240 sp0 f10 L29b0 [дракон.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 34,9 j112 sp0 f10 L29b0 [He] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 37,9 j112 sp0 f10 L29b0 [was] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 41,9 j240 sp0 f10 L29b0 [one] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 45,9 j176 sp0 f10 L29b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 48,9 j48 sp0 f10 L29b0 [the] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 52,9 j112 sp0 f10 L29b0 [only] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 57,9 j240 sp0 f10 L29b0 [ones] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 62,9 j176 sp0 f10 L29b0 [of] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 65,9 j112 sp0 f10 L29b0 [his] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 69,9 j112 sp0 f10 L29b0 [kind.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 75,9 j48 sp0 f10 L29b0 [С] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 77,9 j240 sp0 f10 L29b0 [Эрталом] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 85,9 j112 sp0 f10 L29b0 [связаны] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 93,9 j240 sp0 f10 L29b0 [сферы:] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 100,9 j48 sp0 f10 L29b0 [богатство] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 110,9 j48 sp0 f10 L29b0 [и] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 112,9 j48 sp0 f10 L29b0 [огонь.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 2,11 j112 sp0 f10 L29b0 [В] <d5b2d9 af4f47 8ff535 9009e9>
+flush 17 pieces at 34,9 [He was one of the only ones of his kind. С Эрталом связаны сферы: богатство и огонь.]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 4,11 j240 sp0 f10 L29b0 [1] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 6,11 j240 sp0 f10 L29b0 [г.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 9,11 j48 sp0 f10 L29b0 [Эртал:] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 16,11 j240 sp0 f10 L29b0 [поселение] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 26,11 j112 sp0 f10 L29b0 [в] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 28,11 j240 sp0 f10 L29b0 [«Трещинах] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 38,11 j48 sp0 f10 L29b0 [флейты,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 46,11 j112 sp0 f10 L29b0 [лабиринтном] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 58,11 j176 sp0 f10 L29b0 [собрании».] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 2,13 j176 sp0 f10 L29b0 [В] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 4,13 j48 sp0 f10 L29b0 [конце] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 10,13 j112 sp0 f10 L29b0 [зимы] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 15,13 j240 sp0 f10 L29b0 [2] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 17,13 j176 sp0 f10 L29b0 [г.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 20,13 j240 sp0 f10 L29b0 [Эртал:] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 27,13 j112 sp0 f10 L29b0 [нападение] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 37,13 j48 sp0 f10 L29b0 [на] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 40,13 j48 sp0 f10 L29b0 [«Соблазны] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 50,13 j48 sp0 f10 L29b0 [кружения»] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 60,13 j240 sp0 f10 L29b0 [в] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 62,13 j176 sp0 f10 L29b0 [«Верховном] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 73,13 j240 sp0 f10 L29b0 [падении».] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 2,15 j48 sp0 f10 L29b0 [В] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 4,15 j112 sp0 f10 L29b0 [конце] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 10,15 j112 sp0 f10 L29b0 [зимы] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 15,15 j112 sp0 f10 L29b0 [2] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 17,15 j48 sp0 f10 L29b0 [г.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 20,15 j112 sp0 f10 L29b0 [Эртал:] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 27,15 j176 sp0 f10 L29b0 [убийство] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 36,15 j240 sp0 f10 L29b0 [гоблина] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 44,15 j112 sp0 f10 L29b0 [Олнго] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 50,15 j240 sp0 f10 L29b0 [Ненависти] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 60,15 j176 sp0 f10 L29b0 [Охвата] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 67,15 j176 sp0 f10 L29b0 [в] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 69,15 j48 sp0 f10 L29b0 [«Верховном] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 80,15 j112 sp0 f10 L29b0 [падении».] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 2,17 j240 sp0 f10 L29b0 [В] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 4,17 j176 sp0 f10 L29b0 [конце] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 10,17 j112 sp0 f10 L29b0 [зимы] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 15,17 j48 sp0 f10 L29b0 [2] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 17,17 j240 sp0 f10 L29b0 [г.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 20,17 j176 sp0 f10 L29b0 [лавандовый] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 31,17 j240 sp0 f10 L29b0 [изверг] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 38,17 j48 sp0 f10 L29b0 [Зикат] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 44,17 j48 sp0 f10 L29b0 [Хохлатая] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 53,17 j176 sp0 f10 L29b0 [Плоть,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 60,17 j240 sp0 f10 L29b0 [Обезьяна] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 69,17 j112 sp0 f10 L29b0 [Игры:] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 75,17 j48 sp0 f10 L29b0 [противостояние] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 90,17 j48 sp0 f10 L29b0 [с] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 92,17 j112 sp0 f10 L29b0 [Эрталом.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 2,19 j240 sp0 f10 L29b0 [В] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 4,19 j240 sp0 f10 L29b0 [конце] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 10,19 j48 sp0 f10 L29b0 [зимы] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 15,19 j112 sp0 f10 L29b0 [2] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 17,19 j176 sp0 f10 L29b0 [г.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 20,19 j176 sp0 f10 L29b0 [Эртал:] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 27,19 j48 sp0 f10 L29b0 [гибель] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 34,19 j112 sp0 f10 L29b0 [от] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 37,19 j176 sp0 f10 L29b0 [руки] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 42,19 j48 sp0 f10 L29b0 [лавандового] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 54,19 j112 sp0 f10 L29b0 [изверга] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 62,19 j48 sp0 f10 L29b0 [Зиката] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 69,19 j112 sp0 f10 L29b0 [Хохлатая] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 78,19 j240 sp0 f10 L29b0 [Плоть,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 85,19 j112 sp0 f10 L29b0 [Обезьяна] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 94,19 j176 sp0 f10 L29b0 [Игры] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 99,19 j240 sp0 f10 L29b0 [в] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 101,19 j112 sp0 f10 L29b0 [«Верховном] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 112,19 j176 sp0 f10 L29b0 [падении».] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 2,21 j176 sp0 f10 L29b0 [Значимые] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 11,21 j176 sp0 f10 L29b0 [убийства:] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 21,21 j240 sp0 f10 L29b0 [1] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 2,23 j176 sp0 f10 L29b0 [Олнго] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 8,23 j112 sp0 f10 L29b0 [Ненависти] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 18,23 j176 sp0 f10 L29b0 [Охвата,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 26,23 j176 sp0 f10 L29b0 [гоблин,] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 34,23 j112 sp0 f10 L29b0 [ум.] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 38,23 j48 sp0 f10 L29b0 [2] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 2,25 j240 sp0 f10 L29b0 [Прочие] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 9,25 j176 sp0 f10 L29b0 [убийства:] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 19,25 j240 sp0 f10 L29b0 [13] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 2,27 j176 sp0 f10 L29b0 [Гоблины] <d5b2d9 af4f47 8ff535 9009e9>
+flush 1 pieces at 19,25 [13]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 10,27 j48 sp0 f10 L29b0 [()] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 14,27 j176 sp0 f10 L29b0 [в] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 16,27 j48 sp0 f10 L29b0 [«Верховном] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 27,27 j240 sp0 f10 L29b0 [падении»:] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 37,27 j48 sp0 f10 L29b0 [5] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 2,28 j176 sp0 f10 L29b0 [Стрекотуны] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 13,28 j240 sp0 f10 L29b0 [()] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 17,28 j48 sp0 f10 L29b0 [в] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 19,28 j48 sp0 f10 L29b0 [«Верховном] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 30,28 j112 sp0 f10 L29b0 [падении»:] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 40,28 j48 sp0 f10 L29b0 [4] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 2,29 j48 sp0 f10 L29b0 [Тролли] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 9,29 j240 sp0 f10 L29b0 [()] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 13,29 j112 sp0 f10 L29b0 [в] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 15,29 j240 sp0 f10 L29b0 [«Верховном] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 26,29 j48 sp0 f10 L29b0 [падении»:] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 36,29 j176 sp0 f10 L29b0 [2] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 2,30 j48 sp0 f10 L29b0 [Манеры] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 9,30 j240 sp0 f10 L29b0 [()] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 13,30 j240 sp0 f10 L29b0 [в] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 15,30 j112 sp0 f10 L29b0 [«Верховном] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 26,30 j176 sp0 f10 L29b0 [падении»:] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 36,30 j112 sp0 f10 L29b0 [2] <d5b2d9 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+==== end of frame 3

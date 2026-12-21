@@ -1,0 +1,82 @@
+trace: <hook> x,y j<just> sp<space> f<flag> L<layer> [source] <callers>; -> what was drawn and why
+trace 0 55,0 j39 sp77 f7e28e140 Lfbc70 [  Prepare for the Journey to Estilfeb  ] <8d87a7 1071601 af4f47 8ff535 9009e9>
+  -> short at 55 [  Подготовка к походу: Эстилфеб  ] en39 ru33 full0 budget0 next-startNone rule d3 pattern #16538 [Prepare for the Journey to {1}]
+trace 0 7,17 j0 sp0 f10 Lfbc70 [Play now!] <107290d af4f47 8ff535 9009e9>
+  -> short at 7 [Играть!] en9 ru7 full0 budget0 next-startNone rule d1 dict [Play now!]
+trace 0 7,20 j0 sp0 f10 Lfbc70 [Start immediately with the default skills, equipment, and animals.] <1072953 af4f47 8ff535 9009e9>
+  -> short at 7 [Начать сразу со стандартными навыками, снаряжением и животными.] en66 ru63 full0 budget0 next-startNone rule d1 dict [Start immediately with the default skills, equipment, and animals.]
+trace 0 7,27 j0 sp0 f10 Lfbc70 [Prepare for the journey carefully] <1072a31 af4f47 8ff535 9009e9>
+  -> short at 7 [Тщательно готовиться к пути] en33 ru27 full0 budget0 next-startNone rule d1 dict [Prepare for the journey carefully]
+trace 0 7,30 j0 sp0 f10 Lfbc70 [Choose your own skills, equipment, and animals.] <1072a76 af4f47 8ff535 9009e9>
+  -> short at 7 [Выберите навыки, снаряжение и животных.] en47 ru39 full0 budget0 next-startNone rule d1 dict [Choose your own skills, equipment, and animals.]
+trace 0 99,17 j0 sp0 f10 Lfbc70 [Enemies:] <1072efd af4f47 8ff535 9009e9>
+  -> short at 99 [Враги:] en8 ru6 full0 budget0 next-startNone rule d1 dict [Enemies:]
+trace 0 110,17 j0 sp0 f10 Lfbc70 [Off] <107319b af4f47 8ff535 9009e9>
+  -> short at 110 [Нет] en3 ru3 full9 budget3 next-startNone rule d1 dict [Off]
+trace 0 116,17 j0 sp0 f10 Lfbc70 [Normal] <107339c af4f47 8ff535 9009e9>
+  -> short at 116 [Норма] en6 ru5 full0 budget0 next-startNone rule d1 dict [Normal]
+trace 0 125,17 j0 sp0 f10 Lfbc70 [Hard] <107359b af4f47 8ff535 9009e9>
+  -> short at 125 [Hard] en4 ru4 full6 budget4 next-startNone rule d1 dict [Hard]
+trace 0 99,21 j0 sp0 f10 Lfbc70 [Economy:] <107365b af4f47 8ff535 9009e9>
+  -> short at 99 [Финансы:] en8 ru8 full10 budget10 next-startNone rule d1 dict [Economy:]
+trace 0 110,21 j0 sp0 f10 Lfbc70 [Normal] <1073855 af4f47 8ff535 9009e9>
+  -> short at 110 [Норма] en6 ru5 full0 budget0 next-startNone rule d1 dict [Normal]
+trace 0 119,21 j0 sp0 f10 Lfbc70 [Hard] <1073a55 af4f47 8ff535 9009e9>
+  -> short at 119 [Hard] en4 ru4 full6 budget4 next-startNone rule d1 dict [Hard]
+trace 0 100,25 j0 sp0 f10 Lfbc70 [Custom settings] <1073c0c af4f47 8ff535 9009e9>
+  -> short at 100 [Свои настройки] en15 ru14 full0 budget0 next-startNone rule d1 dict [Custom settings]
+==== end of frame 1
+trace 0 55,0 j39 sp77 f10 L7db70 [  Prepare for the Journey to Estilfeb  ] <8d87a7 1071601 af4f47 8ff535 9009e9>
+  -> short at 55 [  Подготовка к походу: Эстилфеб  ] en39 ru33 full0 budget0 next-startNone rule d3 pattern #16538 [Prepare for the Journey to {1}]
+trace 0 7,17 j0 sp0 f10 L7db70 [Play now!] <107290d af4f47 8ff535 9009e9>
+  -> short at 7 [Играть!] en9 ru7 full0 budget0 next-startNone rule d1 dict [Play now!]
+trace 0 7,20 j0 sp0 f10 L7db70 [Start immediately with the default skills, equipment, and animals.] <1072953 af4f47 8ff535 9009e9>
+  -> short at 7 [Начать сразу со стандартными навыками, снаряжением и животными.] en66 ru63 full0 budget0 next-startNone rule d1 dict [Start immediately with the default skills, equipment, and animals.]
+trace 0 7,27 j0 sp0 f10 L7db70 [Prepare for the journey carefully] <1072a31 af4f47 8ff535 9009e9>
+  -> short at 7 [Тщательно готовиться к пути] en33 ru27 full0 budget0 next-startNone rule d1 dict [Prepare for the journey carefully]
+trace 0 7,30 j0 sp0 f10 L7db70 [Choose your own skills, equipment, and animals.] <1072a76 af4f47 8ff535 9009e9>
+  -> short at 7 [Выберите навыки, снаряжение и животных.] en47 ru39 full0 budget0 next-startNone rule d1 dict [Choose your own skills, equipment, and animals.]
+trace 0 99,17 j0 sp0 f10 L7db70 [Enemies:] <1072efd af4f47 8ff535 9009e9>
+  -> short at 99 [Враги:] en8 ru6 full0 budget0 next-startNone rule d1 dict [Enemies:]
+trace 0 110,17 j0 sp0 f10 L7db70 [Off] <107319b af4f47 8ff535 9009e9>
+  -> short at 110 [Нет] en3 ru3 full9 budget3 next-startNone rule d1 dict [Off]
+trace 0 116,17 j0 sp0 f10 L7db70 [Normal] <107339c af4f47 8ff535 9009e9>
+  -> short at 116 [Норма] en6 ru5 full0 budget0 next-startNone rule d1 dict [Normal]
+trace 0 125,17 j0 sp0 f10 L7db70 [Hard] <107359b af4f47 8ff535 9009e9>
+  -> short at 125 [Hard] en4 ru4 full6 budget4 next-startNone rule d1 dict [Hard]
+trace 0 99,21 j0 sp0 f10 L7db70 [Economy:] <107365b af4f47 8ff535 9009e9>
+  -> short at 99 [Финансы:] en8 ru8 full10 budget10 next-startNone rule d1 dict [Economy:]
+trace 0 110,21 j0 sp0 f10 L7db70 [Normal] <1073855 af4f47 8ff535 9009e9>
+  -> short at 110 [Норма] en6 ru5 full0 budget0 next-startNone rule d1 dict [Normal]
+trace 0 119,21 j0 sp0 f10 L7db70 [Hard] <1073a55 af4f47 8ff535 9009e9>
+  -> short at 119 [Hard] en4 ru4 full6 budget4 next-startNone rule d1 dict [Hard]
+trace 0 100,25 j0 sp0 f10 L7db70 [Custom settings] <1073c0c af4f47 8ff535 9009e9>
+  -> short at 100 [Свои настройки] en15 ru14 full0 budget0 next-startNone rule d1 dict [Custom settings]
+==== end of frame 2
+trace 0 55,0 j39 sp77 f10 Lfbc70 [  Prepare for the Journey to Estilfeb  ] <8d87a7 1071601 af4f47 8ff535 9009e9>
+  -> short at 55 [  Подготовка к походу: Эстилфеб  ] en39 ru33 full0 budget0 next-startNone rule d3 pattern #16538 [Prepare for the Journey to {1}]
+trace 0 7,17 j0 sp0 f10 Lfbc70 [Play now!] <107290d af4f47 8ff535 9009e9>
+  -> short at 7 [Играть!] en9 ru7 full0 budget0 next-startNone rule d1 dict [Play now!]
+trace 0 7,20 j0 sp0 f10 Lfbc70 [Start immediately with the default skills, equipment, and animals.] <1072953 af4f47 8ff535 9009e9>
+  -> short at 7 [Начать сразу со стандартными навыками, снаряжением и животными.] en66 ru63 full0 budget0 next-startNone rule d1 dict [Start immediately with the default skills, equipment, and animals.]
+trace 0 7,27 j0 sp0 f10 Lfbc70 [Prepare for the journey carefully] <1072a31 af4f47 8ff535 9009e9>
+  -> short at 7 [Тщательно готовиться к пути] en33 ru27 full0 budget0 next-startNone rule d1 dict [Prepare for the journey carefully]
+trace 0 7,30 j0 sp0 f10 Lfbc70 [Choose your own skills, equipment, and animals.] <1072a76 af4f47 8ff535 9009e9>
+  -> short at 7 [Выберите навыки, снаряжение и животных.] en47 ru39 full0 budget0 next-startNone rule d1 dict [Choose your own skills, equipment, and animals.]
+trace 0 99,17 j0 sp0 f10 Lfbc70 [Enemies:] <1072efd af4f47 8ff535 9009e9>
+  -> short at 99 [Враги:] en8 ru6 full0 budget0 next-startNone rule d1 dict [Enemies:]
+trace 0 110,17 j0 sp0 f10 Lfbc70 [Off] <107319b af4f47 8ff535 9009e9>
+  -> short at 110 [Нет] en3 ru3 full9 budget3 next-startNone rule d1 dict [Off]
+trace 0 116,17 j0 sp0 f10 Lfbc70 [Normal] <107339c af4f47 8ff535 9009e9>
+  -> short at 116 [Норма] en6 ru5 full0 budget0 next-startNone rule d1 dict [Normal]
+trace 0 125,17 j0 sp0 f10 Lfbc70 [Hard] <107359b af4f47 8ff535 9009e9>
+  -> short at 125 [Hard] en4 ru4 full6 budget4 next-startNone rule d1 dict [Hard]
+trace 0 99,21 j0 sp0 f10 Lfbc70 [Economy:] <107365b af4f47 8ff535 9009e9>
+  -> short at 99 [Финансы:] en8 ru8 full10 budget10 next-startNone rule d1 dict [Economy:]
+trace 0 110,21 j0 sp0 f10 Lfbc70 [Normal] <1073855 af4f47 8ff535 9009e9>
+  -> short at 110 [Норма] en6 ru5 full0 budget0 next-startNone rule d1 dict [Normal]
+trace 0 119,21 j0 sp0 f10 Lfbc70 [Hard] <1073a55 af4f47 8ff535 9009e9>
+  -> short at 119 [Hard] en4 ru4 full6 budget4 next-startNone rule d1 dict [Hard]
+trace 0 100,25 j0 sp0 f10 Lfbc70 [Custom settings] <1073c0c af4f47 8ff535 9009e9>
+  -> short at 100 [Свои настройки] en15 ru14 full0 budget0 next-startNone rule d1 dict [Custom settings]
+==== end of frame 3

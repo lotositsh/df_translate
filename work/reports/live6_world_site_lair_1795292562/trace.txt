@@ -1,0 +1,118 @@
+trace: <hook> x,y j<just> sp<space> f<flag> L<layer> [source] <callers>; -> what was drawn and why
+trace 0 126,1 j0 sp0 f13dbe001 L19010 [The Everlasting Continent] <1c4c25 af4f47 8ff535 9009e9>
+  -> short at 126 [«Бесконечный материк»] en25 ru21 full0 budget0 next-startNone rule 
+trace 0 126,2 j0 sp0 f13dbe001 L19010 [The Swamps of Balding] <1c4d1d af4f47 8ff535 9009e9>
+  -> short at 126 [«Болота облысения»] en21 ru18 full0 budget0 next-startNone rule 
+trace 0 126,3 j0 sp0 f13dbe001 L19010 [Six days' travel] <1c4e32 af4f47 8ff535 9009e9>
+  -> short at 126 [Шесть дней пути] en16 ru15 full0 budget0 next-startNone rule d1 pattern #20158 [Six days' travel]
+trace 0 126,5 j0 sp0 f13dbe001 L19010 [The Mysterious Lair Of Murkybandits] <1c5075 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 126,6 j0 sp53 f13dbe001 L19010 [Population: <10] <1c5801 af4f47 8ff535 9009e9>
+flush 1 pieces at 126,5 [The Mysterious Lair Of Murkybandits]
+  -> short at 126 [Население: <10] en15 ru14 full0 budget0 next-startNone rule d1 dict [Population: <10]
+trace 0 126,7 j0 sp0 f13dbe001 L19010 [Site government: The Snail of Incinerating] <1c5903 af4f47 8ff535 9009e9>
+  -> short at 126 [Власть места: «Улитка испепеления»] en42 ru34 full0 budget0 next-startNone rule d2 dict [Site government], d1 pattern #21761 [{1}: {2}]
+trace 0 126,9 j0 sp0 f13dbe001 L19010 [No contact] <1c5e9f af4f47 8ff535 9009e9>
+  -> short at 126 [Нет связи] en10 ru9 full0 budget0 next-startNone rule d1 dict [No contact]
+trace 0 126,11 j0 sp0 f13dbe001 L19010 [Artifacts (Rumored)] <1c620b af4f47 8ff535 9009e9>
+  -> short at 126 [Артефакты (слухи)] en19 ru17 full0 budget0 next-startNone rule d1 dict [Artifacts (Rumored)]
+trace 0 126,12 j0 sp0 f13dbe001 L19010 [the elder darkness] <1c6329 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 126,29 j0 sp0 f13dbe001 L19010 [Click to contact/raid this site (creates new mission)] <1c66c6 af4f47 8ff535 9009e9>
+flush 2 pieces at 126,11 [Artifacts (Rumored) the elder darkness]
+  -> short at 126 [Клик: связь/набег на место (новая миссия)] en53 ru41 full0 budget0 next-startNone rule d1 dict [Click to contact/raid this site (creates new mission)]
+trace 0 165,45 j0 sp0 f13dbe001 L19010 [Center on fort] <1d5681 af4f47 8ff535 9009e9>
+  -> short at 165 [К крепости] en14 ru10 full24 budget17 next-startNone rule d1 dict [Center on fort]
+trace 0 168,48 j0 sp0 f13dbe001 L19010 [Missions] <1d5917 af4f47 8ff535 9009e9>
+  -> short at 168 [Миссии] en8 ru6 full0 budget0 next-startNone rule d1 dict [Missions]
+trace 0 165,51 j0 sp0 f13dbe001 L19010 [News and rumors] <1d5ae6 af4f47 8ff535 9009e9>
+  -> short at 165 [Новости и слухи] en15 ru15 full0 budget0 next-startNone rule d1 dict [News and rumors]
+trace 0 166,54 j0 sp0 f13dbe001 L19010 [Civilizations] <1d5cb8 af4f47 8ff535 9009e9>
+  -> short at 166 [Цивилизации] en13 ru11 full0 budget0 next-startNone rule d1 dict [Civilizations]
+trace 0 164,57 j0 sp0 f13dbe001 L19010 [Missing citizens] <1d5f2e af4f47 8ff535 9009e9>
+  -> short at 164 [Пропавшие жители] en16 ru16 full0 budget0 next-startNone rule d1 dict [Missing citizens]
+trace 0 168,60 j0 sp0 f13dbe001 L19010 [Artifacts] <1d619e af4f47 8ff535 9009e9>
+  -> short at 168 [Артефакты] en9 ru9 full0 budget0 next-startNone rule d1 dict [Artifacts]
+trace 0 169,63 j0 sp0 f13dbe001 L19010 [Reports] <1d6459 af4f47 8ff535 9009e9>
+  -> short at 169 [Отчёты] en7 ru6 full0 budget0 next-startNone rule d1 dict [Reports]
+trace 0 176,66 j0 sp0 f13dbe001 L19010 [Done] <1d6538 af4f47 8ff535 9009e9>
+  -> short at 176 [ОК] en4 ru2 full6 budget6 next-startNone rule d1 dict [Done]
+==== end of frame 1
+trace 0 126,1 j0 sp0 f13dbe001 L43020 [The Everlasting Continent] <1c4c25 af4f47 8ff535 9009e9>
+  -> short at 126 [«Бесконечный материк»] en25 ru21 full0 budget0 next-startNone rule 
+trace 0 126,2 j0 sp0 f13dbe001 L43020 [The Swamps of Balding] <1c4d1d af4f47 8ff535 9009e9>
+  -> short at 126 [«Болота облысения»] en21 ru18 full0 budget0 next-startNone rule 
+trace 0 126,3 j0 sp0 f13dbe001 L43020 [Six days' travel] <1c4e32 af4f47 8ff535 9009e9>
+  -> short at 126 [Шесть дней пути] en16 ru15 full0 budget0 next-startNone rule d1 pattern #20158 [Six days' travel]
+trace 0 126,5 j0 sp0 f13dbe001 L43020 [The Mysterious Lair Of Murkybandits] <1c5075 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 126,6 j0 sp53 f13dbe001 L43020 [Population: <10] <1c5801 af4f47 8ff535 9009e9>
+flush 1 pieces at 126,5 [The Mysterious Lair Of Murkybandits]
+  -> short at 126 [Население: <10] en15 ru14 full0 budget0 next-startNone rule d1 dict [Population: <10]
+trace 0 126,7 j0 sp0 f13dbe001 L43020 [Site government: The Snail of Incinerating] <1c5903 af4f47 8ff535 9009e9>
+  -> short at 126 [Власть места: «Улитка испепеления»] en42 ru34 full0 budget0 next-startNone rule d2 dict [Site government], d1 pattern #21761 [{1}: {2}]
+trace 0 126,9 j0 sp0 f13dbe001 L43020 [No contact] <1c5e9f af4f47 8ff535 9009e9>
+  -> short at 126 [Нет связи] en10 ru9 full0 budget0 next-startNone rule d1 dict [No contact]
+trace 0 126,11 j0 sp0 f13dbe001 L43020 [Artifacts (Rumored)] <1c620b af4f47 8ff535 9009e9>
+  -> short at 126 [Артефакты (слухи)] en19 ru17 full0 budget0 next-startNone rule d1 dict [Artifacts (Rumored)]
+trace 0 126,12 j0 sp0 f13dbe001 L43020 [the elder darkness] <1c6329 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 126,29 j0 sp0 f13dbe001 L43020 [Click to contact/raid this site (creates new mission)] <1c66c6 af4f47 8ff535 9009e9>
+flush 2 pieces at 126,11 [Artifacts (Rumored) the elder darkness]
+  -> short at 126 [Клик: связь/набег на место (новая миссия)] en53 ru41 full0 budget0 next-startNone rule d1 dict [Click to contact/raid this site (creates new mission)]
+trace 0 165,45 j0 sp0 f13dbe001 L43020 [Center on fort] <1d5681 af4f47 8ff535 9009e9>
+  -> short at 165 [К крепости] en14 ru10 full24 budget17 next-startNone rule d1 dict [Center on fort]
+trace 0 168,48 j0 sp0 f13dbe001 L43020 [Missions] <1d5917 af4f47 8ff535 9009e9>
+  -> short at 168 [Миссии] en8 ru6 full0 budget0 next-startNone rule d1 dict [Missions]
+trace 0 165,51 j0 sp0 f13dbe001 L43020 [News and rumors] <1d5ae6 af4f47 8ff535 9009e9>
+  -> short at 165 [Новости и слухи] en15 ru15 full0 budget0 next-startNone rule d1 dict [News and rumors]
+trace 0 166,54 j0 sp0 f13dbe001 L43020 [Civilizations] <1d5cb8 af4f47 8ff535 9009e9>
+  -> short at 166 [Цивилизации] en13 ru11 full0 budget0 next-startNone rule d1 dict [Civilizations]
+trace 0 164,57 j0 sp0 f13dbe001 L43020 [Missing citizens] <1d5f2e af4f47 8ff535 9009e9>
+  -> short at 164 [Пропавшие жители] en16 ru16 full0 budget0 next-startNone rule d1 dict [Missing citizens]
+trace 0 168,60 j0 sp0 f13dbe001 L43020 [Artifacts] <1d619e af4f47 8ff535 9009e9>
+  -> short at 168 [Артефакты] en9 ru9 full0 budget0 next-startNone rule d1 dict [Artifacts]
+trace 0 169,63 j0 sp0 f13dbe001 L43020 [Reports] <1d6459 af4f47 8ff535 9009e9>
+  -> short at 169 [Отчёты] en7 ru6 full0 budget0 next-startNone rule d1 dict [Reports]
+trace 0 176,66 j0 sp0 f13dbe001 L43020 [Done] <1d6538 af4f47 8ff535 9009e9>
+  -> short at 176 [ОК] en4 ru2 full6 budget6 next-startNone rule d1 dict [Done]
+==== end of frame 2
+trace 0 126,1 j0 sp0 f13dbe001 L19010 [The Everlasting Continent] <1c4c25 af4f47 8ff535 9009e9>
+  -> short at 126 [«Бесконечный материк»] en25 ru21 full0 budget0 next-startNone rule 
+trace 0 126,2 j0 sp0 f13dbe001 L19010 [The Swamps of Balding] <1c4d1d af4f47 8ff535 9009e9>
+  -> short at 126 [«Болота облысения»] en21 ru18 full0 budget0 next-startNone rule 
+trace 0 126,3 j0 sp0 f13dbe001 L19010 [Six days' travel] <1c4e32 af4f47 8ff535 9009e9>
+  -> short at 126 [Шесть дней пути] en16 ru15 full0 budget0 next-startNone rule d1 pattern #20158 [Six days' travel]
+trace 0 126,5 j0 sp0 f13dbe001 L19010 [The Mysterious Lair Of Murkybandits] <1c5075 af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 126,6 j0 sp53 f13dbe001 L19010 [Population: <10] <1c5801 af4f47 8ff535 9009e9>
+flush 1 pieces at 126,5 [The Mysterious Lair Of Murkybandits]
+  -> short at 126 [Население: <10] en15 ru14 full0 budget0 next-startNone rule d1 dict [Population: <10]
+trace 0 126,7 j0 sp0 f13dbe001 L19010 [Site government: The Snail of Incinerating] <1c5903 af4f47 8ff535 9009e9>
+  -> short at 126 [Власть места: «Улитка испепеления»] en42 ru34 full0 budget0 next-startNone rule d2 dict [Site government], d1 pattern #21761 [{1}: {2}]
+trace 0 126,9 j0 sp0 f13dbe001 L19010 [No contact] <1c5e9f af4f47 8ff535 9009e9>
+  -> short at 126 [Нет связи] en10 ru9 full0 budget0 next-startNone rule d1 dict [No contact]
+trace 0 126,11 j0 sp0 f13dbe001 L19010 [Artifacts (Rumored)] <1c620b af4f47 8ff535 9009e9>
+  -> short at 126 [Артефакты (слухи)] en19 ru17 full0 budget0 next-startNone rule d1 dict [Artifacts (Rumored)]
+trace 0 126,12 j0 sp0 f13dbe001 L19010 [the elder darkness] <1c6329 af4f47 8ff535 9009e9>
+  -> running text
+trace 0 126,29 j0 sp0 f13dbe001 L19010 [Click to contact/raid this site (creates new mission)] <1c66c6 af4f47 8ff535 9009e9>
+flush 2 pieces at 126,11 [Artifacts (Rumored) the elder darkness]
+  -> short at 126 [Клик: связь/набег на место (новая миссия)] en53 ru41 full0 budget0 next-startNone rule d1 dict [Click to contact/raid this site (creates new mission)]
+trace 0 165,45 j0 sp0 f13dbe001 L19010 [Center on fort] <1d5681 af4f47 8ff535 9009e9>
+  -> short at 165 [К крепости] en14 ru10 full24 budget17 next-startNone rule d1 dict [Center on fort]
+trace 0 168,48 j0 sp0 f13dbe001 L19010 [Missions] <1d5917 af4f47 8ff535 9009e9>
+  -> short at 168 [Миссии] en8 ru6 full0 budget0 next-startNone rule d1 dict [Missions]
+trace 0 165,51 j0 sp0 f13dbe001 L19010 [News and rumors] <1d5ae6 af4f47 8ff535 9009e9>
+  -> short at 165 [Новости и слухи] en15 ru15 full0 budget0 next-startNone rule d1 dict [News and rumors]
+trace 0 166,54 j0 sp0 f13dbe001 L19010 [Civilizations] <1d5cb8 af4f47 8ff535 9009e9>
+  -> short at 166 [Цивилизации] en13 ru11 full0 budget0 next-startNone rule d1 dict [Civilizations]
+trace 0 164,57 j0 sp0 f13dbe001 L19010 [Missing citizens] <1d5f2e af4f47 8ff535 9009e9>
+  -> short at 164 [Пропавшие жители] en16 ru16 full0 budget0 next-startNone rule d1 dict [Missing citizens]
+trace 0 168,60 j0 sp0 f13dbe001 L19010 [Artifacts] <1d619e af4f47 8ff535 9009e9>
+  -> short at 168 [Артефакты] en9 ru9 full0 budget0 next-startNone rule d1 dict [Artifacts]
+trace 0 169,63 j0 sp0 f13dbe001 L19010 [Reports] <1d6459 af4f47 8ff535 9009e9>
+  -> short at 169 [Отчёты] en7 ru6 full0 budget0 next-startNone rule d1 dict [Reports]
+trace 0 176,66 j0 sp0 f13dbe001 L19010 [Done] <1d6538 af4f47 8ff535 9009e9>
+  -> short at 176 [ОК] en4 ru2 full6 budget6 next-startNone rule d1 dict [Done]
+==== end of frame 3

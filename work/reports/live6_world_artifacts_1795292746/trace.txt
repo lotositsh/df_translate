@@ -1,0 +1,187 @@
+trace: <hook> x,y j<just> sp<space> f<flag> L<layer> [source] <callers>; -> what was drawn and why
+trace 0 126,2 j0 sp0 f1 L19010 [the elder darkness great axe] <1d4bef af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 127,3 j0 sp0 f1 L19010 [Last held by the human lord of chaos Thomal ...] <1d4cf4 af4f47 8ff535 9009e9>
+flush 1 pieces at 126,2 [the elder darkness great axe]
+  -> short at 127 [Последний владелец: лорд хаоса человека Томал ...] en47 ru49 full0 budget0 next-startNone rule d3 pattern #16389 [Last held by the {1} {2}], d4 pattern #16389 [Last held by the {1} {2}], d2 pattern #51164 [{1}.], d5 pattern #16389 [Last held by the {1} {2}], d3 pattern #51164 [{1}.], d2 pattern #51164 [{1}.], d1 pattern #51164 [{1}.]
+trace 0 126,5 j0 sp0 f1 L19010 [the elder darkness crossbow] <1d4bef af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 127,6 j0 sp0 f1 L19010 [Last held by the human lord of chaos Litast ...] <1d4cf4 af4f47 8ff535 9009e9>
+flush 1 pieces at 126,5 [the elder darkness crossbow]
+  -> short at 127 [Последний владелец: лорд хаоса человека Литаст ...] en47 ru50 full0 budget0 next-startNone rule d3 pattern #16389 [Last held by the {1} {2}], d4 pattern #16389 [Last held by the {1} {2}], d2 pattern #51164 [{1}.], d5 pattern #16389 [Last held by the {1} {2}], d3 pattern #51164 [{1}.], d2 pattern #51164 [{1}.], d1 pattern #51164 [{1}.]
+trace 0 126,8 j0 sp0 f1 L19010 [the elder darkness amulet] <1d4bef af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 127,9 j0 sp0 f1 L19010 [Last held by the human cleric of change Slat...] <1d4cf4 af4f47 8ff535 9009e9>
+flush 1 pieces at 126,8 [the elder darkness amulet]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 126,11 j0 sp0 f1 L19010 [the elder darkness ring] <1d4bef af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 127,12 j0 sp0 f1 L19010 [Last held by the human cleric of change Iti ...] <1d4cf4 af4f47 8ff535 9009e9>
+flush 1 pieces at 126,11 [the elder darkness ring]
+  -> wrapped over 2 rows at 127 room 50 [Последний владелец: клирик перемен человека Ити / ...] rule d3 pattern #16389 [Last held by the {1} {2}], d4 pattern #16389 [Last held by the {1} {2}], d2 pattern #51164 [{1}.], d5 pattern #16389 [Last held by the {1} {2}], d3 pattern #51164 [{1}.], d2 pattern #51164 [{1}.], d1 pattern #51164 [{1}.]
+trace 0 126,14 j0 sp0 f1 L19010 [the elder darkness earring] <1d4bef af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 127,15 j0 sp0 f1 L19010 [Last held by the human cleric of change O?us...] <1d4cf4 af4f47 8ff535 9009e9>
+flush 1 pieces at 126,14 [the elder darkness earring]
+  -> wrapped over 2 rows at 127 room 50 [Последний владелец: клирик перемен человека / O?us...] rule d1 pattern #16389 [Last held by the {1} {2}]
+trace 0 126,17 j0 sp0 f1 L19010 [the elder darkness earring] <1d4bef af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 127,18 j0 sp0 f1 L19010 [Last held by the human cleric of change Ad R...] <1d4cf4 af4f47 8ff535 9009e9>
+flush 1 pieces at 126,17 [the elder darkness earring]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 126,20 j0 sp0 f1 L19010 [the elder darkness ring] <1d4bef af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 127,21 j0 sp0 f1 L19010 [Last held by the human cleric of change Etk?...] <1d4cf4 af4f47 8ff535 9009e9>
+flush 1 pieces at 126,20 [the elder darkness ring]
+  -> wrapped over 2 rows at 127 room 50 [Последний владелец: клирик перемен человека / Etk?...] rule d1 pattern #16389 [Last held by the {1} {2}]
+trace 0 126,23 j0 sp0 f1 L19010 [the elder darkness earring] <1d4bef af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 127,24 j0 sp0 f1 L19010 [Last held by the human cleric of change Tad ...] <1d4cf4 af4f47 8ff535 9009e9>
+flush 1 pieces at 126,23 [the elder darkness earring]
+  -> wrapped over 2 rows at 127 room 50 [Последний владелец: клирик перемен человека Тад / ...] rule d3 pattern #16389 [Last held by the {1} {2}], d4 pattern #16389 [Last held by the {1} {2}], d2 pattern #51164 [{1}.], d5 pattern #16389 [Last held by the {1} {2}], d3 pattern #51164 [{1}.], d2 pattern #51164 [{1}.], d1 pattern #51164 [{1}.]
+trace 0 126,26 j0 sp0 f1 L19010 [the elder darkness amulet] <1d4bef af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 127,27 j0 sp0 f1 L19010 [Last held by the human cleric of change Ethe...] <1d4cf4 af4f47 8ff535 9009e9>
+flush 1 pieces at 126,26 [the elder darkness amulet]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 165,45 j0 sp0 f0 L19010 [Center on fort] <1d5681 af4f47 8ff535 9009e9>
+  -> short at 165 [К крепости] en14 ru10 full24 budget17 next-startNone rule d1 dict [Center on fort]
+trace 0 168,48 j0 sp0 f0 L19010 [Missions] <1d5917 af4f47 8ff535 9009e9>
+  -> short at 168 [Миссии] en8 ru6 full0 budget0 next-startNone rule d1 dict [Missions]
+trace 0 165,51 j0 sp0 f0 L19010 [News and rumors] <1d5ae6 af4f47 8ff535 9009e9>
+  -> short at 165 [Новости и слухи] en15 ru15 full0 budget0 next-startNone rule d1 dict [News and rumors]
+trace 0 166,54 j0 sp0 f0 L19010 [Civilizations] <1d5cb8 af4f47 8ff535 9009e9>
+  -> short at 166 [Цивилизации] en13 ru11 full0 budget0 next-startNone rule d1 dict [Civilizations]
+trace 0 164,57 j0 sp0 f0 L19010 [Missing citizens] <1d5f2e af4f47 8ff535 9009e9>
+  -> short at 164 [Пропавшие жители] en16 ru16 full0 budget0 next-startNone rule d1 dict [Missing citizens]
+trace 0 168,60 j0 sp0 f0 L19010 [Artifacts] <1d619e af4f47 8ff535 9009e9>
+  -> short at 168 [Артефакты] en9 ru9 full0 budget0 next-startNone rule d1 dict [Artifacts]
+trace 0 169,63 j0 sp0 f0 L19010 [Reports] <1d6459 af4f47 8ff535 9009e9>
+  -> short at 169 [Отчёты] en7 ru6 full0 budget0 next-startNone rule d1 dict [Reports]
+trace 0 176,66 j0 sp0 f0 L19010 [Done] <1d6538 af4f47 8ff535 9009e9>
+  -> short at 176 [ОК] en4 ru2 full6 budget6 next-startNone rule d1 dict [Done]
+==== end of frame 1
+trace 0 126,2 j0 sp0 f1 L43020 [the elder darkness great axe] <1d4bef af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 127,3 j0 sp0 f1 L43020 [Last held by the human lord of chaos Thomal ...] <1d4cf4 af4f47 8ff535 9009e9>
+flush 1 pieces at 126,2 [the elder darkness great axe]
+  -> short at 127 [Последний владелец: лорд хаоса человека Томал ...] en47 ru49 full0 budget0 next-startNone rule d3 pattern #16389 [Last held by the {1} {2}], d4 pattern #16389 [Last held by the {1} {2}], d2 pattern #51164 [{1}.], d5 pattern #16389 [Last held by the {1} {2}], d3 pattern #51164 [{1}.], d2 pattern #51164 [{1}.], d1 pattern #51164 [{1}.]
+trace 0 126,5 j0 sp0 f1 L43020 [the elder darkness crossbow] <1d4bef af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 127,6 j0 sp0 f1 L43020 [Last held by the human lord of chaos Litast ...] <1d4cf4 af4f47 8ff535 9009e9>
+flush 1 pieces at 126,5 [the elder darkness crossbow]
+  -> short at 127 [Последний владелец: лорд хаоса человека Литаст ...] en47 ru50 full0 budget0 next-startNone rule d3 pattern #16389 [Last held by the {1} {2}], d4 pattern #16389 [Last held by the {1} {2}], d2 pattern #51164 [{1}.], d5 pattern #16389 [Last held by the {1} {2}], d3 pattern #51164 [{1}.], d2 pattern #51164 [{1}.], d1 pattern #51164 [{1}.]
+trace 0 126,8 j0 sp0 f1 L43020 [the elder darkness amulet] <1d4bef af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 127,9 j0 sp0 f1 L43020 [Last held by the human cleric of change Slat...] <1d4cf4 af4f47 8ff535 9009e9>
+flush 1 pieces at 126,8 [the elder darkness amulet]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 126,11 j0 sp0 f1 L43020 [the elder darkness ring] <1d4bef af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 127,12 j0 sp0 f1 L43020 [Last held by the human cleric of change Iti ...] <1d4cf4 af4f47 8ff535 9009e9>
+flush 1 pieces at 126,11 [the elder darkness ring]
+  -> wrapped over 2 rows at 127 room 50 [Последний владелец: клирик перемен человека Ити / ...] rule d3 pattern #16389 [Last held by the {1} {2}], d4 pattern #16389 [Last held by the {1} {2}], d2 pattern #51164 [{1}.], d5 pattern #16389 [Last held by the {1} {2}], d3 pattern #51164 [{1}.], d2 pattern #51164 [{1}.], d1 pattern #51164 [{1}.]
+trace 0 126,14 j0 sp0 f1 L43020 [the elder darkness earring] <1d4bef af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 127,15 j0 sp0 f1 L43020 [Last held by the human cleric of change O?us...] <1d4cf4 af4f47 8ff535 9009e9>
+flush 1 pieces at 126,14 [the elder darkness earring]
+  -> wrapped over 2 rows at 127 room 50 [Последний владелец: клирик перемен человека / O?us...] rule d1 pattern #16389 [Last held by the {1} {2}]
+trace 0 126,17 j0 sp0 f1 L43020 [the elder darkness earring] <1d4bef af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 127,18 j0 sp0 f1 L43020 [Last held by the human cleric of change Ad R...] <1d4cf4 af4f47 8ff535 9009e9>
+flush 1 pieces at 126,17 [the elder darkness earring]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 126,20 j0 sp0 f1 L43020 [the elder darkness ring] <1d4bef af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 127,21 j0 sp0 f1 L43020 [Last held by the human cleric of change Etk?...] <1d4cf4 af4f47 8ff535 9009e9>
+flush 1 pieces at 126,20 [the elder darkness ring]
+  -> wrapped over 2 rows at 127 room 50 [Последний владелец: клирик перемен человека / Etk?...] rule d1 pattern #16389 [Last held by the {1} {2}]
+trace 0 126,23 j0 sp0 f1 L43020 [the elder darkness earring] <1d4bef af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 127,24 j0 sp0 f1 L43020 [Last held by the human cleric of change Tad ...] <1d4cf4 af4f47 8ff535 9009e9>
+flush 1 pieces at 126,23 [the elder darkness earring]
+  -> wrapped over 2 rows at 127 room 50 [Последний владелец: клирик перемен человека Тад / ...] rule d3 pattern #16389 [Last held by the {1} {2}], d4 pattern #16389 [Last held by the {1} {2}], d2 pattern #51164 [{1}.], d5 pattern #16389 [Last held by the {1} {2}], d3 pattern #51164 [{1}.], d2 pattern #51164 [{1}.], d1 pattern #51164 [{1}.]
+trace 0 126,26 j0 sp0 f1 L43020 [the elder darkness amulet] <1d4bef af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 127,27 j0 sp0 f1 L43020 [Last held by the human cleric of change Ethe...] <1d4cf4 af4f47 8ff535 9009e9>
+flush 1 pieces at 126,26 [the elder darkness amulet]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 165,45 j0 sp0 f0 L43020 [Center on fort] <1d5681 af4f47 8ff535 9009e9>
+  -> short at 165 [К крепости] en14 ru10 full24 budget17 next-startNone rule d1 dict [Center on fort]
+trace 0 168,48 j0 sp0 f0 L43020 [Missions] <1d5917 af4f47 8ff535 9009e9>
+  -> short at 168 [Миссии] en8 ru6 full0 budget0 next-startNone rule d1 dict [Missions]
+trace 0 165,51 j0 sp0 f0 L43020 [News and rumors] <1d5ae6 af4f47 8ff535 9009e9>
+  -> short at 165 [Новости и слухи] en15 ru15 full0 budget0 next-startNone rule d1 dict [News and rumors]
+trace 0 166,54 j0 sp0 f0 L43020 [Civilizations] <1d5cb8 af4f47 8ff535 9009e9>
+  -> short at 166 [Цивилизации] en13 ru11 full0 budget0 next-startNone rule d1 dict [Civilizations]
+trace 0 164,57 j0 sp0 f0 L43020 [Missing citizens] <1d5f2e af4f47 8ff535 9009e9>
+  -> short at 164 [Пропавшие жители] en16 ru16 full0 budget0 next-startNone rule d1 dict [Missing citizens]
+trace 0 168,60 j0 sp0 f0 L43020 [Artifacts] <1d619e af4f47 8ff535 9009e9>
+  -> short at 168 [Артефакты] en9 ru9 full0 budget0 next-startNone rule d1 dict [Artifacts]
+trace 0 169,63 j0 sp0 f0 L43020 [Reports] <1d6459 af4f47 8ff535 9009e9>
+  -> short at 169 [Отчёты] en7 ru6 full0 budget0 next-startNone rule d1 dict [Reports]
+trace 0 176,66 j0 sp0 f0 L43020 [Done] <1d6538 af4f47 8ff535 9009e9>
+  -> short at 176 [ОК] en4 ru2 full6 budget6 next-startNone rule d1 dict [Done]
+==== end of frame 2
+trace 0 126,2 j0 sp0 f1 L19010 [the elder darkness great axe] <1d4bef af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 127,3 j0 sp0 f1 L19010 [Last held by the human lord of chaos Thomal ...] <1d4cf4 af4f47 8ff535 9009e9>
+flush 1 pieces at 126,2 [the elder darkness great axe]
+  -> short at 127 [Последний владелец: лорд хаоса человека Томал ...] en47 ru49 full0 budget0 next-startNone rule d3 pattern #16389 [Last held by the {1} {2}], d4 pattern #16389 [Last held by the {1} {2}], d2 pattern #51164 [{1}.], d5 pattern #16389 [Last held by the {1} {2}], d3 pattern #51164 [{1}.], d2 pattern #51164 [{1}.], d1 pattern #51164 [{1}.]
+trace 0 126,5 j0 sp0 f1 L19010 [the elder darkness crossbow] <1d4bef af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 127,6 j0 sp0 f1 L19010 [Last held by the human lord of chaos Litast ...] <1d4cf4 af4f47 8ff535 9009e9>
+flush 1 pieces at 126,5 [the elder darkness crossbow]
+  -> short at 127 [Последний владелец: лорд хаоса человека Литаст ...] en47 ru50 full0 budget0 next-startNone rule d3 pattern #16389 [Last held by the {1} {2}], d4 pattern #16389 [Last held by the {1} {2}], d2 pattern #51164 [{1}.], d5 pattern #16389 [Last held by the {1} {2}], d3 pattern #51164 [{1}.], d2 pattern #51164 [{1}.], d1 pattern #51164 [{1}.]
+trace 0 126,8 j0 sp0 f1 L19010 [the elder darkness amulet] <1d4bef af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 127,9 j0 sp0 f1 L19010 [Last held by the human cleric of change Slat...] <1d4cf4 af4f47 8ff535 9009e9>
+flush 1 pieces at 126,8 [the elder darkness amulet]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 126,11 j0 sp0 f1 L19010 [the elder darkness ring] <1d4bef af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 127,12 j0 sp0 f1 L19010 [Last held by the human cleric of change Iti ...] <1d4cf4 af4f47 8ff535 9009e9>
+flush 1 pieces at 126,11 [the elder darkness ring]
+  -> wrapped over 2 rows at 127 room 50 [Последний владелец: клирик перемен человека Ити / ...] rule d3 pattern #16389 [Last held by the {1} {2}], d4 pattern #16389 [Last held by the {1} {2}], d2 pattern #51164 [{1}.], d5 pattern #16389 [Last held by the {1} {2}], d3 pattern #51164 [{1}.], d2 pattern #51164 [{1}.], d1 pattern #51164 [{1}.]
+trace 0 126,14 j0 sp0 f1 L19010 [the elder darkness earring] <1d4bef af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 127,15 j0 sp0 f1 L19010 [Last held by the human cleric of change O?us...] <1d4cf4 af4f47 8ff535 9009e9>
+flush 1 pieces at 126,14 [the elder darkness earring]
+  -> wrapped over 2 rows at 127 room 50 [Последний владелец: клирик перемен человека / O?us...] rule d1 pattern #16389 [Last held by the {1} {2}]
+trace 0 126,17 j0 sp0 f1 L19010 [the elder darkness earring] <1d4bef af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 127,18 j0 sp0 f1 L19010 [Last held by the human cleric of change Ad R...] <1d4cf4 af4f47 8ff535 9009e9>
+flush 1 pieces at 126,17 [the elder darkness earring]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 126,20 j0 sp0 f1 L19010 [the elder darkness ring] <1d4bef af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 127,21 j0 sp0 f1 L19010 [Last held by the human cleric of change Etk?...] <1d4cf4 af4f47 8ff535 9009e9>
+flush 1 pieces at 126,20 [the elder darkness ring]
+  -> wrapped over 2 rows at 127 room 50 [Последний владелец: клирик перемен человека / Etk?...] rule d1 pattern #16389 [Last held by the {1} {2}]
+trace 0 126,23 j0 sp0 f1 L19010 [the elder darkness earring] <1d4bef af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 127,24 j0 sp0 f1 L19010 [Last held by the human cleric of change Tad ...] <1d4cf4 af4f47 8ff535 9009e9>
+flush 1 pieces at 126,23 [the elder darkness earring]
+  -> wrapped over 2 rows at 127 room 50 [Последний владелец: клирик перемен человека Тад / ...] rule d3 pattern #16389 [Last held by the {1} {2}], d4 pattern #16389 [Last held by the {1} {2}], d2 pattern #51164 [{1}.], d5 pattern #16389 [Last held by the {1} {2}], d3 pattern #51164 [{1}.], d2 pattern #51164 [{1}.], d1 pattern #51164 [{1}.]
+trace 0 126,26 j0 sp0 f1 L19010 [the elder darkness amulet] <1d4bef af4f47 8ff535 9009e9>
+  -> no row for this piece (English unless a running text joins it)
+trace 0 127,27 j0 sp0 f1 L19010 [Last held by the human cleric of change Ethe...] <1d4cf4 af4f47 8ff535 9009e9>
+flush 1 pieces at 126,26 [the elder darkness amulet]
+  -> no row for this piece (English unless a running text joins it)
+trace 0 165,45 j0 sp0 f0 L19010 [Center on fort] <1d5681 af4f47 8ff535 9009e9>
+  -> short at 165 [К крепости] en14 ru10 full24 budget17 next-startNone rule d1 dict [Center on fort]
+trace 0 168,48 j0 sp0 f0 L19010 [Missions] <1d5917 af4f47 8ff535 9009e9>
+  -> short at 168 [Миссии] en8 ru6 full0 budget0 next-startNone rule d1 dict [Missions]
+trace 0 165,51 j0 sp0 f0 L19010 [News and rumors] <1d5ae6 af4f47 8ff535 9009e9>
+  -> short at 165 [Новости и слухи] en15 ru15 full0 budget0 next-startNone rule d1 dict [News and rumors]
+trace 0 166,54 j0 sp0 f0 L19010 [Civilizations] <1d5cb8 af4f47 8ff535 9009e9>
+  -> short at 166 [Цивилизации] en13 ru11 full0 budget0 next-startNone rule d1 dict [Civilizations]
+trace 0 164,57 j0 sp0 f0 L19010 [Missing citizens] <1d5f2e af4f47 8ff535 9009e9>
+  -> short at 164 [Пропавшие жители] en16 ru16 full0 budget0 next-startNone rule d1 dict [Missing citizens]
+trace 0 168,60 j0 sp0 f0 L19010 [Artifacts] <1d619e af4f47 8ff535 9009e9>
+  -> short at 168 [Артефакты] en9 ru9 full0 budget0 next-startNone rule d1 dict [Artifacts]
+trace 0 169,63 j0 sp0 f0 L19010 [Reports] <1d6459 af4f47 8ff535 9009e9>
+  -> short at 169 [Отчёты] en7 ru6 full0 budget0 next-startNone rule d1 dict [Reports]
+trace 0 176,66 j0 sp0 f0 L19010 [Done] <1d6538 af4f47 8ff535 9009e9>
+  -> short at 176 [ОК] en4 ru2 full6 budget6 next-startNone rule d1 dict [Done]
+==== end of frame 3
