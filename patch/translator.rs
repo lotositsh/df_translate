@@ -1,7 +1,9 @@
 //! translate_internal = false: the translation engine of 2 (screen_text.rs, screen_names.rs)
 //! with the data from dfint-data/screen. Input and output are in the game encoding.
 use std::collections::HashMap;
+use std::sync::atomic::{AtomicU64, Ordering};
 use std::sync::Mutex;
+use std::time::{Duration, Instant};
 
 #[path = "screen_names.rs"]
 mod names;
@@ -11,9 +13,15 @@ mod text;
 const PATH_SCREEN: &str = "./dfint-data/screen";
 // the game asks for the same lines every frame: results are kept, "not translated" too
 const MAX_CACHE: usize = 50_000;
+// a line with English left is read again after new internet translations, but not more often than this
+const RETRY: Duration = Duration::from_secs(3);
+/// Grows with every new internet translation (dictionary.rs, auto_put)
+pub static NEWS: AtomicU64 = AtomicU64::new(0);
+
+type Entry = (Option<Vec<u8>>, u64, Instant);
 
 pub struct Translator {
-  inner: Mutex<(text::Translator, HashMap<Vec<u8>, Option<Vec<u8>>>)>,
+  inner: Mutex<(text::Translator, HashMap<Vec<u8>, Entry>)>,
 }
 
 /// All *.tsv of one subfolder in the order of their names, as one text
@@ -61,8 +69,12 @@ impl Translator {
   pub fn translate(&self, key: &[u8]) -> Option<Vec<u8>> {
     let mut guard = self.inner.lock().unwrap_or_else(|e| e.into_inner());
     let (tr, cache) = &mut *guard;
-    if let Some(found) = cache.get(key) {
-      return found.clone();
+    let news = NEWS.load(Ordering::Relaxed);
+    if let Some((found, seen, at)) = cache.get(key) {
+      let complete = found.as_ref().map_or(false, |line| crate::dictionary::english_words(line).is_empty());
+      if complete || *seen == news || at.elapsed() < RETRY {
+        return found.clone();
+      }
     }
     let result = tr.translate(key).map(|t| {
       let mut bytes = t.bytes;
@@ -74,7 +86,7 @@ impl Translator {
     if cache.len() >= MAX_CACHE {
       cache.clear();
     }
-    cache.insert(key.to_vec(), result.clone());
+    cache.insert(key.to_vec(), (result.clone(), news, Instant::now()));
     result
   }
 }

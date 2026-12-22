@@ -33,7 +33,7 @@ pub struct Dictionary {
 static AUTO: Mutex<Option<HashMap<Vec<u8>, Vec<u8>>>> = Mutex::new(None);
 
 /// Runs of 2 and more Latin letters outside the markup tags ([C:7:0:0])
-fn english_words(line: &[u8]) -> Vec<Vec<u8>> {
+pub(crate) fn english_words(line: &[u8]) -> Vec<Vec<u8>> {
   let mut words = Vec::new();
   let mut word = Vec::new();
   let mut in_tag = false;
@@ -75,6 +75,8 @@ pub fn auto_put(key: &[u8], mut value: Vec<u8>, csv: &str) {
   }
   if let Ok(mut guard) = AUTO.lock() {
     guard.get_or_insert_with(HashMap::new).insert(key.to_vec(), value);
+    // lines cached by translator.rs as not (fully) translated are read again
+    crate::translator::NEWS.fetch_add(1, std::sync::atomic::Ordering::Relaxed);
   }
 }
 
@@ -142,6 +144,11 @@ impl Dictionary {
       (extra, Templates::load(), None)
     } else {
       Self::load_extra(map, &mut extra, Some("99-auto.csv"));
+      // the sentences of long descriptions are looked up with auto_text: give it the saved translations
+      if let Ok(mut guard) = AUTO.lock() {
+        let auto = guard.get_or_insert_with(HashMap::new);
+        auto.extend(extra.iter().map(|(key, value)| (key.clone(), value.clone())));
+      }
       (extra, Templates::from_pairs(Vec::new()), Some(Translator::load()))
     }
   }
