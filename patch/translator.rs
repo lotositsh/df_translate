@@ -1,5 +1,6 @@
 //! translate_internal = false: the translation engine of 2 (screen_text.rs, screen_names.rs)
 //! with the data from dfint-data/screen. Input and output are in the game encoding.
+use std::collections::HashMap;
 use std::sync::Mutex;
 
 #[path = "screen_names.rs"]
@@ -8,9 +9,11 @@ mod names;
 mod text;
 
 const PATH_SCREEN: &str = "./dfint-data/screen";
+// the game asks for the same lines every frame: results are kept, "not translated" too
+const MAX_CACHE: usize = 50_000;
 
 pub struct Translator {
-  inner: Mutex<text::Translator>,
+  inner: Mutex<(text::Translator, HashMap<Vec<u8>, Option<Vec<u8>>>)>,
 }
 
 /// All *.tsv of one subfolder in the order of their names, as one text
@@ -51,16 +54,27 @@ impl Translator {
     for error in errors.iter().take(50) {
       log::warn!("screen: {error}");
     }
-    Self { inner: Mutex::new(tr) }
+    Self { inner: Mutex::new((tr, HashMap::new())) }
   }
 
   /// Returns the translation without the trailing 0
   pub fn translate(&self, key: &[u8]) -> Option<Vec<u8>> {
-    let tr = self.inner.lock().unwrap_or_else(|e| e.into_inner());
-    let mut bytes = tr.translate(key)?.bytes;
-    if bytes.last() == Some(&0) {
-      bytes.pop();
+    let mut guard = self.inner.lock().unwrap_or_else(|e| e.into_inner());
+    let (tr, cache) = &mut *guard;
+    if let Some(found) = cache.get(key) {
+      return found.clone();
     }
-    Some(bytes)
+    let result = tr.translate(key).map(|t| {
+      let mut bytes = t.bytes;
+      if bytes.last() == Some(&0) {
+        bytes.pop();
+      }
+      bytes
+    });
+    if cache.len() >= MAX_CACHE {
+      cache.clear();
+    }
+    cache.insert(key.to_vec(), result.clone());
+    result
   }
 }

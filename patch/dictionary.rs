@@ -32,6 +32,29 @@ pub struct Dictionary {
 // translations received from the internet (see autotr.rs): text -> translation with the trailing 0
 static AUTO: Mutex<Option<HashMap<Vec<u8>, Vec<u8>>>> = Mutex::new(None);
 
+/// Runs of 2 and more Latin letters outside the markup tags ([C:7:0:0])
+fn english_words(line: &[u8]) -> Vec<Vec<u8>> {
+  let mut words = Vec::new();
+  let mut word = Vec::new();
+  let mut in_tag = false;
+  for &b in line.iter().chain(std::iter::once(&0)) {
+    if !in_tag && b.is_ascii_alphabetic() {
+      word.push(b);
+      continue;
+    }
+    if word.len() > 1 {
+      words.push(word.clone());
+    }
+    word.clear();
+    match b {
+      b'[' => in_tag = true,
+      b']' => in_tag = false,
+      _ => {}
+    }
+  }
+  words
+}
+
 fn auto_get(key: &[u8]) -> Option<Vec<u8>> {
   let guard = AUTO.lock().ok()?;
   (*guard).as_ref()?.get(key).cloned()
@@ -144,9 +167,8 @@ impl Dictionary {
     }
     if is_screen(func) {
       // translate_internal = false: the translation from 2 goes before the saved internet translations
-      if let Some(mut translated) = self.screen.as_ref().and_then(|screen| screen.translate(key)) {
-        translated.push(0);
-        return Some(translated);
+      if let Some(translated) = self.screen.as_ref().and_then(|screen| screen.translate(key)) {
+        return Some(self.finish_english(func, translated));
       }
       if let Some(found) = self.extra.get(key) {
         return Some(found.clone());
@@ -167,6 +189,23 @@ impl Dictionary {
   /// A text on the screen that has no exact translation: the name of an item in marks (-iron helm-, xiron helmx,
   /// (pig tail sock)) is translated without the marks; everything else goes to the translator.
   /// Returns the text without the trailing 0.
+  /// A line that 2 translated only in part: the English words go to the log and the whole line to the
+  /// internet translator (it keeps the Russian pieces and the tags). Returns the line with the trailing 0.
+  fn finish_english(&self, func: &'static str, mut line: Vec<u8>) -> Vec<u8> {
+    let words = english_words(&line);
+    if !words.is_empty() {
+      if let Some(found) = auto_get(&line).or_else(|| self.extra.get(&line).cloned()) {
+        return found;
+      }
+      for word in words {
+        crate::misslog::miss(func, &word);
+      }
+      crate::autotr::request(&line);
+    }
+    line.push(0);
+    line
+  }
+
   fn translate_screen(&self, key: &[u8]) -> Option<Vec<u8>> {
     if let Some((before, name, after)) = crate::autotr::peel(key, |name| {
       self.find(name).is_some() || self.screen.as_ref().map_or(false, |screen| screen.translate(name).is_some())
