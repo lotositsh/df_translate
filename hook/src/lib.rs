@@ -1934,7 +1934,8 @@ mod hook {
         std::panic::catch_unwind(|| {
             let text = &src[..src.len() - 1];
             lookup(text).or_else(|| {
-                let ru = around_keys(text, &|s| lookup(s).map(|t| { let z = t.full.as_ref().unwrap_or(&t.bytes); z[..z.len() - 1].to_vec() }))?;
+                let tr = |s: &[u8]| lookup(s).map(|t| { let z = t.full.as_ref().unwrap_or(&t.bytes); z[..z.len() - 1].to_vec() });
+                let ru = around_keys(text, &tr).or_else(|| by_sentences(text, &tr))?;
                 Some(Arc::new(Translation { bytes: [ru, vec![0]].concat(), center: false, full: None, right: false, budget: Default::default() }))
             })
         })
@@ -1942,6 +1943,51 @@ mod hook {
             log("internal error while translating a text box");
             None
         })
+    }
+
+    /// A long description whose whole text has no translation: translated sentence by sentence, the separators
+    /// and the markup tags ([B], [R], [P], [C:..]) kept as they are. A sentence with no translation stays English.
+    /// None when no sentence translates.
+    fn by_sentences(text: &[u8], tr: &dyn Fn(&[u8]) -> Option<Vec<u8>>) -> Option<Vec<u8>> {
+        let (mut out, mut piece, mut any, mut i) = (Vec::new(), Vec::new(), false, 0);
+        let put = |piece: &mut Vec<u8>, out: &mut Vec<u8>, any: &mut bool| {
+            let t = piece.trim_ascii();
+            let (lead, tail) = (piece.len() - piece.trim_ascii_start().len(), piece.len() - piece.trim_ascii_end().len());
+            match (t.iter().any(u8::is_ascii_alphabetic)).then(|| tr(t)).flatten() {
+                Some(ru) => {
+                    out.extend_from_slice(&piece[..lead]);
+                    out.extend_from_slice(&ru);
+                    out.extend_from_slice(&piece[piece.len() - tail..]);
+                    *any = true;
+                }
+                None => out.extend_from_slice(piece),
+            }
+            piece.clear();
+        };
+        while i < text.len() {
+            let tag = (text[i] == b'[' && matches!(text.get(i + 1), Some(b'B' | b'R' | b'P' | b'C')))
+                .then(|| text[i..].iter().position(|c| *c == b']'))
+                .flatten();
+            if let Some(end) = tag {
+                put(&mut piece, &mut out, &mut any);
+                out.extend_from_slice(&text[i..=i + end]);
+                i += end + 1;
+                continue;
+            }
+            piece.push(text[i]);
+            let ends = matches!(text[i], b'.' | b'!' | b'?') && text.get(i + 1) == Some(&b' ');
+            i += 1;
+            if ends {
+                // the spaces after the full stop belong to the separator, not to the next sentence
+                put(&mut piece, &mut out, &mut any);
+                while text.get(i) == Some(&b' ') {
+                    out.push(b' ');
+                    i += 1;
+                }
+            }
+        }
+        put(&mut piece, &mut out, &mut any);
+        any.then_some(out)
     }
 
     /// A tutorial text with hotkeys in it ("To move the camera around, press [KEY:12] or hold the middle mouse
