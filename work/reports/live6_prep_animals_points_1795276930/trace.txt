@@ -1,277 +1,0 @@
-trace: <hook> x,y j<just> sp<space> f<flag> L<layer> [source] <callers>; -> what was drawn and why
-trace 0 71,0 j39 sp77 f58b31f0 Ld2020 [  Prepare for the Journey to Mengamas  ] <8d87a7 1071601 af4f47 8ff535 9009e9>
-  -> short at 71 [  Подготовка к походу: Менгамас  ] en39 ru33 full0 budget0 next-startNone rule d3 pattern #16538 [Prepare for the Journey to {1}]
-trace 0 17,63 j0 sp0 f10 Ld2020 [Fortress Name] <10741dc af4f47 8ff535 9009e9>
-  -> full at 17 [Название крепости] en13 ru12 full17 budget20 next-startNone rule d1 dict [Fortress Name]
-trace 0 46,63 j0 sp0 f10 Ld2020 [Group Name] <10741dc af4f47 8ff535 9009e9>
-  -> short at 46 [Имя группы] en10 ru10 full0 budget0 next-startNone rule d1 dict [Group Name]
-trace 0 72,63 j0 sp0 f10 Ld2020 [Group Symbol] <10741dc af4f47 8ff535 9009e9>
-  -> short at 72 [Знак группы] en12 ru11 full0 budget0 next-startNone rule d1 dict [Group Symbol]
-trace 0 101,63 j0 sp0 f10 Ld2020 [Problems] <10741dc af4f47 8ff535 9009e9>
-  -> short at 101 [Проблемы] en8 ru8 full0 budget0 next-startNone rule d1 dict [Problems]
-trace 0 126,63 j0 sp0 f10 Ld2020 [Save Profile] <10741dc af4f47 8ff535 9009e9>
-  -> short at 126 [Сохранить профиль] en12 ru17 full0 budget0 next-startNone rule d1 dict [Save Profile]
-trace 0 155,63 j0 sp0 f10 Ld2020 [Embark!] <10741dc af4f47 8ff535 9009e9>
-  -> short at 155 [В путь!] en7 ru7 full0 budget0 next-startNone rule d1 dict [Embark!]
-trace 0 9,5 j0 sp0 f1 Ld2020 [Your Animals] <1078676 af4f47 8ff535 9009e9>
-  -> short at 9 [Животные] en12 ru8 full0 budget0 next-startNone rule d1 dict [Your Animals]
-trace 0 70,5 j3 sp0 f1 Ld2020 [Points Left: ] <10786e8 af4f47 8ff535 9009e9>
-  -> english (P11 miss: room 15) at 70 en13 ru16 next-startSome((86, 1)) rule d2 dict [Points Left:]
-trace 0 83,5 j0 sp0 f1 Ld2020 [384] <107870a af4f47 8ff535 9009e9>
-  -> no row for this piece (English unless a running text joins it)
-trace 0 125,5 j0 sp0 f1 Ld2020 [Available Animals] <1079045 af4f47 8ff535 9009e9>
-flush 1 pieces at 83,5 [384]
-  -> short at 125 [Доступно животных] en17 ru17 full0 budget0 next-startNone rule d1 dict [Available Animals]
-trace 0 104,9 j0 sp0 f1 Ld2020 [Yak bulls, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Самцы яка, ] en12 ru12 full0 budget0 next-startNone rule d1 pattern #17214 [{1}, ]
-trace 0 157,9 j0 sp0 f1 Ld2020 [101 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [101 очко] en7 ru8 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-trace 0 104,12 j0 sp0 f1 Ld2020 [Yak calves, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Телята яка, ] en13 ru13 full0 budget0 next-startNone rule d1 pattern #17214 [{1}, ]
-trace 0 157,12 j0 sp0 f1 Ld2020 [101 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [101 очко] en7 ru8 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-trace 0 104,15 j0 sp0 f1 Ld2020 [Yak cows, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Самки яка, ] en11 ru12 full0 budget0 next-startNone rule d1 pattern #17215 [{1}, ]
-trace 0 157,15 j0 sp0 f1 Ld2020 [101 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [101 очко] en7 ru8 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-trace 0 104,18 j0 sp0 f1 Ld2020 [Yak calves, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Телята яка, ] en13 ru13 full0 budget0 next-startNone rule d1 pattern #17215 [{1}, ]
-trace 0 157,18 j0 sp0 f1 Ld2020 [101 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [101 очко] en7 ru8 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-trace 0 104,21 j0 sp0 f1 Ld2020 [Dogs, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Собаки, ] en7 ru9 full0 budget0 next-startNone rule d1 pattern #17215 [{1}, ]
-trace 0 157,21 j0 sp0 f1 Ld2020 [16 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [16 очков] en6 ru8 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-trace 0 104,24 j0 sp0 f1 Ld2020 [Puppies, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Щенки, ] en10 ru8 full0 budget0 next-startNone rule d1 pattern #17215 [{1}, ]
-trace 0 157,24 j0 sp0 f1 Ld2020 [16 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [16 очков] en6 ru8 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-trace 0 104,27 j0 sp0 f1 Ld2020 [Hunting dog, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Охотничья собака, ] en14 ru19 full0 budget0 next-startNone rule d1 pattern #17215 [{1}, ]
-trace 0 157,27 j0 sp0 f1 Ld2020 [31 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [31 очко] en6 ru7 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-trace 0 104,30 j0 sp0 f1 Ld2020 [War dog, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Боевая собака, ] en10 ru16 full0 budget0 next-startNone rule d1 pattern #17215 [{1}, ]
-trace 0 157,30 j0 sp0 f1 Ld2020 [31 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [31 очко] en6 ru7 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-trace 0 104,33 j0 sp0 f1 Ld2020 [Dogs, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Собаки, ] en7 ru9 full0 budget0 next-startNone rule d1 pattern #17214 [{1}, ]
-trace 0 157,33 j0 sp0 f1 Ld2020 [16 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [16 очков] en6 ru8 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-trace 0 104,36 j0 sp0 f1 Ld2020 [Puppies, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Щенки, ] en10 ru8 full0 budget0 next-startNone rule d1 pattern #17214 [{1}, ]
-trace 0 157,36 j0 sp0 f1 Ld2020 [16 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [16 очков] en6 ru8 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-trace 0 104,39 j0 sp0 f1 Ld2020 [Hunting dog, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Охотничья собака, ] en14 ru19 full0 budget0 next-startNone rule d1 pattern #17214 [{1}, ]
-trace 0 157,39 j0 sp0 f1 Ld2020 [31 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [31 очко] en6 ru7 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-trace 0 104,42 j0 sp0 f1 Ld2020 [War dog, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Боевая собака, ] en10 ru16 full0 budget0 next-startNone rule d1 pattern #17214 [{1}, ]
-trace 0 157,42 j0 sp0 f1 Ld2020 [31 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [31 очко] en6 ru7 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-trace 0 104,45 j0 sp0 f1 Ld2020 [Cats, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Кошки, ] en7 ru8 full0 budget0 next-startNone rule d1 pattern #17215 [{1}, ]
-trace 0 157,45 j0 sp0 f1 Ld2020 [11 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [11 очков] en6 ru8 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-trace 0 104,48 j0 sp0 f1 Ld2020 [Kittens, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Котята, ] en10 ru9 full0 budget0 next-startNone rule d1 pattern #17215 [{1}, ]
-trace 0 157,48 j0 sp0 f1 Ld2020 [11 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [11 очков] en6 ru8 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-trace 0 104,51 j0 sp0 f1 Ld2020 [Cats, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Кошки, ] en7 ru8 full0 budget0 next-startNone rule d1 pattern #17214 [{1}, ]
-trace 0 157,51 j0 sp0 f1 Ld2020 [11 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [11 очков] en6 ru8 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-trace 0 104,54 j0 sp0 f1 Ld2020 [Kittens, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Котята, ] en10 ru9 full0 budget0 next-startNone rule d1 pattern #17214 [{1}, ]
-trace 0 157,54 j0 sp0 f1 Ld2020 [11 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [11 очков] en6 ru8 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-trace 0 104,57 j0 sp0 f1 Ld2020 [Mules, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Мулы, ] en8 ru7 full0 budget0 next-startNone rule d1 pattern #17214 [{1}, ]
-trace 0 157,57 j0 sp0 f1 Ld2020 [101 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [101 очко] en7 ru8 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-==== end of frame 1
-trace 0 71,0 j39 sp77 f110cc870 Lf3490 [  Prepare for the Journey to Mengamas  ] <8d87a7 1071601 af4f47 8ff535 9009e9>
-  -> short at 71 [  Подготовка к походу: Менгамас  ] en39 ru33 full0 budget0 next-startNone rule d3 pattern #16538 [Prepare for the Journey to {1}]
-trace 0 17,63 j0 sp0 f0 Lf3490 [Fortress Name] <10741dc af4f47 8ff535 9009e9>
-  -> full at 17 [Название крепости] en13 ru12 full17 budget20 next-startNone rule d1 dict [Fortress Name]
-trace 0 46,63 j0 sp0 f0 Lf3490 [Group Name] <10741dc af4f47 8ff535 9009e9>
-  -> short at 46 [Имя группы] en10 ru10 full0 budget0 next-startNone rule d1 dict [Group Name]
-trace 0 72,63 j0 sp0 f0 Lf3490 [Group Symbol] <10741dc af4f47 8ff535 9009e9>
-  -> short at 72 [Знак группы] en12 ru11 full0 budget0 next-startNone rule d1 dict [Group Symbol]
-trace 0 101,63 j0 sp0 f0 Lf3490 [Problems] <10741dc af4f47 8ff535 9009e9>
-  -> short at 101 [Проблемы] en8 ru8 full0 budget0 next-startNone rule d1 dict [Problems]
-trace 0 126,63 j0 sp0 f0 Lf3490 [Save Profile] <10741dc af4f47 8ff535 9009e9>
-  -> short at 126 [Сохранить профиль] en12 ru17 full0 budget0 next-startNone rule d1 dict [Save Profile]
-trace 0 155,63 j0 sp0 f0 Lf3490 [Embark!] <10741dc af4f47 8ff535 9009e9>
-  -> short at 155 [В путь!] en7 ru7 full0 budget0 next-startNone rule d1 dict [Embark!]
-trace 0 9,5 j0 sp0 f1 Lf3490 [Your Animals] <1078676 af4f47 8ff535 9009e9>
-  -> short at 9 [Животные] en12 ru8 full0 budget0 next-startNone rule d1 dict [Your Animals]
-trace 0 70,5 j3 sp0 f1 Lf3490 [Points Left: ] <10786e8 af4f47 8ff535 9009e9>
-  -> wrapped over 2 rows at 70 room 13 [Осталось / очков:] rule d2 dict [Points Left:]
-trace 0 78,5 j0 sp0 f1 Lf3490 [384] <107870a af4f47 8ff535 9009e9>
-  -> no row for this piece (English unless a running text joins it)
-trace 0 125,5 j0 sp0 f1 Lf3490 [Available Animals] <1079045 af4f47 8ff535 9009e9>
-flush 1 pieces at 78,5 [384]
-  -> short at 125 [Доступно животных] en17 ru17 full0 budget0 next-startNone rule d1 dict [Available Animals]
-trace 0 104,9 j0 sp0 f1 Lf3490 [Yak bulls, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Самцы яка, ] en12 ru12 full0 budget0 next-startNone rule d1 pattern #17214 [{1}, ]
-trace 0 157,9 j0 sp0 f1 Lf3490 [101 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [101 очко] en7 ru8 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-trace 0 104,12 j0 sp0 f1 Lf3490 [Yak calves, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Телята яка, ] en13 ru13 full0 budget0 next-startNone rule d1 pattern #17214 [{1}, ]
-trace 0 157,12 j0 sp0 f1 Lf3490 [101 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [101 очко] en7 ru8 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-trace 0 104,15 j0 sp0 f1 Lf3490 [Yak cows, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Самки яка, ] en11 ru12 full0 budget0 next-startNone rule d1 pattern #17215 [{1}, ]
-trace 0 157,15 j0 sp0 f1 Lf3490 [101 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [101 очко] en7 ru8 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-trace 0 104,18 j0 sp0 f1 Lf3490 [Yak calves, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Телята яка, ] en13 ru13 full0 budget0 next-startNone rule d1 pattern #17215 [{1}, ]
-trace 0 157,18 j0 sp0 f1 Lf3490 [101 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [101 очко] en7 ru8 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-trace 0 104,21 j0 sp0 f1 Lf3490 [Dogs, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Собаки, ] en7 ru9 full0 budget0 next-startNone rule d1 pattern #17215 [{1}, ]
-trace 0 157,21 j0 sp0 f1 Lf3490 [16 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [16 очков] en6 ru8 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-trace 0 104,24 j0 sp0 f1 Lf3490 [Puppies, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Щенки, ] en10 ru8 full0 budget0 next-startNone rule d1 pattern #17215 [{1}, ]
-trace 0 157,24 j0 sp0 f1 Lf3490 [16 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [16 очков] en6 ru8 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-trace 0 104,27 j0 sp0 f1 Lf3490 [Hunting dog, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Охотничья собака, ] en14 ru19 full0 budget0 next-startNone rule d1 pattern #17215 [{1}, ]
-trace 0 157,27 j0 sp0 f1 Lf3490 [31 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [31 очко] en6 ru7 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-trace 0 104,30 j0 sp0 f1 Lf3490 [War dog, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Боевая собака, ] en10 ru16 full0 budget0 next-startNone rule d1 pattern #17215 [{1}, ]
-trace 0 157,30 j0 sp0 f1 Lf3490 [31 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [31 очко] en6 ru7 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-trace 0 104,33 j0 sp0 f1 Lf3490 [Dogs, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Собаки, ] en7 ru9 full0 budget0 next-startNone rule d1 pattern #17214 [{1}, ]
-trace 0 157,33 j0 sp0 f1 Lf3490 [16 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [16 очков] en6 ru8 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-trace 0 104,36 j0 sp0 f1 Lf3490 [Puppies, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Щенки, ] en10 ru8 full0 budget0 next-startNone rule d1 pattern #17214 [{1}, ]
-trace 0 157,36 j0 sp0 f1 Lf3490 [16 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [16 очков] en6 ru8 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-trace 0 104,39 j0 sp0 f1 Lf3490 [Hunting dog, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Охотничья собака, ] en14 ru19 full0 budget0 next-startNone rule d1 pattern #17214 [{1}, ]
-trace 0 157,39 j0 sp0 f1 Lf3490 [31 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [31 очко] en6 ru7 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-trace 0 104,42 j0 sp0 f1 Lf3490 [War dog, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Боевая собака, ] en10 ru16 full0 budget0 next-startNone rule d1 pattern #17214 [{1}, ]
-trace 0 157,42 j0 sp0 f1 Lf3490 [31 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [31 очко] en6 ru7 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-trace 0 104,45 j0 sp0 f1 Lf3490 [Cats, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Кошки, ] en7 ru8 full0 budget0 next-startNone rule d1 pattern #17215 [{1}, ]
-trace 0 157,45 j0 sp0 f1 Lf3490 [11 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [11 очков] en6 ru8 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-trace 0 104,48 j0 sp0 f1 Lf3490 [Kittens, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Котята, ] en10 ru9 full0 budget0 next-startNone rule d1 pattern #17215 [{1}, ]
-trace 0 157,48 j0 sp0 f1 Lf3490 [11 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [11 очков] en6 ru8 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-trace 0 104,51 j0 sp0 f1 Lf3490 [Cats, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Кошки, ] en7 ru8 full0 budget0 next-startNone rule d1 pattern #17214 [{1}, ]
-trace 0 157,51 j0 sp0 f1 Lf3490 [11 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [11 очков] en6 ru8 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-trace 0 104,54 j0 sp0 f1 Lf3490 [Kittens, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Котята, ] en10 ru9 full0 budget0 next-startNone rule d1 pattern #17214 [{1}, ]
-trace 0 157,54 j0 sp0 f1 Lf3490 [11 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [11 очков] en6 ru8 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-trace 0 104,57 j0 sp0 f1 Lf3490 [Mules, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Мулы, ] en8 ru7 full0 budget0 next-startNone rule d1 pattern #17214 [{1}, ]
-trace 0 157,57 j0 sp0 f1 Lf3490 [101 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [101 очко] en7 ru8 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-==== end of frame 2
-trace 0 71,0 j39 sp77 f110cc870 Ld2020 [  Prepare for the Journey to Mengamas  ] <8d87a7 1071601 af4f47 8ff535 9009e9>
-  -> short at 71 [  Подготовка к походу: Менгамас  ] en39 ru33 full0 budget0 next-startNone rule d3 pattern #16538 [Prepare for the Journey to {1}]
-trace 0 17,63 j0 sp0 f0 Ld2020 [Fortress Name] <10741dc af4f47 8ff535 9009e9>
-  -> full at 17 [Название крепости] en13 ru12 full17 budget20 next-startNone rule d1 dict [Fortress Name]
-trace 0 46,63 j0 sp0 f0 Ld2020 [Group Name] <10741dc af4f47 8ff535 9009e9>
-  -> short at 46 [Имя группы] en10 ru10 full0 budget0 next-startNone rule d1 dict [Group Name]
-trace 0 72,63 j0 sp0 f0 Ld2020 [Group Symbol] <10741dc af4f47 8ff535 9009e9>
-  -> short at 72 [Знак группы] en12 ru11 full0 budget0 next-startNone rule d1 dict [Group Symbol]
-trace 0 101,63 j0 sp0 f0 Ld2020 [Problems] <10741dc af4f47 8ff535 9009e9>
-  -> short at 101 [Проблемы] en8 ru8 full0 budget0 next-startNone rule d1 dict [Problems]
-trace 0 126,63 j0 sp0 f0 Ld2020 [Save Profile] <10741dc af4f47 8ff535 9009e9>
-  -> short at 126 [Сохранить профиль] en12 ru17 full0 budget0 next-startNone rule d1 dict [Save Profile]
-trace 0 155,63 j0 sp0 f0 Ld2020 [Embark!] <10741dc af4f47 8ff535 9009e9>
-  -> short at 155 [В путь!] en7 ru7 full0 budget0 next-startNone rule d1 dict [Embark!]
-trace 0 9,5 j0 sp0 f1 Ld2020 [Your Animals] <1078676 af4f47 8ff535 9009e9>
-  -> short at 9 [Животные] en12 ru8 full0 budget0 next-startNone rule d1 dict [Your Animals]
-trace 0 70,5 j3 sp0 f1 Ld2020 [Points Left: ] <10786e8 af4f47 8ff535 9009e9>
-  -> short at 70 [Осталось очков: ] en13 ru16 full0 budget0 next-startNone rule d2 dict [Points Left:]
-trace 0 86,5 j0 sp0 f1 Ld2020 [384] <107870a af4f47 8ff535 9009e9>
-  -> no row for this piece (English unless a running text joins it)
-trace 0 125,5 j0 sp0 f1 Ld2020 [Available Animals] <1079045 af4f47 8ff535 9009e9>
-flush 1 pieces at 86,5 [384]
-  -> short at 125 [Доступно животных] en17 ru17 full0 budget0 next-startNone rule d1 dict [Available Animals]
-trace 0 104,9 j0 sp0 f1 Ld2020 [Yak bulls, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Самцы яка, ] en12 ru12 full0 budget0 next-startNone rule d1 pattern #17214 [{1}, ]
-trace 0 157,9 j0 sp0 f1 Ld2020 [101 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [101 очко] en7 ru8 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-trace 0 104,12 j0 sp0 f1 Ld2020 [Yak calves, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Телята яка, ] en13 ru13 full0 budget0 next-startNone rule d1 pattern #17214 [{1}, ]
-trace 0 157,12 j0 sp0 f1 Ld2020 [101 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [101 очко] en7 ru8 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-trace 0 104,15 j0 sp0 f1 Ld2020 [Yak cows, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Самки яка, ] en11 ru12 full0 budget0 next-startNone rule d1 pattern #17215 [{1}, ]
-trace 0 157,15 j0 sp0 f1 Ld2020 [101 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [101 очко] en7 ru8 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-trace 0 104,18 j0 sp0 f1 Ld2020 [Yak calves, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Телята яка, ] en13 ru13 full0 budget0 next-startNone rule d1 pattern #17215 [{1}, ]
-trace 0 157,18 j0 sp0 f1 Ld2020 [101 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [101 очко] en7 ru8 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-trace 0 104,21 j0 sp0 f1 Ld2020 [Dogs, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Собаки, ] en7 ru9 full0 budget0 next-startNone rule d1 pattern #17215 [{1}, ]
-trace 0 157,21 j0 sp0 f1 Ld2020 [16 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [16 очков] en6 ru8 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-trace 0 104,24 j0 sp0 f1 Ld2020 [Puppies, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Щенки, ] en10 ru8 full0 budget0 next-startNone rule d1 pattern #17215 [{1}, ]
-trace 0 157,24 j0 sp0 f1 Ld2020 [16 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [16 очков] en6 ru8 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-trace 0 104,27 j0 sp0 f1 Ld2020 [Hunting dog, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Охотничья собака, ] en14 ru19 full0 budget0 next-startNone rule d1 pattern #17215 [{1}, ]
-trace 0 157,27 j0 sp0 f1 Ld2020 [31 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [31 очко] en6 ru7 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-trace 0 104,30 j0 sp0 f1 Ld2020 [War dog, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Боевая собака, ] en10 ru16 full0 budget0 next-startNone rule d1 pattern #17215 [{1}, ]
-trace 0 157,30 j0 sp0 f1 Ld2020 [31 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [31 очко] en6 ru7 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-trace 0 104,33 j0 sp0 f1 Ld2020 [Dogs, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Собаки, ] en7 ru9 full0 budget0 next-startNone rule d1 pattern #17214 [{1}, ]
-trace 0 157,33 j0 sp0 f1 Ld2020 [16 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [16 очков] en6 ru8 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-trace 0 104,36 j0 sp0 f1 Ld2020 [Puppies, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Щенки, ] en10 ru8 full0 budget0 next-startNone rule d1 pattern #17214 [{1}, ]
-trace 0 157,36 j0 sp0 f1 Ld2020 [16 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [16 очков] en6 ru8 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-trace 0 104,39 j0 sp0 f1 Ld2020 [Hunting dog, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Охотничья собака, ] en14 ru19 full0 budget0 next-startNone rule d1 pattern #17214 [{1}, ]
-trace 0 157,39 j0 sp0 f1 Ld2020 [31 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [31 очко] en6 ru7 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-trace 0 104,42 j0 sp0 f1 Ld2020 [War dog, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Боевая собака, ] en10 ru16 full0 budget0 next-startNone rule d1 pattern #17214 [{1}, ]
-trace 0 157,42 j0 sp0 f1 Ld2020 [31 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [31 очко] en6 ru7 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-trace 0 104,45 j0 sp0 f1 Ld2020 [Cats, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Кошки, ] en7 ru8 full0 budget0 next-startNone rule d1 pattern #17215 [{1}, ]
-trace 0 157,45 j0 sp0 f1 Ld2020 [11 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [11 очков] en6 ru8 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-trace 0 104,48 j0 sp0 f1 Ld2020 [Kittens, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Котята, ] en10 ru9 full0 budget0 next-startNone rule d1 pattern #17215 [{1}, ]
-trace 0 157,48 j0 sp0 f1 Ld2020 [11 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [11 очков] en6 ru8 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-trace 0 104,51 j0 sp0 f1 Ld2020 [Cats, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Кошки, ] en7 ru8 full0 budget0 next-startNone rule d1 pattern #17214 [{1}, ]
-trace 0 157,51 j0 sp0 f1 Ld2020 [11 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [11 очков] en6 ru8 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-trace 0 104,54 j0 sp0 f1 Ld2020 [Kittens, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Котята, ] en10 ru9 full0 budget0 next-startNone rule d1 pattern #17214 [{1}, ]
-trace 0 157,54 j0 sp0 f1 Ld2020 [11 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [11 очков] en6 ru8 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-trace 0 104,57 j0 sp0 f1 Ld2020 [Mules, ] <10796c5 af4f47 8ff535 9009e9>
-  -> short at 104 [Мулы, ] en8 ru7 full0 budget0 next-startNone rule d1 pattern #17214 [{1}, ]
-trace 0 157,57 j0 sp0 f1 Ld2020 [101 pts] <1079759 af4f47 8ff535 9009e9>
-  -> short at 157 [101 очко] en7 ru8 full0 budget0 next-startNone rule d1 pattern #51168 [{1} pts]
-==== end of frame 3

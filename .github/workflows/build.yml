@@ -1,22 +1,47 @@
-name: build
-on: [push, workflow_dispatch]
+name: Build
+
+on:
+  workflow_dispatch:
+  workflow_call:
+
+env:
+  CARGO_TERM_COLOR: always
+
 jobs:
   build:
-    runs-on: windows-latest
+    runs-on: windows-2022
+
     steps:
-      - uses: actions/checkout@v4
-      - run: cargo build --release
-        working-directory: hook
-      - shell: bash
+      - uses: actions/checkout@v7
+
+      - uses: actions-rust-lang/setup-rust-toolchain@v2
+
+      - uses: Swatinem/rust-cache@v2
+
+      - name: Apply patch
+        shell: bash
+        run: cp patch/misslog.rs patch/template.rs patch/dictionary.rs patch/hooks.rs patch/lib.rs src/
+
+      - name: Build
+        shell: bash
+        run: HOOK_VERSION=${{ github.sha }} cargo build --release
+
+      - name: Collect files
+        shell: bash
         run: |
-          mkdir -p out/dfrus
-          cp hook/target/release/dfrus.dll out/dfhooks_dfrus.dll
-          cat data/patterns_instruments.tsv data/patterns_books.tsv data/patterns_talk.tsv data/patterns_origin.tsv data/patterns.tsv data/patterns_ann.tsv data/patterns_desc.tsv data/patterns_gen.tsv data/patterns_you.tsv data/patterns_thoughts.tsv data/patterns_legends.tsv data/patterns_beasts.tsv data/patterns_artforms.tsv data/patterns_items.tsv data/patterns_app.tsv data/patterns_last.tsv > out/dfrus/patterns.tsv
-          cp data/names.tsv out/dfrus/
-          cat data/lexicon.tsv data/lex/*.tsv > out/dfrus/lexicon.tsv
-          cat data/m1/*.tsv data/dict.tsv > out/dfrus/dict.tsv
-          printf 'lang=ru\r\nauto_translate=1\r\ntranslate_url=\r\ncolor_words=1\r\n' > out/dfrus/config.txt
-      - uses: actions/upload-artifact@v4
+          mkdir -p dist/dfint-data
+          cp ./target/release/dfint_hook.dll ./dist/dfhooks_dfint.dll
+          # готовые словари и настройки: dictionary.csv, templates.csv, extra/, config.toml, encoding.toml, offsets.toml ...
+          cp -r dist-data/. dist/dfint-data/
+          # шрифт игры должен лежать в data/art/ рядом с Dwarf Fortress.exe, а не внутри dfint-data
+          if [ -d dist-data/data ]; then
+            mkdir -p dist/data
+            cp -r dist-data/data/. dist/data/
+            rm -rf dist/dfint-data/data
+          fi
+
+      - name: Upload artifact (win)
+        uses: actions/upload-artifact@v7
         with:
-          name: dfrus
-          path: out
+          name: dfhooks_dfint
+          path: ./dist

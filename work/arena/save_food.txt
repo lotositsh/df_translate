@@ -1,177 +1,0 @@
-(plump helmet spawn)	(plump helmet spawn)	These are plump helmet spawn.
-(pig tail seeds)	(pig tail seeds)	These are pig tail seeds.
-(cave wheat seeds)	(cave wheat seeds)	These are cave wheat seeds.
-(sweet pod seeds)	(sweet pod seeds)	These are sweet pod seeds.
-(rock nuts)	(rock nuts)	These are rock nuts.
-(dimple cup spawn)	(dimple cup spawn)	These are dimple cup spawn.
-bayberry leaf	bayberry leaf	This is a bayberry leaf.  It is coated with water.
-plump helmet spawn	plump helmet spawn	These are plump helmet spawn.  It is coated with water.
-apple leaf	apple leaf	This is a apple leaf.
-apple leaves [2]	apple leaf	This is a stack of 2 apple leaf.  It is coated with water.
-alder cones [7]	alder cone	This is a stack of 7 alder cone.  It is coated with water.
-alder cones [4]	alder cone	This is a stack of 4 alder cone.  It is coated with water.
-alder cones [3]	alder cone	This is a stack of 3 alder cone.  It is coated with water.
-apple leaves [3]	apple leaf	This is a stack of 3 apple leaf.  It is coated with water.
-apple leaves [4]	apple leaf	This is a stack of 4 apple leaf.  It is coated with water.
-alder cones [5]	alder cone	This is a stack of 5 alder cone.  It is coated with water.
-banded knifefish,  stew [15]	banded knifefish,  stew	This is a stack of 15 banded knifefish,  stew.  The ingredients are minced banded knifefish, , minced banded knifefish,  and minced banded knifefish, .
-alder cone	alder cone	This is a alder cone.  It is coated with water.
-alder cones [2]	alder cone	This is a stack of 2 alder cone.  It is coated with water.
-apple leaves [7]	apple leaf	This is a stack of 7 apple leaf.  It is coated with water.
-apple seeds	apple seeds	These are apple seeds.
-alder cones [8]	alder cone	This is a stack of 8 alder cone.  It is coated with water.
-alder cones [10]	alder cone	This is a stack of 10 alder cone.
-muskmelon seeds	muskmelon seeds	These are muskmelon seeds.  It is coated with water.
-walnuts stew [2]	walnuts stew	This is a stack of 2 walnuts stew.  The ingredients are minced walnuts, minced walnuts and minced walnuts.
-walnuts stew [3]	walnuts stew	This is a stack of 3 walnuts stew.  The ingredients are minced walnuts, minced walnuts and minced walnuts.
-peach pits	peach pits	These are peach pits.  It is coated with water.
-alder cones [6]	alder cone	This is a stack of 6 alder cone.  It is coated with water.
-apple leaves [5]	apple leaf	This is a stack of 5 apple leaf.  It is coated with water.
--walnuts stew [3]-	-walnuts stew-	This is a stack of 3 well-prepared walnuts stew.  The ingredients are minced walnuts, minced walnuts and minced walnuts.
-bayberry leaves [13]	bayberry leaf	This is a stack of 13 bayberry leaf.
-bayberry leaves [4]	bayberry leaf	This is a stack of 4 bayberry leaf.  It is coated with water.
-bayberry leaves [7]	bayberry leaf	This is a stack of 7 bayberry leaf.  It is coated with water.
-bayberry leaves [3]	bayberry leaf	This is a stack of 3 bayberry leaf.  It is coated with water.
-bayberry leaves [2]	bayberry leaf	This is a stack of 2 bayberry leaf.  It is coated with water.
-apple leaves [6]	apple leaf	This is a stack of 6 apple leaf.  It is coated with water.
-carrot seeds	carrot seeds	These are carrot seeds.  It is coated with water.
-persimmon seeds	persimmon seeds	These are persimmon seeds.  It is coated with water.
-strawberry seeds	strawberry seeds	These are strawberry seeds.  It is coated with water.
--walnuts stew-	-walnuts stew-	This is a walnuts stew.  The ingredients are minced walnuts, well-minced walnuts and minced walnuts.
--walnuts roast [4]-	-walnuts roast-	This is a stack of 4 walnuts roast.  The ingredients are minced walnuts, minced walnuts, well-minced walnuts and well-minced walnuts.
--walnuts roast [3]-	-walnuts roast-	This is a stack of 3 walnuts roast.  The ingredients are minced walnuts, well-minced walnuts, minced walnuts and minced walnuts.
-+walnuts roast [4]+	+walnuts roast+	This is a stack of 4 walnuts roast.  The ingredients are minced walnuts, minced walnuts, minced walnuts and finely minced walnuts.
-walnuts roast [4]	walnuts roast	This is a stack of 4 walnuts roast.  The ingredients are minced walnuts, minced walnuts, minced walnuts and minced walnuts.
-leek seeds	leek seeds	These are leek seeds.
--walnuts roast [2]-	-walnuts roast-	This is a stack of 2 walnuts roast.  The ingredients are well-minced walnuts, well-minced walnuts, minced walnuts and well-minced walnuts.
-bayberry seeds	bayberry seeds	These are bayberry seeds.  It is coated with water.
-bayberry leaves [5]	bayberry leaf	This is a stack of 5 bayberry leaf.  It is coated with water.
-alder pollen catkins [2]	alder pollen catkin	This is a stack of 2 alder pollen catkin.  It is coated with water.
-alder seed catkins [2]	alder seed catkin	This is a stack of 2 alder seed catkin.  It is coated with water.
-alder pollen catkins [4]	alder pollen catkin	This is a stack of 4 alder pollen catkin.  It is coated with water.
-alder seed catkins [4]	alder seed catkin	This is a stack of 4 alder seed catkin.  It is coated with water.
-alder pollen catkin	alder pollen catkin	This is a alder pollen catkin.  It is coated with water.
-alder seed catkin	alder seed catkin	This is a alder seed catkin.  It is coated with water.
-alder pollen catkins [3]	alder pollen catkin	This is a stack of 3 alder pollen catkin.  It is coated with water.
-alder seed catkins [3]	alder seed catkin	This is a stack of 3 alder seed catkin.  It is coated with water.
-alder pollen catkins [6]	alder pollen catkin	This is a stack of 6 alder pollen catkin.
-alder seed catkins [6]	alder seed catkin	This is a stack of 6 alder seed catkin.  It is coated with water.
-alder pollen catkins [7]	alder pollen catkin	This is a stack of 7 alder pollen catkin.  It is coated with water.
-alder seed catkins [7]	alder seed catkin	This is a stack of 7 alder seed catkin.  It is coated with water.
-alder pollen catkins [5]	alder pollen catkin	This is a stack of 5 alder pollen catkin.
-alder seed catkins [5]	alder seed catkin	This is a stack of 5 alder seed catkin.  It is coated with water.
-alder pollen catkins [9]	alder pollen catkin	This is a stack of 9 alder pollen catkin.  It is coated with water.
-alder seed catkins [9]	alder seed catkin	This is a stack of 9 alder seed catkin.  It is coated with water.
-alder pollen catkins [8]	alder pollen catkin	This is a stack of 8 alder pollen catkin.
-alder seed catkins [8]	alder seed catkin	This is a stack of 8 alder seed catkin.  It is coated with water.
-alder pollen catkins [10]	alder pollen catkin	This is a stack of 10 alder pollen catkin.  It is coated with water.
-alder seed catkins [10]	alder seed catkin	This is a stack of 10 alder seed catkin.  It is coated with water.
-bayberry leaves [11]	bayberry leaf	This is a stack of 11 bayberry leaf.
-bayberry leaves [6]	bayberry leaf	This is a stack of 6 bayberry leaf.  It is coated with water.
-bayberry leaves [8]	bayberry leaf	This is a stack of 8 bayberry leaf.
-willow leaves [3]	willow leaf	This is a stack of 3 willow leaf.
-willow leaves [2]	willow leaf	This is a stack of 2 willow leaf.
-willow leaves [4]	willow leaf	This is a stack of 4 willow leaf.
-willow leaf	willow leaf	This is a willow leaf.  It is coated with water.
-willow leaves [5]	willow leaf	This is a stack of 5 willow leaf.
-willow leaves [6]	willow leaf	This is a stack of 6 willow leaf.
--peach cider roast [19]-	-peach cider roast-	This is a stack of 19 well-prepared peach cider roast.  The ingredients are minced pond turtle, , minced peach cider, minced pond turtle,  and minced peach cider.
-+peach cider roast [28]+	+peach cider roast+	This is a stack of 28 finely-prepared peach cider roast.  The ingredients are minced pond turtle, , minced peach cider, minced pond turtle,  and minced peach cider.
-+pond turtle,  roast [8]+	+pond turtle,  roast+	This is a stack of 8 finely-prepared pond turtle,  roast.  The ingredients are minced pond turtle, , minced apple cider, minced persimmon wine and well-minced pond turtle, .
-pond turtle,  roast [14]	pond turtle,  roast	This is a stack of 14 pond turtle,  roast.  The ingredients are minced pond turtle, , minced persimmon wine, minced persimmon wine and minced pond turtle, .
-apple cider roast [16]	apple cider roast	This is a stack of 16 apple cider roast.  The ingredients are minced pond turtle, , minced pond turtle, , minced apple cider and minced apple cider.
-tomato seeds	tomato seeds	These are tomato seeds.  It is coated with water.
-horned melon seeds	horned melon seeds	These are horned melon seeds.
-alder cones [16]	alder cone	This is a stack of 16 alder cone.
-alder cones [12]	alder cone	This is a stack of 12 alder cone.  It is coated with water.
-wild carrot plant	wild carrot plant	This is a wild carrot plant.  It is coated with water.
-winter melon seeds	winter melon seeds	These are winter melon seeds.
-(water buffalo cheese [5])	(water buffalo cheese)	This is a stack of 5 water buffalo cheese.
-(yak cheese [5])	(yak cheese)	This is a stack of 5 yak cheese.
-(sheep cheese [5])	(sheep cheese)	This is a stack of 5 sheep cheese.
-(cow cheese [5])	(cow cheese)	This is a stack of 5 cow cheese.
-(tapir man cheese [5])	(tapir man cheese)	This is a stack of 5 tapir man cheese.
-(alpaca cheese [5])	(alpaca cheese)	This is a stack of 5 alpaca cheese.
-(reindeer cheese [5])	(reindeer cheese)	This is a stack of 5 reindeer cheese.
-(llama cheese [5])	(llama cheese)	This is a stack of 5 llama cheese.
-(dwarven cheese [5])	(dwarven cheese)	This is a stack of 5 dwarven cheese.
-(donkey cheese [5])	(donkey cheese)	This is a stack of 5 donkey cheese.
-(horse cheese [5])	(horse cheese)	This is a stack of 5 horse cheese.
-(giant tapir cheese [5])	(giant tapir cheese)	This is a stack of 5 giant tapir cheese.
-(goat cheese [5])	(goat cheese)	This is a stack of 5 goat cheese.  It is coated with water.
-(prepared sheep brain [5])	(prepared sheep brain)	This is a stack of 5 prepared sheep brain.  It is coated with water.
-(pond turtle,  [5])	(pond turtle, )	This is a stack of 5 pond turtle, .  It is coated with water.
-(prepared giant tapir spleen [5])	(prepared giant tapir spleen)	This is a stack of 5 prepared giant tapir spleen.  It is coated with water.
-(lungfish,  [5])	(lungfish, )	This is a stack of 5 lungfish, .  It is coated with water.
-(prepared giant cougar brain [5])	(prepared giant cougar brain)	This is a stack of 5 prepared giant cougar brain.  It is coated with water.
-(prepared giant rat spleen [5])	(prepared giant rat spleen)	This is a stack of 5 prepared giant rat spleen.  It is coated with water.
-(gorilla meat [5])	(gorilla meat)	This is a stack of 5 gorilla meat.  It is coated with water.
-(banded knifefish,  [5])	(banded knifefish, )	This is a stack of 5 banded knifefish, .  It is coated with water.
-(cave lobster,  [5])	(cave lobster, )	This is a stack of 5 cave lobster, .  It is coated with water.
-(cave lobster,  [5])	(cave lobster, )	This is a stack of 5 cave lobster, .  It is coated with water.
-(cave fish,  [5])	(cave fish, )	This is a stack of 5 cave fish, .  It is coated with water.
-(guppy,  [5])	(guppy, )	This is a stack of 5 guppy, .  It is coated with water.
-(cave fish,  [5])	(cave fish, )	This is a stack of 5 cave fish, .  It is coated with water.
-(prepared mule spleen [5])	(prepared mule spleen)	This is a stack of 5 prepared mule spleen.  It is coated with water.
-(giant dingo meat [5])	(giant dingo meat)	This is a stack of 5 giant dingo meat.  It is coated with water.
-(lungfish,  [5])	(lungfish, )	This is a stack of 5 lungfish, .
-(banded knifefish,  [5])	(banded knifefish, )	This is a stack of 5 banded knifefish, .
-(clown loach,  [5])	(clown loach, )	This is a stack of 5 clown loach, .
-(giant wild boar tripe [5])	(giant wild boar tripe)	This is a stack of 5 giant wild boar tripe.
-(donkey tripe [5])	(donkey tripe)	This is a stack of 5 donkey tripe.
-(tomatillos [5])	(tomatillo)	This is a stack of 5 tomatillo.
-(clown loach,  [5])	(clown loach, )	This is a stack of 5 clown loach, .
-(giant jaguar sweetbread [5])	(giant jaguar sweetbread)	This is a stack of 5 giant jaguar sweetbread.
-(dwarven beer [25])	(dwarven beer)	This is a stack of 25 dwarven beer.
-(peppers [5])	(pepper)	This is a stack of 5 pepper.
-(prepared giant king cobra intestines [5])	(prepared giant king cobra intestines)	This is a stack of 5 prepared giant king cobra intestines.  It is coated with water.
-(dwarven ale [25])	(dwarven ale)	This is a stack of 25 dwarven ale.
-bayberry wine	bayberry wine	This is a bayberry wine.
-apple cider	apple cider	This is a apple cider.
-finger millet plants [2]	finger millet plant	This is a stack of 2 finger millet plant.
-finger millet plant	finger millet plant	This is a finger millet plant.
-bayberry roast [4]	bayberry roast	This is a stack of 4 bayberry roast.  The ingredients are minced walnuts, minced strawberry plant, minced wild carrot plant and minced bayberry.
-peach roast [7]	peach roast	This is a stack of 7 peach roast.  The ingredients are minced strawberry plant, minced peach, minced leek and minced peach.
-apple leaves [8]	apple leaf	This is a stack of 8 apple leaf.  It is coated with water.
-wild carrot plant roast [12]	wild carrot plant roast	This is a stack of 12 wild carrot plant roast.  The ingredients are minced wild carrot plant, minced peach cider, minced bayberry wine and minced wild carrot plant.
-wild carrot plant roast [23]	wild carrot plant roast	This is a stack of 23 wild carrot plant roast.  The ingredients are minced wild carrot plant, minced apple cider, minced persimmon wine and minced wild carrot plant.
--persimmon wine roast [23]-	-persimmon wine roast-	This is a stack of 23 well-prepared persimmon wine roast.  The ingredients are minced leek, minced peach cider, minced leek and minced persimmon wine.
-walnuts roast [10]	walnuts roast	This is a stack of 10 walnuts roast.  The ingredients are minced leek, minced peach cider, minced apple and minced walnuts.
-wild carrot plant roast [18]	wild carrot plant roast	This is a stack of 18 wild carrot plant roast.  The ingredients are minced wild carrot plant, minced peach cider, minced persimmon wine and minced wild carrot plant.
--bayberry wine roast [14]-	-bayberry wine roast-	This is a stack of 14 well-prepared bayberry wine roast.  The ingredients are minced strawberry plant, minced leek, minced wild carrot plant and minced bayberry wine.
-walnuts roast [8]	walnuts roast	This is a stack of 8 walnuts roast.  The ingredients are minced leek, minced apple, minced apple and minced walnuts.
-persimmon roast [7]	persimmon roast	This is a stack of 7 persimmon roast.  The ingredients are minced apple, minced walnuts, minced apple cider and minced persimmon.
-+wild carrot plant roast [11]+	+wild carrot plant roast+	This is a stack of 11 finely-prepared wild carrot plant roast.  The ingredients are minced peach, minced strawberry plant, minced apple cider and minced wild carrot plant.
-strawberry plant roast [6]	strawberry plant roast	This is a stack of 6 strawberry plant roast.  The ingredients are minced persimmon, minced wild carrot plant, minced peach and minced strawberry plant.
-persimmon wine roast [12]	persimmon wine roast	This is a stack of 12 persimmon wine roast.  The ingredients are minced plump helmet, minced wild carrot plant, minced persimmon wine and minced persimmon wine.
-peach roast [11]	peach roast	This is a stack of 11 peach roast.  The ingredients are minced bayberry, minced peach cider, minced persimmon and minced peach.
-peach roast [14]	peach roast	This is a stack of 14 peach roast.  The ingredients are minced persimmon, minced strawberry plant, minced persimmon wine and minced peach.
-finger millet plants [3]	finger millet plant	This is a stack of 3 finger millet plant.
-persimmon wine roast [14]	persimmon wine roast	This is a stack of 14 persimmon wine roast.  The ingredients are minced bayberry, minced peach, minced persimmon, minced peach, minced apple cider, minced walnuts and minced persimmon wine.
-peach cider roast [14]	peach cider roast	This is a stack of 14 peach cider roast.  The ingredients are minced strawberry plant, minced bayberry wine, minced walnuts and minced peach cider.
-bayberry leaves [12]	bayberry leaf	This is a stack of 12 bayberry leaf.  It is coated with water.
-apple leaves [10]	apple leaf	This is a stack of 10 apple leaf.  It is coated with water.
-apple cider roast [25]	apple cider roast	This is a stack of 25 apple cider roast.  The ingredients are minced walnuts, minced apple cider, minced peach cider and minced apple cider.
--peach cider roast [8]-	-peach cider roast-	This is a stack of 8 well-prepared peach cider roast.  The ingredients are minced walnuts, minced bayberry wine, minced walnuts and minced peach cider.
-peach cider roast [11]	peach cider roast	This is a stack of 11 peach cider roast.  The ingredients are minced walnuts, minced persimmon wine, minced bayberry wine and minced peach cider.
-walnuts roast [5]	walnuts roast	This is a stack of 5 walnuts roast.  The ingredients are minced walnuts, minced peach cider, minced walnuts and minced walnuts.
-foxtail millet	foxtail millet	These are foxtail millet.
-finger millet	finger millet	These are finger millet.
--leek roast [7]-	-leek roast-	This is a stack of 7 leek roast.  The ingredients are minced walnuts, well-minced strawberry plant, well-minced finger millet beer and minced leek.
-walnuts roast [7]	walnuts roast	This is a stack of 7 walnuts roast.  The ingredients are minced walnuts, minced foxtail millet beer, minced walnuts and minced walnuts.
--walnuts roast [23]-	-walnuts roast-	This is a stack of 23 well-prepared walnuts roast.  The ingredients are minced leek, minced walnuts, minced foxtail millet beer and minced walnuts.
-*foxtail millet beer roast [12]*	*foxtail millet beer roast*	This is a stack of 12 superiorly prepared foxtail millet beer roast.  The ingredients are minced leek, well-minced walnuts, well-minced walnuts and minced foxtail millet beer.
-foxtail millet plant	foxtail millet plant	This is a foxtail millet plant.
-persimmon	persimmon	This is a persimmon.  It is coated with water.
-strawberry plants [3]	strawberry plant	This is a stack of 3 strawberry plant.  It is coated with water.
--persimmon stew [13]-	-persimmon stew-	This is a stack of 13 well-prepared persimmon stew.  The ingredients are minced walnuts, minced foxtail millet beer and minced persimmon.
-alder pollen catkins [11]	alder pollen catkin	This is a stack of 11 alder pollen catkin.  It is coated with water.
-alder seed catkins [11]	alder seed catkin	This is a stack of 11 alder seed catkin.  It is coated with water.
-foxtail millet plants [2]	foxtail millet plant	This is a stack of 2 foxtail millet plant.  It is coated with water.
-alder pollen catkins [12]	alder pollen catkin	This is a stack of 12 alder pollen catkin.  It is coated with water.
-alder seed catkins [12]	alder seed catkin	This is a stack of 12 alder seed catkin.  It is coated with water.
-apple	apple	This is a apple.  It is coated with water.
-leek	leek	This is a leek.  It is coated with water.
-strawberry plants [2]	strawberry plant	This is a stack of 2 strawberry plant.
-walnuts	walnuts	These are walnuts.  It is coated with water.
-stagnant water	stagnant water	This is stagnant water.
