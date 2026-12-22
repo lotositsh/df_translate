@@ -1020,6 +1020,23 @@ impl Translator {
                         out.push(b' ');
                     }
                 }
+                // a block the dictionaries lack ("It is mighty, very agile and very slow to tire." in its own color)
+                // goes to the internet translator by itself, with its tags: they come back in place
+                None if text.iter().any(u8::is_ascii_alphabetic) => {
+                    let key = raw.trim_ascii();
+                    match crate::dictionary::auto_text(key) {
+                        Some(ru) => {
+                            any = true;
+                            out.extend_from_slice(&raw[..raw.len() - raw.trim_ascii_start().len()]);
+                            out.extend_from_slice(&ru);
+                            out.extend_from_slice(&raw[raw.trim_ascii_end().len()..]);
+                        }
+                        None => {
+                            crate::autotr::request(key);
+                            out.extend_from_slice(raw);
+                        }
+                    }
+                }
                 None => out.extend_from_slice(raw),
             }
         };
@@ -2659,4 +2676,3 @@ fn euphony(out: &[u8]) -> Option<Vec<u8>> {
     }
     changed.then(|| encode(&r.join(" ")))
 }
-
