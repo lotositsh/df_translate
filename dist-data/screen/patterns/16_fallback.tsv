@@ -1,0 +1,87 @@
+# Catch-all patterns, loaded after all others: a specific pattern of any file must win over them
+{1:tr} and {2:tr}	{1} и {2}
+{1:list}.	{1}.
+# a lone creature name in a list (tile contents, arena): "Woolly Mammoth Man 7"
+{1:np} {2:num}	{1:nom,cap} {2}
+# instruments with a generated name: "Make ziksis drum"
+Make {1:name} {2:np}	Изготовить {2:acc} «{1}»
+Make {1:any} {2:np}	Изготовить {2:acc} «{1}»
+# embark points: "500 pts"
+{1:num} pts	{1} {1?очко|очка|очков}
+# an embark item row with its price in one string: "elk bird leather sibrek bags 30 pts"
+{1:tr} {2:num} pts	{1} {2} {2?очко|очка|очков}
+pts	очки
+# a generated instrument with its material, the name of the item ("iron ärged"); after every other pattern: the material before a made-up word
+{1:np} {2:coined}	{2:nom} из {1:gen}
+# a skill gone rusty: "Novice Organizer (Rusty)"
+{1:tr} (Rusty)	{1} (подзабыто)
+{1:tr} (Very Rusty)	{1} (забыто)
+Elevation -{1:num}	Высота -{1}
+{1:any} has been ignored.	{1}: проигнорировано.
+# catch-alls moved from patterns_ann (they shadowed specific rows loaded later)
+{1:tr} has lodged firmly in the wound!	{1} застревает в ране!
+{1:tr} has been satisfied.	{1}: требование выполнено.
+{1:tr} was destroyed.	{1} уничтожен(а).
+{1:tr} was expelled.	{1} изгнан(а).
+{1:tr} was released.	{1} отпущен(а).
+{1:tr} has been ignored.	{1}: проигнорировано.
+{1:tr} is cloven asunder!	{1}: рассечено надвое!
+{1:any} is cloven asunder!	{1}: рассечено надвое!
+{1:tr} is crushed!	{1}: смято!
+{1:any} is crushed!	{1}: смято!
+{1:tr} is ripped into loose shreds!	{1}: разорвано в клочья!
+{1:any} is ripped into loose shreds!	{1}: разорвано в клочья!
+{1:tr} is ripped to shreds!	{1}: разорвано в клочья!
+{1:any} is ripped to shreds!	{1}: разорвано в клочья!
+{1:tr} is torn apart!	{1}: разорвано на части!
+{1:any} is torn apart!	{1}: разорвано на части!
+{1:tr} is smashed into the body, an unrecognizable mass!	{1}: вмято в тело бесформенной массой!
+{1:any} is smashed into the body, an unrecognizable mass!	{1}: вмято в тело бесформенной массой!
+{1:any} has grown to become a {2:np}.	{1} {2?вырос и теперь|выросла и теперь|выросло и теперь|выросли и теперь} {2:nom}.
+{1:any} was the victor.	{1}: победа.
+{1:any} was crucial to the coup.	{1} сыграл(а) ключевую роль в перевороте.
+{1:unit} was the very first to discover {2:any}.	{1:nom,cap}: первое открытие — {2}.
+{1:unit} became crazed.	{1:nom,cap} сходит с ума.
+{1:unit} was beheaded.	{1:nom,cap}: обезглавливание.
+{1:unit} was buried alive.	{1:nom,cap}: погребение заживо.
+{1:unit} was burned alive.	{1:nom,cap}: сожжение заживо.
+{1:unit} was crucified.	{1:nom,cap}: распятие.
+{1:unit} was crushed by a bridge.	{1:nom,cap}: гибель под мостом.
+{1:unit} was crushed by a drawbridge.	{1:nom,cap}: гибель под подъёмным мостом.
+{1:unit} was crushed by a rock.	{1:nom,cap}: гибель под камнем.
+{1:unit} was crushed under a collapsing ceiling.	{1:nom,cap}: гибель под обрушившимся потолком.
+{1:unit} was drained of blood.	{1:nom,cap}: обескровливание.
+{1:unit} was drowned.	{1:nom,cap}: гибель от утопления.
+{1:unit} was encased in cooling lava.	{1:nom,cap}: гибель в застывающей лаве.
+{1:unit} was encased in cooling magma.	{1:nom,cap}: гибель в застывающей магме.
+{1:unit} was encased in ice.	{1:nom,cap}: гибель во льду.
+{1:unit} was executed.	{1:nom,cap}: казнь.
+{1:unit} was fed to beasts.	{1:nom,cap}: скормление зверям.
+{1:unit} was hacked to pieces.	{1:nom,cap}: расчленение.
+{1:unit} was impaled on spikes.	{1:nom,cap}: гибель на шипах.
+{1:unit} was killed by a flying object.	{1:nom,cap}: гибель от летящего предмета.
+{1:unit} was killed by a trap.	{1:nom,cap}: гибель в ловушке.
+{1:unit} was killed by a vehicle.	{1:nom,cap}: гибель под транспортным средством.
+{1:unit} was killed by falling rocks.	{1:nom,cap}: гибель под падающими камнями.
+{1:unit} was killed by spikes.	{1:nom,cap}: гибель на шипах.
+{1:unit} was murdered.	{1:nom,cap}: убийство.
+{1:unit} was possessed.	{1:nom,cap}: одержимость.
+{1:unit} was scalded to death.	{1:nom,cap}: гибель от ожогов.
+{1:unit} was scared to death.	{1:nom,cap}: смерть от страха.
+{1:unit} was scuttled.	{1:nom,cap}: затопление.
+{1:unit} was shot and killed.	{1:nom,cap}: гибель от выстрела.
+{1:unit} was slain.	{1:nom,cap}: гибель в бою.
+{1:unit} was slaughtered.	{1:nom,cap}: забой.
+{1:unit} was striken by melancholy.	{1:nom,cap}: приступ меланхолии.
+{1:unit} was struck down.	{1:nom,cap}: сражение насмерть.
+{1:unit} was taken by a fell mood.	{1:nom,cap}: во власти мрачного настроения.
+{1:unit} was taken by a fey mood.	{1:nom,cap}: во власти причудливого настроения.
+{1:unit} was expelled.	{1:nom,cap} изгнан(а).
+{1:unit} was released.	{1:nom,cap} отпущен(а).
+# a figure on its own row ("The lady Rel Kajethtikbo", the adventurer's lord on the background tab): race or title and name
+The {1:np} {2:unit}	{1:nom,cap} {2}
+the {1:np} {2:unit}	{1:nom} {2}
+# an item with what it is made of, the adventurer inventory ("waterskin (wombat leather)"): last, the container rows go first
+{1:np} ({2:np})	{1:nom} ({2:nom})
+# a figure and what they are (the ruler answer: "Arkur Cupstrotted is lady.")
+{1:unit} is {2:np}.	{1} — {2:nom}.

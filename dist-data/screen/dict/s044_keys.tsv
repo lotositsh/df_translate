@@ -1,0 +1,169 @@
+Main: Announcements	Главное: объявления
+Main: Artifacts	Главное: артефакты
+Main: Buildings	Главное: постройки
+Main: Chop trees	Главное: рубка деревьев
+Main: Dig	Главное: копать
+Main: Erase designations	Главное: снять разметку
+Main: Gather plants	Главное: сбор растений
+Main: Hauling	Главное: перенос
+Main: Hot Keys	Главное: горячие клавиши
+Main: Item properties	Главное: свойства предметов
+Main: Justice	Главное: правосудие
+Main: Labor	Главное: работы
+Main: Locations	Главное: места
+Main: Nobles	Главное: знать
+Main: One-Step	Главное: один шаг
+Main: Open Item/Unit sheet	Главное: карточка предмета/существа
+Main: Pause/Resume	Главное: пауза/продолжить
+Main: Recenter	Главное: к центру
+Main: Select filter box	Главное: поле фильтра
+Main: Smooth and engrave	Главное: шлифовка и гравировка
+Main: Stockpiles	Главное: склады
+Main: Stocks	Главное: запасы
+Main: Tasks	Главное: задачи
+Main: Toggle fluid numbers	Главное: показать или скрыть глубину жидкостей
+Main: Toggle ramp indicators	Главное: показать или скрыть значки пандусов
+Main: Traffic designations	Главное: разметка движения
+Main: Units	Главное: существа
+Main: Work orders	Главное: заказы
+Main: World	Главное: мир
+Main: Zones	Главное: зоны
+Designate, Blueprint to Standard	Разметка: план в обычную
+Designate, Carve Track	Разметка: вырезать колею
+Designate, Channel	Разметка: канал
+Designate, Chop Trees	Разметка: рубить деревья
+Designate, Dig	Разметка: копать
+Designate, Dig Remove Stairs Ramps	Разметка: убрать лестницы и пандусы
+Designate, Dump	Разметка: на свалку
+Designate, Engrave	Разметка: гравировать
+Designate, Forbid	Разметка: запретить
+Designate, Fortify	Разметка: бойницы
+Designate, Free Draw	Разметка: от руки
+Designate, Gather Plants	Разметка: собирать растения
+Designate, Hide	Разметка: скрыть
+Designate, High Traffic	Разметка: частое движение
+Designate, Low Traffic	Разметка: редкое движение
+Designate, Melt	Разметка: переплавить
+Designate, Min Gems	Разметка: добывать самоцветы
+Designate, Mine All	Разметка: добывать всё
+Designate, Mine Auto	Разметка: добыча авто
+Designate, No Dump	Разметка: не на свалку
+Designate, No Hide	Разметка: не скрывать
+Designate, No Melt	Разметка: не плавить
+Designate, Normal Traffic	Разметка: обычное движение
+Designate, Priority Down	Разметка: приоритет ниже
+Designate, Priority Up	Разметка: приоритет выше
+Designate, Ramp	Разметка: пандус
+Designate, Reclaim	Разметка: вернуть
+Designate, Rectangle	Разметка: прямоугольник
+Designate, Restricted Traffic	Разметка: закрытое движение
+Designate, Smooth	Разметка: шлифовать
+Designate, Standard to Blueprint	Разметка: обычную в план
+Designate, Toggle Advanced Options	Разметка: показать или скрыть дополнительные параметры
+Designate, Toggle Blueprint	Разметка: включить или выключить план
+Designate, UD Stair	Разметка: лестница вверх-вниз
+Move view/cursor down	Вид/курсор вниз
+Move view/cursor down (z)	Вид/курсор на уровень ниже
+Move view/cursor down (z), aux	Вид/курсор на уровень ниже, дополнительно
+Move view/cursor down (z), fast	Вид/курсор на уровень ниже, быстро
+Move view/cursor down and left	Вид/курсор вниз-влево
+Move view/cursor down and left, fast	Вид/курсор вниз-влево, быстро
+Move view/cursor down and right	Вид/курсор вниз-вправо
+Move view/cursor down and right, fast	Вид/курсор вниз-вправо, быстро
+Move view/cursor down, fast	Вид/курсор вниз, быстро
+Move view/cursor left	Вид/курсор влево
+Move view/cursor left, fast	Вид/курсор влево, быстро
+Move view/cursor right	Вид/курсор вправо
+Move view/cursor right, fast	Вид/курсор вправо, быстро
+Move view/cursor up	Вид/курсор вверх
+Move view/cursor up (z)	Вид/курсор на уровень выше
+Move view/cursor up (z), aux	Вид/курсор на уровень выше, дополнительно
+Move view/cursor up (z), fast	Вид/курсор на уровень выше, быстро
+Move view/cursor up and left	Вид/курсор вверх-влево
+Move view/cursor up and left, fast	Вид/курсор вверх-влево, быстро
+Move view/cursor up and right	Вид/курсор вверх-вправо
+Move view/cursor up and right, fast	Вид/курсор вверх-вправо, быстро
+Move view/cursor up, fast	Вид/курсор вверх, быстро
+Numpad Divide	Цифровой блок: /
+Numpad Enter	Цифр. Enter
+Numpad Equals	Цифр. =
+Numpad Minus	Цифр. -
+Numpad Multiply	Цифр. *
+Numpad Period	Цифр. .
+Numpad Plus	Цифр. +
+String: Backspace	Строка: Backspace
+Ally:	Союзник:
+Alias:	Псевдоним:
+Accuses:	Обвиняет:
+Implicates:	Указывает на:
+Intimidate:	Запугать:
+Persuade:	Убедить:
+Keywords:	Поиск:			adventure talk menu: 10 cells before the keywords (trace 2026-12-05); the words to type to find the option	Ключевые слова:
+Mouse:	Мышь:
+Dist:	Расст.:
+Reported:	Сообщено:
+In conflict!	В конфликте!
+Rough-hewn	Грубо отёсанный
+Snow-covered	Заснеженный
+Unit selector	Выбор существа
+Dwarf mode	Режим крепости
+Mod identifier	Идентификатор мода
+Minimum Initial	Минимум в начале
+Minimum Final	Минимум в конце
+It is raining	Идёт дождь
+It is snowing	Идёт снег
+It is still shrouded in mystery.	Это всё ещё окутано тайной.
+Civ Zone	Зона
+Guest /	Гость /
+Sermon/	Проповедь/
+No Artifact/	Нет артефакта/
+Aim carefully and shoot	Тщательно прицелиться и выстрелить
+Quickly shoot	Быстро выстрелить
+Take careful stock of your own stores.	Внимательно следите за своими запасами.
+This is your deceased spouse.	Это ваш покойный супруг.
+This is your traveling companion.	Это ваш спутник.
+My companion.	Мой спутник.
+My good friend.	Мой добрый друг.
+The musician cannot control the volume.	Музыкант не может управлять громкостью.
+Tuning is accomplished by pegs.	Настройка выполняется колками.
+Pitch can also be altered by pedals.	Высоту тона можно также менять педалями.
+All of the pipes are flue pipes.	Все трубы — лабиальные.
+All of the pipes are free reed.	Все трубы — с проскакивающим язычком.
+All of the pipes are single reed.	Все трубы — с одинарной тростью.
+Tavern keeper shirking duties	Трактирщик увиливает от обязанностей
+No dwarf in position	На должности нет дварфа
+Exit button container	Кнопка выхода
+Dwarf Fortress Adventure	Dwarf Fortress: приключение
+A true Mountainhome must have a true throne!	Истинной Горной обители нужен истинный трон!
+Everything is properly royal, properly furnished.  And yet?	Всё по-королевски, всё обставлено. И всё же?
+Its nature is still an intriguing puzzle to the learned.	Его природа всё ещё остаётся загадкой для учёных.
+Many facts are still unclear to historians.	Многое всё ещё неясно историкам.
+Another string vibrates in sympathy and is rarely played itself	Ещё одна струна резонирует и сама почти не используется
+Frets on the neck allow the musician to alter the pitch.	Лады на грифе позволяют музыканту менять высоту тона.
+The instrument has both single reed and free reed pipes.	У инструмента есть трубы и с одинарной тростью, и с проскакивающим язычком.
+The instrument has flue pipes and free reed pipes.	У инструмента есть лабиальные трубы и трубы с проскакивающим язычком.
+The instrument has flue pipes and reed pipes.	У инструмента есть лабиальные и язычковые трубы.
+Tuning is also possible using small levers.	Настраивать можно и маленькими рычажками.
+Tuning is possible with adjustable bridges.	Настраивать можно подвижными подставками.
+The world generator is having trouble placing forests.	Генератору мира не удаётся разместить леса.
+The world generator is having trouble placing glaciers.	Генератору мира не удаётся разместить ледники.
+The world generator is having trouble placing grasslands.	Генератору мира не удаётся разместить луга.
+The world generator is having trouble placing hills.	Генератору мира не удаётся разместить холмы.
+The world generator is having trouble placing mountains.	Генератору мира не удаётся разместить горы.
+The world generator is having trouble placing oceans.	Генератору мира не удаётся разместить океаны.
+The world generator is having trouble placing rivers.	Генератору мира не удаётся разместить реки.
+The world generator is placing too many subregions.	Генератор мира создаёт слишком много подрегионов.
+You might want to adjust the parameters governing drainage.	Попробуйте изменить параметры дренажа.
+You might want to adjust the parameters governing elevation.	Попробуйте изменить параметры высоты.
+You might want to adjust the parameters governing rainfall.	Попробуйте изменить параметры осадков.
+You might want to adjust the parameters governing savagery.	Попробуйте изменить параметры дикости.
+You might want to adjust the parameters governing volcanism.	Попробуйте изменить параметры вулканизма.
+You might want to check your maximum volcanism value.	Проверьте максимальное значение вулканизма.
+Two installed mods have the same id and numeric version:	У двух установленных модов одинаковые идентификатор и номер версии:
+Two uninstalled mods have the same id and numeric version:	У двух неустановленных модов одинаковые идентификатор и номер версии:
+Command Line: World generation initiated.	Командная строка: генерация мира начата.
+Command Line: World generation manually aborted.	Командная строка: генерация мира прервана вручную.
+Command Line: World generation aborted because folder exists.	Командная строка: генерация мира прервана — папка уже существует.
+Command Line: World generation parameter set located successfully.	Командная строка: набор параметров генерации найден.
+Command Line: World image, detailed image and info exported.	Командная строка: изображение мира, подробная карта и сведения выгружены.
+Command Line: World exported.	Командная строка: мир выгружен.

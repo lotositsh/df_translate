@@ -7,6 +7,7 @@ use crate::config::CONFIG;
 use crate::constants::PATH_DICTIONARY;
 use crate::encoding::Encoding;
 use crate::template::Templates;
+use crate::translator::Translator;
 use crate::utils;
 
 /// Дополнительные словари. Все *.csv из этой папки читаются по алфавиту (01-..., 02-...).
@@ -23,6 +24,8 @@ pub struct Dictionary {
   // dfint-data/extra/*.csv: only for the hooks that draw text on the screen (see `lookup`)
   extra: HashMap<Vec<u8>, Vec<u8>>,
   templates: Templates,
+  // translate_internal = false: the translation from dfint-data/screen (translator.rs) instead of extra and templates
+  screen: Option<Translator>,
   path: &'static str,
 }
 
@@ -32,6 +35,11 @@ static AUTO: Mutex<Option<HashMap<Vec<u8>, Vec<u8>>>> = Mutex::new(None);
 fn auto_get(key: &[u8]) -> Option<Vec<u8>> {
   let guard = AUTO.lock().ok()?;
   (*guard).as_ref()?.get(key).cloned()
+}
+
+/// A saved internet translation of one sentence, without the trailing 0 (for screen_text.rs)
+pub(crate) fn auto_text(key: &[u8]) -> Option<Vec<u8>> {
+  auto_get(key).map(strip_nul)
 }
 
 /// Called by the worker thread of autotr.rs: remembers the translation (`value` is in the game encoding,
@@ -98,10 +106,21 @@ impl Dictionary {
         HashMap::<Vec<u8>, Vec<u8>>::new()
       }
     };
+    let (extra, templates, screen) = Self::load_mode(&map);
+    Self { map, extra, templates, screen, path }
+  }
+
+  /// translate_internal = true: extra/*.csv and templates.csv, as before.
+  /// false: dfint-data/screen; from extra only the saved internet translations (99-auto.csv).
+  fn load_mode(map: &HashMap<Vec<u8>, Vec<u8>>) -> (HashMap<Vec<u8>, Vec<u8>>, Templates, Option<Translator>) {
     let mut extra = HashMap::<Vec<u8>, Vec<u8>>::new();
-    Self::load_extra(&map, &mut extra);
-    let templates = Templates::load();
-    Self { map, extra, templates, path }
+    if CONFIG.settings.translate_internal {
+      Self::load_extra(map, &mut extra, None);
+      (extra, Templates::load(), None)
+    } else {
+      Self::load_extra(map, &mut extra, Some("99-auto.csv"));
+      (extra, Templates::from_pairs(Vec::new()), Some(Translator::load()))
+    }
   }
 
   pub fn get(&self, key: &[u8]) -> Option<&Vec<u8>> {
@@ -124,6 +143,11 @@ impl Dictionary {
       return Some(found.clone());
     }
     if is_screen(func) {
+      // translate_internal = false: the translation from 2 goes before the saved internet translations
+      if let Some(mut translated) = self.screen.as_ref().and_then(|screen| screen.translate(key)) {
+        translated.push(0);
+        return Some(translated);
+      }
       if let Some(found) = self.extra.get(key) {
         return Some(found.clone());
       }
@@ -144,7 +168,9 @@ impl Dictionary {
   /// (pig tail sock)) is translated without the marks; everything else goes to the translator.
   /// Returns the text without the trailing 0.
   fn translate_screen(&self, key: &[u8]) -> Option<Vec<u8>> {
-    if let Some((before, name, after)) = crate::autotr::peel(key, |name| self.find(name).is_some()) {
+    if let Some((before, name, after)) = crate::autotr::peel(key, |name| {
+      self.find(name).is_some() || self.screen.as_ref().map_or(false, |screen| screen.translate(name).is_some())
+    }) {
       let mut out = before.to_vec();
       out.extend_from_slice(&self.translate_text(name, true)?);
       out.extend_from_slice(after);
@@ -156,6 +182,9 @@ impl Dictionary {
   fn translate_text(&self, text: &[u8], item: bool) -> Option<Vec<u8>> {
     if item {
       // the name without the marks: it was not looked up yet
+      if let Some(translated) = self.screen.as_ref().and_then(|screen| screen.translate(text)) {
+        return Some(translated);
+      }
       if let Some(found) = self.find(text) {
         return Some(strip_nul(found.clone()));
       }
@@ -248,11 +277,11 @@ impl Dictionary {
 
   pub fn _reload(&mut self) -> Result<()> {
     let map = Self::load(self.path)?;
-    let mut extra = HashMap::<Vec<u8>, Vec<u8>>::new();
-    Self::load_extra(&map, &mut extra);
+    let (extra, templates, screen) = Self::load_mode(&map);
     self.map = map;
     self.extra = extra;
-    self.templates = Templates::load();
+    self.templates = templates;
+    self.screen = screen;
     Ok(())
   }
 
@@ -341,7 +370,7 @@ impl Dictionary {
 
   /// Reads dfint-data/extra/*.csv into `extra`. Entries that are already in dictionary.csv (`main`)
   /// or in a file with a smaller number in the name are never replaced.
-  fn load_extra(main: &HashMap<Vec<u8>, Vec<u8>>, extra: &mut HashMap<Vec<u8>, Vec<u8>>) {
+  fn load_extra(main: &HashMap<Vec<u8>, Vec<u8>>, extra: &mut HashMap<Vec<u8>, Vec<u8>>, only: Option<&str>) {
     let dir = match std::fs::read_dir(PATH_EXTRA_DIR) {
       Ok(dir) => dir,
       Err(_) => return, // no extra folder - nothing to do
@@ -350,6 +379,7 @@ impl Dictionary {
       .filter_map(|e| e.ok())
       .map(|e| e.path())
       .filter(|p| p.extension().map_or(false, |x| x.eq_ignore_ascii_case("csv")))
+      .filter(|p| only.map_or(true, |name| p.file_name().map_or(false, |n| n == name)))
       .collect();
     files.sort();
     if files.is_empty() {

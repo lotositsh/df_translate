@@ -1,0 +1,66 @@
+//! translate_internal = false: the translation engine of 2 (screen_text.rs, screen_names.rs)
+//! with the data from dfint-data/screen. Input and output are in the game encoding.
+use std::sync::Mutex;
+
+#[path = "screen_names.rs"]
+mod names;
+#[path = "screen_text.rs"]
+mod text;
+
+const PATH_SCREEN: &str = "./dfint-data/screen";
+
+pub struct Translator {
+  inner: Mutex<text::Translator>,
+}
+
+/// All *.tsv of one subfolder in the order of their names, as one text
+fn read_dir(sub: &str) -> String {
+  let path = format!("{PATH_SCREEN}/{sub}");
+  let mut files: Vec<std::path::PathBuf> = match std::fs::read_dir(&path) {
+    Ok(dir) => dir
+      .filter_map(|e| e.ok())
+      .map(|e| e.path())
+      .filter(|p| p.extension().map_or(false, |x| x.eq_ignore_ascii_case("tsv")))
+      .collect(),
+    Err(err) => {
+      log::error!("unable to read {path}: {err}");
+      return String::new();
+    }
+  };
+  files.sort();
+  let mut out = String::new();
+  for file in files {
+    match std::fs::read_to_string(&file) {
+      Ok(text) => {
+        out.push_str(text.trim_start_matches('\u{feff}'));
+        out.push('\n');
+      }
+      Err(err) => log::warn!("{}: {err}", file.display()),
+    }
+  }
+  out
+}
+
+impl Translator {
+  pub fn load() -> Self {
+    let mut tr = text::Translator::default();
+    let mut errors = tr.load_dict(&read_dir("dict"));
+    errors.extend(tr.load_lexicon(&read_dir("lexicon")));
+    errors.extend(tr.load_patterns(&read_dir("patterns")));
+    errors.extend(tr.names.load(&read_dir("names")));
+    for error in errors.iter().take(50) {
+      log::warn!("screen: {error}");
+    }
+    Self { inner: Mutex::new(tr) }
+  }
+
+  /// Returns the translation without the trailing 0
+  pub fn translate(&self, key: &[u8]) -> Option<Vec<u8>> {
+    let tr = self.inner.lock().unwrap_or_else(|e| e.into_inner());
+    let mut bytes = tr.translate(key)?.bytes;
+    if bytes.last() == Some(&0) {
+      bytes.pop();
+    }
+    Some(bytes)
+  }
+}

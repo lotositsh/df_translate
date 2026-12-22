@@ -1,0 +1,80 @@
+# Legends, a figure's page (user's legends 2026-12-05): family ranks in the birth sentence ("She was the eldest
+# daughter of A and B", table @kin) and in the related figures list ("Momuz Laborglazed, eldest daughter, b. 68 d. 77")
+@kin:eldest daughter	старшая дочь
+@kin:second eldest daughter	вторая по старшинству дочь
+@kin:third eldest daughter	третья по старшинству дочь
+@kin:fourth eldest daughter	четвёртая по старшинству дочь
+@kin:fifth eldest daughter	пятая по старшинству дочь
+@kin:sixth eldest daughter	шестая по старшинству дочь
+@kin:seventh eldest daughter	седьмая по старшинству дочь
+@kin:eighth eldest daughter	восьмая по старшинству дочь
+@kin:ninth eldest daughter	девятая по старшинству дочь
+@kin:tenth eldest daughter	десятая по старшинству дочь
+@kin:youngest daughter	младшая дочь
+@kin:only daughter	единственная дочь
+@kin:eldest son	старший сын
+@kin:second eldest son	второй по старшинству сын
+@kin:third eldest son	третий по старшинству сын
+@kin:fourth eldest son	четвёртый по старшинству сын
+@kin:fifth eldest son	пятый по старшинству сын
+@kin:sixth eldest son	шестой по старшинству сын
+@kin:seventh eldest son	седьмой по старшинству сын
+@kin:eighth eldest son	восьмый по старшинству сын
+@kin:ninth eldest son	девятый по старшинству сын
+@kin:tenth eldest son	десятый по старшинству сын
+@kin:youngest son	младший сын
+@kin:only son	единственный сын
+@kin:eldest child	старший ребёнок
+@kin:second eldest child	второй по старшинству ребёнок
+@kin:third eldest child	третий по старшинству ребёнок
+@kin:fourth eldest child	четвёртый по старшинству ребёнок
+@kin:fifth eldest child	пятый по старшинству ребёнок
+@kin:sixth eldest child	шестой по старшинству ребёнок
+@kin:seventh eldest child	седьмой по старшинству ребёнок
+@kin:eighth eldest child	восьмый по старшинству ребёнок
+@kin:ninth eldest child	девятый по старшинству ребёнок
+@kin:tenth eldest child	десятый по старшинству ребёнок
+@kin:youngest child	младший ребёнок
+@kin:only child	единственный ребёнок
+eldest daughter	старшая дочь			legends related figures list
+second eldest daughter	вторая по старшинству дочь			legends related figures list
+third eldest daughter	третья по старшинству дочь			legends related figures list
+fourth eldest daughter	четвёртая по старшинству дочь			legends related figures list
+fifth eldest daughter	пятая по старшинству дочь			legends related figures list
+sixth eldest daughter	шестая по старшинству дочь			legends related figures list
+seventh eldest daughter	седьмая по старшинству дочь			legends related figures list
+eighth eldest daughter	восьмая по старшинству дочь			legends related figures list
+ninth eldest daughter	девятая по старшинству дочь			legends related figures list
+tenth eldest daughter	десятая по старшинству дочь			legends related figures list
+youngest daughter	младшая дочь			legends related figures list
+only daughter	единственная дочь			legends related figures list
+eldest son	старший сын			legends related figures list
+second eldest son	второй по старшинству сын			legends related figures list
+third eldest son	третий по старшинству сын			legends related figures list
+fourth eldest son	четвёртый по старшинству сын			legends related figures list
+fifth eldest son	пятый по старшинству сын			legends related figures list
+sixth eldest son	шестой по старшинству сын			legends related figures list
+seventh eldest son	седьмой по старшинству сын			legends related figures list
+eighth eldest son	восьмый по старшинству сын			legends related figures list
+ninth eldest son	девятый по старшинству сын			legends related figures list
+tenth eldest son	десятый по старшинству сын			legends related figures list
+youngest son	младший сын			legends related figures list
+only son	единственный сын			legends related figures list
+eldest child	старший ребёнок			legends related figures list
+second eldest child	второй по старшинству ребёнок			legends related figures list
+third eldest child	третий по старшинству ребёнок			legends related figures list
+fourth eldest child	четвёртый по старшинству ребёнок			legends related figures list
+fifth eldest child	пятый по старшинству ребёнок			legends related figures list
+sixth eldest child	шестой по старшинству ребёнок			legends related figures list
+seventh eldest child	седьмой по старшинству ребёнок			legends related figures list
+eighth eldest child	восьмый по старшинству ребёнок			legends related figures list
+ninth eldest child	девятый по старшинству ребёнок			legends related figures list
+tenth eldest child	десятый по старшинству ребёнок			legends related figures list
+youngest child	младший ребёнок			legends related figures list
+only child	единственный ребёнок			legends related figures list
+former spouse	бывший супруг			legends related figures list
+deceased spouse	покойный супруг			legends related figures list
+object of faithful worship	объект преданного поклонения			legends related figures list
+object of ardent worship	объект пылкого поклонения			legends related figures list
+object of casual worship	объект умеренного поклонения			legends related figures list
+object of fervent worship	объект истового поклонения			legends related figures list

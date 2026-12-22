@@ -1,0 +1,26 @@
+# kinds of written content (exe strings) for 'The written portion consists of a N page X'; hand-written
+@wform:manual	руководство
+@wform:guide	путеводитель
+@wform:chronicle	хроника
+@wform:short story	рассказ
+@wform:novel	роман
+@wform:biography	биография
+@wform:autobiography	автобиография
+@wform:comparative biography	сравнительная биография
+@wform:biographical dictionary	биографический словарь
+@wform:poem	поэма
+@wform:play	пьеса
+@wform:letter	письмо
+@wform:essay	эссе
+@wform:dialog	диалог
+@wform:star chart	звёздная карта
+@wform:star catalogue	звёздный каталог
+@wform:dictionary	словарь
+@wform:genealogy	родословная
+@wform:encyclopedia	энциклопедия
+@wform:cultural history	история культуры
+@wform:cultural comparison	сравнение культур
+@wform:alternate history	альтернативная история
+@wform:treatise on technological evolution	трактат о развитии техники
+@wform:choreography	хореография
+@wform:musical composition	музыкальное сочинение

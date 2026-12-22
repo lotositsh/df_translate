@@ -15,6 +15,8 @@ mod encoding;
 mod hooks;
 mod misslog;
 mod template;
+#[path = "../patch/translator.rs"]
+mod translator;
 mod utils;
 mod watchdog;
 
@@ -77,4 +79,4 @@ extern "C" fn detach() {
 #[no_mangle]
 extern "C" fn super_secret_dfint_sign() -> u8 {
   69
-} 
+}

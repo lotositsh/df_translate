@@ -1,0 +1,458 @@
+# fortress announcements (written from exe fragments; see docs/BATCH_BRIEF_PATTERNS.md)
+{1:unit} can be heard howling throughout the fortress!	Вой {1:gen} слышен по всей крепости!
+{1:unit} cannot climb.	{1:nom,cap} не может лазать.
+{1:unit} cannot jump.	{1:nom,cap} не может прыгать.
+{1:unit} cannot speak.	{1:nom,cap} не может говорить.
+{1:unit} cannot find a path to its destination.	{1:nom,cap} не может найти путь к цели.
+{1:unit} has been elected to the position of {2:tr}.	{1:nom,cap}: избрание на должность «{2}».
+{1:unit} has been appointed to the position of {2:tr}.	{1:nom,cap}: назначение на должность «{2}».
+{1:unit} has a new demand.	{1:nom,cap}: новое требование.
+{1:unit} has forgotten a demand.	{1:nom,cap}: требование забыто.
+{1:unit} has altered the prices of goods.	{1:nom,cap}: цены на товары изменены.
+{1:unit} has imposed a ban on certain exports.	{1:nom,cap}: введён запрет на вывоз некоторых товаров.
+{1:unit} has mandated the construction of certain goods.	{1:nom,cap}: издан указ о производстве некоторых товаров.
+The {1:tr} caravan from {2:any} has arrived.	Прибыл караван ({1}) из {2}.
+The {1:np} caravan from {2:any} has arrived.	Прибыл караван ({1:nom}) из {2}.
+{1:unit} has arrived.	{1:nom,cap} прибывает.
+{1:unit} has returned.	{1:nom,cap} возвращается.
+{1:unit} has entered a martial trance!	{1:nom,cap} впадает в боевой транс!
+{1:unit} has left the martial trance.	{1:nom,cap} выходит из боевого транса.
+{1:unit} has gone berserk!	{1:nom,cap} приходит в неистовство!
+{1:unit} has gone stark raving mad!	{1:nom,cap} сходит с ума!
+{1:unit} is stricken by melancholy!	{1:nom,cap}: приступ меланхолии!
+{1:unit} is stumbling around obliviously!	{1:nom,cap} бродит, ничего не замечая!
+{1:unit} is throwing a tantrum!	{1:nom,cap} закатывает истерику!
+{1:unit} is throwing objects around the fortress!	{1:nom,cap} разбрасывает вещи по всей крепости!
+{1:unit} is taken by a fey mood!	На {1:acc} находит странное настроение!
+{1:unit} has slipped into depression...	{1:nom,cap} впадает в депрессию...
+{1:unit} has climbed out of depression.	{1:nom,cap} выходит из депрессии.
+{1:unit} has calmed down.	{1:nom,cap} успокаивается.
+{1:unit} is no longer enraged.	{1:nom,cap} больше не в ярости.
+{1:unit} is brawling under the influence!	{1:nom,cap} дерётся спьяну!
+{1:unit} is dumbstruck for a moment.	{1:nom,cap} на миг теряет дар речи.
+{1:unit} is overcome for a moment.	{1:nom,cap} на миг теряет самообладание.
+{1:unit} looks less pained.	Боль {1:gen} утихает.
+{1:unit} has finished performing.	{1:nom,cap} заканчивает выступление.
+{1:unit} has risen and is haunting the fortress!	{1:nom,cap} восстаёт и бродит призраком по крепости!
+{1:unit} has become entangled in a hidden web!	{1:nom,cap} запутывается в скрытой паутине!
+{1:unit} has sprung from ambush!	{1:nom,cap} выскакивает из засады!
+{1:unit} was spotted sneaking around!	Замечено, как {1:nom} крадётся поблизости!
+{1:unit} has begun a mysterious construction!	{1:nom,cap} начинает таинственную постройку!
+{1:unit} has constructed a masterpiece!	{1:nom,cap}: шедевр строительства!
+{1:unit} has cooked a masterpiece!	{1:nom,cap}: шедевр кулинарии!
+{1:unit} has dyed a masterpiece!	{1:nom,cap}: шедевр окраски!
+{1:unit} has engraved a masterpiece!	{1:nom,cap}: шедевр гравировки!
+{1:unit} is visiting.	{1:nom,cap} здесь в гостях.
+{1:unit} will be leaving soon.	{1:nom,cap} скоро уйдёт.
+{1:unit} is cleaning up.	{1:nom,cap} прибирается.
+{1:unit} is the head of the family.	{1:nom,cap}: глава семьи.
+{1:unit} is our family's ancestor.	{1:nom,cap}: предок нашей семьи.
+{1:unit} is from here and might have some local information.	{1:nom,cap}: из этих мест, может знать местные новости.
+{1:unit} is well-traveled and would probably have that information.	{1:nom,cap} много путешествует и, вероятно, знает это.
+{1:unit} has brought back a few rumors.	{1:nom,cap} приносит несколько слухов.
+{1:unit} has brought back a rumor from abroad.	{1:nom,cap} приносит слух из дальних краёв.
+{1:unit} has shared a few rumors.	{1:nom,cap} делится несколькими слухами.
+{1:unit} has shared a rumor from abroad.	{1:nom,cap} делится слухом из дальних краёв.
+{1:unit} looks around nervously and leans forward, speaking quietly.	{1:nom,cap} нервно оглядывается и, наклонившись вперёд, тихо говорит.
+{1:unit} has been missing for a week.	{1:nom,cap} отсутствует уже неделю.
+{1:any} is at war with us.	{1} воюет с нами.
+{1:any} is skirmishing with us.	{1} вступает с нами в стычки.
+{1:any} is the only other settlement to utilize the market here.	{1}: единственное другое поселение, использующее этот рынок.
+{1:any} is yours.  Please consider my offer.	Это ваше: {1}.  Прошу, рассмотрите моё предложение.
+{1:any} is a family heirloom, and I will not part with it.	{1}: семейная реликвия, я с ней не расстанусь.
+{1:any} is a personal treasure, and I will not part with it.	{1}: моё личное сокровище, я с ним не расстанусь.
+{1:any} is a great treasure.  We respect that this is no mere trade.	{1}: великое сокровище.  Мы понимаем: это не простая сделка.
+{1:any} is a sacred relic of our people.	{1}: священная реликвия нашего народа.
+{1:any} is an heirloom of our people.	{1}: достояние нашего народа, переходящее по наследству.
+{1:any} is the property of our people.	{1}: собственность нашего народа.
+{1:any} is a waste of time.	{1}: пустая трата времени.
+{1:any} is unparalleled.  Let's make a deal!	{1}: не имеет равных.  Давайте заключим сделку!
+{1:any} will not go unanswered.	{1} не останется без ответа.
+{1:any} will have no mercy.  There is little time -- you must flee.  Perhaps your family and friends can be convinced to leave.	{1} не пощадит никого.  Времени мало - вам нужно бежать.  Возможно, удастся убедить семью и друзей уйти.
+{1:any} was the only great power in the world.	{1}: единственная великая держава мира.
+{1:any} were the only great powers in the world.	{1}: единственные великие державы мира.
+{1:any} was the place for a good drink.	{1}: место, где можно было выпить.
+{1:any} was the place for long-term scholarship.	{1}: место для долгих научных занятий.
+{1:any} was the place for prayer.	{1}: место для молитв.
+{1:any} was the place to admire fine architecture.	{1}: место, где любовались прекрасной архитектурой.
+{1:any} was the place to enjoy oneself.	{1}: место для развлечений.
+{1:any} was the place to entertain people.	{1}: место, где развлекали людей.
+{1:any} was the place to look for long-term work.	{1}: место, где искали постоянную работу.
+{1:any} was the place to perform research.	{1}: место для исследований.
+{1:unit} became a scout.	{1:nom,cap} становится разведчиком.
+{1:unit} became obsessed with an inscrutable goal.	{1:nom,cap}: одержимость непостижимой целью.
+{1:unit} became parent.	{1:nom,cap} становится родителем.
+{1:unit} became romantically involved with {2:unit}.	{1:nom,cap} вступает в романтические отношения с {2:ins}.
+{1:unit} became the deceased spouse of {2:unit}.	{1:nom,cap}: брак с {2:ins} прекращён смертью.
+{1:unit} became the former spouse of {2:unit}.	{1:nom,cap}: брак с {2:ins} расторгнут.
+{1:unit} became the pet of {2:unit}.	{1:nom,cap} переходит в питомцы к {2:dat}.
+{1:unit} became the parent of {2:unit}.	{1:nom,cap} обзаводится потомком: {2:ins}.
+{1:unit} became the owner of {2:any}.	{1:nom,cap} приобретает во владение: {2}.
+{1:unit} got into a brawl.	{1:nom,cap} ввязывается в драку.
+{1:unit} had miscarriage.	{1:nom,cap}: выкидыш.
+{1:unit} had a dungeon constructed within {2:any}.	{1:nom,cap} велит построить темницу в: {2}.
+{1:unit} had a feast hall added to {2:any}.	{1:nom,cap} велит пристроить пиршественный зал: {2}.
+{1:unit} had a gated courtyard added to {2:any}.	{1:nom,cap} велит добавить двор с воротами: {2}.
+{1:unit} had the fortifications improved of {2:any}.	{1:nom,cap} велит усилить укрепления: {2}.
+{1:unit} had no respect for {2:unit}.	{1:nom,cap} не питает уважения к {2:dat}.
+{1:unit} felt no loyalty to {2:unit}.	{1:nom,cap} не чувствует верности к {2:dat}.
+{1:unit} was unafraid of {2:unit}.	{1:nom,cap} не боится {2:gen}.
+{1:unit} was born to {2:unit}.	{1:nom,cap}: рождение у {2:gen}.
+{1:unit} was sired by {2:unit}.	{1:nom,cap}: отец — {2:nom}.
+{1:unit} was bound to serve {2:unit}.	{1:nom,cap}: принуждение к службе у {2:gen}.
+{1:unit} was brought to the justice of {2:unit}.	{1:nom,cap}: передача под суд {2:gen}.
+{1:unit} was buried in {2:any}.	{1:nom,cap}: погребение в: {2}.
+{1:unit} was commissioned by {2:unit}.	{1:nom,cap}: заказ от {2:gen}.
+{1:unit} was crushed.	{1:nom,cap}: гибель под давлением.
+{1:unit} was denied an apprenticeship under {2:unit}.	{1:nom,cap}: отказ в ученичестве у {2:gen}.
+{1:unit} was discarded in {2:any}.	{1:nom,cap}: выброшено в: {2}.
+{1:unit} was entombed in {2:any}.	{1:nom,cap}: погребение в склепе: {2}.
+{1:unit} was executed by drowning.	{1:nom,cap}: казнь через утопление.
+{1:unit} was imprisoned by {2:unit}.	{1:nom,cap}: заточение по воле {2:gen}.
+{1:unit} was no longer imprisoned by {2:unit}.	{1:nom,cap}: заточение по воле {2:gen} окончено.
+{1:unit} was imprisoned in {2:any}.	{1:nom,cap}: заточение в: {2}.
+{1:unit} was kidnapped.	{1:nom,cap}: похищение.
+{1:unit} was left out in the air.	{1:nom,cap}: оставление на открытом воздухе.
+{1:unit} was left out to suffocate.	{1:nom,cap}: оставление умирать от удушья.
+{1:unit} was overcome by greed.	{1:nom,cap}: одолела жадность.
+{1:unit} was put to rest.	{1:nom,cap}: упокоение.
+{1:unit} was rescued.	{1:nom,cap}: спасение.
+# fortress announcements, part 2: "<name> has ..." fragments of the exe ( has become a , has grown attached to a ...)
+You have struck {1:np}!	Найдено: {1:nom}!
+The dwarves have struck a cavern!	Дварфы наткнулись на подземную пещеру!
+The dwarves have struck {1:tr}!	Дварфы наткнулись: {1}!
+There is nothing to catch in the northern {1:np}.	Здесь нечего ловить: северные {1:nom}.
+There is nothing to catch in the southern {1:np}.	Здесь нечего ловить: южные {1:nom}.
+There is nothing to catch in the eastern {1:np}.	Здесь нечего ловить: восточные {1:nom}.
+There is nothing to catch in the western {1:np}.	Здесь нечего ловить: западные {1:nom}.
+There is nothing to catch in the central {1:np}.	Здесь нечего ловить: центральные {1:nom}.
+There is nothing to catch in the northeastern {1:np}.	Здесь нечего ловить: северо-восточные {1:nom}.
+There is nothing to catch in the northwestern {1:np}.	Здесь нечего ловить: северо-западные {1:nom}.
+There is nothing to catch in the southeastern {1:np}.	Здесь нечего ловить: юго-восточные {1:nom}.
+There is nothing to catch in the southwestern {1:np}.	Здесь нечего ловить: юго-западные {1:nom}.
+There is nothing to catch in the {1:tr}.	Здесь нечего ловить: {1}.
+There is nothing to catch in {1:tr}.	Здесь нечего ловить: {1}.
+{1:unit} cancels {2:tr}: {3:tr}.	{1:nom,cap} отменяет работу «{2}»: {3}.
+{1:unit} cancels {2:tr}: {3:any}.	{1:nom,cap} отменяет работу «{2}»: {3}.
+Interrupted by {1:unit}	Помешал(а): {1}
+Interrupted by {1:np}	Помеха: {1:nom}
+Interrupted by {1:tr}	Помеха: {1}
+{1:unit} has become a {2:tr}.	{1:nom,cap}: новая профессия — {2}.
+{1:unit} has become an {2:tr}.	{1:nom,cap}: новая профессия — {2}.
+{1:unit} is no longer a {2:tr}.	{1:nom,cap} больше не {2}.
+{1:unit} has become a student of {2:unit}.	{1:nom,cap} теперь учится у {2:gen}.
+{1:unit} has grown attached to a {2:np}!	{1:nom,cap} привязывается к вещи: {2:nom}!
+{1:unit} has grown attached to an {2:np}!	{1:nom,cap} привязывается к вещи: {2:nom}!
+{1:unit} has been found dead.	{1:nom,cap}: найден(а) мёртвым.
+{1:unit} has been found dead, drowned.	{1:nom,cap}: найден(а) утонувшим.
+{1:unit} has been missing for a week.	{1:nom,cap}: пропажа уже неделю.
+{1:unit} has given birth to a girl.	{1:nom,cap}: родилась девочка.
+{1:unit} has given birth to a boy.	{1:nom,cap}: родился мальчик.
+{1:unit} has given birth to twins.	{1:nom,cap}: родилась двойня.
+{1:unit} has given birth to {2:any}.	{1:nom,cap}: потомство ({2}).
+{1:unit} has claimed a {2:tr}.	{1:nom,cap} занимает мастерскую: {2}.
+{1:unit} has claimed an {2:tr}.	{1:nom,cap} занимает мастерскую: {2}.
+{1:unit} has created {2:any}, a {3:tr}!	{1:nom,cap} создаёт шедевр «{2}» ({3})!
+{1:unit} has created {2:any}, an {3:tr}!	{1:nom,cap} создаёт шедевр «{2}» ({3})!
+{1:unit} has begun a mysterious construction!	{1:nom,cap} начинает таинственную постройку!
+{1:unit} withdraws from society...	{1:nom,cap} уходит в себя...
+{1:unit} has slipped into depression...	{1:nom,cap} впадает в депрессию...
+{1:unit} has climbed out of depression.	{1:nom,cap} выходит из депрессии.
+{1:unit} has gone berserk!	{1:nom,cap} впадает в ярость!
+{1:unit} has gone stark raving mad!	{1:nom,cap} сходит с ума!
+{1:unit} has stopped responding to the world...	{1:nom,cap} перестаёт замечать мир...
+{1:unit} has calmed down.	{1:nom,cap} успокаивается.
+{1:unit} has been stung by a {2:np}.	{1:nom,cap}: укус {2:gen}.
+{1:unit} has been stung by an {2:np}.	{1:nom,cap}: укус {2:gen}.
+{1:unit} has bestowed the name {2:any} upon a {3:np}.	{1:nom,cap} нарекает {3:acc} именем «{2}».
+{1:unit} has bestowed the name {2:any} upon an {3:np}.	{1:nom,cap} нарекает {3:acc} именем «{2}».
+{1:unit} has been elected mayor.	{1:nom,cap}: избрание мэром.
+{1:unit} has been re-elected.	{1:nom,cap}: переизбрание.
+{1:unit} has been appointed to the position of {2:tr}.	{1:nom,cap}: назначение на должность «{2}».
+{1:unit} has assumed the position of {2:tr}.	{1:nom,cap} вступает в должность «{2}».
+After a polite discussion with a local rival, {1:unit} has claimed the position of {2:tr} of {3:any}.	После вежливой беседы с местным соперником {1:nom} занимает должность «{2}» ({3}).
+After a polite discussion with local rivals, {1:unit} has claimed the position of {2:tr} of {3:any}.	После вежливой беседы с местными соперниками {1:nom} занимает должность «{2}» ({3}).
+{1:unit} has claimed the position of {2:tr}.	{1:nom,cap} занимает должность «{2}».
+{1:unit} has grown to become a {2:np}.	{1:nom,cap} вырастает: теперь это {2:nom}.
+{1:unit} has grown to become an {2:np}.	{1:nom,cap} вырастает: теперь это {2:nom}.
+{1:unit} has constructed a masterpiece!	{1:nom,cap} строит шедевр!
+{1:unit} has cooked a masterpiece!	{1:nom,cap} готовит шедевр!
+{1:unit} has engraved a masterpiece!	{1:nom,cap} гравирует шедевр!
+{1:unit} has dyed a masterpiece!	{1:nom,cap} окрашивает шедевр!
+{1:unit} has entered a martial trance!	{1:nom,cap} входит в боевой транс!
+{1:unit} has left the martial trance.	{1:nom,cap} выходит из боевого транса.
+{1:unit} has a new demand.	{1:nom,cap}: новое требование.
+{1:unit} has forgotten a demand.	{1:nom,cap} забывает требование.
+{1:unit} has been possessed!	{1:nom,cap}: одержимость!
+{1:unit} has risen and is haunting the fortress!	{1:nom,cap} восстаёт и бродит по крепости!
+{1:unit} has sprung from ambush!	{1:nom,cap} выскакивает из засады!
+{1:unit} has stolen {2:any}!	{1:nom,cap} крадёт: {2}!
+{1:unit} has killed.	{1:nom,cap} убивает.
+{1:unit} has returned.	{1:nom,cap} возвращается.
+{1:unit} has arrived.	{1:nom,cap} прибывает.
+{1:unit} has finished performing.	{1:nom,cap} заканчивает выступление.
+{1:unit} has drifted nearby!	{1:nom,cap} дрейфует поблизости!
+The Forgotten Beast {1:name} has come!	Пришла забытая тварь {1}!
+The Forgotten Beast {1:any} has come!	Пришла забытая тварь {1}!
+The forgotten beast {1:name} has come!	Пришла забытая тварь {1}!
+The titan {1:name} has come!	Пришёл титан {1}!
+The Titan {1:name} has come!	Пришёл титан {1}!
+The Titan {1:any} has come!	Пришёл титан {1}!
+The {1:np} {2:name} has come!	{1:nom,cap} {2} {1?пришёл|пришла|пришло|пришли}!
+{1:unit} has come!	{1:nom,cap} пришёл!
+{1:unit} has guzzled some {2:np}.	{1:nom,cap} жадно пьёт: {2:nom}.
+{1:unit} has brought back a rumor from abroad.	{1:nom,cap} приносит слух из дальних краёв.
+{1:unit} has brought back a few rumors.	{1:nom,cap} приносит несколько слухов.
+{1:unit} has shared a rumor from abroad.	{1:nom,cap} делится слухом из дальних краёв.
+{1:unit} has shared a few rumors.	{1:nom,cap} делится несколькими слухами.
+{1:unit} has been partially butchered.	{1:nom,cap}: туша частично разделана.
+{1:unit} and {2:unit} have married.  Congratulations!	{1:nom,cap} и {2:nom}: свадьба. Поздравляем!
+A {1:np} has given birth to {2:any}.	{1:nom,cap}: потомство ({2}).
+An {1:np} has given birth to {2:any}.	{1:nom,cap}: потомство ({2}).
+A {1:np} has grown to become a {2:np}.	{1:nom,cap} вырастает: теперь это {2:nom}.
+An {1:np} has grown to become a {2:np}.	{1:nom,cap} вырастает: теперь это {2:nom}.
+A trade agreement has been reached.	Торговое соглашение заключено.
+Construct {1:np}	Изготовить: {1:nom}
+# fortress announcements, part 3: the rest of the complete "<subject> is/has/was ..." fragments
+{1:unit} begins to stalk and brood...	{1:nom,cap} начинает выслеживать и замышлять недоброе...
+{1:tr} begins to stalk and brood...	{1} начинает выслеживать и замышлять недоброе...
+{1:unit} is dead!	{1:nom,cap} мёртв(а)!
+{1:tr} is dead!	{1} мёртв(а)!
+{1:unit} is really dead.	{1:nom,cap} окончательно мёртв(а).
+{1:tr} is really dead.	{1} окончательно мёртв(а).
+{1:unit} is marching here!	{1:nom,cap} движется сюда!
+{1:tr} is marching here!	{1} движется сюда!
+{1:unit} has been lost!	{1:nom,cap} утрачен(а)!
+{1:tr} has been lost!	{1} утрачен(а)!
+{1:unit} is missing from its proper place!	{1:nom,cap} пропал(а) со своего места!
+{1:tr} is missing from its proper place!	{1} пропал(а) со своего места!
+{1:unit} has been moved from its proper place!	{1:nom,cap} сдвинут(а) со своего места!
+{1:tr} has been moved from its proper place!	{1} сдвинут(а) со своего места!
+{1:unit} was seen being stolen!	{1:nom,cap} — видели, как это крадут!
+{1:tr} was seen being stolen!	{1} — видели, как это крадут!
+{1:unit} was seen being passed to a thief!	{1:nom,cap} — видели, как это передают вору!
+{1:tr} was seen being passed to a thief!	{1} — видели, как это передают вору!
+{1:unit} has lodged firmly in the wound!	{1:nom,cap} застревает в ране!
+{1:unit} is sucked out of the wound!	{1:nom,cap} высасывается из раны!
+{1:tr} is sucked out of the wound!	{1} высасывается из раны!
+{1:unit} stops and pays attention to you.	{1:nom,cap} останавливается и слушает вас.
+{1:tr} stops and pays attention to you.	{1} останавливается и слушает вас.
+{1:unit} has moved out of range!	{1:nom,cap} выходит из зоны досягаемости!
+{1:tr} has moved out of range!	{1} выходит из зоны досягаемости!
+{1:unit} has been recognized.	{1:nom,cap}: признание.
+{1:tr} has been recognized.	{1}: признание.
+{1:unit} has been satisfied.	{1:nom,cap}: требование выполнено.
+{1:unit} has ended a mandate.	{1:nom,cap} отменяет указ.
+{1:tr} has ended a mandate.	{1} отменяет указ.
+{1:unit} was destroyed.	{1:nom,cap} уничтожен(а).
+{1:unit} is to blame!	{1:nom,cap} виноват(а)!
+{1:tr} is to blame!	{1} виноват(а)!
+{1:unit} is here.	{1:nom,cap} здесь.
+{1:tr} is here.	{1} здесь.
+{1:unit} has been disturbed.	{1:nom,cap} потревожен(а).
+{1:tr} has been disturbed.	{1} потревожен(а).
+{1:unit} has been abandoned.	{1:nom,cap} заброшен(а).
+{1:tr} has been abandoned.	{1} заброшен(а).
+{1:unit} was abandoned.	{1:nom,cap} заброшен(а).
+{1:tr} was abandoned.	{1} заброшен(а).
+# fortress announcements, part 4: the remaining complete "<subject> is/has/was ..." fragments (thoughts about things, body parts)
+{1:unit} has a real mean streak.	{1:nom,cap}: настоящая злобная жилка.
+{1:tr} has a real mean streak.	{1}: настоящая злобная жилка.
+{1:any} has a real mean streak.	{1}: настоящая злобная жилка.
+{1:unit} has been ignored.	{1:nom,cap}: проигнорировано.
+{1:unit} has promise.	{1:nom,cap}: подаёт надежды.
+{1:tr} has promise.	{1}: подаёт надежды.
+{1:any} has promise.	{1}: подаёт надежды.
+{1:unit} has even sent some troublemakers to harass people right here in town.	{1:nom,cap} даже подослал(а) смутьянов досаждать людям прямо здесь, в городе.
+{1:tr} has even sent some troublemakers to harass people right here in town.	{1} даже подослал(а) смутьянов досаждать людям прямо здесь, в городе.
+{1:any} has even sent some troublemakers to harass people right here in town.	{1} даже подослал(а) смутьянов досаждать людям прямо здесь, в городе.
+{1:unit} is absolutely flawless.	{1:nom,cap}: безупречно.
+{1:tr} is absolutely flawless.	{1}: безупречно.
+{1:any} is absolutely flawless.	{1}: безупречно.
+{1:unit} is already full.	{1:nom,cap}: уже полно.
+{1:tr} is already full.	{1}: уже полно.
+{1:any} is already full.	{1}: уже полно.
+{1:unit} is already prepared to shoot.	{1:nom,cap} уже готов(а) стрелять.
+{1:tr} is already prepared to shoot.	{1} уже готов(а) стрелять.
+{1:any} is already prepared to shoot.	{1} уже готов(а) стрелять.
+{1:unit} is alright!	{1:nom,cap}: неплохо!
+{1:tr} is alright!	{1}: неплохо!
+{1:any} is alright!	{1}: неплохо!
+{1:unit} is alright.	{1:nom,cap}: неплохо.
+{1:tr} is alright.	{1}: неплохо.
+{1:any} is alright.	{1}: неплохо.
+{1:unit} is awesome!	{1:nom,cap}: потрясающе!
+{1:tr} is awesome!	{1}: потрясающе!
+{1:any} is awesome!	{1}: потрясающе!
+{1:unit} is empty.	{1:nom,cap}: пусто.
+{1:tr} is empty.	{1}: пусто.
+{1:any} is empty.	{1}: пусто.
+{1:unit} is fantastic!	{1:nom,cap}: фантастика!
+{1:tr} is fantastic!	{1}: фантастика!
+{1:any} is fantastic!	{1}: фантастика!
+{1:unit} is fine.	{1:nom,cap}: хорошо.
+{1:tr} is fine.	{1}: хорошо.
+{1:any} is fine.	{1}: хорошо.
+{1:unit} is good.	{1:nom,cap}: хорошо.
+{1:tr} is good.	{1}: хорошо.
+{1:any} is good.	{1}: хорошо.
+{1:unit} is great.	{1:nom,cap}: отлично.
+{1:tr} is great.	{1}: отлично.
+{1:any} is great.	{1}: отлично.
+{1:unit} is hot enough already.	{1:nom,cap}: уже достаточно горячо.
+{1:tr} is hot enough already.	{1}: уже достаточно горячо.
+{1:any} is hot enough already.	{1}: уже достаточно горячо.
+{1:unit} is just bad.	{1:nom,cap}: просто плохо.
+{1:tr} is just bad.	{1}: просто плохо.
+{1:any} is just bad.	{1}: просто плохо.
+{1:unit} is legendary.	{1:nom,cap}: легендарно.
+{1:tr} is legendary.	{1}: легендарно.
+{1:any} is legendary.	{1}: легендарно.
+{1:unit} is lousy.	{1:nom,cap}: паршиво.
+{1:tr} is lousy.	{1}: паршиво.
+{1:any} is lousy.	{1}: паршиво.
+{1:unit} is magnificant!	{1:nom,cap}: великолепно!
+{1:tr} is magnificant!	{1}: великолепно!
+{1:any} is magnificant!	{1}: великолепно!
+{1:unit} is middling.	{1:nom,cap}: посредственно.
+{1:tr} is middling.	{1}: посредственно.
+{1:any} is middling.	{1}: посредственно.
+{1:unit} is no good.	{1:nom,cap}: никуда не годится.
+{1:tr} is no good.	{1}: никуда не годится.
+{1:any} is no good.	{1}: никуда не годится.
+{1:unit} is okay.	{1:nom,cap}: нормально.
+{1:tr} is okay.	{1}: нормально.
+{1:any} is okay.	{1}: нормально.
+{1:unit} is out of range.	{1:nom,cap}: вне досягаемости.
+{1:tr} is out of range.	{1}: вне досягаемости.
+{1:any} is out of range.	{1}: вне досягаемости.
+{1:unit} is pretty good.	{1:nom,cap}: весьма неплохо.
+{1:tr} is pretty good.	{1}: весьма неплохо.
+{1:any} is pretty good.	{1}: весьма неплохо.
+{1:unit} is really quite good!	{1:nom,cap}: по-настоящему хорошо!
+{1:tr} is really quite good!	{1}: по-настоящему хорошо!
+{1:any} is really quite good!	{1}: по-настоящему хорошо!
+{1:unit} is ruined.	{1:nom,cap}: испорчено.
+{1:tr} is ruined.	{1}: испорчено.
+{1:any} is ruined.	{1}: испорчено.
+{1:unit} is so brief...	{1:nom,cap}: так недолговечно...
+{1:tr} is so brief...	{1}: так недолговечно...
+{1:any} is so brief...	{1}: так недолговечно...
+{1:unit} is splendid.	{1:nom,cap}: превосходно.
+{1:tr} is splendid.	{1}: превосходно.
+{1:any} is splendid.	{1}: превосходно.
+{1:unit} is terrible.	{1:nom,cap}: ужасно.
+{1:tr} is terrible.	{1}: ужасно.
+{1:any} is terrible.	{1}: ужасно.
+{1:unit} is there.	{1:nom,cap}: там.
+{1:tr} is there.	{1}: там.
+{1:any} is there.	{1}: там.
+{1:unit} is too cold.	{1:nom,cap}: слишком холодно.
+{1:tr} is too cold.	{1}: слишком холодно.
+{1:any} is too cold.	{1}: слишком холодно.
+{1:unit} is too hot.	{1:nom,cap}: слишком горячо.
+{1:tr} is too hot.	{1}: слишком горячо.
+{1:any} is too hot.	{1}: слишком горячо.
+{1:unit} is too salty.	{1:nom,cap}: слишком солоно.
+{1:tr} is too salty.	{1}: слишком солоно.
+{1:any} is too salty.	{1}: слишком солоно.
+{1:unit} is unknown us.	{1:nom,cap}: нам неизвестно.
+{1:tr} is unknown us.	{1}: нам неизвестно.
+{1:any} is unknown us.	{1}: нам неизвестно.
+{1:unit} is cloven asunder!	{1:nom,cap}: рассечено надвое!
+{1:unit} is crushed!	{1:nom,cap}: смято!
+{1:unit} is ripped into loose shreds!	{1:nom,cap}: разорвано в клочья!
+{1:unit} is ripped to shreds!	{1:nom,cap}: разорвано в клочья!
+{1:unit} is torn apart!	{1:nom,cap}: разорвано на части!
+{1:unit} is smashed into the body, an unrecognizable mass!	{1:nom,cap}: вмято в тело бесформенной массой!
+{1:unit} looks to your thriving economy for its future prosperity.	{1:nom,cap} рассчитывает на вашу процветающую экономику ради своего будущего.
+{1:tr} looks to your thriving economy for its future prosperity.	{1} рассчитывает на вашу процветающую экономику ради своего будущего.
+{1:any} looks to your thriving economy for its future prosperity.	{1} рассчитывает на вашу процветающую экономику ради своего будущего.
+{1:unit} was crucial to the coup.	{1:nom,cap} сыграл(а) ключевую роль в перевороте.
+{1:tr} was crucial to the coup.	{1} сыграл(а) ключевую роль в перевороте.
+{1:unit} was given away.	{1:nom,cap}: отдано.
+{1:tr} was given away.	{1}: отдано.
+{1:any} was given away.	{1}: отдано.
+{1:unit} was ignored.	{1:nom,cap}: проигнорировано.
+{1:tr} was ignored.	{1}: проигнорировано.
+{1:any} was ignored.	{1}: проигнорировано.
+{1:unit} was rejected.	{1:nom,cap}: отклонено.
+{1:tr} was rejected.	{1}: отклонено.
+{1:any} was rejected.	{1}: отклонено.
+{1:unit} is the only other settlement to utilize the market there.	{1:nom,cap} — единственное другое поселение, пользующееся этим рынком.
+{1:tr} is the only other settlement to utilize the market there.	{1} — единственное другое поселение, пользующееся этим рынком.
+{1:any} is the only other settlement to utilize the market there.	{1} — единственное другое поселение, пользующееся этим рынком.
+# trade and diplomacy (exe fragments joined with civilization names)
+Demand tribute from {1:any}	Потребовать дань с {1}
+Demand Tribute from {1:any}	Потребовать дань с {1}
+Cancel tribute from {1:any}	Отменить дань с {1}
+Let there be peace between {1:any} and {2:any}.	Да будет мир между сторонами: {1} и {2}.
+Agree to make peace between {1:any} and {2:any}	Согласиться на мир между сторонами: {1} и {2}
+Refuse to make peace between {1:any} and {2:any}	Отказаться от мира между сторонами: {1} и {2}
+Offer peace between {1:any} and {2:any}	Предложить мир между сторонами: {1} и {2}
+Merchants from {1:any} have arrived.	Прибыли торговцы из {1}.
+Merchants from {1:any}	Торговцы из {1}
+The merchants from {1:any} have arrived.	Прибыли торговцы из {1}.
+Imports from {1:any}	Импорт из {1}
+Exports to {1:any}	Экспорт: {1}
+Trade Agreement (Exports to {1:any})	Торговое соглашение (экспорт: {1})
+Requests (Imports from {1:any})	Запросы (импорт из {1})
+Offerings from {1:any}	Дары от {1}
+The annual tribute from {1:any} has arrived.	Прибыла ежегодная дань от {1}.
+You can look at trade information once you have a broker with appraisal skill.	Сведения о торговле видны, когда есть посредник с навыком оценки.
+{1:any} overall trade sentiments are {2:tr}.	{1}: общее отношение к торговле — {2}.
+# war and armies (exe fragments + names)
+The army of {1:any}	Армия: {1}
+The army is commanded by {1:unit}.	Армией командует {1:nom}.
+The army is commanded by {1:any}.	Армией командует {1}.
+Raid of {1:any}	Набег на {1}
+Choose a uniform for the {1:tr}	Выберите форму: {1}
+You have killed {1:unit}.	Вы убили {1:acc}.
+You have killed {1:any}.	Вы убили: {1}.
+You must kill {1:any}.	Вы должны убить: {1}.
+Died in the year {1:num}	Умер(ла) в {1} году
+Agreed in year {1:num}	Соглашение в {1} году
+# caravan arrival (exe 0x174e448 "caravan from ", 0x174e3d0.. "overall trade sentiments are ..."; live 2026-12-01)
+A caravan from {1:any} has arrived.	Прибыл караван из {1}.
+Overall trade sentiments are fantastic.	Общее отношение к торговле превосходное.
+Overall trade sentiments are great.	Общее отношение к торговле отличное.
+Overall trade sentiments are very good.	Общее отношение к торговле очень хорошее.
+Overall trade sentiments are good.	Общее отношение к торговле хорошее.
+Overall trade sentiments are cautious.	Общее отношение к торговле осторожное.
+Overall trade sentiments are lukewarm.	Общее отношение к торговле прохладное.
+Overall trade sentiments are tenuous at best.	Общее отношение к торговле в лучшем случае шаткое.
+Overall trade sentiments are terrible.	Общее отношение к торговле ужасное.
+However, overall trade sentiments are fantastic.	Однако общее отношение к торговле превосходное.
+However, overall trade sentiments are great.	Однако общее отношение к торговле отличное.
+However, overall trade sentiments are very good.	Однако общее отношение к торговле очень хорошее.
+However, overall trade sentiments are good.	Однако общее отношение к торговле хорошее.
+However, overall trade sentiments are cautious.	Однако общее отношение к торговле осторожное.
+However, overall trade sentiments are lukewarm.	Однако общее отношение к торговле прохладное.
+However, overall trade sentiments are tenuous at best.	Однако общее отношение к торговле в лучшем случае шаткое.
+However, overall trade sentiments are terrible.	Однако общее отношение к торговле ужасное.
+# a masterpiece (exe 0x16efda8 " has created ", 0x16f0a30 " created a masterpiece "); the name's gender is unknown: present tense
+{1:unit} has created a masterpiece {2:tr}!	{1:nom,cap} создаёт шедевр: {2}!
+{1:unit} created a masterpiece {2:tr}!	{1:nom,cap} создаёт шедевр: {2}!
+# guildhall petition, one piece per row (exe 0x16557f8 "A Guildhall for ", 0x1655e50.. "has many members in", "and now requires",
+# "with the hall designated for a", 0x1644068 "a guildhall", 0x164b8c0 " guild."): «<гильдия>» / насчитывает много членов в крепости /
+# «<крепость>» / и теперь просит / зал гильдии. / Место нужно построить и обставить, / отведя зал для / гильдии фермеров.
+A Guildhall for {1:any}	Зал гильдии: {1}
+has many members in	насчитывает много членов в крепости
+and now requires	и теперь просит
+a guildhall.	зал гильдии.
+with the hall designated for a	отведя зал для
+{1:np} guild.	гильдии {1:gen}.
+{1:tr}  (Rusty)	{1}  (забыт)
+{1:tr}  (V Rusty)	{1}  (позабыт)
+{1:tr} (Rusty)	{1} (забыт)
+{1:tr} (V Rusty)	{1} (позабыт)
+# an artifact's owner (exe 0x16f05b8..0x16f0600, live 2026-12-01: "She offers it to The Tools of Amusement.")
+He offers it to {1:any}.	Он преподносит его в дар: {1}.
+She offers it to {1:any}.	Она преподносит его в дар: {1}.
+He claims it as a personal treasure.	Он считает его своим личным сокровищем.
+She claims it as a personal treasure.	Она считает его своим личным сокровищем.
+He claims it as a family heirloom.	Он объявляет его семейной реликвией.
+She claims it as a family heirloom.	Она объявляет его семейной реликвией.
+# a child grown up into a capitalized profession (live: "... has grown to become a Peasant.")
+{1:unit} has grown to become a {2:tr}.	{1:nom,cap}: теперь {2}.
+{1:unit} has grown to become an {2:tr}.	{1:nom,cap}: теперь {2}.
