@@ -1990,6 +1990,111 @@ mod hook {
         any.then_some(out)
     }
 
+    // ---- the item description at the moment the game stores it ----
+
+    /// 53.17 Steam exe (the same build the dfint hook offsets name): the item sheet object (view_sheets) and the
+    /// offset of its raw_description (std::string, the whole description before the game wraps it into rows)
+    const VIEW_SHEETS_RVA: usize = 0x18C0350;
+    const RAW_DESCRIPTION: usize = 0x1E10;
+    /// The game's string helpers (this, chars, count) of the dfint hook offsets for 53.17
+    const STRING_FNS: [(&str, usize); 3] = [("string_copy_n", 0x70E90), ("string_append_n", 0x70FD0), ("std_string_ctor", 0x697B0)];
+    static EXTRA: [AtomicUsize; 3] = [AtomicUsize::new(0), AtomicUsize::new(0), AtomicUsize::new(0)];
+    static DESC_CALLERS: Mutex<Vec<(usize, usize)>> = Mutex::new(Vec::new());
+    type StrFn = unsafe extern "C" fn(*mut u8, *const u8, usize) -> usize;
+
+    /// The first whole instructions (5 bytes or more) of a function, when they are all pushes, stack adjustments
+    /// and register or stack moves (position independent, so the hook can move them). None for anything else.
+    unsafe fn simple_prologue(at: usize) -> Option<&'static [u8]> {
+        if !win::readable(at, 16) {
+            return None;
+        }
+        let b = core::slice::from_raw_parts(at as *const u8, 16);
+        let mut n = 0;
+        while n < 5 {
+            let len = match &b[n..] {
+                [0x50..=0x57, ..] => 1,
+                [0x40 | 0x41, 0x50..=0x57, ..] => 2,
+                [0x48, 0x83, 0xEC, _, ..] => 4,
+                [0x48, 0x81, 0xEC, _, _, _, _, ..] => 7,
+                [0x48 | 0x4C, 0x89, 0x44 | 0x4C | 0x54 | 0x5C | 0x64 | 0x6C | 0x74 | 0x7C, 0x24, _, ..] => 5,
+                [0x48 | 0x49 | 0x4C | 0x4D, 0x8B | 0x89, 0xC0..=0xFF, ..] => 3,
+                [0x48, 0x8D, 0x6C, 0x24, _, ..] => 5,
+                [0x48, 0x8D, 0xAC, 0x24, _, _, _, _, ..] => 8,
+                _ => return None,
+            };
+            n += len;
+        }
+        Some(Box::leak(b[..n].to_vec().into_boxed_slice()))
+    }
+
+    /// A string helper called with the item sheet's raw_description as its target: the English text is replaced
+    /// by the Russian one before the game stores it, so the game wraps and scrolls the Russian text itself. The
+    /// first calls of each helper are logged with their callers (dfrus.log), to name the function that fills it.
+    unsafe fn desc_string(i: usize, dst: *mut u8, src: *const u8, size: usize) -> usize {
+        let orig: StrFn = core::mem::transmute(EXTRA[i].load(Relaxed));
+        let raw = win::exe_base() as usize + VIEW_SHEETS_RVA + RAW_DESCRIPTION;
+        let d = dst as usize;
+        // MSVC std::string: 16 bytes of buffer or pointer, size at +0x10, capacity at +0x18
+        let heap = if win::readable(raw, 0x20) && *((raw + 0x18) as *const usize) > 15 { *(raw as *const usize) } else { 0 };
+        let (is_obj, is_buf) = (d == raw, heap != 0 && d == heap);
+        if !is_obj && !is_buf {
+            return orig(dst, src, size);
+        }
+        let callers = win::exe_callers(3);
+        if let Ok(mut seen) = DESC_CALLERS.lock() {
+            let key = (i, callers.first().copied().unwrap_or(0));
+            if seen.len() < 64 && !seen.contains(&key) {
+                seen.push(key);
+                log(&format!("description string: {} target {} size {size} callers {callers:x?}", STRING_FNS[i].0, if is_obj { "object" } else { "buffer" }));
+            }
+        }
+        // only a call on the std::string itself, with a text longer than its 15-byte buffer: the helper grows the string
+        if is_obj && (16..16384).contains(&size) && win::readable(src as usize, size) {
+            let mut text = core::slice::from_raw_parts(src, size).to_vec();
+            text.push(0);
+            if let Some(t) = box_russian(&text) {
+                let z: &[u8] = t.full.as_ref().unwrap_or(&t.bytes);
+                let ru = z.strip_suffix(&[0]).unwrap_or(z);
+                if !ru.is_empty() {
+                    return orig(dst, ru.as_ptr(), ru.len());
+                }
+            }
+        }
+        orig(dst, src, size)
+    }
+
+    unsafe extern "C" fn desc_copy_n(dst: *mut u8, src: *const u8, size: usize) -> usize {
+        desc_string(0, dst, src, size)
+    }
+    unsafe extern "C" fn desc_append_n(dst: *mut u8, src: *const u8, size: usize) -> usize {
+        desc_string(1, dst, src, size)
+    }
+    unsafe extern "C" fn desc_ctor(dst: *mut u8, src: *const u8, size: usize) -> usize {
+        desc_string(2, dst, src, size)
+    }
+
+    /// Hooks the three string helpers after the main hooks. Any doubt only logs and leaves them out.
+    unsafe fn install_string_hooks() {
+        // the offsets are those of one exe build: the addst signature must sit where that build has it
+        if rva("ADDST") != 0xAF0220 {
+            return log("string helpers: not the 53.17 exe the offsets belong to, skipped");
+        }
+        let base = win::exe_base() as usize;
+        let detours = [desc_copy_n as *const () as usize, desc_append_n as *const () as usize, desc_ctor as *const () as usize];
+        let mut specs = Vec::new();
+        for (i, &(name, rva)) in STRING_FNS.iter().enumerate() {
+            match simple_prologue(base + rva) {
+                Some(prologue) => specs.push(HookSpec { name, rva, prologue, detour: detours[i] }),
+                None => return log(&format!("string helpers: code of {name} not recognised, skipped")),
+            }
+        }
+        let publish = |t: &[usize]| t.iter().enumerate().for_each(|(i, a)| EXTRA[i].store(*a, Relaxed));
+        match win::install_hooks(&specs, publish) {
+            Ok(()) => log("string helpers hooked (item description)"),
+            Err(e) => log(&format!("string helpers not hooked: {e}")),
+        }
+    }
+
     /// A tutorial text with hotkeys in it ("To move the camera around, press [KEY:12] or hold the middle mouse
     /// button..."): the keys stay where they are and the text between them translates piece by piece. None when
     /// there is no key or no piece translates.
@@ -2385,7 +2490,7 @@ mod hook {
         ];
         let publish = |t: &[usize]| t.iter().enumerate().for_each(|(i, a)| ORIG[i].store(*a, Relaxed));
         match unsafe { win::install_hooks(&specs, publish) } {
-            Ok(()) => {}
+            Ok(()) => unsafe { install_string_hooks() },
             Err(e) => {
                 log(&format!("hooks not installed ({e}): localization disabled, the game runs in English"));
                 return;
