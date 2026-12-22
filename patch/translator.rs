@@ -15,6 +15,8 @@ const PATH_SCREEN: &str = "./dfint-data/screen";
 const MAX_CACHE: usize = 50_000;
 // a line with English left is read again after new internet translations, but not more often than this
 const RETRY: Duration = Duration::from_secs(3);
+// parsing longer than this is written to the log
+const SLOW_MS: u128 = 100;
 /// Grows with every new internet translation (dictionary.rs, auto_put)
 pub static NEWS: AtomicU64 = AtomicU64::new(0);
 
@@ -76,6 +78,7 @@ impl Translator {
         return found.clone();
       }
     }
+    let started = Instant::now();
     let result = tr.translate(key).map(|t| {
       let mut bytes = t.bytes;
       if bytes.last() == Some(&0) {
@@ -83,6 +86,11 @@ impl Translator {
       }
       bytes
     });
+    let ms = started.elapsed().as_millis();
+    if ms >= SLOW_MS {
+      let head = crate::dictionary::game_to_utf8(&key[..key.len().min(80)]);
+      log::warn!("SLOW {ms} ms len={} translated={} {head:?}", key.len(), result.is_some());
+    }
     if cache.len() >= MAX_CACHE {
       cache.clear();
     }
