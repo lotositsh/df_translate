@@ -1,6 +1,7 @@
 use anyhow::Result;
 use std::collections::{BTreeSet, HashMap};
 use std::io::prelude::*;
+use std::sync::atomic::{AtomicBool, Ordering};
 use std::sync::{Mutex, OnceLock};
 
 use crate::config::CONFIG;
@@ -21,12 +22,31 @@ pub static DICTIONARY: Dictionary = Dictionary::new(PATH_DICTIONARY);
 pub struct Dictionary {
   // dictionary.csv: works in all hooks (as before)
   map: HashMap<Vec<u8>, Vec<u8>>,
+  // both sets are loaded at start, so the mode can be switched in the game (Ctrl+F3, watchdog.rs)
+  // translate_internal = true: extra/*.csv and templates.csv
+  full: Mode,
+  // translate_internal = false: dfint-data/screen (translator.rs) and 99-auto.csv
+  safe: Mode,
+  path: &'static str,
+}
+
+// the current mode: the start value is translate_internal from config.toml
+static INTERNAL: AtomicBool = AtomicBool::new(false);
+
+pub fn translate_internal() -> bool {
+  INTERNAL.load(Ordering::Relaxed)
+}
+
+/// Switches the mode and returns the new value
+pub fn toggle_internal() -> bool {
+  !INTERNAL.fetch_xor(true, Ordering::Relaxed)
+}
+
+struct Mode {
   // dfint-data/extra/*.csv: only for the hooks that draw text on the screen (see `lookup`)
   extra: HashMap<Vec<u8>, Vec<u8>>,
   templates: Templates,
-  // translate_internal = false: the translation from dfint-data/screen (translator.rs) instead of extra and templates
   screen: Option<Translator>,
-  path: &'static str,
 }
 
 // translations received from the internet (see autotr.rs): text -> translation with the trailing 0
@@ -131,25 +151,33 @@ impl Dictionary {
         HashMap::<Vec<u8>, Vec<u8>>::new()
       }
     };
-    let (extra, templates, screen) = Self::load_mode(&map);
-    Self { map, extra, templates, screen, path }
+    INTERNAL.store(CONFIG.settings.translate_internal, Ordering::Relaxed);
+    let (full, safe) = Self::load_modes(&map);
+    Self { map, full, safe, path }
   }
 
-  /// translate_internal = true: extra/*.csv and templates.csv, as before.
-  /// false: dfint-data/screen; from extra only the saved internet translations (99-auto.csv).
-  fn load_mode(map: &HashMap<Vec<u8>, Vec<u8>>) -> (HashMap<Vec<u8>, Vec<u8>>, Templates, Option<Translator>) {
+  /// Returns (full, safe), see the fields of `Dictionary`
+  fn load_modes(map: &HashMap<Vec<u8>, Vec<u8>>) -> (Mode, Mode) {
     let mut extra = HashMap::<Vec<u8>, Vec<u8>>::new();
-    if CONFIG.settings.translate_internal {
-      Self::load_extra(map, &mut extra, None);
-      (extra, Templates::load(), None)
+    Self::load_extra(map, &mut extra, None);
+    let full = Mode { extra, templates: Templates::load(), screen: None };
+
+    let mut extra = HashMap::<Vec<u8>, Vec<u8>>::new();
+    Self::load_extra(map, &mut extra, Some("99-auto.csv"));
+    // the sentences of long descriptions are looked up with auto_text: give it the saved translations
+    if let Ok(mut guard) = AUTO.lock() {
+      let auto = guard.get_or_insert_with(HashMap::new);
+      auto.extend(extra.iter().map(|(key, value)| (key.clone(), value.clone())));
+    }
+    let safe = Mode { extra, templates: Templates::from_pairs(Vec::new()), screen: Some(Translator::load()) };
+    (full, safe)
+  }
+
+  fn mode(&self) -> &Mode {
+    if translate_internal() {
+      &self.full
     } else {
-      Self::load_extra(map, &mut extra, Some("99-auto.csv"));
-      // the sentences of long descriptions are looked up with auto_text: give it the saved translations
-      if let Ok(mut guard) = AUTO.lock() {
-        let auto = guard.get_or_insert_with(HashMap::new);
-        auto.extend(extra.iter().map(|(key, value)| (key.clone(), value.clone())));
-      }
-      (extra, Templates::from_pairs(Vec::new()), Some(Translator::load()))
+      &self.safe
     }
   }
 
@@ -166,7 +194,7 @@ impl Dictionary {
   /// Returns the translation with the trailing 0, like the values of the map.
   pub fn lookup(&self, func: &'static str, key: &[u8]) -> Option<Vec<u8>> {
     // translate_internal = false: strings that the game builds inside (they can end up in the save) stay English
-    if !CONFIG.settings.translate_internal && !is_screen(func) {
+    if !translate_internal() && !is_screen(func) {
       return None;
     }
     if let Some(found) = self.map.get(key) {
@@ -174,13 +202,13 @@ impl Dictionary {
     }
     if is_screen(func) {
       // translate_internal = false: the translation from 2 goes before the saved internet translations
-      if let Some(translated) = self.screen.as_ref().and_then(|screen| screen.translate(key)) {
+      if let Some(translated) = self.mode().screen.as_ref().and_then(|screen| screen.translate(key)) {
         return Some(self.finish_english(func, translated));
       }
-      if let Some(found) = self.extra.get(key) {
+      if let Some(found) = self.mode().extra.get(key) {
         return Some(found.clone());
       }
-      if let Some(mut translated) = self.templates.translate_cached(key, &|slot| self.resolve(slot, 1)) {
+      if let Some(mut translated) = self.mode().templates.translate_cached(key, &|slot| self.resolve(slot, 1)) {
         translated.push(0);
         return Some(translated);
       }
@@ -201,7 +229,7 @@ impl Dictionary {
   fn finish_english(&self, func: &'static str, mut line: Vec<u8>) -> Vec<u8> {
     let words = english_words(&line);
     if !words.is_empty() {
-      if let Some(found) = auto_get(&line).or_else(|| self.extra.get(&line).cloned()) {
+      if let Some(found) = auto_get(&line).or_else(|| self.mode().extra.get(&line).cloned()) {
         return found;
       }
       for word in words {
@@ -215,7 +243,7 @@ impl Dictionary {
 
   fn translate_screen(&self, key: &[u8]) -> Option<Vec<u8>> {
     if let Some((before, name, after)) = crate::autotr::peel(key, |name| {
-      self.find(name).is_some() || self.screen.as_ref().map_or(false, |screen| screen.translate(name).is_some())
+      self.find(name).is_some() || self.mode().screen.as_ref().map_or(false, |screen| screen.translate(name).is_some())
     }) {
       let mut out = before.to_vec();
       out.extend_from_slice(&self.translate_text(name, true)?);
@@ -228,13 +256,13 @@ impl Dictionary {
   fn translate_text(&self, text: &[u8], item: bool) -> Option<Vec<u8>> {
     if item {
       // the name without the marks: it was not looked up yet
-      if let Some(translated) = self.screen.as_ref().and_then(|screen| screen.translate(text)) {
+      if let Some(translated) = self.mode().screen.as_ref().and_then(|screen| screen.translate(text)) {
         return Some(translated);
       }
       if let Some(found) = self.find(text) {
         return Some(strip_nul(found.clone()));
       }
-      if let Some(translated) = self.templates.translate_cached(text, &|slot| self.resolve(slot, 1)) {
+      if let Some(translated) = self.mode().templates.translate_cached(text, &|slot| self.resolve(slot, 1)) {
         return Some(translated);
       }
     }
@@ -279,7 +307,7 @@ impl Dictionary {
 
   /// dictionary.csv first, then extra/*.csv
   fn find(&self, key: &[u8]) -> Option<&Vec<u8>> {
-    self.map.get(key).or_else(|| self.extra.get(key))
+    self.map.get(key).or_else(|| self.mode().extra.get(key))
   }
 
   /// Translation of a piece that the game put into {N}: exact match (also without "the"/"a"/"an"),
@@ -304,17 +332,17 @@ impl Dictionary {
       }
     }
     if depth < MAX_DEPTH {
-      return self.templates.translate(slot, &|inner| self.resolve(inner, depth + 1));
+      return self.mode().templates.translate(slot, &|inner| self.resolve(inner, depth + 1));
     }
     None
   }
 
   pub fn size(&self) -> usize {
-    self.map.len() + self.extra.len()
+    self.map.len() + self.mode().extra.len()
   }
 
   pub fn templates_size(&self) -> usize {
-    self.templates.len()
+    self.full.templates.len()
   }
 
   pub fn _data(&self) -> &HashMap<Vec<u8>, Vec<u8>> {
@@ -323,11 +351,10 @@ impl Dictionary {
 
   pub fn _reload(&mut self) -> Result<()> {
     let map = Self::load(self.path)?;
-    let (extra, templates, screen) = Self::load_mode(&map);
+    let (full, safe) = Self::load_modes(&map);
     self.map = map;
-    self.extra = extra;
-    self.templates = templates;
-    self.screen = screen;
+    self.full = full;
+    self.safe = safe;
     Ok(())
   }
 

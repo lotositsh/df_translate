@@ -1,4 +1,4 @@
-# Dwarf Fortress 53.17 Localization
+# Dwarf Fortress  Localization
 
 A build based on [df-steam-hook-rs](https://github.com/dfint/df-steam-hook-rs) for **Dwarf Fortress 53.17 (Steam)**.
 
@@ -31,6 +31,22 @@ To go back to English, delete the added files and restore the original font thro
 ## Issues
 
 If something is still in English, set `log_level = 1` in `dfint-data/config.toml`, run the game and send `dfint-data/dfint-log.log`. The `MISS` lines in it show untranslated phrases.
+
+## config.toml
+[metadata]
+name = "dfint localization hook"
+
+[settings]
+# trace - 0, debug - 1, info - 2, error - 4
+log_level = 1
+log_file = "./dfint-data/dfint-log.log"
+enable_search = true
+enable_translation = true
+watchdog = true
+# true - dictionary applies everywhere (as before); false - applies only when text is displayed on screen (save files remain in English)
+translate_internal = false
+auto_translate = true
+translate_url = "http://localhost:5000/"
 
 ## ❤️ Support the Project
 
